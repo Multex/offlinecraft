@@ -25,9 +25,15 @@ Funciona igual en **Windows** y **Linux**.
    El instalador descarga y actualiza el pack en cada arranque.
 4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 20 líneas de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave).
 
-### Si CurseForge pide descarga manual
+### Descarga manual de CurseForge (verificado en vivo)
 
-De los 192 mods, **177 son de Modrinth y se descargan solos**; **15 son de CurseForge**. Si algún autor bloqueó las descargas de terceros, `packwiz-installer` abrirá una ventana con el enlace y el nombre exacto del `.jar`. Descárgalo dentro de `minecraft/mods/` y vuelve a lanzar el juego.
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 192 mods, **191 se descargan solos** (177 Modrinth + 14 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+
+| Mod | Archivo `.jar` | Lado | Enlace |
+| --- | --- | --- | --- |
+| Custom Nether Portals | `Custom Nether Portals - Forge - MC 1.20.1- 3.0.0.jar` | both | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-nether-portals/files/8982140) |
+
+Guárdalo con ese nombre exacto dentro de `minecraft/mods/` (cliente) o `mods/` (servidor) y vuelve a lanzar. Hasta que el archivo esté, el instalador **cancela toda la actualización** (no baja ningún otro mod) e imprime el enlace y el nombre del `.jar`; con GUI abre una ventana con lo mismo.
 
 Los 15 de CurseForge: `farsight`, `connectivity`, `fastasyncworldsave`, `smoothchunk`, `chunksending`, `weatherglass`, `Custom Nether Portals`, `studious-keybinds`, `backpacked`, `fairylights`, `Orcz`, `kung-fu-kitty`, `tallertrees`, `cupboard`, `framework`.
 
@@ -41,7 +47,7 @@ En una carpeta limpia, ejecuta:
 java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/Multex/offlinecraft/main/pack.toml
 ```
 
-- `-g` instala en la carpeta actual (side = server, sin cliente).
+- `-g` desactiva la GUI (modo consola); instala en la carpeta actual.
 - `-s server` aplica la variante de servidor.
 
 Los **34 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Oculus`, `Embeddium`, `Nirvana Library`, `Common Network`, `Ok Zoomer`, `Loot Beams: Refork`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
