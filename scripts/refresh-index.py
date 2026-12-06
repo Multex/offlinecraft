@@ -3,7 +3,7 @@
 
 Uso: refresh-index.py [--apply-server-only | --restore-both]
 """
-import hashlib, json, re, sys, tomllib
+import hashlib, json, re, subprocess, sys, tomllib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -38,14 +38,26 @@ def load_ignores():
     return [compile_pattern(p) for p in pats]
 
 
+def candidate_files():
+    """Rutas relativas a indexar. En un clon de git solo cuenta lo que git conoce
+    (tracked + staged con `git add`), así el repo puede vivir dentro de la carpeta
+    minecraft/ de una instancia sin indexar jars, options.txt ni configs generados."""
+    if (ROOT / ".git").exists():
+        out = subprocess.run(["git", "-C", str(ROOT), "ls-files", "-c", "-z"],
+                             capture_output=True, check=True).stdout.decode("utf-8")
+        return sorted({r for r in out.split("\0") if r and (ROOT / r).is_file()})
+    return sorted(p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*")
+                  if p.is_file() and ".git" not in p.relative_to(ROOT).parts)
+
+
 def die(msg):
     sys.exit(f"ERROR: {msg}")
 
 
 def validate():
-    jars = [p for p in ROOT.rglob("*.jar") if ".git" not in p.relative_to(ROOT).parts]
+    jars = [rel for rel in candidate_files() if rel.endswith(".jar")]
     if jars:
-        die(f"hay .jar en el repo: {[str(j.relative_to(ROOT)) for j in jars[:5]]}")
+        die(f"hay .jar en el repo: {jars[:5]}")
     for f in sorted((ROOT / "mods").glob("*.pw.toml")):
         try:
             t = tomllib.loads(f.read_text(encoding="utf-8"))
@@ -71,10 +83,7 @@ def set_sides(side):
 def refresh():
     validate()
     ign = load_ignores()
-    files = sorted(
-        p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*")
-        if p.is_file() and not any(r.match(p.relative_to(ROOT).as_posix()) for r in ign)
-    )
+    files = [rel for rel in candidate_files() if not any(r.match(rel) for r in ign)]
     out = ['hash-format = "sha256"']
     for rel in files:
         out += ["", "[[files]]", f"file = {q(rel, ensure_ascii=False)}",

@@ -82,7 +82,7 @@ Flujo recomendado:
 1. `git pull`
 2. Edita `config/` o `moonlight-global-datapacks/`, o añade/actualiza un `.pw.toml` en `mods/`.
 3. Documenta el cambio (ver regla de abajo).
-4. Si tocaste `config/`, `mods/` o `moonlight-global-datapacks/`, regenera el índice: `python3 scripts/refresh-index.py`
+4. Si tocaste `config/`, `mods/` o `moonlight-global-datapacks/`, regenera el índice: `python3 scripts/refresh-index.py` (en Windows, `python`). Los archivos **nuevos** hay que añadirlos antes con `git add`: el script solo indexa lo que git conoce.
 5. `git add` + `commit` + `push` (o abre una rama/PR).
 
 ### Qué documentos actualizar
@@ -101,6 +101,8 @@ Cuando Kannodi (o su asistente) cambia una config, un datapack o un mod, o termi
 **2. Y además registrar su resumen en [`docs/cambios-kannodi.md`](docs/cambios-kannodi.md):** es la bitácora propia de Kannodi y sirve para ver de un vistazo qué fue cambiando él y sus motivos de balance/diseño en cada ronda.
 
 `scripts/refresh-index.py` reescribe `index.toml` y el hash de `pack.toml`; es idempotente cuando no hay cambios reales.
+
+Dentro de un clon de git indexa **solo los archivos que git conoce** (versionados o añadidos con `git add`), filtrados por `.packwizignore`. Así el repo puede vivir directamente en la carpeta `minecraft/` de una instancia de Prism: los `.jar`, `options.txt`, `saves/` y los configs que generan los mods al arrancar no entran al pack hasta que se añaden a git a propósito. En esa configuración no uses `packwiz refresh`, que indexaría todo lo que haya en la carpeta.
 
 ### Archivos con `preserve = true`
 
