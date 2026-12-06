@@ -14,7 +14,7 @@ Lista separada de [mods.md](./mods.md) para el **Lote 6** en **Prism Launcher** 
 
 ## 2. Ya descargados automáticamente en Prism Launcher — Lote 6 (12 — Modrinth)
 
-*(Guardados en `/home/ruginit/.local/share/PrismLauncher/instances/Offlinecraft 2026/minecraft/mods/` con su `.index/*.pw.toml`.)*
+*(Metadatos en `mods/*.pw.toml` del repo; packwiz descarga los `.jar` al instalar.)*
 
 ### Contenido, Visual, QoL y Worldgen (9)
 - [x] **Diagonal Fences** (`v8.1.5-1.20.1-Forge` · Ambos) — **Modrinth** *(Dep: `Puzzles Lib` ✅; embebe `Diagonal Blocks`; añade bloques nuevos)* — `DiagonalFences-v8.1.5-1.20.1-Forge.jar`

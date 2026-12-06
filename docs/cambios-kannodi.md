@@ -1,12 +1,12 @@
 # Cambios Kannodi — Offlinecraft 2026
 
-Registro de los cambios de **balance / contenido** (puntos marcados como **(Amigo)** en [TODO.md](./TODO.md)) y de cualquier otro ajuste de config hecho desde esta instancia de Windows.
+Registro de los cambios de **balance / contenido** (puntos marcados como **(Amigo)** en [TODO.md](./TODO.md)) y de cualquier otro ajuste de config o datapack hecho por Kannodi.
 
 > **Referencias:** [Catálogo de mods (mods.md)](./mods.md) · [Checklist pendiente (TODO.md)](./TODO.md) · [Bitácora técnica (bitacora-configs.md)](./bitacora-configs.md)
 >
-> **Instancia:** `C:\Users\PAOLO\AppData\Roaming\PrismLauncher\instances\Offlinecraft 2026\minecraft\` · Minecraft `1.20.1` · Forge `47.4.28`
+> **Dónde se trabaja:** en una instancia de Prism cuya carpeta `minecraft/` es un clon de este repo (Minecraft `1.20.1` · Forge `47.4.28`). Todas las rutas de este documento son **relativas a la raíz del repo** (= la carpeta `minecraft/` de la instancia), por ejemplo `config/…` o `moonlight-global-datapacks/…`.
 >
-> **Regla para editar:** por cada ajuste en `config/` / `serverconfig/` / `defaultconfigs/` (o gamerule), agrega una fila en la tabla con fecha, archivo, clave, valor anterior → nuevo, lado y motivo. Las rutas de config son relativas a `minecraft/`.
+> **Regla para editar:** por cada ajuste en `config/` / `serverconfig/` / `defaultconfigs/`, en un datapack de `moonlight-global-datapacks/` (o un gamerule), agrega una fila en la tabla con fecha, archivo, clave, valor anterior → nuevo, lado y motivo.
 
 ---
 
@@ -15,13 +15,13 @@ Registro de los cambios de **balance / contenido** (puntos marcados como **(Amig
 | Fecha | Archivo | Claves modificadas | Anterior → Nuevo | Lado | Motivo |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `2026-12-06` | `config/attributeslib.cfg` | `general` → `Hidden Attributes` | 4 ocultos *(default)* → **104 ocultos** | Solo Cliente *(va en el modpack de cliente)* | Limpiar el GUI de Attributes de Apothic: solo quedan visibles los 42 stats que cambian por skills, armadura, pociones o amuletos |
-| `2026-12-06` | **Datapack** `MD/datapackBK/kannodi-gliders/` → `data/vc_gliders/recipes/` | `paraglider_wood/iron/gold/diamond/netherite`<br>`reinforced_paper*` (5) | 3 papeles reforzados (24 del material + 15 cuero + 12 papel) → **2 del material + 1 cuero**<br>Recetas activas → **desactivadas** (`forge:false`) | Solo Server *(datapack en `world/datapacks/`)* | Abaratar los gliders y quitar el papel reforzado de todo el crafteo |
-| `2026-12-06` | **Datapack** `MD/datapackBK/kannodi-skills/` → `data/puffish_skills/puffish_skills/categories/combat/` | `experience.json` (`experience_per_level`)<br>`definitions.json` (`health+2`, `root_health+2`) | `min(level^1.432 + 10, 200)` → `720 + 300 * level`<br>`+2` vida → `+1` (medio corazón) | Solo Server *(datapack)* | Combat subía ~100 veces más rápido que lo deseado y daba 1 corazón completo por nodo |
-| `2026-12-06` | **Datapack** `kannodi-skills` → `.../categories/combat/` | `definitions.json` (valores y títulos)<br>`skills.json` (nodos de salto) | Resistencia 1 %→0.5 % · Melee/Ranged 3 %→1 % · Vel. ataque y movimiento 5 %→1 % · Healing 5 %→2.5 % · Stamina 5 %→1.5 % · 10 nodos Jump → Stamina | Solo Server *(datapack)* | Bajar el poder por nodo de Combat (ver detalle 0.2) |
-| `2026-12-06` | **Datapack** `kannodi-skills` → `.../categories/mining/` | `experience.json`<br>`definitions.json` (`mining_speed+3%`, `fortune+0.1`) | 250×10, 500×10, 750 → `300, 350, … 1300` (21 niveles)<br>`0.03` → `0.01` · `0.1` → `0.5` | Solo Server *(datapack)* | Mining: nivel inicial 300 XP +50 por nivel; minado 1 % por nodo; fortuna +0.5 por nodo |
-| `2026-12-06` | **Datapack** `kannodi-skills` → `data/irons_skills/puffish_skills/categories/magic1/` | `experience.json` (niveles 1–8) | `250` c/u → `300` c/u | Solo Server *(datapack)* | Magic I subía muy rápido al inicio; el resto de la curva (300, 335 … 1720) sin cambios |
-| `2026-12-06` | **Datapack** `kannodi-skills` → `data/skill_tree_rpgs/puffish_skills/categories/class_skills/` | `experience.json` (`experience_per_level`, `team_sharing`) | `min((level*12)^1.6 + 100, 20000)` → `... + 155 ...`<br>XP compartida con el equipo (200 bloques) → **eliminada** | Solo Server *(datapack)* | Class Skills: la XP pasa a ser individual y todos los niveles piden +55 XP |
-| `2026-12-06` | **Datapack** `kannodi-skills` → `.../skill_tree_rpgs/.../weapon_skills/` | `experience.json` (`team_sharing`) | XP compartida (200 bloques) → **eliminada** | Solo Server *(datapack)* | Weapon Skills: XP individual, igual que Class Skills |
+| `2026-12-06` | **Datapack** `moonlight-global-datapacks/kannodi-gliders/data/vc_gliders/recipes/` | `paraglider_wood/iron/gold/diamond/netherite`<br>`reinforced_paper*` (5) | 3 papeles reforzados (24 del material + 15 cuero + 12 papel) → **2 del material + 1 cuero**<br>Recetas activas → **desactivadas** (`forge:false`) | Solo Server *(datapack global)* | Abaratar los gliders y quitar el papel reforzado de todo el crafteo |
+| `2026-12-06` | **Datapack** `moonlight-global-datapacks/kannodi-skills/data/puffish_skills/puffish_skills/categories/combat/` | `experience.json` (`experience_per_level`)<br>`definitions.json` (`health+2`, `root_health+2`) | `min(level^1.432 + 10, 200)` → `720 + 300 * level`<br>`+2` vida → `+1` (medio corazón) | Solo Server *(datapack global)* | Combat subía ~100 veces más rápido que lo deseado y daba 1 corazón completo por nodo |
+| `2026-12-06` | **Datapack** `moonlight-global-datapacks/kannodi-skills/data/puffish_skills/puffish_skills/categories/combat/` | `definitions.json` (valores y títulos)<br>`skills.json` (nodos de salto) | Resistencia 1 %→0.5 % · Melee/Ranged 3 %→1 % · Vel. ataque y movimiento 5 %→1 % · Healing 5 %→2.5 % · Stamina 5 %→1.5 % · 10 nodos Jump → Stamina | Solo Server *(datapack global)* | Bajar el poder por nodo de Combat (ver detalle 0.2) |
+| `2026-12-06` | **Datapack** `moonlight-global-datapacks/kannodi-skills/data/puffish_skills/puffish_skills/categories/mining/` | `experience.json`<br>`definitions.json` (`mining_speed+3%`, `fortune+0.1`) | 250×10, 500×10, 750 → `300, 350, … 1300` (21 niveles)<br>`0.03` → `0.01` · `0.1` → `0.5` | Solo Server *(datapack global)* | Mining: nivel inicial 300 XP +50 por nivel; minado 1 % por nodo; fortuna +0.5 por nodo |
+| `2026-12-06` | **Datapack** `moonlight-global-datapacks/kannodi-skills/data/irons_skills/puffish_skills/categories/magic1/` | `experience.json` (niveles 1–8) | `250` c/u → `300` c/u | Solo Server *(datapack global)* | Magic I subía muy rápido al inicio; el resto de la curva (300, 335 … 1720) sin cambios |
+| `2026-12-06` | **Datapack** `moonlight-global-datapacks/kannodi-skills/data/skill_tree_rpgs/puffish_skills/categories/class_skills/` | `experience.json` (`experience_per_level`, `team_sharing`) | `min((level*12)^1.6 + 100, 20000)` → `... + 155 ...`<br>XP compartida con el equipo (200 bloques) → **eliminada** | Solo Server *(datapack global)* | Class Skills: la XP pasa a ser individual y todos los niveles piden +55 XP |
+| `2026-12-06` | **Datapack** `moonlight-global-datapacks/kannodi-skills/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/` | `experience.json` (`team_sharing`) | XP compartida (200 bloques) → **eliminada** | Solo Server *(datapack global)* | Weapon Skills: XP individual, igual que Class Skills |
 | `2026-12-06` | `config/majruszsdifficulty.json` | `game_stages.is_per_player_difficulty_enabled` | `false` → `true` | Solo Server | Cada jugador avanza su propia etapa (Normal/Expert/Master) |
 | `2026-12-06` | `config/majruszsdifficulty.json` | `blood_moon.is_enabled`<br>`blood_moon.night_trigger_chance` | `false` → `true`<br>`0.0666` → `0.01` | Solo Server | Activar Luna de Sangre con 1 % por noche |
 | `2026-12-06` | `config/majruszsdifficulty.json` | `bleeding.effect.*.duration`<br>`bleeding.sources.*.chance`<br>`bleeding.other_applicable_mobs` / `immune_mobs` | `24` s → `4` s<br>flechas 6 %, mordiscos y cactus 10 %, armas/herramientas 10 %<br>sin aldeanos; mascotas y aldeanos inmunes | Solo Server | Sangrado más corto y menos frecuente; no afecta aldeanos ni mascotas |
@@ -29,16 +29,20 @@ Registro de los cambios de **balance / contenido** (puntos marcados como **(Amig
 
 ---
 
-## Datapacks guardados (`MD/datapackBK/`)
+## Datapacks globales (`moonlight-global-datapacks/`)
 
-Los cambios que necesitan datapack se guardan aquí como copia maestra. **Un datapack vive dentro de cada mundo**: al crear o regenerar un mundo (local o en el hosting), copiar la carpeta (o un `.zip` de ella) a `world/datapacks/` y ejecutar `/reload` (o reiniciar). Comprobar con `/datapack list`. Los clientes no lo necesitan.
+Los cambios que necesitan datapack viven en [`moonlight-global-datapacks/`](../moonlight-global-datapacks) del repo. **No hay que copiarlos a `world/datapacks/`**: `Moonlight Lib` los carga solos en cada mundo (`global_datapacks_folder = "moonlight-global-datapacks"` en `config/moonlight-common.toml`). Arranque verificado en mundo nuevo: aparecen como `file/kannodi-gliders` y `file/kannodi-skills` en `/datapack list`.
+
+- **Cómo llegan:** la carpeta es parte del pack, así que packwiz la instala en el cliente (sirve para singleplayer) y en el servidor dedicado (`-s server`) sin pasos manuales.
+- **Para editarlos:** cambia el archivo dentro de `moonlight-global-datapacks/<datapack>/data/…`, documenta la fila en la tabla de arriba, regenera el índice (`python scripts/refresh-index.py`) y prueba con `/reload` o reiniciando el mundo.
+- **Lado:** la lógica (recetas y árboles de skills) la aplica el **servidor**. En la tabla figuran como *Solo Server (datapack global)* aunque el archivo también se descargue en los clientes.
 
 | Datapack | Contenido | `pack_format` |
 | :--- | :--- | :--- |
-| `kannodi-gliders` | Recetas de gliders sin papel reforzado + recetas de papel reforzado desactivadas | `15` (1.20.1) |
-| `kannodi-skills` | Balance de árboles de Pufferfish's Skills (Default Skill Trees: Combat y Mining). Reemplaza los archivos completos de cada categoría | `15` (1.20.1) |
+| `kannodi-gliders` | Recetas de gliders sin papel reforzado + recetas de papel reforzado desactivadas (`data/vc_gliders/recipes/`) | `15` (1.20.1) |
+| `kannodi-skills` | Balance de árboles de Pufferfish's Skills: Combat y Mining (`data/puffish_skills/`), Magic I (`data/irons_skills/`), Class Skills y Weapon Skills (`data/skill_tree_rpgs/`). Reemplaza los archivos completos de cada categoría | `15` (1.20.1) |
 
-> ⚠️ Al subir `kannodi-skills` a un mundo donde ya se jugó: los jugadores conservan su XP y nodos; los niveles se recalculan con la curva nueva. Lo ideal es instalarlo antes de abrir el server.
+> ⚠️ En un mundo donde ya se jugó, los jugadores conservan su XP y nodos al cambiar `kannodi-skills`; los niveles se recalculan con la curva nueva. Lo ideal es dejar el balance cerrado antes de abrir el server.
 
 ---
 
@@ -136,7 +140,7 @@ Los cambios que necesitan datapack se guardan aquí como copia maestra. **Un dat
 
 ### 0.3 Majrusz's Progressive Difficulty 1.9.10 — `config/majruszsdifficulty.json`
 
-**Qué es:** dificultad por etapas (inspirada en Terraria). Normal desde el inicio → **Expert** al entrar a cualquier otra dimensión (`{regex}.*`) → **Master** al matar al Ender Dragon. Por etapa: mobs +15/+30 % vida y +10/+20 % daño, spawn ×1.1/×1.2, doble botín 5/10 %, XP +20/40 %, sangrado nivel I/II/III, mobs especiales (Tank, Illusioner, Cerberus), grupos con líder, Undead Army (25 kills la primera vez, luego 100; 6 oleadas con jefes Tank, Cerberus y Giant). Archivo JSON sin comentarios; va en el **server**. Copia del original en el scratchpad de la sesión.
+**Qué es:** dificultad por etapas (inspirada en Terraria). Normal desde el inicio → **Expert** al entrar a cualquier otra dimensión (`{regex}.*`) → **Master** al matar al Ender Dragon. Por etapa: mobs +15/+30 % vida y +10/+20 % daño, spawn ×1.1/×1.2, doble botín 5/10 %, XP +20/40 %, sangrado nivel I/II/III, mobs especiales (Tank, Illusioner, Cerberus), grupos con líder, Undead Army (25 kills la primera vez, luego 100; 6 oleadas con jefes Tank, Cerberus y Giant). Archivo JSON sin comentarios; va en el **server**. Los valores originales están en la columna *Antes* de la tabla de cambios.
 
 **Cambios aplicados:**
 

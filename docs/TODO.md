@@ -1,6 +1,6 @@
 # TODO de Configuración — Offlinecraft 2026
 
-Checklist viva basada en la auditoría de `/home/ruginit/.local/share/PrismLauncher/instances/Offlinecraft 2026/minecraft/` (**192 `.jar` instalados**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md) y balance/contenido en [cambios-kannodi.md](./cambios-kannodi.md)).
+Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **192 `.jar` instalados**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md) y balance/contenido en [cambios-kannodi.md](./cambios-kannodi.md)).
 
 > **Handoff para configuración (división de trabajo):** comparte [mods.md](./mods.md), [TODO.md](./TODO.md), [bitacora-configs.md](./bitacora-configs.md) y tu carpeta `config/` (o el export de la instancia en Prism) para partir sobre los ajustes ya aplicados. Los puntos marcados con **(Amigo)** son de balance/contenido, y conviene anotar cualquier cambio nuevo de config en [bitacora-configs.md](./bitacora-configs.md).
 
@@ -119,7 +119,7 @@ Checklist viva basada en la auditoría de `/home/ruginit/.local/share/PrismLaunc
   - [ ] Decidir si excluir los **37 mods Solo Server** (incluye `ServerCore`, `Chunk Sending`, `Structure Layout Optimizer`, `Tectonic`, `Terralith`, `CTOV` + 2 compat packs, `Lithostitched`, `MVS` y `Moog's Structure Lib`; más `Chunky` al armar el dedicado) para ahorrar RAM o dejarlos para singleplayer.
 - [ ] **Servidor dedicado:**
   - [ ] Mantener `config/NoChatReports/NCR-Common.json` (`demandOnClient: false`) + `config/connectivity.json` (`disableChatVerificationDisconnect: true`).
-  - [ ] Empaquetar `moonlight-global-datapacks/` (`kannodi-gliders` + `kannodi-skills`) en la raíz del server dedicado para que se carguen sin depender de `world/datapacks/`.
+  - [x] `moonlight-global-datapacks/` (`kannodi-gliders` + `kannodi-skills`) en la raíz del server dedicado: lo instala packwiz automáticamente con `-s server` (ver README), sin copiar nada a `world/datapacks/`.
   - [ ] Añadir **`Chunky` (`1.3.146`, Solo Server, 0 deps)** en el dedicado para pregenerar un radio de 3.000–5.000 bloques alrededor del spawn antes de abrirlo.
   - [ ] Configurar `server.properties` (`online-mode`, `view-distance`, `simulation-distance`, `motd`), RAM/JVM flags (con `Create` + `MTR` + `RPG Series` + `YUNG's` + `IDA` + `Terralith/Regions Unexplored/Tectonic` considerar **8–12 GB** y G1GC/Aikar) y empaquetar configs finales (`config/`, `serverconfig/`, `defaultconfigs/`).
   - [ ] *(Al descartarse `Simple Voice Chat`, no hace falta abrir el puerto UDP 24454.)*

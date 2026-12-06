@@ -1,7 +1,7 @@
 # Catálogo de Mods — Offlinecraft 2026
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
-- **Carpeta origen:** `/home/ruginit/.local/share/PrismLauncher/instances/Offlinecraft 2026/minecraft/mods/`
+- **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
 - **Instalados actualmente (`✅`):** **192 jars** (**121 Ambos** · **34 Solo Cliente** · **37 Solo Server**)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
