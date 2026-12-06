@@ -75,7 +75,14 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 
 ## 6. Cómo anotar lo que encuentres
 
-1. Marca `- [x]` en este archivo.
-2. Anota cambios o decisiones de balance en [cambios-kannodi.md](./cambios-kannodi.md) (o [bitacora-configs.md](./bitacora-configs.md) si es config técnica).
-3. Si editaste algo en `config/` o `moonlight-global-datapacks/`, corre `python3 scripts/refresh-index.py`.
+Cuando termines una ronda de pruebas (o un cambio de config, datapack o mod), haz **las dos cosas**, no una:
+
+1. **Actualiza los documentos principales del proyecto:**
+   - [`bitacora-configs.md`](./bitacora-configs.md) — cada cambio de `config/` o de un datapack.
+   - [`TODO.md`](./TODO.md) — cierra lo resuelto y abre los pendientes nuevos.
+   - [`mods.md`](./mods.md) — si añadiste, quitaste o actualizaste un mod, con el `side` coherente con su `.pw.toml`.
+   - este archivo — marca `- [x]` en lo que ya verificaste en juego.
+2. **Y además anota tu resumen en [`cambios-kannodi.md`](./cambios-kannodi.md):** es la bitácora propia de Kannodi, para ver de un vistazo qué cambió él y por qué (balance, diseño) en cada ronda.
+
+3. Si tocaste `config/`, `mods/` o `moonlight-global-datapacks/`, corre `python3 scripts/refresh-index.py` antes de commitear.
 4. `git add` + `git commit` + `git push`.
