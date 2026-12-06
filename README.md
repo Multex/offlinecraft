@@ -65,6 +65,11 @@ Ambos comandos regeneran `index.toml` y el hash de `pack.toml`. Revisa el result
 
 ---
 
+## Guías y documentación
+
+- **[Checklist de pruebas en juego](docs/checklist-testeo.md)** — qué probar antes de abrir el servidor (arranque, keybinds, combate, worldgen, shaders, QoL).
+- [Catálogo de mods](docs/mods.md) · [TODO de configuración](docs/TODO.md) · [Cambios de Kannodi](docs/cambios-kannodi.md) · [Bitácora técnica](docs/bitacora-configs.md)
+
 ## Colaboración con Git (Kannodi y Multex)
 
 Flujo recomendado:
