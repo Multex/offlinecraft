@@ -1,0 +1,13 @@
+name = "MVS - Moog's Voyager Structures"
+filename = "MoogsVoyagerStructures-universal-1.20-5.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OQAgZMH1/versions/SDoFSlpx/MoogsVoyagerStructures-universal-1.20-5.2.0.jar"
+hash-format = "sha512"
+hash = "b6168ad0ff6336b9e27d24ad696b87b51cba01bafc55e762ebd39fc5b502ac899e74f8a5647068fb399d0e1b488bb55055dcbf202ad6e4019804786b7e803f77"
+
+[update]
+[update.modrinth]
+mod-id = "OQAgZMH1"
+version = "SDoFSlpx"

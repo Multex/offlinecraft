@@ -1,0 +1,13 @@
+name = "Skill Tree (RPG Series)"
+filename = "skill_tree-forge-1.6.2+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PjDhruSC/versions/LWTrauBc/skill_tree-forge-1.6.2%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "cfc06a7a1278bd3758491419905b282dd4738569cd0b4080b33a6326f3682495a1763994601700df62485dec1dc951de78836e86b1fd6445c19aecd578f7f81d"
+
+[update]
+[update.modrinth]
+mod-id = "PjDhruSC"
+version = "LWTrauBc"

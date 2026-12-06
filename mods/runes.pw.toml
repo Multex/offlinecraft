@@ -1,0 +1,13 @@
+name = "Runes"
+filename = "runes-forge-1.3.2+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lP9Yrr1E/versions/j6Djy4m6/runes-forge-1.3.2%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "877f7b05dba9b86b4b5b3fb64b7f243ccdf0ecd3346924edae37251dd3f420e91bdccd9b19e913dac311ae894b72940f674f5cea9f1df6d3f4d6c810814b6be9"
+
+[update]
+[update.modrinth]
+mod-id = "lP9Yrr1E"
+version = "j6Djy4m6"

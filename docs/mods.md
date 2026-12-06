@@ -1,0 +1,329 @@
+# Catálogo de Mods — Offlinecraft 2026
+
+- **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
+- **Carpeta origen:** `/home/ruginit/.local/share/PrismLauncher/instances/Offlinecraft 2026/minecraft/mods/`
+- **Instalados actualmente (`✅`):** **192 jars** (**121 Ambos** · **34 Solo Cliente** · **37 Solo Server**)
+- **Dependencias obligatorias faltantes:** **0**
+- **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
+
+> **Leyenda de estado y lados:**
+> - **Estado:** `✅` Instalado en Prism (catálogo cerrado — 0 pendientes)
+> - **Ambos:** necesario en el modpack de server y en el de client.
+> - **Solo Cliente:** **NO** va en el servidor dedicado (visuales, audio, UI o libs exclusivas de cliente).
+> - **Solo Server:** en multiplayer dedicado basta con tenerlo en el servidor; en cliente solo hace falta para singleplayer.
+
+---
+
+## 1. Optimización — Cliente (8)
+
+| Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
+| :--- | :--- | :--- | :--- | :--- |
+| Embeddium | `0.3.31+mc1.20.1` | Solo Cliente | ✅ | Motor de renderizado (fork de Sodium) |
+| EntityCulling | `1.12.2` | Solo Cliente | ✅ | Oculta entidades/bloques fuera de visión |
+| ImmediatelyFast | `1.5.5+1.20.4` | Solo Cliente | ✅ | Soporta MC `1.20`–`1.20.4` (aunque el archivo diga `+1.20.4`) |
+| Dynamic FPS | `3.11.4` | Solo Cliente | ✅ | Build `+minecraft-1.20.0` (loguea warning menor de `accessTransformers`) |
+| Enhanced Block Entities Reloaded | `0.13.3` | Solo Cliente | ✅ | Dep: `MatLib` |
+| Cull Leaves | `4.1.1` | Solo Cliente | ✅ | Dep: `MidnightLib` |
+| Farsight | `1.20.1-5.8` | Solo Cliente | ✅ | Dep: `Cupboard` (suave en metadata) |
+| Colorwheel | `1.3.3+mc1.20.1` | Solo Cliente | ✅ | Puente elegido para `Create 6` + `Oculus` |
+
+---
+
+## 2. Optimización — Server y Ambos (13)
+
+| Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
+| :--- | :--- | :--- | :--- | :--- |
+| ModernFix | `5.28.9+mc1.20.1` | Ambos | ✅ | Parches de memoria, carga y bugfixes |
+| FerriteCore | `6.0.1` | Ambos | ✅ | Ahorro de RAM (opcional en cualquiera de los dos lados) |
+| Clumps | `12.0.0.4` | Ambos | ✅ | Agrupa orbes de XP (opcional en cualquiera de los dos lados) |
+| Fast Suite | `5.1.2` | Ambos | ✅ | Dep: `Placebo` |
+| Connectivity | `1.20.1-7.7` | Ambos | ✅ | Dep: `Cupboard` — timeouts, paquetes y verificación de chat |
+| Radium | `0.12.4` | Solo Server | ✅ | Port de Lithium (`config/lithium.properties` ajustado sin choques con ModernFix ✅) |
+| Noisiumed | `3.0.6+mc1.20-1.20.1` | Solo Server | ✅ | Optimización de generación de mundo |
+| Fast Async World Save | `1.20.1-2.6` | Solo Server | ✅ | Dep: `Cupboard` |
+| Smooth Chunk Save | `1.20.1-4.4` | Solo Server | ✅ | Dep: `Cupboard` (`logPOIRepair: false` aplicado ✅) |
+| ServerCore | `1.5.2+1.20.1` | Solo Server | ✅ | Sin deps — optimizaciones de TPS, *Entity Activation Range* y ajustes dinámicos (configurar en dedicado) |
+| Icterine | `1.3.0` | Solo Server | ✅ | Build `1.20.0-1`, carga sin errores en 1.20.1 |
+| Structure Layout Optimizer | `1.0.12+1.20.1-forge` | Solo Server | ✅ | Dep: `Resourceful Config` ✅ — acelera colocación Jigsaw (Octree + deduplicate pools ✅) |
+| Chunk Sending | `1.20.1-4.1` | Solo Server | ✅ | CurseForge — Dep: `Cupboard` ✅ — prioriza envío de chunks sin lags |
+
+---
+
+## 3. Visual / Gráficos / Audio (13)
+
+| Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
+| :--- | :--- | :--- | :--- | :--- |
+| Oculus | `1.8.0` | Solo Cliente | ✅ | Shaders (requiere `Embeddium`; puente `Colorwheel` instalado) |
+| Continuity | `3.0.0+1.20.1.forge` | Solo Cliente | ✅ | **Mod Fabric vía Connector** (Deps: `Sinytra Connector`, `Forgified Fabric API`) |
+| Not Enough Animations | `1.12.7` | Solo Cliente | ✅ | Animaciones extra en tercera persona |
+| 3D Skin Layers | `1.11.4` | Solo Cliente | ✅ | Capas 3D en skins |
+| Audio Improvements | `2.0.1` | Solo Cliente | ✅ | Dep: `YACL` |
+| Sound Physics Remastered | `1.20.1-1.5.1` | Solo Cliente | ✅ | Estrictamente Solo Cliente (no se incluyó `Simple Voice Chat`) |
+| Weather Glass | `0.6.2` | Solo Cliente | ✅ | Lluvia y escarcha en cristales |
+| Falling Leaves (Forge) | `2.1.2` | Solo Cliente | ✅ | Hojas cayendo de los árboles |
+| Better Third Person | `1.9.0` | Solo Cliente | ✅ | Cámara libre 3ª persona; probar `MATCH_VERSION` con server |
+| Cave Dust | `2.0.4` | Solo Cliente | ✅ | Dep: `Architectury` ✅ — nativo Forge |
+| Neko's Enchanted Books | `1.19.3-2.0.3` | Solo Cliente | ✅ | Rango `[1.19.3,1.20.5)` — texturas únicas por encantamiento |
+| Presence Footsteps [FORGE] | `1.0.0` | Solo Cliente | ✅ | Port Forge (`presence-footsteps-forge`) |
+| Loot Beams: Refork | `forge-1.20.1-3.4.7` | Solo Cliente | ✅ | Dep: `Nirvana Library` ✅ — `DisplayTest` seguro `IGNORESERVERONLY`; probar con `Oculus` + `ImmediatelyFast` |
+
+---
+
+## 4. UI / QoL / Utilidad / Transporte (22)
+
+| Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
+| :--- | :--- | :--- | :--- | :--- |
+| Jade | `11.13.3` | Ambos | ✅ | Inspector HUD (server envía info extra de bloques/entidades) |
+| AppleSkin | `2.5.1+mc1.20.1` | Ambos | ✅ | Opcional en server (sincroniza saturación exacta al cliente) |
+| Better Advancements | `0.6.0.73` | Solo Cliente | ✅ | Interfaz de logros mejorada |
+| Chat Heads | `0.15.7` | Solo Cliente | ✅ | Cabeza del jugador en el chat |
+| YUNG's Menu Tweaks | `1.20.1-Forge-1.0.2` | Solo Cliente | ✅ | Dep: `YUNG's API` |
+| No Chat Reports | `1.20.1-v2.2.6` | Ambos | ✅ | Opcional por lado (`demandOnClient = false` para server privado) |
+| Carry On | `2.1.2.7` | Ambos | ✅ | Configurado `pickupPlayers = false` y blacklist `minecraft:spawner` / `lootr:*` ✅ |
+| Easy Magic | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` |
+| Visual Workbench | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` |
+| Not Enough Recipe Book | `0.4.1` | Ambos | ✅ | Deps: `Architectury`, `OctoLib` |
+| OpenBlocks Elevator | `1.20.1-1.9.2-forge` | Ambos | ✅ | Bloques elevadores |
+| Waystones | `14.1.21` | Ambos | ✅ | Dep: `Balm` |
+| Lootr | `0.7.35.94` | Ambos | ✅ | Obligatorio en ambos lados — loot individual por jugador |
+| Death Finder | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` — cliente **obligatorio** (`MATCH_VERSION`) |
+| Horseman | `1.3.17` | Ambos | ✅ | QoL de rienda/valla en caballos (cuerno es 1.21+) |
+| MmmMmmMmmMmm | `2.0.12-forge` | Ambos | ✅ | Dep: `Moonlight Lib` — Target Dummy para medir DPS |
+| Custom Nether Portals | `3.0.0` | Ambos | ✅ | Deps: `Architectury` ✅, `NightLib` ✅ |
+| Minecraft Transit Railway | `4.0.5+1.20.1` | Ambos | ✅ | 84 MB — **NO instalar NTE**; probar render bajo `Oculus` |
+| JEI | `15.75.0.244` | Ambos | ✅ | Deps: `MezzConfig` ✅, `MezzConfigGUI` ✅; server opcional pero recomendado |
+| Studious Keybinds | `1.0.10-beta.1` | Solo Cliente | ✅ | Exige Forge ≥`47.4.10` ✅ |
+| Backpacked | `3.0.9` | Ambos | ✅ | Dep: `Framework 0.8.0` ✅ — slot propio, no Curios |
+| Ok Zoomer | `5.4.0-beta.9+forge` | Solo Cliente | ✅ | Sin deps externas; embebe `wrench_wrapper` — zoom configurable |
+
+---
+
+## 5. Tech / Construcción / Decoración (11)
+
+| Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
+| :--- | :--- | :--- | :--- | :--- |
+| Advanced Netherite | `2.1.3` | Ambos | ✅ | Tiers extra de armadura/herramientas de Netherite |
+| Netherite Tweaks | `1.2.3` | Ambos | ✅ | Fix de spawn de Ancient Debris en biomas modded (no choca con Advanced Netherite) |
+| Another Furniture | `1.20.1-3.0.4` | Ambos | ✅ | Muebles y decoración vanilla-friendly |
+| Create | `6.0.8` | Ambos | ✅ | Flywheel 1.0 embebido (**no** bajar Flywheel suelto); puente `Colorwheel` instalado |
+| Fairy Lights | `7.0.0` | Ambos | ✅ | Luces colgantes decorativas |
+| Whimsy Deco | `1.2` | Ambos | ✅ | Dep: `GeckoLib` — decoración cosmética |
+| Quark | `4.0-462` | Ambos | ✅ | Dep: `Zeta` ✅ — requerido por `IDA`/`ISS`, añade mecánicas/bloques vanilla+ |
+| Supplementaries | `3.1.45` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA`/`ISS` |
+| Amendments | `2.2.6` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA` |
+| Diagonal Fences | `v8.1.5-1.20.1-Forge` | Ambos | ✅ | Dep: `Puzzles Lib` ✅ — embebe `Diagonal Blocks`; añade bloques nuevos |
+| Immersive Paintings | `0.6.13+1.20.1` | Ambos | ✅ | Sin deps — limitar `maxUserImages`/`maxUserImageWidth`/`maxPaintingResolution` en `config/immersive_paintings.json` y probar bajo `Oculus` |
+
+---
+
+## 6. Comida / Agricultura (6)
+
+| Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
+| :--- | :--- | :--- | :--- | :--- |
+| Farmer's Delight | `1.20.1-1.3.4` | Ambos | ✅ | Mod base de cocina/cultivos |
+| Chef's Delight | `1.0.5` | Ambos | ✅ | Dep: `Farmer's Delight` — aldeanos Cook/Chef y casas culinarias |
+| My Nether's Delight | `1.10.4-backport.1` | Ambos | ✅ | Dep: `Farmer's Delight` — cocina y cultivos del Nether |
+| Ocean's Delight | `1.0.2-1.20` | Ambos | ✅ | Dep: `Farmer's Delight` — ⚠️ textura faltante en `guardian_soup` |
+| Display Delight | `1.7.0` | Ambos | ✅ | Dep: `Farmer's Delight` — variante normal instalada |
+| Brewin' and Chewin' | `1.20.1-3.2.1` | Ambos | ✅ | Dep: `Farmer's Delight` ✅ — barriles, bebidas y quesos |
+
+---
+
+## 7. Combate / Equipamiento / Accesorios (12)
+
+| Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
+| :--- | :--- | :--- | :--- | :--- |
+| Simply Swords | `1.70.2-1.20.1` | Ambos | ✅ | Deps: `Architectury`, `Fzzy Config`, `Kotlin for Forge`, `Simply Tooltips` |
+| Better Combat | `1.9.0+1.20.1` | Ambos | ✅ | Combate/animaciones elegido junto a `Simply Swords` |
+| Combat Roll | `1.3.3+1.20.1` | Ambos | ✅ | Deps: `playerAnimator`, `Cloth Config` |
+| Fantasy Armor (Medieval Series) | `1.3.1-1.20.1` | Ambos | ✅ | Dep: `GeckoLib` |
+| Artifacts | `9.5.20` | Ambos | ✅ | Deps: `Curios API`, `Cloth Config`, `Architectury` — ⚠️ **nerfear botas de velocidad** |
+| Relics | `0.8.0.13` | Ambos | ✅ | Deps: `Curios API`, `OctoLib` |
+| Reliquified Artifacts | `0.5` | Ambos | ✅ | Deps: `Relics`, `Artifacts`, `Curios API`, `OctoLib` — reescribe ~35% de Artifacts |
+| Elytra Slot | `6.4.4+1.20.1` | Ambos | ✅ | Deps: `Curios API`, `Caelus API` |
+| Charm of Undying | `6.5.0+1.20.1` | Ambos | ✅ | Dep: `Curios API` |
+| Gliders | `1.2.0` | Ambos | ✅ | Embebe `PalladiumCore` + `playerAnimator` (arrancó sin conflictos) |
+| Nyf's Quivers | `1.0.1` | Ambos | ✅ | Dep: `Curios API` — build de ago-2023 (sin updates recientes en Forge 1.20.1) |
+| Jewelry (RPG Series) | `2.4.0+1.20.1` | Ambos | ✅ | Deps: `Spell Power Attributes`, `Structure Pool API` |
+
+---
+
+## 8. Magia / Clases RPG / Skill Trees (13)
+
+> Toda la serie **Spell Engine / RPG Series** usa builds nativas de **Forge 1.20.1** (sin `Sinytra Connector`).
+
+| Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
+| :--- | :--- | :--- | :--- | :--- |
+| Iron's Spells 'n Spellbooks | `3.16.4` | Ambos | ✅ | Deps: `GeckoLib`, `playerAnimator`, `Curios API`, `Iron's Lib` (Forge ≥47.4.0 ✅) |
+| Spell Engine | `1.10.10+1.20.1` | Ambos | ✅ | Deps: `Cloth Config`, `playerAnimator`, `Spell Power Attributes` (Curios opcional) |
+| Spell Power Attributes | `1.6.1+1.20.1` | Ambos | ✅ | Sin deps — base de daño/atributos mágicos de la serie RPG |
+| Runes | `1.3.2+1.20.1` | Ambos | ✅ | Sin deps — munición/crafteo de hechizos |
+| Archers (RPG Series) | `3.1.4+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Ranged Weapon API`, `Structure Pool API` |
+| Rogues & Warriors (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Structure Pool API` |
+| Wizards (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Structure Pool API` (`Runes` opcional) |
+| Paladins & Priests (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Shield API`, `Structure Pool API` (`Runes` opcional) |
+| Relics (RPG Series) | `1.4.0+1.20.1` | Ambos | ✅ | Dep: `Spell Engine` (distinto al `Relics` de SSKirillSS) |
+| Pufferfish's Skills | `0.19.2` *(beta)* | Ambos | ✅ | Motor base de Skill Trees (tecla `K`, sin árboles propios) |
+| Default Skill Trees | `1.1` | Solo Server | ✅ | Deps: `Pufferfish's Skills`, `Pufferfish's Attributes` — ⚠️ verificar formato con Skills `0.19.2` |
+| Iron's Spells Dynamic Skill Trees | `1.1.0` | Ambos | ✅ | Deps: `Iron's Spells`, `Pufferfish's Skills`, `Pufferfish's Attributes`, `Pufferfish's Unofficial Additions` |
+| Skill Tree (RPG Series) | `1.6.2+1.20.1` | Ambos | ✅ | Deps: `Pufferfish's Skills`, `Spell Engine` (+ `Pufferfish's Attributes` / las 4 clases RPG) |
+
+---
+
+## 9. Mobs / Raids / Dificultad / Eventos (14)
+
+| Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
+| :--- | :--- | :--- | :--- | :--- |
+| Illager Invasion | `8.0.7` | Ambos | ✅ | Dep: `Puzzles Lib` — nuevos illagers y raids |
+| It Takes A Pillage | `1.0.3` | Ambos | ✅ | Pillagers, asedios y campamentos |
+| Friends & Foes | `5.0.6` | Ambos | ✅ | Dep: `Resourceful Lib` (Opcional: `YACL`) |
+| Flowery Mooblooms | `2.0.2` | Ambos | ✅ | Dep: `Friends & Foes` |
+| Raided | `0.1.6` | Ambos | ✅ | 5 variantes nuevas de illagers en raids (5.º mod de illagers — revisar dificultad) |
+| Vanilla Expanded - Orcz | `0.87` | Ambos | ✅ | Orcos, goblins y campamentos — vigilar densidad de spawns y campamentos cerca del spawn |
+| Nyf's Spiders | `3.0.2` | Ambos | ✅ | Arañas trepan paredes y techos (AWCAPI embebida) |
+| Enderman Overhaul | `1.0.4` | Ambos | ✅ | Deps: `Resourceful Config`, `GeckoLib`, `Resourceful Lib` |
+| From The Fog | `1.9.2` | Ambos | ✅ | Mod jar Forge-Fabric instalado — ⚠️ desactivar eventos destructivos |
+| Gateways to Eternity | `4.2.6` | Ambos | ✅ | Deps: `Placebo`, `Apothic Attributes` — portales de oleadas |
+| Majrusz's Progressive Difficulty | `1.9.10` | Ambos | ✅ | Dep: `Majrusz Library` — escalado por tiempo/progreso elegido |
+| Wither: Reincarnated | `1.0.5` | Ambos | ✅ | Overhaul completo del Wither — balancear con `Majrusz` y `Gateways` |
+| Soul Fire'd | `4.0.11` | Ambos | ✅ | Dep: `Cobweb 1.0.1` ✅ — obligatorio en ambos lados |
+| Kung Fu Kitty | `1.0.0` | Ambos | ✅ | CurseForge (`modId: punchingcats`, 0 deps extra; `wolfLikeCats: false` por defecto en `punchingcats-server.json`) |
+
+---
+
+## 10. Dimensión / Biomas / Progresión del End (7)
+
+| Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
+| :--- | :--- | :--- | :--- | :--- |
+| Deeper and Darker | `1.3.3` | Ambos | ✅ | Dimensión *The Otherside*, mobs y equipo sculk |
+| YUNG's Cave Biomes | `1.20.1-Forge-2.0.5` | Ambos | ✅ | Deps: `YUNG's API`, `TerraBlender`, `GeckoLib` |
+| End Remastered | `5.3.3-R-1.20.1` | Ambos | ✅ | 12 ojos para el End — probar interacción con `Lootr` y `YUNG's Strongholds / End Island` |
+| Regions Unexplored | `F-0.5.6+1.20.1` | Ambos | ✅ | Dep: `TerraBlender` ✅ — +70 biomas con bloques propios; balanceado con `Terralith` y `Tectonic` en `terrablender.toml` ✅ |
+| Jaden's Nether Expansion | `2.3.5` | Ambos | ✅ | Dep: `Elysium API` ✅ — revisar peso del Nether junto a `Regions Unexplored` |
+| End's Phantasm | `1.4-forge` | Ambos | ✅ | Sin deps — `general.dragon_fight.obsidian_tower.beautify = false` aplicado ✅ en `config/phantasm.json` por `YUNG's Better End Island` |
+| Nullnite's Echo | `1.1-forge` | Ambos | ✅ | Deps: `End's Phantasm` ✅, `playerAnimator` ✅ — addon pequeño de `End's Phantasm` |
+
+---
+
+## 11. Worldgen / Estructuras (27)
+
+| Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
+| :--- | :--- | :--- | :--- | :--- |
+| YUNG's Better Caves | `1.20.1-Forge-2.0.7` | Solo Server | ✅ | Dep: `YUNG's API` |
+| YUNG's Better Desert Temples | `1.20-Forge-3.0.3` | Solo Server | ✅ | Dep: `YUNG's API` |
+| YUNG's Better Dungeons | `1.20-Forge-4.0.4` | Solo Server | ✅ | Dep: `YUNG's API` |
+| YUNG's Better End Island | `1.20-Forge-2.0.6` | Solo Server | ✅ | Dep: `YUNG's API` |
+| YUNG's Better Jungle Temples | `1.20-Forge-2.0.5` | Solo Server | ✅ | Dep: `YUNG's API` |
+| YUNG's Better Mineshafts | `1.20-Forge-4.0.4` | Solo Server | ✅ | Dep: `YUNG's API` |
+| YUNG's Better Nether Fortresses | `1.20-Forge-2.0.6` | Solo Server | ✅ | Dep: `YUNG's API` |
+| YUNG's Better Ocean Monuments | `1.20-Forge-3.0.4` | Solo Server | ✅ | Dep: `YUNG's API` |
+| YUNG's Better Strongholds | `1.20-Forge-4.0.3` | Solo Server | ✅ | Dep: `YUNG's API` |
+| YUNG's Better Witch Huts | `1.20-Forge-3.0.3` | Solo Server | ✅ | Dep: `YUNG's API` |
+| YUNG's Bridges | `1.20-Forge-4.0.3` | Solo Server | ✅ | Dep: `YUNG's API` |
+| YUNG's Extras | `1.20-Forge-4.0.3` | Solo Server | ✅ | Dep: `YUNG's API` |
+| Climate Rivers | `20.1.0` | Solo Server | ✅ | Deps: `Puzzles Lib`, `TerraBlender` |
+| Villages & Pillages | `2.0.0` | Solo Server | ✅ | Estructuras y aldeas hostiles de pillagers |
+| Friends & Foes – Beekeeper Hut | `2.0.1` | Solo Server | ✅ | Dep: `Friends & Foes` |
+| Taller Trees | `1.0.1` | Solo Server | ✅ | Árboles más altos en chunks nuevos |
+| Integrated Dungeons Arise | `2.1.3` | Solo Server | ✅ | Deps completas (`Integrated API`, `Quark`, `Supplementaries`, `Amendments`, `Integrated Patches` ✅) |
+| Integrated Seven Seas | `1.2.0` | Solo Server | ✅ | Deps completas (`Integrated API`, `Quark`, `Supplementaries`, `WDA: Seven Seas` ✅) |
+| When Dungeons Arise: Seven Seas | `1.0.2` *(jar `1.20.x`)* | Solo Server | ✅ | Requerido por `Integrated Seven Seas` |
+| Tectonic | `3.0.17` | Solo Server | ✅ | Mod Forge; escalas ajustadas en `config/tectonic.json` junto a `Terralith` + `Regions Unexplored` |
+| Terralith | `2.5.4` | Solo Server | ✅ | Biomas vanilla-block; peso subido en `terrablender.toml` ✅ para convivir con `Regions Unexplored`, `Tectonic`, `Climate Rivers` y `YUNG's Better Caves` |
+| Ribbits | `3.0.5` | Ambos | ✅ | Deps: `YUNG's API` ✅, `GeckoLib` ✅ — aldeas de ranas en pantanos |
+| ChoiceTheorem's Overhauled Village (CTOV) | `3.3.3` | Solo Server | ✅ | Prism hizo downgrade automático al instalar los compat packs (`3.3.3` no exige `Lithostitched`; ver TODO) |
+| CTOV – Chef's Delight Compat | `2.0` | Solo Server | ✅ | Compat aldeas CTOV + `Chef's Delight` |
+| CTOV – Friends & Foes Compat | `2.0` | Solo Server | ✅ | Compat aldeas CTOV + `Friends & Foes` |
+| MVS - Moog's Voyager Structures | `5.2.0` | Solo Server | ✅ | Dep: `Moog's Structure Lib` ✅ — si `/locate` muestra exceso, bajar aparte su Config Pack (datapack) |
+| Dungeon Now Loading | `2.2` | Ambos | ✅ | Sin deps — espaciado 64–80 chunks, compat `Lootr`; vigilar jefes con `Majrusz` y `toggle_destructive_blocks` |
+
+---
+
+## 12. Librerías / APIs y dependencias
+
+### Instaladas actualmente (46)
+| Mod | Versión 1.20.1 | Lado | Estado | Usado por |
+| :--- | :--- | :--- | :--- | :--- |
+| Sinytra Connector | `1.0.0-beta.49+1.20.1` | Solo Cliente | ✅ | `Continuity` (único mod Fabric instalado) |
+| Forgified Fabric API | `0.92.6+1.11.15+1.20.1` | Solo Cliente | ✅ | `Continuity` |
+| MatLib | `1.0.2` | Solo Cliente | ✅ | `Enhanced Block Entities Reloaded` |
+| MidnightLib | `1.9.2` | Solo Cliente | ✅ | `Cull Leaves` |
+| YetAnotherConfigLib (YACL) | `3.6.6+1.20.1` | Solo Cliente | ✅ | `Audio Improvements` (opcional en `Friends & Foes`) |
+| MezzConfigGUI | `0.7.2` | Solo Cliente | ✅ | `JEI 15.75.0.244` |
+| Integrated Patches | `1.3.0` | Solo Server | ✅ | Fixes worldgen de `Integrated API` (`IDA` / `ISS`) |
+| Lithostitched | `1.4.12` | Solo Server | ✅ | `CTOV ≥3.4.4` *(inofensivo con `CTOV 3.3.3`)* |
+| Moog's Structure Lib | `4.1.0` | Solo Server | ✅ | `MVS - Moog's Voyager Structures` |
+| Architectury | `9.2.14` | Ambos | ✅ | `Not Enough Recipe Book`, `OctoLib`, `Artifacts`, `Simply Swords`, `Custom Nether Portals`, `Cave Dust` |
+| Cupboard | `1.20.1-4.2` | Ambos | ✅ | `Connectivity`, `Farsight`, `Fast Async World Save`, `Smooth Chunk Save`, `Chunk Sending` |
+| GeckoLib 4 | `4.8.6` | Ambos | ✅ | `YUNG's Cave Biomes`, `Whimsy Deco`, `Fantasy Armor`, `Iron's Spells`, `Enderman Overhaul`, `Ribbits` |
+| OctoLib | `0.5.0.2` | Ambos | ✅ | `Not Enough Recipe Book`, `Relics`, `Reliquified Artifacts` |
+| Placebo | `8.6.3` | Ambos | ✅ | `Fast Suite`, `Gateways to Eternity` |
+| Puzzles Lib | `8.1.36` | Ambos | ✅ | `Easy Magic`, `Visual Workbench`, `Illager Invasion`, `Climate Rivers`, `Death Finder` (`puzzlesaccessapi` embebida) |
+| Resourceful Lib | `2.1.29` | Ambos | ✅ | `Friends & Foes`, `Enderman Overhaul` |
+| TerraBlender | `3.0.1.11` | Ambos | ✅ | `YUNG's Cave Biomes`, `Climate Rivers`, `Regions Unexplored` |
+| YUNG's API | `1.20-Forge-4.0.6` | Ambos | ✅ | 14 mods de YUNG + `Ribbits` (en cliente por `Cave Biomes`, `Menu Tweaks` y `Ribbits`) |
+| Curios API | `5.14.1+1.20.1` | Ambos | ✅ | `Artifacts`, `Relics`, `Reliquified Artifacts`, `Elytra Slot`, `Charm of Undying`, `Iron's Spells`, `Nyf's Quivers` |
+| Cloth Config | `11.1.136` | Ambos | ✅ | `Combat Roll`, `Artifacts`, `Spell Engine` |
+| playerAnimator | `1.0.2-rc1+1.20` | Ambos | ✅ | `Iron's Spells`, `Spell Engine`, `Combat Roll` |
+| Balm | `7.3.44` | Ambos | ✅ | `Waystones` |
+| Caelus API | `3.2.0+1.20.1` | Ambos | ✅ | `Elytra Slot` |
+| Resourceful Config | `2.1.3` | Ambos | ✅ | `Enderman Overhaul`, `Structure Layout Optimizer` |
+| Moonlight Lib | `1.20-2.16.39` | Ambos | ✅ | `MmmMmmMmmMmm`, `Supplementaries`, `Amendments` |
+| Iron's Lib | `1.20.1-2.4.0` | Ambos | ✅ | `Iron's Spells 'n Spellbooks` |
+| Armor Model API | `1.0.0+1.20.1` | Ambos | ✅ | `Archers`, `Rogues & Warriors`, `Wizards`, `Paladins & Priests` |
+| Structure Pool API | `1.2.1+1.20.1` | Ambos | ✅ | `Jewelry`, `Archers`, `Rogues & Warriors`, `Wizards`, `Paladins & Priests` |
+| Ranged Weapon API | `2.3.4+1.20.1` | Ambos | ✅ | `Archers` (opcional en `Jewelry` y `Relics RPG`) |
+| Shield API | `2.2.0+1.20.1` | Ambos | ✅ | `Paladins & Priests` |
+| Pufferfish's Attributes | `0.8.4` | Ambos | ✅ | `Default Skill Trees`, `Iron's Dynamic Skill Trees`, `Skill Tree (RPG Series)` |
+| Pufferfish's Unofficial Additions | `2.2.4` | Ambos | ✅ | `Iron's Spells Dynamic Skill Trees` |
+| Apothic Attributes | `1.3.7` | Ambos | ✅ | `Gateways to Eternity` |
+| Fzzy Config | `0.7.7` | Ambos | ✅ | `Simply Swords 1.70.2` |
+| Kotlin for Forge | `4.12.0` | Ambos | ✅ | `Fzzy Config` |
+| Simply Tooltips | `0.1.5-1.20.1` | Ambos | ✅ | `Simply Swords 1.70.2` |
+| Majrusz Library | `7.0.8` | Ambos | ✅ | `Majrusz's Progressive Difficulty` |
+| NightLib | `1.4.0` | Ambos | ✅ | `Custom Nether Portals 3.0.0` |
+| Integrated API | `1.10.1` | Ambos | ✅ | `Integrated Dungeons Arise`, `Integrated Seven Seas` |
+| Zeta | `1.0-31` | Ambos | ✅ | `Quark` |
+| Framework | `0.8.0` *(beta)* | Ambos | ✅ | `Backpacked 3.0.9` |
+| Cobweb | `1.0.1` | Ambos | ✅ | `Soul Fire'd 4.0.11` |
+| MezzConfig | `0.7.1` | Ambos | ✅ | `JEI 15.75.0.244` |
+| Elysium API | `1.20.1-1.1.3` | Ambos | ✅ | `Jaden's Nether Expansion` |
+| Nirvana Library | `forge-1.20.1-2.2.0` | Solo Cliente | ✅ | `Loot Beams: Refork` (deps: `Fzzy Config`, `Common Network`) |
+| Common Network | `1.0.6-1.20.1` | Solo Cliente | ✅ | `Nirvana Library` |
+
+*(No hay dependencias obligatorias faltantes.)*
+
+---
+
+## 13. Descartados / Incompatibles en Forge 1.20.1
+
+| Mod | Motivo | Reemplazo / Acción |
+| :--- | :--- | :--- |
+| `Redirected` (`1.0.0`) + `TxniLib` (`1.0.24`) | Mixins saltados por `Radium`/`ModernFix` y `TxniLib` embebe `Forgified Fabric API 0.92.2` vía Jar-in-Jar (rompe server Forge puro) | Eliminados de `mods/` |
+| `CTOV – Farmer's Delight Compat` (`2.1`) | Innecesario en MC 1.20+ según ficha de Modrinth | Eliminado de `mods/` |
+| `Hellish Trials` | No existe para Forge 1.20.1 (solo MC 1.21+ Fabric/NeoForge) | Descartado |
+| `Even Better Nether` (`1.3.1`) | Hecho en MCreator, no usa TerraBlender (riesgo con `Regions Unexplored`) y avisa reescritura 2.0 incompatible con mundos | Descartado — elegido `Jaden's Nether Expansion` como candidato del Nether |
+| `Nether Descent` (`1.0.14`) | Sobrescribe `nether_complexes.json` igual que `Jaden's Nether Expansion` (chocan si van juntos) y diluye biomas del Nether | Descartado si entra `JNE` *(o elegir solo uno de los dos; pide `Oh The Trees You'll Grow`)* |
+| `Wicked Paintings` | Solo existe para Fabric en 1.20.1 | Reemplazado por `Immersive Paintings 0.6.13+1.20.1` (candidato Forge nativo) |
+| `DoesPotatoTick` (`5.6.3`) + `Duplicationless` (`1.2.1`) | Congelaba animales, enemigos e ítems fuera de 4h/2v chunks, spameaba aviso de claim mods y dejaba fuera varios mods de mobs en su whitelist | Eliminados de `mods/` — reemplazados por `ServerCore 1.5.2+1.20.1` (0 deps) |
+| `ZFastNoise` | Duplica y choca con `Noisiumed` | Descartado — se mantiene `Noisiumed 3.0.6` |
+| `Terratonic` (datapack) | Datapack viejo de 2023 que igualmente pide `Terralith` | Reemplazado por `Tectonic 3.0.17` + `Terralith 2.5.4` (mods Forge nativos) |
+| `Better Village` + `Library Ferret` | Duplicaría el overhaul de aldeas con `CTOV` y obliga dep cliente | Descartado — elegido `CTOV` |
+| `Repurposed Structures` | Solapa arquetipos vanilla de `YUNG's` y suma demasiada densidad | Descartado — elegido `MVS` |
+| `Presence Footsteps` *(link original)* | Solo Fabric en 1.20.1 | Reemplazado por `Presence Footsteps [FORGE] 1.0.0` |
+| `Starlight` | Crashea al renderizar contraptions de `Create 6.0.8` (`BlockStarLightEngine.initNibble`); redundante en MC 1.20+ | Eliminado de `mods/` |
+| `Accessories Compatibility Layer` | No existe para 1.20.1 (solo 1.21 / 1.21.1) | Descartado — reemplazado por `Curios API` |
+| `Accessories` | Beta en 1.20.1 y ningún mod del pack lo usa | Descartado — reemplazado por `Curios API` |
+| `Silent's Power Scale` | No existe para Forge 1.20.1 (solo NeoForge 1.21+) | Reemplazado por `Majrusz's Progressive Difficulty` |
+| `Scaling Health` + `Silent Lib` | Descartado por elección del usuario | Reemplazado por `Majrusz's Progressive Difficulty` + `Majrusz Library` |
+| `Simply Swords 1.56.0` | Descartada esa rama | Elegida la rama `1.70.2` (+ `Fzzy Config`, `Kotlin for Forge`, `Simply Tooltips`, `Better Combat`) |
+| `Mobile Networks` + `Simple Voice Chat` | Descartados por elección del usuario | No instalados |
+| `Iris & Oculus Flywheel Compat` | Descartado como puente de `Create 6` + `Oculus` | Elegido `Colorwheel` (`1.3.3+mc1.20.1`) |
+| `Forge Config API Port` | No existe para Forge 1.20.1 (Forge ya trae su sistema nativo) | Descartado |
+| `TexTrue's Embeddium Options` | Obsoleto e incompatible desde Embeddium 0.3.16+ (ya integrado) | Eliminado de `mods/` |
+
+---
+
+## 14. Lote 6 — Completado (0 pendientes)
+
+Todos los mods del Lote 6 (10 mods + 3 librerías) están instalados y auditados en las secciones 3–12; `Kung Fu Kitty 1.0.0` se descargó manualmente desde CurseForge. Ver [checklist-descargas-lote6.md](./checklist-descargas-lote6.md).

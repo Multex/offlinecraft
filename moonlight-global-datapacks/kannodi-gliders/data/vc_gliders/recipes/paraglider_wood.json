@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "gliders",
+  "key": {
+    "M": { "item": "minecraft:paper" },
+    "L": { "item": "minecraft:leather" },
+    "S": { "item": "minecraft:string" },
+    "W": { "item": "minecraft:stick" },
+    "O": { "item": "minecraft:feather" }
+  },
+  "pattern": [
+    "MLM",
+    "SWS",
+    "WOW"
+  ],
+  "result": { "item": "vc_gliders:paraglider_wood" },
+  "show_notification": true
+}

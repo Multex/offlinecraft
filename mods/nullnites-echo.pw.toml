@@ -1,0 +1,13 @@
+name = "End's Phantasm: Nullnite's Echo"
+filename = "nullnite_echo-1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3VZE1CHZ/versions/SRhYueVp/nullnite_echo-1.1.jar"
+hash-format = "sha512"
+hash = "a82e01710158aba5a7c2be5a679acb16e9c6abbadb68e9020be5f9a2469f8b85b2d9c727477323647eef3e8123503acdb6cd38b57e1e5863316042add9861709"
+
+[update]
+[update.modrinth]
+mod-id = "3VZE1CHZ"
+version = "SRhYueVp"

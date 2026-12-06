@@ -1,0 +1,15 @@
+# Archivos del repo que NO van al índice del modpack (gitignore-style, anclados a la raíz).
+/.git/
+/.git/**
+/.gitignore
+/.packwizignore
+/README.md
+/docs/
+/docs/**
+/assets/
+/assets/**
+/scripts/
+/scripts/**
+/pack.toml
+/index.toml
+/config/resourceful-config-web.json

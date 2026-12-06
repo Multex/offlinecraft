@@ -1,0 +1,13 @@
+name = "Raided"
+filename = "Raided-1.20.1-0.1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9vaHfaHw/versions/OjVZLgAZ/Raided-1.20.1-0.1.6.jar"
+hash-format = "sha512"
+hash = "35a55b10c2852bda10cc205c5be32f916368dc4f1dfb8e65a1199514635a85db1cb28515b19ed2842fafc5ec0d206bc279e15f88877abf7970641cf4e3c8e24c"
+
+[update]
+[update.modrinth]
+mod-id = "9vaHfaHw"
+version = "OjVZLgAZ"

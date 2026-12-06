@@ -1,0 +1,13 @@
+name = "Taller Trees"
+filename = "tallertrees-1.0.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "2c4e9c2313c9ba33e9e1e2d6f1bed8a87b011e99"
+
+[update]
+[update.curseforge]
+file-id = 8191137
+project-id = 1472781

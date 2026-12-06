@@ -1,0 +1,13 @@
+name = "Offlinecraft 2026"
+author = "Multex & Kannodi"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "17d55c5c30c3f8adc7c1a7c0994a6ae86a23cb011f4266ad2477119d74cfc35f"
+
+[versions]
+forge = "47.4.28"
+minecraft = "1.20.1"

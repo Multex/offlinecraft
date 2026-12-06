@@ -1,0 +1,13 @@
+name = "Moog's Structure Lib (moogs_structures)"
+filename = "MoogsStructureLib-forge-1.20-4.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1oUDhxuy/versions/k8yI7uDW/MoogsStructureLib-forge-1.20-4.1.0.jar"
+hash-format = "sha512"
+hash = "55624e4e5eb4694aa3648bbad075d545729ed5b0f04d4cecbc88389666c9d7854fc71894e4b644a6b7a2291fd4a732e72424a23479de6ef86b0d7158ee4cb37f"
+
+[update]
+[update.modrinth]
+mod-id = "1oUDhxuy"
+version = "k8yI7uDW"

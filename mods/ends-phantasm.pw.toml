@@ -1,0 +1,13 @@
+name = "End's Phantasm"
+filename = "phantasm-1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JGfljjtd/versions/dVzsoZoB/phantasm-1.4.jar"
+hash-format = "sha512"
+hash = "ccdb412391e5ac9dacecbceaa0ca6910444d085ea570e0b3ecdb06ef0ca4d5826722f5186b6e92bd630a66b59ff256aa02a978537b07c579392d74ee79ab3850"
+
+[update]
+[update.modrinth]
+mod-id = "JGfljjtd"
+version = "dVzsoZoB"

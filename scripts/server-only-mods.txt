@@ -1,0 +1,41 @@
+# Los 37 mods marcados 'Solo Server' en docs/mods.md.
+# Hoy van con side = "both" (fase de pruebas: singleplayer con worldgen, estructuras y skills).
+# Para un cliente liviano solo-multiplayer, cambiarlos a side = "server":
+#   python3 scripts/refresh-index.py --apply-server-only   (revertir: --restore-both)
+mods/chunk-sending-forge-fabric.pw.toml
+mods/climate-rivers.pw.toml
+mods/ct-overhaul-village.pw.toml
+mods/ctov-chefs-delight-compat.pw.toml
+mods/ctov-friends-and-foes-compat.pw.toml
+mods/default-skill-trees.pw.toml
+mods/fast-async-world-save-forge-fabric.pw.toml
+mods/friends-and-foes-beekeeper-hut-forge.pw.toml
+mods/icterine.pw.toml
+mods/integrated-dungeons-arise.pw.toml
+mods/integrated-patches.pw.toml
+mods/integrated-seven-seas.pw.toml
+mods/lithostitched.pw.toml
+mods/moogs-structure-lib.pw.toml
+mods/moogs-voyager-structures.pw.toml
+mods/noisiumed.pw.toml
+mods/radium.pw.toml
+mods/servercore.pw.toml
+mods/smooth-chunk-save.pw.toml
+mods/structure-layout-optimizer.pw.toml
+mods/taller-trees.pw.toml
+mods/tectonic.pw.toml
+mods/terralith.pw.toml
+mods/villages-and-pillages.pw.toml
+mods/when-dungeons-arise-seven-seas.pw.toml
+mods/yungs-better-caves.pw.toml
+mods/yungs-better-desert-temples.pw.toml
+mods/yungs-better-dungeons.pw.toml
+mods/yungs-better-end-island.pw.toml
+mods/yungs-better-jungle-temples.pw.toml
+mods/yungs-better-mineshafts.pw.toml
+mods/yungs-better-nether-fortresses.pw.toml
+mods/yungs-better-ocean-monuments.pw.toml
+mods/yungs-better-strongholds.pw.toml
+mods/yungs-better-witch-huts.pw.toml
+mods/yungs-bridges.pw.toml
+mods/yungs-extras.pw.toml

@@ -1,0 +1,13 @@
+name = "Night Lib"
+filename = "NightLib-Forge-1.20.1-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cXKiLnU2/versions/hdVMtgwn/NightLib-Forge-1.20.1-1.4.0.jar"
+hash-format = "sha512"
+hash = "8e206192e703ab7f7bf085eca236673edb32f18c3e0037c48840722a5130b0d246ba446871e0f93c6b90768264f7cf4ecce8b73026111c88b78dbf61af9cde2f"
+
+[update]
+[update.modrinth]
+mod-id = "cXKiLnU2"
+version = "hdVMtgwn"

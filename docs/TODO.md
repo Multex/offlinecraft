@@ -1,0 +1,125 @@
+# TODO de Configuración — Offlinecraft 2026
+
+Checklist viva basada en la auditoría de `/home/ruginit/.local/share/PrismLauncher/instances/Offlinecraft 2026/minecraft/` (**192 `.jar` instalados**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md) y balance/contenido en [cambios-kannodi.md](./cambios-kannodi.md)).
+
+> **Handoff para configuración (división de trabajo):** comparte [mods.md](./mods.md), [TODO.md](./TODO.md), [bitacora-configs.md](./bitacora-configs.md) y tu carpeta `config/` (o el export de la instancia en Prism) para partir sobre los ajustes ya aplicados. Los puntos marcados con **(Amigo)** son de balance/contenido, y conviene anotar cualquier cambio nuevo de config en [bitacora-configs.md](./bitacora-configs.md).
+
+---
+
+## 1. Decisiones cerradas en esta ronda (sin bloqueadores activos)
+
+- [x] **Dungeons (Opción A completada):** `Integrated Dungeons Arise` + `Integrated Seven Seas` con toda su cadena (`Integrated API 1.10.1`, `Quark 4.0-462`, `Zeta 1.0-31`, `Supplementaries 3.1.45`, `Amendments 2.2.6`, `Integrated Patches 1.3.0` y `When Dungeons Arise: Seven Seas 1.20.x`).
+- [x] **`Starlight` eliminado (`starlight-1.1.2+forge`):** resuelto el crash con contraptions de `Create 6.0.8` (`BlockStarLightEngine.initNibble`).
+- [x] **`NightLib` (`1.4.0`):** instalado en `mods/` para `Custom Nether Portals 3.0.0`.
+- [x] **Escalado por tiempo:** `Majrusz's Progressive Difficulty 1.9.10` + `Majrusz Library 7.0.8` *(descartado `Scaling Health` + `Silent Lib`)*.
+- [x] **Simply Swords + Combate:** rama `1.70.2` + `Fzzy Config 0.7.7` + `Kotlin for Forge 4.12.0` + `Simply Tooltips 0.1.5` + `Better Combat 1.9.0+1.20.1` *(descartada `1.56.0`)*.
+- [x] **Puente `Create 6` + `Oculus`:** `Colorwheel 1.3.3+mc1.20.1` *(descartado `Iris & Oculus Flywheel Compat`)*.
+- [x] **Extras definidos:** `Display Delight 1.7.0` (variante normal) y `From The Fog 1.9.2` (`.jar` de mod Forge-Fabric).
+- [x] **Chat / Teléfonos:** descartados `Mobile Networks` + `Simple Voice Chat` (se conserva el chat normal y `Sound Physics Remastered` queda solo cliente).
+- [x] **Lote 5 instalado completo (25 jars nuevos):** se mantuvo `Noisiumed 3.0.6` *(descartado `ZFastNoise`)*, `Tectonic 3.0.17` + `Terralith 2.5.4` *(en vez de `Terratonic`)*, `CTOV 3.3.3` + 3 compat packs *(descartado `Better Village`)*, `MVS 5.2.0` + `Moog's Structure Lib 4.1.0` *(descartado `Repurposed Structures`)*, `JEI 15.75.0.244` (`MezzConfig 0.7.1` + `MezzConfigGUI 0.7.2`), `Backpacked 3.0.9` (`Framework 0.8.0`), `Soul Fire'd 4.0.11` (`Cobweb 1.0.1`), `Presence Footsteps [FORGE] 1.0.0`, `Cave Dust 2.0.4`, `Ribbits 3.0.5`, `Wither: Reincarnated 1.0.5`, `Studious Keybinds 1.0.10-beta.1`, `Weather Glass 0.6.2`, `Falling Leaves 2.1.2`, `Better Third Person 1.9.0` y `Neko's Enchanted Books 1.19.3-2.0.3`.
+- [x] **Lote 6 instalado desde Modrinth (12 jars + `.pw.toml`):** ver [checklist-descargas-lote6.md](./checklist-descargas-lote6.md); `Kung Fu Kitty 1.0.0` se descargó manualmente desde CurseForge; `Nirvana Library` y `Common Network` verificados seguros `Solo Cliente` en bytecode.
+- [x] **Ajuste de worldgen y chunkgen:** eliminado `Tectonic 3.0.17`, instalados `Regions Unexplored F-0.5.6+1.20.1` (Ambos) y `Structure Layout Optimizer 1.0.12` (Solo Server), y desactivado `"logPOIRepair": false` en `config/smoothchunk.json`.
+- [x] **Optimización de TPS y envío de chunks:** eliminados `DoesPotatoTick 5.6.3` + `Duplicationless 1.2.1`, instalados `ServerCore 1.5.2+1.20.1` (Modrinth, Solo Server, 0 deps) y confirmado `Chunk Sending 1.20.1-4.1` (CurseForge, Solo Server).
+- [x] **Reinstalación de `Tectonic 3.0.17` + configs P1 y worldgen aplicadas:** ver detalle exacto en [bitacora-configs.md](./bitacora-configs.md) (`terrablender.toml`, `tectonic.json`, `structure_layout_optimizer.jsonc`, `lithium.properties`, `carryon-common.toml`).
+- [x] **Validación post-ajuste de worldgen y mixins:** confirmado en juego que `Tectonic 3.0.17` + `Regions Unexplored` + `Terralith` cargan limpios (`overlay.terratonic`) con buen balance de biomas, y confirmado en `logs/latest.log` **0 conflictos `@Overwrite` entre `Radium` y `ModernFix`**.
+- [x] **Consolidación de los cambios de Kannodi:** `attributeslib.cfg` corregido (`combatroll:*` + `puffish_attributes:jump`), `combatroll/*` y `majruszsdifficulty.json` aplicados, datapacks globales `kannodi-gliders` + `kannodi-skills` en `moonlight-global-datapacks/`, y eliminados `Redirected 1.0.0` + `TxniLib 1.0.24` + `CTOV – Farmer's Delight Compat 2.1` (ver [cambios-kannodi.md](./cambios-kannodi.md)).
+- [x] **Lote 6 cerrado + icono/keybinds y arranque validado:** `Kung Fu Kitty 1.0.0` instalado desde CurseForge (**192 jars** totales: 121 Ambos · 34 Solo Cliente · 37 Solo Server), icono oficial de Kannodi (`iconKey` + `.webp`) y 20 keybinds mergeados en `options.txt`, y `phantasm.json` con `obsidian_tower.beautify = false`. Arranque en mundo nuevo validado: **0 crashes** (48.5 s), `moonlight-global-datapacks` cargó `kannodi-gliders` + `kannodi-skills` automáticamente, **0** conflictos `Radium`/`ModernFix` y `Ribbits` + `GeckoLib` limpios.
+
+---
+
+## 2. Prioridad alta — Conflictos técnicos, seguridad y pruebas en juego
+
+- [x] **Resolver colisiones de mixins entre Radium y ModernFix** (confirmadas en `logs/latest.log`):
+  - [x] En `config/lithium.properties`, agregar `mixin.world.chunk_tickets=false` para dejar que ModernFix (`mixin.bugfix.paper_chunk_patches=true`) maneje esa parte.
+  - [x] En el choque de caché de temperatura de bioma, desactivar **solo uno**: `mixin.world.temperature_cache=false` en `config/lithium.properties` *(elegido — ver [bitacora-configs.md](./bitacora-configs.md))*.
+- [ ] **Asegurar Carry On antes de abrir multiplayer (`config/carryon-common.toml`):**
+  - [x] Cambiar `[settings]` → `pickupPlayers = false`.
+  - [x] En `[blacklist]` → `forbiddenTiles`, agregar `"minecraft:spawner"` y `"lootr:*"` (`create:*` y `waystones:*` ya están en la lista por defecto).
+  - [ ] Revisar si agregar `"minecraft:villager"` u otros mobs a `forbiddenEntities`.
+  - [ ] Vigilar el warning `defineId called ... CarryOnDataManager` al probar en servidor multiplayer.
+- [ ] **Frenar el bug de velocidad de `Artifacts` + `Reliquified Artifacts` (`rarcompat`):** *(Amigo / Ambos)*
+  - [ ] `RunningShoesItem` aplica velocidad con `Operation.MULTIPLY_TOTAL` (`artifacts.running_shoes.speedBonus = 40`), lo que al combinarse con otros buffs dispara la velocidad más rápido que la carga de chunks. Ajustar por gamerule:
+    - `/gamerule artifacts.running_shoes.speedBonus 10` *(o `artifacts.running_shoes.enabled false`)*
+    - `/gamerule artifacts.cowboy_hat.speedLevel 0`
+    - `/gamerule artifacts.aqua_dashers.enabled false` *(opcional, si también rompe chunks en agua)*
+  - [ ] **Probar in-game las botas convertidas por `Reliquified Artifacts`:** al reescribir ~35% de los Artifacts como Relics, esos gamerules pueden no aplicarles — revisar también la config de *Relics / Reliquified* para limitar velocidad máxima.
+- [ ] **Pruebas pendientes con los 192 mods actuales:**
+  - [ ] **Revisar ríos (`Climate Rivers`) y cuevas (`YUNG's Better Caves`)** junto al combo ya validado `Tectonic 3.0.17 + Regions Unexplored + Terralith` (`Structure Layout Optimizer 1.0.12`, `Chunk Sending 4.1`, `ServerCore 1.5.2` y `Radium`/`ModernFix` ya comprobados sin choques de log) — decidir si quitar `Climate Rivers` si se pisan.
+  - [ ] **Revisar situación de CTOV (`ctov-3.3.3.jar` + 2 compat packs):**
+    - [ ] Al instalar los compat packs desde Prism, Prism hizo downgrade automático de `CTOV 3.4.14` → `3.3.3` (`Lithostitched 1.4.12` quedó instalado pero inofensivo); decidir si mantener `3.3.3` con sus compat packs o volver a `3.4.14`.
+    - [x] Evaluar quitar **`ctov-farmers-delight-compat-2.1.jar`** (su ficha en Modrinth indica *"No longer needed for Minecraft 1.20 or later"*) — eliminado.
+    - [ ] Probar aldeas de CTOV con `/locate` y revisar integración con `Chef's Delight`, `Friends & Foes` y `Waystones`.
+  - [ ] **Medir densidad de estructuras con `MVS` usando `/locate`:** si satura el Overworld junto a `YUNG's` + `IDA`, descargar aparte **`mvs-moogs-voyager-structure-config-pack`** como datapack del mundo (en Modrinth está etiquetado como `datapack`/`fabric`, por eso no aparece en Prism con filtro Forge) y subir el `spacing`.
+  - [x] **Verificar `Ribbits 3.0.5` con `GeckoLib 4.8.6`** al arrancar (confirmado en `logs/latest.log` sin warnings).
+  - [ ] **Probar `Better Third Person 1.9.0` (`MATCH_VERSION`) y `Presence Footsteps [FORGE] 1.0.0`** (port no oficial) tanto en singleplayer como al conectar cliente ↔ server dedicado.
+  - [ ] **Mantener `blacklist_async_jei_plugins` de `ModernFix` por defecto** con `JEI 15.75.0.244`.
+  - [x] Confirmar en creativo que `Default Skill Trees` (`1.1`, oct-2024) carga bien sus árboles bajo `Pufferfish's Skills 0.19.2` (confirmado en `logs/latest.log`; queda pendiente solo verificar visualmente las recetas de `kannodi-gliders` en JEI).
+  - [ ] Probar el combo `Better Combat 1.9.0` + `Simply Swords 1.70.2` + `Combat Roll` + `Spell Engine` (animaciones y swings).
+  - [ ] Probar `Minecraft Transit Railway 4.0.5` y `Create 6.0.8 + Colorwheel` con **Oculus shaders ON y OFF** (y si parpadea la UI de Create, ajustar el batching de HUD en `ImmediatelyFast`).
+  - [ ] Probar `End Remastered` en mundo test junto a `Lootr` + `YUNG's Better Strongholds` + `YUNG's Better End Island`.
+- [x] **Lote 6 — Instalado completo (ver [checklist-descargas-lote6.md](./checklist-descargas-lote6.md)):**
+  - [x] **Instalar los 12 jars de Modrinth del Lote 6** (`Diagonal Fences`, `Brewin' and Chewin'`, `Ok Zoomer`, `Immersive Paintings`, `Dungeon Now Loading`, `Jaden's Nether Expansion` + `Elysium API 1.1.3`, `End's Phantasm`, `Nullnite's Echo`, `Loot Beams: Refork` + `Nirvana Library 2.2.0` + `Common Network`) con sus `.pw.toml`.
+  - [x] **`Kung Fu Kitty 1.0.0`** instalado manualmente desde CurseForge (`kung-fu-kitty-1.20.1-forge-1.0.0.jar` · `modId: punchingcats` · `0` deps extra); `wolfLikeCats: false` ya viene por defecto en `config/punchingcats-server.json`.
+  - [x] **`End's Phantasm` (`config/phantasm.json`):** `general.dragon_fight.obsidian_tower.beautify = false` aplicado (`no_crystal_cages: false` y `extra_height: 0` ya por defecto) para no chocar con `YUNG's Better End Island`.
+  - [ ] **`Immersive Paintings` (`config/immersive_paintings.json`):** limitar `maxUserImageWidth` / `maxUserImageHeight` (default `4096`), `maxUserImages` (`1000`) y `maxPaintingResolution` (`256`), y probar render bajo `Oculus`.
+  - [ ] **`Jaden's Nether Expansion`:** revisar proporción de biomas del Nether junto a `Regions Unexplored` (ajustar `vanilla_nether_region_weight` en `config/terrablender.toml` si hace falta) y **no** mezclarlo con `Nether Descent`.
+  - [ ] **`Dungeon Now Loading`:** `toggle_destructive_blocks = false` y `toggle_pvp = false` ya vienen así por defecto en `serverconfig/dungeonnowloading-server.toml` ✅ — queda vigilar el escalado de jefes con `Majrusz's Progressive Difficulty`.
+  - [ ] **`Loot Beams: Refork`:** probar con `Oculus` shaders + `ImmediatelyFast` (ya verificado en bytecode que `Nirvana Library` + `Common Network` no exigen presencia en el servidor).
+
+---
+
+## 3. Optimización — Limpieza, estabilidad y configs base
+
+- [x] **Quitar Starlight (`starlight-1.1.2+forge.jar`):** eliminado tras crashear con Create 6.0.8 (Minecraft 1.20+ ya incluye motor de iluminación reescrito).
+- [ ] **Ajustar `ServerCore` para el servidor dedicado (`config/servercore/` o `/servercore`):** por defecto deja desactivadas sus optimizaciones agresivas; configurar *Entity Activation Range*, límites dinámicos (*view/simulation distance*, *mobcaps*), lobotomía de aldeanos 1×1 y *breeding caps* cuando se arme el server.
+- [x] **Evaluar quitar Redirected + TxniLib (`redirected-forge-1.0.0-1.20.1.jar` + `txnilib`):** eliminados — en `latest.log`, sus `@Redirect` en pistón, redstone y `CacheMixin` ya se saltaban por `Radium` y `ModernFix`, y `TxniLib` embebe `Forgified Fabric API 0.92.2` vía Jar-in-Jar (rompe server Forge puro).
+- [ ] **Asegurar guardado con Fast Async World Save + Smooth Chunk Save:**
+  - [x] Desactivar spam de POIs con `Lootr` en `config/smoothchunk.json` (`"logPOIRepair": false`).
+  - [ ] Configurar backups automáticos del server antes de dejar `fastasyncworldsave` activo.
+  - [ ] Revisar `config/smoothchunk.json` (`chunkSaveDelay: 300`, `chunkUnloadLimit: 20`, `disableProtoSave: true`).
+- [ ] **Evitar culling duplicado (`EntityCulling` vs `Embeddium`):** `config/embeddium-options.json` tiene `performance.use_entity_culling: true` junto a `entityculling.json`; elegir cuál dejar activo para clientes sin Oculus.
+- [ ] **Decidir si dejar Oculus (`oculus-mc1.20.1-1.8.0.jar`) como opcional en el cliente:** incluso sin shaderpack desactiva mixins de Embeddium y marca la instancia como `tainted`.
+- [ ] **Enhanced Block Entities (`config/enhanced_bes.properties`):** bajar `experimental_chests`, `experimental_beds` o `experimental_signs` a `false` si aparecen bugs visuales.
+- [ ] **Dynamic FPS (`dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar`):** loguea un warning menor de `accessTransformers` por ser build `+1.20.0` — verificar si hay build 1.20.1 o dejarlo si es estable.
+- [ ] **Revisar configs de `Quark` / `Supplementaries` / `Amendments`:** `Quark` activa por defecto varios tweaks de jugabilidad/worldgen que conviene validar; además `Amendments` logueó warnings menores de carteles de `deeperdarker` (sin crash, solo revisar visualmente esos carteles).
+
+---
+
+## 4. Balance de gameplay, visuales y audio
+
+- [ ] **Balancear combo de Illagers / Pillagers / Mobs + escalado (5 mods de raids + Orcz + Majrusz):** *(Amigo)*
+  - [ ] `config/takesapillage-common.toml`: `"Replace Iron Golems" = true` (`0.5` Normal / `1.0` Hard) y `"Enable Pillage Sieges" = true`.
+  - [ ] `config/illagerinvasion-server.toml`: revisar `participate_in_raids` por tipo de illager.
+  - [ ] `config/friendsandfoes.json`: pesos de Mauler, Illusioner/Iceologer en raids, `generateCitadelStructure` y `enableWildfire`.
+  - [ ] Revisar config/spawns de **`Raided`** y **`Vanilla Expanded - Orcz`** (campamentos cerca del spawn y densidad de mobs).
+  - [ ] Ajustar **`Majrusz's Progressive Difficulty`**: Kannodi ya aplicó dificultad por jugador, Luna de Sangre al `1 %` y sangrado reducido (`4 s`, chances menores, mascotas/aldeanos inmunes) — ver [cambios-kannodi.md](./cambios-kannodi.md); queda revisar el disparador de Expert (`{regex}.*`), los bonos por etapa y la *Undead Army* para que no se acumule con los 5 mods de raids.
+- [ ] **`Wither: Reincarnated`:** *(Amigo)* probar pelea completa y revisar que no escale en exceso al combinarse con `Majrusz's Progressive Difficulty` y `Gateways to Eternity`.
+- [ ] **`Soul Fire'd`:** *(Amigo)* validar daño/efectos del fuego de almas en el Nether y en PvP.
+- [x] **`Backpacked`:** revisado por Kannodi; se mantiene por defecto (9 × 5 slots, hasta 5 mochilas y `keepOnDeath = false` — ver [cambios-kannodi.md](./cambios-kannodi.md)).
+- [ ] **Controlar el power creep / progresión paralela:** *(Amigo)*
+  - [ ] Decidir qué packs de `Pufferfish's Skills` quedan activos (`Default` vs `Iron's Dynamic` vs `Skill Tree RPG Series`) para no saturar stats ni la UI (`K`). *(Kannodi ya balanceó `combat`, `mining`, `magic1`, `class_skills` y `weapon_skills` en `kannodi-skills`; queda decidir el tope de nivel/puntos de Combat — `spent_points_limit` — y validar en juego la Fortuna `+0.5` de Mining.)*
+  - [ ] Testear DPS real con **`MmmMmmMmmMmm`** (Target Dummy) combinando `Apothic Attributes` (*Gateways*), 2 sistemas de magia (`Iron's Spells` + `Spell Engine`), 2 mods de Relics (`Relics` + `Relics RPG`), `Artifacts`, `Jewelry` y `Better Combat`.
+- [ ] **`From The Fog`:** *(Amigo)* desactivar o limitar eventos que coloquen bloques/estructuras destructivas cerca de bases de jugadores.
+- [ ] **`Waystones` (`config/waystones-*.toml`):** *(Amigo)* ajustar coste en XP, cooldown y `spawnInVillages` para que no anule la exploración ni el transporte en trenes/caballos.
+- [ ] **`Nyf's Spiders`:** tener en cuenta en el server que las arañas escalan techos y rompen granjas clásicas de arañas.
+- [ ] **Ocean's Delight (`guardian_soup`):** `latest.log` reporta textura faltante (`farmersdelight:block/tray_pie_leftover`); revisar update o resourcepack fix si molesta.
+- [ ] **Audio (`Presence Footsteps [FORGE]` + `Audio Improvements` + `Sound Physics Remastered`):** probar en juego que el volumen de pasos, reverb y mono en discos/note blocks (`config/audioImprovementsConfig.json`) suenen equilibrados juntos.
+- [ ] **Cámara (`Better Third Person` + `Combat Roll` + `Not Enough Animations`):** verificar en juego que el roll/combate en 3ª persona se sienta cómodo.
+- [ ] **Farsight (`config/farsight.json`):** bajar `maxRenderDistance` de `64` a `16`–`24` por defecto para PCs modestas.
+- [ ] **YUNG's Cave Biomes (`config/YungsCaveBiomes-forge-1_20_1.toml`):** `"Render Extra Particles During Sandstorms" = true` — bajar si cae FPS en clientes.
+
+---
+
+## 5. Armado final de los Modpacks (Server vs Client)
+
+- [ ] **Modpack de Server (100% Forge puro):**
+  - [ ] Excluir los **34 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Colorwheel`, `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `MezzConfigGUI`, `Ok Zoomer`, `Loot Beams: Refork`, `Nirvana Library` y `Common Network` — recordar excluir estas 2 últimas manualmente al armar el server porque su `.pw.toml` figura como `both`).
+  - [ ] **NO** meter `Continuity`, `Sinytra Connector` ni `Forgified Fabric API` en el server.
+- [ ] **Modpack de Client:**
+  - [ ] Decidir si excluir los **37 mods Solo Server** (incluye `ServerCore`, `Chunk Sending`, `Structure Layout Optimizer`, `Tectonic`, `Terralith`, `CTOV` + 2 compat packs, `Lithostitched`, `MVS` y `Moog's Structure Lib`; más `Chunky` al armar el dedicado) para ahorrar RAM o dejarlos para singleplayer.
+- [ ] **Servidor dedicado:**
+  - [ ] Mantener `config/NoChatReports/NCR-Common.json` (`demandOnClient: false`) + `config/connectivity.json` (`disableChatVerificationDisconnect: true`).
+  - [ ] Empaquetar `moonlight-global-datapacks/` (`kannodi-gliders` + `kannodi-skills`) en la raíz del server dedicado para que se carguen sin depender de `world/datapacks/`.
+  - [ ] Añadir **`Chunky` (`1.3.146`, Solo Server, 0 deps)** en el dedicado para pregenerar un radio de 3.000–5.000 bloques alrededor del spawn antes de abrirlo.
+  - [ ] Configurar `server.properties` (`online-mode`, `view-distance`, `simulation-distance`, `motd`), RAM/JVM flags (con `Create` + `MTR` + `RPG Series` + `YUNG's` + `IDA` + `Terralith/Regions Unexplored/Tectonic` considerar **8–12 GB** y G1GC/Aikar) y empaquetar configs finales (`config/`, `serverconfig/`, `defaultconfigs/`).
+  - [ ] *(Al descartarse `Simple Voice Chat`, no hace falta abrir el puerto UDP 24454.)*

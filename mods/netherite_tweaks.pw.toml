@@ -1,0 +1,13 @@
+name = "Netherite Tweaks"
+filename = "netherite_tweaks_luna-1.2.3-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BTilh4Mp/versions/yB5S4t8n/netherite_tweaks_luna-1.2.3-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "2fae260ab6688405537496088d223be9848a0c03b0b28ae4322da4607218c244cb37840b35d3087672faf0ff01375992123667704b61e3601ab878c89bc89d4d"
+
+[update]
+[update.modrinth]
+mod-id = "BTilh4Mp"
+version = "yB5S4t8n"

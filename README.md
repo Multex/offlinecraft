@@ -1,0 +1,88 @@
+# Offlinecraft 2026
+
+Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
+
+- **192 mods**: 177 desde Modrinth y 15 desde CurseForge.
+- **34 solo cliente** (`side = "client"`) y **158 para ambos lados** (`side = "both"`): 121 "Ambos" + 37 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
+- Los **37 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
+- **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders` y `kannodi-skills`), cargados por Moonlight Lib.
+
+---
+
+## Instalación rápida (Prism Launcher)
+
+Funciona igual en **Windows** y **Linux**.
+
+1. Crea una instancia nueva con **Minecraft 1.20.1** y **Forge 47.4.28**.
+   Asigna **6–8 GB de RAM**; con shaders conviene ~8 GB.
+2. Descarga [`packwiz-installer-bootstrap.jar`](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar) y guárdalo en la carpeta `minecraft/` de la instancia.
+3. Abre *Editar instancia → Configuración → Comandos personalizados → Comando previo al inicio* y pega:
+
+   ```bash
+   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/Multex/offlinecraft/main/pack.toml
+   ```
+
+   El instalador descarga y actualiza el pack en cada arranque.
+4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 20 líneas de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave).
+
+### Si CurseForge pide descarga manual
+
+De los 192 mods, **177 son de Modrinth y se descargan solos**; **15 son de CurseForge**. Si algún autor bloqueó las descargas de terceros, `packwiz-installer` abrirá una ventana con el enlace y el nombre exacto del `.jar`. Descárgalo dentro de `minecraft/mods/` y vuelve a lanzar el juego.
+
+Los 15 de CurseForge: `farsight`, `connectivity`, `fastasyncworldsave`, `smoothchunk`, `chunksending`, `weatherglass`, `Custom Nether Portals`, `studious-keybinds`, `backpacked`, `fairylights`, `Orcz`, `kung-fu-kitty`, `tallertrees`, `cupboard`, `framework`.
+
+---
+
+## Servidor dedicado (Forge puro)
+
+En una carpeta limpia, ejecuta:
+
+```bash
+java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/Multex/offlinecraft/main/pack.toml
+```
+
+- `-g` instala en la carpeta actual (side = server, sin cliente).
+- `-s server` aplica la variante de servidor.
+
+Los **34 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Oculus`, `Embeddium`, `Nirvana Library`, `Common Network`, `Ok Zoomer`, `Loot Beams: Refork`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
+
+### Cliente ligero solo-multiplayer (opcional)
+
+Hoy los 37 "Solo Server" van como `both` para que Kannodi y amigos puedan jugar singleplayer con todo. Para un cliente liviano que solo se conecta al servidor:
+
+```bash
+python3 scripts/refresh-index.py --apply-server-only   # pasa esos 37 mods a side = "server"
+python3 scripts/refresh-index.py --restore-both        # vuelve al modo pruebas
+```
+
+Ambos comandos regeneran `index.toml` y el hash de `pack.toml`. Revisa el resultado antes de commitear.
+
+---
+
+## Colaboración con Git (Kannodi y Multex)
+
+Flujo recomendado:
+
+1. `git pull`
+2. Edita `config/` o `moonlight-global-datapacks/`, o añade/actualiza un `.pw.toml` en `mods/`.
+3. Documenta el cambio en [`docs/bitacora-configs.md`](docs/bitacora-configs.md) o [`docs/cambios-kannodi.md`](docs/cambios-kannodi.md).
+4. Regenera el índice: `python3 scripts/refresh-index.py`
+5. `git add` + `commit` + `push` (o abre una rama/PR).
+
+`scripts/refresh-index.py` reescribe `index.toml` y el hash de `pack.toml`; es idempotente cuando no hay cambios reales.
+
+### Archivos con `preserve = true`
+
+Estos 9 archivos solo se copian si **no existen** en la instancia. Nunca sobrescriben las preferencias locales del jugador:
+
+- `config/embeddium-options.json`
+- `config/oculus.properties`
+- `config/fabric/indigo-renderer.properties`
+- `config/presencefootsteps/userconfig.json`
+- `config/combatroll/client.json5`
+- `config/combatroll/hud_config.json`
+- `config/audioImprovementsConfig.json`
+- `config/sound_physics_remastered/soundphysics.properties`
+- `config/ok_zoomer/config.json5`
+
+Son ajustes gráficos, de HUD y de controles que dependen del equipo o del gusto de cada jugador.

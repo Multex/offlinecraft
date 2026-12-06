@@ -1,0 +1,13 @@
+name = "Vanilla Expanded - Orcz"
+filename = "Orcz_0.87_1.20.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "a1a86e4ca547236f7aa9cb5be341f91f8d35738f"
+
+[update]
+[update.curseforge]
+file-id = 4816086
+project-id = 581652

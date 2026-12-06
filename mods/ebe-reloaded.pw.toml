@@ -1,0 +1,13 @@
+name = "Enhanced Block Entities Reloaded"
+filename = "enhancedblockentities-0.13.3+1.20-forge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vpenrdOI/versions/JaP8w7oB/enhancedblockentities-0.13.3%2B1.20-forge.jar"
+hash-format = "sha512"
+hash = "42eb6eec5a8261ff269bd1295287af92abf0b05ac7b32bb47636e14f2a733e086f064929124e4a7b799ada31e0f8decdcddb0d521d03efc9135be80c035fdcf5"
+
+[update]
+[update.modrinth]
+mod-id = "vpenrdOI"
+version = "JaP8w7oB"

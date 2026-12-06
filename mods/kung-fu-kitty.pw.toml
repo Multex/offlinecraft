@@ -1,0 +1,13 @@
+name = "Kung Fu Kitty"
+filename = "kung-fu-kitty-1.20.1-forge-1.0.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "e8bf2293954545dbbcddd9bc7af5550ee8668c1b"
+
+[update]
+[update.curseforge]
+file-id = 9828639
+project-id = 1830650

@@ -1,0 +1,257 @@
+# Cambios Kannodi — Offlinecraft 2026
+
+Registro de los cambios de **balance / contenido** (puntos marcados como **(Amigo)** en [TODO.md](./TODO.md)) y de cualquier otro ajuste de config hecho desde esta instancia de Windows.
+
+> **Referencias:** [Catálogo de mods (mods.md)](./mods.md) · [Checklist pendiente (TODO.md)](./TODO.md) · [Bitácora técnica (bitacora-configs.md)](./bitacora-configs.md)
+>
+> **Instancia:** `C:\Users\PAOLO\AppData\Roaming\PrismLauncher\instances\Offlinecraft 2026\minecraft\` · Minecraft `1.20.1` · Forge `47.4.28`
+>
+> **Regla para editar:** por cada ajuste en `config/` / `serverconfig/` / `defaultconfigs/` (o gamerule), agrega una fila en la tabla con fecha, archivo, clave, valor anterior → nuevo, lado y motivo. Las rutas de config son relativas a `minecraft/`.
+
+---
+
+## Resumen de cambios aplicados
+
+| Fecha | Archivo | Claves modificadas | Anterior → Nuevo | Lado | Motivo |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-06` | `config/attributeslib.cfg` | `general` → `Hidden Attributes` | 4 ocultos *(default)* → **104 ocultos** | Solo Cliente *(va en el modpack de cliente)* | Limpiar el GUI de Attributes de Apothic: solo quedan visibles los 42 stats que cambian por skills, armadura, pociones o amuletos |
+| `2026-12-06` | **Datapack** `MD/datapackBK/kannodi-gliders/` → `data/vc_gliders/recipes/` | `paraglider_wood/iron/gold/diamond/netherite`<br>`reinforced_paper*` (5) | 3 papeles reforzados (24 del material + 15 cuero + 12 papel) → **2 del material + 1 cuero**<br>Recetas activas → **desactivadas** (`forge:false`) | Solo Server *(datapack en `world/datapacks/`)* | Abaratar los gliders y quitar el papel reforzado de todo el crafteo |
+| `2026-12-06` | **Datapack** `MD/datapackBK/kannodi-skills/` → `data/puffish_skills/puffish_skills/categories/combat/` | `experience.json` (`experience_per_level`)<br>`definitions.json` (`health+2`, `root_health+2`) | `min(level^1.432 + 10, 200)` → `720 + 300 * level`<br>`+2` vida → `+1` (medio corazón) | Solo Server *(datapack)* | Combat subía ~100 veces más rápido que lo deseado y daba 1 corazón completo por nodo |
+| `2026-12-06` | **Datapack** `kannodi-skills` → `.../categories/combat/` | `definitions.json` (valores y títulos)<br>`skills.json` (nodos de salto) | Resistencia 1 %→0.5 % · Melee/Ranged 3 %→1 % · Vel. ataque y movimiento 5 %→1 % · Healing 5 %→2.5 % · Stamina 5 %→1.5 % · 10 nodos Jump → Stamina | Solo Server *(datapack)* | Bajar el poder por nodo de Combat (ver detalle 0.2) |
+| `2026-12-06` | **Datapack** `kannodi-skills` → `.../categories/mining/` | `experience.json`<br>`definitions.json` (`mining_speed+3%`, `fortune+0.1`) | 250×10, 500×10, 750 → `300, 350, … 1300` (21 niveles)<br>`0.03` → `0.01` · `0.1` → `0.5` | Solo Server *(datapack)* | Mining: nivel inicial 300 XP +50 por nivel; minado 1 % por nodo; fortuna +0.5 por nodo |
+| `2026-12-06` | **Datapack** `kannodi-skills` → `data/irons_skills/puffish_skills/categories/magic1/` | `experience.json` (niveles 1–8) | `250` c/u → `300` c/u | Solo Server *(datapack)* | Magic I subía muy rápido al inicio; el resto de la curva (300, 335 … 1720) sin cambios |
+| `2026-12-06` | **Datapack** `kannodi-skills` → `data/skill_tree_rpgs/puffish_skills/categories/class_skills/` | `experience.json` (`experience_per_level`, `team_sharing`) | `min((level*12)^1.6 + 100, 20000)` → `... + 155 ...`<br>XP compartida con el equipo (200 bloques) → **eliminada** | Solo Server *(datapack)* | Class Skills: la XP pasa a ser individual y todos los niveles piden +55 XP |
+| `2026-12-06` | **Datapack** `kannodi-skills` → `.../skill_tree_rpgs/.../weapon_skills/` | `experience.json` (`team_sharing`) | XP compartida (200 bloques) → **eliminada** | Solo Server *(datapack)* | Weapon Skills: XP individual, igual que Class Skills |
+| `2026-12-06` | `config/majruszsdifficulty.json` | `game_stages.is_per_player_difficulty_enabled` | `false` → `true` | Solo Server | Cada jugador avanza su propia etapa (Normal/Expert/Master) |
+| `2026-12-06` | `config/majruszsdifficulty.json` | `blood_moon.is_enabled`<br>`blood_moon.night_trigger_chance` | `false` → `true`<br>`0.0666` → `0.01` | Solo Server | Activar Luna de Sangre con 1 % por noche |
+| `2026-12-06` | `config/majruszsdifficulty.json` | `bleeding.effect.*.duration`<br>`bleeding.sources.*.chance`<br>`bleeding.other_applicable_mobs` / `immune_mobs` | `24` s → `4` s<br>flechas 6 %, mordiscos y cactus 10 %, armas/herramientas 10 %<br>sin aldeanos; mascotas y aldeanos inmunes | Solo Server | Sangrado más corto y menos frecuente; no afecta aldeanos ni mascotas |
+| `2026-12-06` | `config/combatroll/server.json5` | `invulnerable_ticks_upon_roll` | `0` → `12` (0.6 s) | Solo Server *(config del server)* | El roll no daba ninguna inmunidad; ahora da 0.6 s de invulnerabilidad al rodar |
+
+---
+
+## Datapacks guardados (`MD/datapackBK/`)
+
+Los cambios que necesitan datapack se guardan aquí como copia maestra. **Un datapack vive dentro de cada mundo**: al crear o regenerar un mundo (local o en el hosting), copiar la carpeta (o un `.zip` de ella) a `world/datapacks/` y ejecutar `/reload` (o reiniciar). Comprobar con `/datapack list`. Los clientes no lo necesitan.
+
+| Datapack | Contenido | `pack_format` |
+| :--- | :--- | :--- |
+| `kannodi-gliders` | Recetas de gliders sin papel reforzado + recetas de papel reforzado desactivadas | `15` (1.20.1) |
+| `kannodi-skills` | Balance de árboles de Pufferfish's Skills (Default Skill Trees: Combat y Mining). Reemplaza los archivos completos de cada categoría | `15` (1.20.1) |
+
+> ⚠️ Al subir `kannodi-skills` a un mundo donde ya se jugó: los jugadores conservan su XP y nodos; los niveles se recalculan con la curva nueva. Lo ideal es instalarlo antes de abrir el server.
+
+---
+
+## Detalle por categoría
+
+### 0. Gliders (Gliders 1.2.0) — recetas *(datapack `kannodi-gliders`)*
+
+**Receta nueva (igual forma para los 5 tiers):**
+```
+[M][L][M]   M = material del tier · L = cuero
+[S][W][S]   S = hilo · W = palo
+[W][O][W]   O = pluma
+```
+
+| Glider | Material (M) | Antes | Ahora | Durabilidad *(del mod)* |
+| :--- | :--- | :--- | :--- | :--- |
+| Básico (`paraglider_wood`) | Papel | 15 cuero + 12 papel | 2 papel + 1 cuero | 50 |
+| Hierro | Lingote de hierro | 24 hierro + 15 cuero + 12 papel | 2 hierro + 1 cuero | 100 |
+| Oro | Lingote de oro | 24 oro + 15 cuero + 12 papel | 2 oro + 1 cuero | 200 |
+| Diamante | Diamante | 24 diamantes + 15 cuero + 12 papel | 2 diamantes + 1 cuero | 300 |
+| Netherite | Netherite scrap | 24 scrap + 15 cuero + 12 papel | 2 scrap + 1 cuero | 500 |
+
+*(Todos llevan además 2 hilos, 4 palos y 1 pluma.)*
+
+**Papel reforzado:** sus 5 recetas (`reinforced_paper`, `_iron`, `_gold`, `_diamond`, `_netherite`) quedan **desactivadas** con la condición `forge:false` (desaparecen del crafteo y de JEI). Las mejoras de cobre y Nether no se tocaron.
+
+**Reparación — ⚠️ pendiente:** el mod fija por código (`GliderItem.isValidRepairItem`) que cada glider se repara en el yunque **con su papel reforzado**, no con el material. Eso **no se puede cambiar con datapack**. Mientras tanto, la única reparación disponible es la vanilla: **juntar dos gliders iguales en el yunque** (o la piedra de afilar). Reparar con el material del tier requiere KubeJS o un mini-mod (mismo bloque de trabajo que el slot de Curios).
+
+**Estado:** ✅ **Cerrado por ahora** (decisión de Kannodi, 2026-12-06): las recetas quedan así. Cambiar la forma de reparar (con el material del tier) se verá más adelante.
+
+**¿Netherite inmune al fuego?** ❌ No. El glider de netherite **no** tiene la propiedad de resistencia al fuego (no llama a `fireResistant()`): tirado en lava o fuego se quema como cualquier ítem. Lo único relacionado con el Nether es la **mejora Nether** (`nether_upgrade`), que activa una lógica especial al planear en el Nether.
+
+### 0.2 Skill trees — Combat y Mining *(datapack `kannodi-skills`, revisión nodo por nodo)*
+
+**Combat** (Default Skill Trees 1.1) — XP por kill sin cambios: orbes + vida máx. / 20 (zombie ≈ 6 XP), antifarmeo 15 kills/chunk cada 5 min.
+
+| Nivel | Antes (XP / zombies) | Ahora (XP / zombies) | Acumulado ahora |
+| :--- | :--- | :--- | :--- |
+| 1 | 10 / 2 | 720 / 120 | 720 / 120 |
+| 2 | 11 / 2 | 1.020 / 170 | 1.740 / 290 |
+| 3 | 13 / 2 | 1.320 / 220 | 3.060 / 510 |
+| 4 | 15 / 3 | 1.620 / 270 | 4.680 / 780 |
+| 5 | 17 / 3 | 1.920 / 320 | 6.600 / 1.100 |
+| 6 | 20 / 3 | 2.220 / 370 | 8.820 / 1.470 |
+| 7 | 23 / 4 | 2.520 / 420 | 11.340 / 1.890 |
+| 8 | 26 / 4 | 2.820 / 470 | 14.160 / 2.360 |
+| 9 | 30 / 5 | 3.120 / 520 | 17.280 / 2.880 |
+| 10 | 33 / 6 | 3.420 / 570 | 20.700 / 3.450 |
+
+- Fórmula: `720 + 300 * level` (sigue sumando +50 zombies por nivel después del 10, sin tope de nivel).
+**Valores de los nodos de Combat** (`definitions.json` + `skills.json`; títulos de los nodos actualizados al valor nuevo):
+
+| Nodo | Nodos | Antes | Ahora |
+| :--- | :--- | :--- | :--- |
+| Vida (`generic.max_health`) | 18 | +2 (1 corazón) | **+1 (medio corazón)** |
+| Resistencia | 25 | +1 % | **+0.5 %** |
+| Daño cuerpo a cuerpo | 25 | +3 % | **+1 %** |
+| Daño a distancia | 25 | +3 % | **+1 %** |
+| Velocidad de ataque | 10 | +5 % | **+1 %** |
+| Velocidad de movimiento | 10 | +5 % | **+1 %** |
+| Curación (Healing) | 7 | +5 % | **+2.5 %** |
+| Salto (Jump) | 10 | +5 % | **Eliminados → convertidos en nodos de Stamina** |
+| Stamina | 10 + 10 = **20** | +5 % | **+1.5 %** |
+| Suerte (Luck) | 8 | +0.25 | +0.25 *(sin cambios)* |
+
+- ⏳ Pendiente en Combat: decidir si poner nivel máximo / `spent_points_limit`.
+
+**Mining** (Default Skill Trees 1.1) — XP por bloque sin cambios (piedra 1, deepslate 2, mena 10, mena deepslate 12; Silk Touch 0).
+
+- XP por nivel: **300 inicial, +50 por nivel** → `300, 350, 400 … 1300` (21 niveles, igual tope que antes). Nivel 10 = 5.250 XP acumulada (antes 2.500); los 21 niveles = 16.800 XP (antes 8.250).
+- Nodos de velocidad de minado (69): `+3 %` → **`+1 %`**.
+- Títulos de los nodos actualizados: "+1% Mining Speed" y "+0.5 Fortune" (antes mostraban "+3%" y "+0.1" aunque el valor ya era el nuevo).
+- Nodos de fortuna (16): `+0.1` → **`+0.5`** ⚠️ es 5 veces más fuerte que antes; verificar en juego que no rompa la economía de menas.
+
+**Magic I** (Iron's Spells Dynamic Skill Trees 1.1.0) — XP por hechizo sin cambios: rareza (1/3/5/7/10) + nivel del hechizo + maná/10, ×1.5 si es Eldritch; sin antifarmeo.
+
+- Niveles 1–8: `250` → **`300`** XP cada uno. Del 9 al 50 igual que antes (`300, 335, 370 … 1720`).
+- Nivel 10: 2.635 → **3.035 XP**. Los 50 niveles: 44.720 → 45.120 XP.
+- Valores por nodo (Max Mana +5/10/15, Spell Power/Resist/CDR +1/2/3 %, Mana Regen +0.02): ✅ **se dejan como están** (decisión de Kannodi: tras bajar Combat, Magic I queda equilibrada).
+
+**Class Skills** (Skill Tree RPG Series 1.6.2) — XP por kill: orbes + vida máx. / 40 (zombie ≈ 5.5 XP), antifarmeo 15 kills/chunk cada 5 min; 1 clase de 8, **13 puntos gastables**.
+
+- XP compartida con el equipo (`team_sharing`, 200 bloques): **eliminada** → cada jugador sube solo con sus kills.
+- Base de la curva `100` → **`155`** (todos los niveles +55 XP): `min((level * 12) ^ 1.6 + 155, 20000)`.
+
+| Nivel | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| XP del nivel | 155 | 208 | 317 | 464 | 645 | 855 | 1.092 | 1.354 | 1.640 | 1.948 | 2.277 | 2.626 | 2.995 |
+| Zombies acumulados | 28 | 66 | 124 | 208 | 325 | 481 | 679 | 925 | 1.224 | 1.578 | 1.992 | 2.469 | 3.014 |
+
+- 13 puntos completos: 15.860 → **16.575 XP** (~3.014 zombies).
+**Weapon Skills** (Skill Tree RPG Series 1.6.2) — XP compartida con el equipo (`team_sharing`, 200 bloques): **eliminada** → XP individual. Curva sin cambios: `min((level * 10) ^ 1.6 + 100, 20000)`, 6 puntos gastables.
+
+**Ramas ocultas** (se desbloquean en cadena, sin cambios por ahora): Magic I (nodo "+0.03 Spell Power") → **Primary School** (14 niv., 1.000→10.500 XP/nivel) → nodo "Unlock Secondary School" → **Secondary School** (15 niv., 2.000→10.200) → nodo "Unlock Magic II" (2 pts) → **Magic II** (17 niv., ~3.000 fijo).
+
+### 0.3 Majrusz's Progressive Difficulty 1.9.10 — `config/majruszsdifficulty.json`
+
+**Qué es:** dificultad por etapas (inspirada en Terraria). Normal desde el inicio → **Expert** al entrar a cualquier otra dimensión (`{regex}.*`) → **Master** al matar al Ender Dragon. Por etapa: mobs +15/+30 % vida y +10/+20 % daño, spawn ×1.1/×1.2, doble botín 5/10 %, XP +20/40 %, sangrado nivel I/II/III, mobs especiales (Tank, Illusioner, Cerberus), grupos con líder, Undead Army (25 kills la primera vez, luego 100; 6 oleadas con jefes Tank, Cerberus y Giant). Archivo JSON sin comentarios; va en el **server**. Copia del original en el scratchpad de la sesión.
+
+**Cambios aplicados:**
+
+| Ajuste | Antes | Ahora |
+| :--- | :--- | :--- |
+| Dificultad por jugador (`is_per_player_difficulty_enabled`) | `false` (global: el primero en cruzar un portal pone a todos en Expert) | **`true`** (cada jugador avanza su etapa) |
+| Luna de Sangre (`blood_moon`) | desactivada (6.66 % por noche si se activaba) | **activada, 1 % por noche** (spawns ×2, penalización CRD +0.5, sin cambios) |
+| Duración del sangrado (Normal / Expert / Master) | 24 s (nivel I / II / III) | **4 s** (mismos niveles I / II / III) |
+| Sangrado por flechas | 33.3 % | **6 %** |
+| Sangrado por mordiscos | 50 % | **10 %** |
+| Sangrado por cactus | 50 % | **10 %** |
+| Sangrado por armas y herramientas | tridente 30 %, espadas 30 %, hachas 26 %, picos/tijeras 22 %, palas 18 %, azadas 14 % | **10 % todas** (bonus por nivel de Sharpness/Impaling 4 %→2 %, Smite/Bane 2 %→1 %) |
+| Mobs afectados (`other_applicable_mobs`) | jugador, aldeano | **solo jugador** |
+| Inmunes (`immune_mobs`) | caballo zombi, caballo esqueleto | + **lobo, gato, loro, caballo, burro, mula, llama, llama de comerciante, camello, aldeano, comerciante errante** |
+
+> **Sangrado entre jugadores (PvP):** ✅ decisión de Kannodi: **PvP sigue activo** y el sangrado se compensa bajando las probabilidades. No se puede desactivar solo para PvP. El mod no tiene opción para eso (revisado config y código de `BleedingConfig`): decide por la fuente (flecha, mordisco, cactus, arma) y no por quién ataca. Alternativas: `pvp=false` en `server.properties` (sin PvP no hay sangrado entre jugadores), quitar `minecraft:player` de `other_applicable_mobs` (los jugadores dejan de sangrar por todo, incluidos mobs) o KubeJS / mini-mod.
+>
+> Nota: la inmunidad es por especie (Minecraft no distingue domesticados de salvajes): un lobo salvaje tampoco sangra. La armadura sigue reduciendo la probabilidad (`chance_multiplier_per_armor` sin cambios).
+
+- ⏳ Pendiente: revisar disparador de Expert (`{regex}.*` = cualquier dimensión, incluida la de Deeper and Darker), bonos por etapa, Undead Army y acumulación con los 5 mods de raids.
+
+### 0.1 Combat Roll 1.3.3 — inmunidad al rodar
+
+**Archivo:** `config/combatroll/server.json5` (lo lee el servidor; en el hosting va en su `config/combatroll/`).
+
+- `invulnerable_ticks_upon_roll`: `0` → **`12`** ticks = **0.6 s** de invulnerabilidad desde que empieza el roll (20 ticks = 1 s). Antes el roll no daba ninguna inmunidad.
+- Referencia: el roll dura `roll_duration = 8` ticks (0.4 s), así que la inmunidad cubre todo el roll y **0.2 s extra** al terminarlo.
+- Sin tocar: `roll_cooldown = 4.0` s, `food_level_required = 6`, `exhaust_on_roll = 0.1`, sin roll en el aire, sin roll con el arma en cooldown. Encantamientos (`enchantments.json`): Longfooted (distancia, máx. 5), Acrobat (recarga −10 %/nivel, máx. 10), Multi-Roll (rolls extra, máx. 4).
+
+### 1. Interfaz — GUI de Attributes (Apothic Attributes 1.3.7)
+
+**Archivo:** `config/attributeslib.cfg` → `general` → `S:"Hidden Attributes"`. Solo afecta a lo que se ve en el GUI (no cambia el combate). Apothic guarda la lista como un conjunto de IDs: un ID que no exista simplemente no hace nada.
+
+**Quedan visibles (42):**
+
+| Origen | Atributos | De dónde sube |
+| :--- | :--- | :--- |
+| Vanilla (6) | Max Health, Armor, Attack Damage, Attack Speed, Movement Speed, Luck | Árbol Combat, armaduras, armas, pociones, relics |
+| Pufferfish (8) | Resistance, Melee Damage, Ranged Damage, Stamina, Healing, Jump · Fortune, Mining Speed | Árbol Combat · Árbol Mining |
+| Iron's Spells (16) | Max Mana, Mana Regen, Spell Power, Spell Resistance, Cooldown Reduction, Cast Time Reduction, Summon Damage, poder de 9 escuelas (Fire, Ice, Lightning, Holy, Ender, Blood, Evocation, Nature, Eldritch) | Magic I/II, Primary/Secondary School, libros y equipo de mago |
+| Spell Power — RPG Series (7) | Arcane, Fire, Frost, Healing Power, Spell Haste, Spell Critical Chance, Spell Critical Damage | Class Skills, equipo de Wizards/Paladins, Jewelry, Relics RPG |
+| Combate (5) | Evasion Chance, Healing Taken *(Spell Engine)* · Ranged Damage, Draw Speed, Arrow Velocity *(Ranged Weapon API)* | Relics RPG, Class Skills, Archers, poción de Draw Speed |
+
+> `Ranged Damage` aparece **dos veces** (Pufferfish + Ranged Weapon API) porque ambas se modifican.
+
+**Ocultados (96 nuevos + 4 por defecto = 100):**
+- **Vanilla:** `armor_toughness`, `knockback_resistance` *(decisión de Kannodi)*.
+- **Forge / Caelus:** `swim_speed`, `entity_gravity`, `step_height_addition`, `block_reach`, `entity_reach`, `caelus:fall_flying`.
+- **Apothic (`attributeslib:*`, 18):** ningún objeto, poción ni skill del pack se los da al jugador; `Gateways to Eternity` solo los aplica a los **mobs de las oleadas** (verificado en sus `data/gateways/gateways/*.json`).
+- **Iron's Lib (`irons_lib:*`, 8):** duplicados de los de Apothic (causa de los "Armor Pierce" repetidos).
+- **Pufferfish (`puffish_attributes:*`, 32):** los que ningún árbol usa (por herramienta, `*_shred`, resistencias, stealth, mount/sprint speed, etc.).
+- **Spell Power (13):** `generic`, las 10 escuelas que no usa ningún mod instalado (`air`, `blood`, `earth`, `holy`, `lightning`, `nature`, `shadow`, `soul`, `unholy`, `water`) y la resistencia genérica.
+- **Iron's Spells (10):** las 9 resistencias por escuela y `casting_movespeed`.
+- **Otros:** `spell_engine:damage_taken`, `ranged_weapon:pull_time`, Better Combat `attack_range`, Combat Roll `count` / `distance` / `recharge` *(si alguien los sube, lo verá en el tooltip del ítem o amuleto)*.
+
+**IDs a verificar en juego:** `spell_power:resistance` / `spell_power:resistance.generic` y `bettercombat:generic.attack_range` / `bettercombat:attack_range` se incluyeron en sus dos formas posibles. Si queda visible algún stat que debería estar oculto, ver su ID con **F3+H** en el GUI y agregarlo a la lista.
+
+**Ajuste tras prueba en juego (2026-12-06):** se ocultaron 4 más (total 104 ocultos, 38 visibles): `puffish_attributes:fall_reduction`, `puffish_attributes:fortune`, `puffish_attributes:healing` (mostraban "?" sin modificadores) y `combatroll:recharge` (el ID real usa `combatroll`, no `combat_roll`). Fortune y Healing siguen funcionando en los árboles; solo dejan de verse en el GUI.
+
+---
+
+## Análisis y decisiones pendientes (sin cambios aplicados)
+
+### Paragliders → slot `Glider` de Curios por defecto *(2026-12-06)*
+
+**Objetivo:** al hacer clic derecho con un paraglider en la mano, que se equipe en el slot especial **Glider** de Curios y no en la pechera.
+
+**Mods involucrados:** `Gliders 1.2.0` (`vc_gliders`, jar `gliders-forge-1.2.0.jar`) · `Curios API 5.14.1+1.20.1`.
+
+**Ítems:** `vc_gliders:paraglider_wood`, `_iron`, `_gold`, `_diamond`, `_netherite` (tag `#vc_gliders:gliders`). Las mejoras (cobre / nether) y el estado (roto, activado) se guardan en NBT.
+
+**Comportamiento actual (leído del bytecode, sin probar en juego):**
+- `GliderItem` implementa `Equipable` con `EquipmentSlot.CHEST`, y su `use()` llama a `swapWithEquipmentSlot`: **el clic derecho lo pone en la pechera** y, si hay una pechera puesta, la intercambia (se pierde la protección de armadura).
+- Sin validación previa: no revisa si el slot Glider de Curios está libre.
+- Los dispensadores también lo equipan en el pecho (`ArmorItem.DISPENSE_ITEM_BEHAVIOR`).
+- Para planear busca el glider en este orden: **pechera → slot Curios `glider` → `back` → `cape`**, así que funciona en cualquiera de esos lugares.
+- El slot `glider` lo registra el propio mod por IMC (`register_type`, tamaño 1, icono `vc_gliders:item/glider_slot`). El tag `curios:glider` incluye `#vc_gliders:gliders`.
+
+**Por qué Curios no lo intercepta:** `CuriosEventHandler.curioRightClick` solo actúa si el ítem tiene la capacidad `ICurio` y además `canEquipFromUse()` devuelve `true` (por defecto `false`). Gliders no le da esa capacidad (solo usa el tag) y `config/curios-common.toml` no tiene ninguna opción para forzarlo.
+
+**Opciones evaluadas:**
+
+| Opción | Viable | Notas |
+| :--- | :--- | :--- |
+| Config / datapack / tags | ❌ | Los tags no cambian el comportamiento del clic derecho |
+| **KubeJS** (+ `Rhino`; `Architectury` ya instalado) | ✅ | Script de servidor sobre `ItemEvents.rightClicked` para `#vc_gliders:gliders`: cancela el equipado al pecho y mueve el ítem al slot `glider` vía `CuriosApi` (intercambia si está ocupado). Suma 2 mods en ambos lados, reutilizables para otros ajustes |
+| **Mini-mod propio** (Forge) | ✅ | Misma lógica en Java (`PlayerInteractEvent.RightClickItem` o adjuntar `ICurio` con `canEquipFromUse = true`). Más limpio y ligero, pero hay que compilarlo y mantenerlo |
+
+**Limitación de ambas soluciones:** solo cubren el clic derecho. Arrastrarlo manualmente a la pechera en el inventario seguiría funcionando, salvo que se bloquee aparte.
+
+**Estado:** ⏳ Solo análisis — no se implementó nada.
+
+### Backpacked — revisión de balance *(2026-12-06)*
+
+**Mod:** `Backpacked 3.0.9` (dep. `Framework 0.8.0`). **Configs** (globales en `config/`, no por mundo; en el hosting basta con subir `config/`):
+- `backpacked.backpack.toml` — tamaño, slots, costes, muerte y cosméticos.
+- `backpacked.server.toml` — robo entre jugadores y mochila del comerciante errante.
+- `backpacked.augments.toml` — mejoras (augments).
+- `backpacked.client.toml` — solo interfaz de cada jugador.
+
+**Valores revisados (por defecto, sin tocar):**
+- Inventario: `9 × 5` = **45 slots**; **9** desbloqueados al inicio, el resto cuesta de **1 a 20 niveles** de XP (curva `CUBIC`); Unlock Tokens permitidos.
+- Mochilas equipadas: hasta **5** (`maxEquipable = 5`), la primera gratis, las siguientes **30 / 30 / 30 / 40 niveles**.
+- Bahías de mejoras: todas bloqueadas, **10 / 20 / 30 / 40 niveles**.
+- `keepOnDeath = false` (la mochila se pierde al morir) · `enabledPickpocketing = true` (alcance 2 bloques, ángulo 80°).
+
+**Observación de Kannodi:**
+- ⚠️ Las **mejoras (augments) son fáciles de conseguir**.
+- ⚠️ Se pueden **llevar muchas mochilas a la vez** (hasta 5 = 225 slots extra con todo desbloqueado).
+- ✅ **Se deja como está:** el coste en niveles de XP lo justifica. Si en el server se nota exceso de almacenamiento, las palancas son `maxEquipable`, las listas `customCosts` y `disabledAugments`.
+
+**Estado:** ✅ Revisado — sin cambios.
+
+---
+
+## Cómo revertir
+1. Abre el archivo indicado y restaura el valor de la columna **Anterior → Nuevo**, o borra el archivo de config para que el mod regenere sus valores por defecto al arrancar.
+2. Los gamerules se revierten con el mismo comando y el valor anterior (`/gamerule <regla> <valor>`), por mundo.

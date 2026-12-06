@@ -1,0 +1,13 @@
+name = "MatLib"
+filename = "matlib-1.0.2-1.20-forge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/gnefBeV1/versions/uMykUj5V/matlib-1.0.2%2B1.20-forge.jar"
+hash-format = "sha512"
+hash = "32ca9f090e7381bbdaaf9f76885203cce47cd3cd4ebc1c12d58e75408a58647efabfbf68d6390a41f218a92f046308df155ec4937a8bb384f91cbefa909d31d9"
+
+[update]
+[update.modrinth]
+mod-id = "gnefBeV1"
+version = "uMykUj5V"

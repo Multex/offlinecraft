@@ -1,0 +1,13 @@
+*.jar
+saves/
+logs/
+crash-reports/
+shaderpacks/
+instance.cfg
+options.txt
+config/jei/world/
+config/embeddium-fingerprint.json
+__pycache__/
+*.bak
+.DS_Store
+config/resourceful-config-web.json
