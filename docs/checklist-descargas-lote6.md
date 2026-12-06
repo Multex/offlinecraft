@@ -32,4 +32,4 @@ Lista separada de [mods.md](./mods.md) para el **Lote 6** en **Prism Launcher** 
 - [x] **Nirvana Library** (`forge-1.20.1-2.2.0` · Solo Cliente) — **Modrinth** *(requerido por `Loot Beams: Refork`; deps `Fzzy Config` ✅ + `Common Network` ✅)* — `Nirvana Lib-forge-1.20.1-2.2.0.jar`
 - [x] **Common Network** (`1.0.6-1.20.1` · Solo Cliente) — **Modrinth** *(requerido por `Nirvana Library`)* — `common-networking-forge-1.0.6-1.20.1.jar`
 
-> **⚠️ Ojo al armar el server:** `Nirvana Library` y `Common Network` se verificaron **seguros como `Solo Cliente` en bytecode** (canal acepta `ABSENT` y `isRemotePresent`), pero su `.pw.toml` de Prism/Modrinth figura como `both`. **Exclúyelos manualmente** del modpack del servidor dedicado.
+> **✅ Servidor dedicado:** `Nirvana Library` y `Common Network` se verificaron **seguros como `Solo Cliente` en bytecode** (canal acepta `ABSENT` y `isRemotePresent`). Su `.pw.toml` del repo ya tiene `side = "client"`, así que packwiz no los instala con `-s server`; no hay que excluirlos a mano. *(El aviso anterior de `both` venía de la ficha de Prism/Modrinth, antes de pasar el pack a packwiz.)*
