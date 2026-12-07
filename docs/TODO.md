@@ -138,7 +138,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 ## 5. Armado final de los Modpacks (Server vs Client)
 
 - [ ] **Modpack de Server (100% Forge puro):**
-  - [x] Excluir los **36 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Colorwheel`, `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `MezzConfigGUI`, `Ok Zoomer`, `Loot Beams: Relooted!` y `FancyMenu` + `Konkrete` + `Melody`). ✅ Automático: los 35 tienen `side = "client"` en su `.pw.toml` y packwiz no los instala con `-s server`.
+  - [x] Excluir los **37 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Colorwheel`, `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `MezzConfigGUI`, `Ok Zoomer`, `Loot Beams: Relooted!` y `FancyMenu` + `Konkrete` + `Melody`). ✅ Automático: los 35 tienen `side = "client"` en su `.pw.toml` y packwiz no los instala con `-s server`.
   - [x] **NO** meter `Continuity`, `Sinytra Connector` ni `Forgified Fabric API` en el server. ✅ Automático: los 3 son `side = "client"`.
 - [ ] **Modpack de Client:**
   - [ ] Decidir si excluir los **38 mods Solo Server** (incluye `ServerCore`, `Chunk Sending`, `Structure Layout Optimizer`, `Tectonic`, `Terralith`, `CTOV` + 2 compat packs, `Lithostitched`, `MVS` y `Moog's Structure Lib`; más `Chunky` al armar el dedicado) para ahorrar RAM o dejarlos para singleplayer.

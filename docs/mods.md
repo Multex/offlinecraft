@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **207 jars** (**132 Ambos** · **36 Solo Cliente** · **39 Solo Server**)
+- **Instalados actualmente (`✅`):** **207 jars** (**131 Ambos** · **37 Solo Cliente** · **39 Solo Server**)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -259,7 +259,7 @@
 | Sinytra Connector | `1.0.0-beta.49+1.20.1` | Solo Cliente | ✅ | `Continuity` (único mod Fabric instalado) |
 | Konkrete | `1.8.0` | Solo Cliente | ✅ | `FancyMenu` (Lote 7) |
 | Sodium Options API | `1.0.10` | Solo Cliente | ✅ | `Sodium Dynamic Lights` (Lote 8) |
-| Radiant Gear | `2.2.0+1.20.1` | Ambos | ✅ | `Equipable Lanterns` (Lote 8) — dep: `Curios`; puente Curios → luz dinámica (`Sodium Dynamic Lights`) |
+| Radiant Gear | `2.2.0+1.20.1` | Solo Cliente | ✅ | `Equipable Lanterns` (Lote 8) — dep: `Curios`; puente Curios → luz dinámica (`Sodium Dynamic Lights`) |
 | Melody | `1.0.3` | Solo Cliente | ✅ | `FancyMenu` (Lote 7) |
 | Forgified Fabric API | `0.92.6+1.11.15+1.20.1` | Solo Cliente | ✅ | `Continuity` |
 | MatLib | `1.0.2` | Solo Cliente | ✅ | `Enhanced Block Entities Reloaded` |
@@ -375,5 +375,5 @@ Añadidos con el CLI de `packwiz`: **5 mods + 1 librería** (+1 mod y 1 librerí
 | Skin Restorer `2.11.1+1.20-forge` | Modrinth | Solo Server *(en `scripts/server-only-mods.txt`)* | 4 |
 | Immersive Melodies `0.8.6+1.20.1` | Modrinth | Ambos | 3 |
 | P.E.K.K.A. Craft `1.1-1.20.1` | CurseForge | Ambos | 9 |
-| Equipable Lanterns `1.0.0` + Radiant Gear `2.2.0` *(+ resource pack `kannodi-luces`)* | Modrinth | Ambos | 7 · 12 |
+| Equipable Lanterns `1.0.0` + Radiant Gear `2.2.0` *(+ resource pack `kannodi-luces`)* | Modrinth | Ambos · Solo Cliente | 7 · 12 |
 
