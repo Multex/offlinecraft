@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **205 jars** (**130 Ambos** · **36 Solo Cliente** · **39 Solo Server**)
+- **Instalados actualmente (`✅`):** **207 jars** (**132 Ambos** · **36 Solo Cliente** · **39 Solo Server**)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -133,10 +133,11 @@
 
 ---
 
-## 7. Combate / Equipamiento / Accesorios (13)
+## 7. Combate / Equipamiento / Accesorios (14)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Equipable Lanterns | `1.0.0` | Ambos | ✅ | Lote 8 — faroles de cinturón (slot `belt` de `Curios`, visibles); luz con `Radiant Gear` + `Sodium Dynamic Lights` + resource pack `kannodi-luces` (activarlo a mano) |
 | Vanilla+ Tools | `1.20-1.0.4` | Ambos | ✅ | Lote 8 — CurseForge, sin deps — martillos/excavadoras 3×3 estilo vanilla |
 | Simply Swords | `1.70.2-1.20.1` | Ambos | ✅ | Deps: `Architectury`, `Fzzy Config`, `Kotlin for Forge`, `Simply Tooltips` |
 | Better Combat | `1.9.0+1.20.1` | Ambos | ✅ | Combate/animaciones elegido junto a `Simply Swords` |
@@ -252,12 +253,13 @@
 
 ## 12. Librerías / APIs y dependencias
 
-### Instaladas actualmente (48)
+### Instaladas actualmente (49)
 | Mod | Versión 1.20.1 | Lado | Estado | Usado por |
 | :--- | :--- | :--- | :--- | :--- |
 | Sinytra Connector | `1.0.0-beta.49+1.20.1` | Solo Cliente | ✅ | `Continuity` (único mod Fabric instalado) |
 | Konkrete | `1.8.0` | Solo Cliente | ✅ | `FancyMenu` (Lote 7) |
 | Sodium Options API | `1.0.10` | Solo Cliente | ✅ | `Sodium Dynamic Lights` (Lote 8) |
+| Radiant Gear | `2.2.0+1.20.1` | Ambos | ✅ | `Equipable Lanterns` (Lote 8) — dep: `Curios`; puente Curios → luz dinámica (`Sodium Dynamic Lights`) |
 | Melody | `1.0.3` | Solo Cliente | ✅ | `FancyMenu` (Lote 7) |
 | Forgified Fabric API | `0.92.6+1.11.15+1.20.1` | Solo Cliente | ✅ | `Continuity` |
 | MatLib | `1.0.2` | Solo Cliente | ✅ | `Enhanced Block Entities Reloaded` |
@@ -364,7 +366,7 @@ Añadidos con el CLI de `packwiz` (`.pw.toml` en `mods/`): **7 mods + 3 librerí
 
 ## 16. Lote 8 — Kannodi (2026-12-06)
 
-Añadidos con el CLI de `packwiz`: **5 mods + 1 librería** (+1 mod y 1 librería probados y quitados: `Immersive Lanterns` + `TxniLib`). Recuento: 199 → 205 → 207 con `Immersive Melodies` y `P.E.K.K.A. Craft` → **205** al quitar `Immersive Lanterns` + `TxniLib`. Dependencias leídas del `META-INF/mods.toml` de cada jar.
+Añadidos con el CLI de `packwiz`: **5 mods + 1 librería** (+1 mod y 1 librería probados y quitados: `Immersive Lanterns` + `TxniLib`). Recuento: 199 → 205 → 207 con `Immersive Melodies` y `P.E.K.K.A. Craft` → 205 al quitar `Immersive Lanterns` + `TxniLib` → **207** con `Equipable Lanterns` + `Radiant Gear`. Dependencias leídas del `META-INF/mods.toml` de cada jar.
 
 | Mod | Fuente | Lado | Sección |
 | :--- | :--- | :--- | :--- |
@@ -373,4 +375,5 @@ Añadidos con el CLI de `packwiz`: **5 mods + 1 librería** (+1 mod y 1 librerí
 | Skin Restorer `2.11.1+1.20-forge` | Modrinth | Solo Server *(en `scripts/server-only-mods.txt`)* | 4 |
 | Immersive Melodies `0.8.6+1.20.1` | Modrinth | Ambos | 3 |
 | P.E.K.K.A. Craft `1.1-1.20.1` | CurseForge | Ambos | 9 |
+| Equipable Lanterns `1.0.0` + Radiant Gear `2.2.0` *(+ resource pack `kannodi-luces`)* | Modrinth | Ambos | 7 · 12 |
 

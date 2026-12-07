@@ -1301,6 +1301,11 @@ hash = "b029a0376e3d2c81c7bf4de2429b6ae3004698f8d71110413122f3f302750186"
 metafile = true
 
 [[files]]
+file = "mods/equipable-lanterns.pw.toml"
+hash = "aebbd3543f280562ddb5d925abbe9b709ba2febf59159c6441c6a757bbbb4df6"
+metafile = true
+
+[[files]]
 file = "mods/fairy-lights.pw.toml"
 hash = "33fa9df45a92ef94647fda383ef25eada92936a533eaeb062e194b900857f014"
 metafile = true
@@ -1698,6 +1703,11 @@ metafile = true
 [[files]]
 file = "mods/quark.pw.toml"
 hash = "8df897c0f7831e919aa528c3c1e5239f39439c123d99761230ab2357132bad98"
+metafile = true
+
+[[files]]
+file = "mods/radiant-gear.pw.toml"
+hash = "24cce958af7e38a592c1ef2fc4b95f1a90d42572fb476393a4cd3f7859666c9b"
 metafile = true
 
 [[files]]
@@ -2125,3 +2135,15 @@ hash = "314531f4ac83f1ff397fc86afabae2ad182ca8f6c16cf93ea20a774f715cddda"
 [[files]]
 file = "moonlight-global-datapacks/kannodi-skills/pack.mcmeta"
 hash = "03f2a9607f77b7c9b06225752a7ce4e76b763a0ab51393197657e4a90478d0a8"
+
+[[files]]
+file = "resourcepacks/kannodi-luces/assets/equipablelanterns/dynamiclights/item/belt_lantern.json"
+hash = "4c51ccbd1efdc046be81b6971ad8eddcad8fa0cd1e3cc91939608c5630984dcd"
+
+[[files]]
+file = "resourcepacks/kannodi-luces/assets/equipablelanterns/dynamiclights/item/belt_soul_lantern.json"
+hash = "38903b16125f47262b500a1eb4e466b404bc4705190402cf4a02e811d1733715"
+
+[[files]]
+file = "resourcepacks/kannodi-luces/pack.mcmeta"
+hash = "2b16d44a1f7a161003361a19dc1a8049ac861a7cf7c2dd792671784ae7df2250"

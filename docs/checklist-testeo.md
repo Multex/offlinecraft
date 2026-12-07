@@ -21,6 +21,7 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 - [ ] **Skin Restorer (server dedicado):** `/skin set <nombre>` cambia la skin y otros jugadores la ven.
 - [ ] **Immersive Melodies:** craftear un instrumento, tocar una melodía y comprobar que otro jugador la oye (y que suena con Sound Physics).
 - [ ] **P.E.K.K.A. Craft:** invocar el Mini P.E.K.K.A., que siga y defienda; probar que no ataca a mascotas ni aldeanos y que la descarga desde CurseForge funciona en Prism.
+- [x] **Farol de cinturón** *(probado 2026-12-06: se ve y alumbra)*: craftear *Belt Lantern* (y la de alma), ponerla en el slot de cinturón de Curios: debe verse colgada y alumbrar alrededor al moverte de noche o en cuevas (resource pack `kannodi-luces` activo). En agua la normal se apaga y la de alma no.
 - [ ] **JEI — paragliders:** buscar `paraglider` y comprobar que las recetas nuevas piden **2 del material + 1 cuero** (más 2 hilos, 4 palos y 1 pluma) y que **no** aparece ningún `reinforced_paper*`.
 - [ ] **GUI de atributos (Apothic):** abrir la pestaña de atributos y confirmar que quedó limpia (38 visibles). Si ves un stat que debería estar oculto, pulsa **F3+H** para ver su ID (revisar sobre todo `puffish_attributes:jump` o algún stat nuevo) y anotarlo para `config/attributeslib.cfg`.
 

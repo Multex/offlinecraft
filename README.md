@@ -2,11 +2,12 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **205 mods**: 187 desde Modrinth y 18 desde CurseForge.
-- **36 solo cliente** (`side = "client"`) y **169 para ambos lados** (`side = "both"`): 130 "Ambos" + 39 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
+- **207 mods**: 189 desde Modrinth y 18 desde CurseForge.
+- **36 solo cliente** (`side = "client"`) y **171 para ambos lados** (`side = "both"`): 132 "Ambos" + 39 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
 - Los **39 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills` y `kannodi-mobs`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
+- **Resource pack `kannodi-luces`** (en `resourcepacks/`): da luz al farol de cinturón de *Equipable Lanterns*. Cada jugador lo activa una vez en *Opciones → Paquetes de recursos*.
 
 ---
 
@@ -28,7 +29,7 @@ Funciona igual en **Windows** y **Linux**.
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 205 mods, **204 se descargan solos** (187 Modrinth + 17 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 207 mods, **206 se descargan solos** (189 Modrinth + 17 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |
