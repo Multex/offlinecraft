@@ -2,10 +2,11 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **192 mods**: 177 desde Modrinth y 15 desde CurseForge.
-- **34 solo cliente** (`side = "client"`) y **158 para ambos lados** (`side = "both"`): 121 "Ambos" + 37 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
-- Los **37 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
-- **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders` y `kannodi-skills`), cargados por Moonlight Lib.
+- **205 mods**: 187 desde Modrinth y 18 desde CurseForge.
+- **36 solo cliente** (`side = "client"`) y **169 para ambos lados** (`side = "both"`): 130 "Ambos" + 39 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
+- Los **39 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
+- **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills` y `kannodi-mobs`), cargados por Moonlight Lib.
+- **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
 
 ---
 
@@ -23,11 +24,11 @@ Funciona igual en **Windows** y **Linux**.
    ```
 
    El instalador descarga y actualiza el pack en cada arranque.
-4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 20 líneas de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave).
+4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 26 líneas de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave).
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 192 mods, **191 se descargan solos** (177 Modrinth + 14 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 205 mods, **204 se descargan solos** (187 Modrinth + 17 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |
@@ -35,7 +36,7 @@ Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 192 mo
 
 Guárdalo con ese nombre exacto dentro de `minecraft/mods/` (cliente) o `mods/` (servidor) y vuelve a lanzar. Hasta que el archivo esté, el instalador **cancela toda la actualización** (no baja ningún otro mod) e imprime el enlace y el nombre del `.jar`; con GUI abre una ventana con lo mismo.
 
-Los 15 de CurseForge: `farsight`, `connectivity`, `fastasyncworldsave`, `smoothchunk`, `chunksending`, `weatherglass`, `Custom Nether Portals`, `studious-keybinds`, `backpacked`, `fairylights`, `Orcz`, `kung-fu-kitty`, `tallertrees`, `cupboard`, `framework`.
+Los 18 de CurseForge: `farsight`, `connectivity`, `fastasyncworldsave`, `smoothchunk`, `chunksending`, `weatherglass`, `Custom Nether Portals`, `studious-keybinds`, `backpacked`, `fairylights`, `Orcz`, `kung-fu-kitty`, `tallertrees`, `cupboard`, `framework`, `born-in-configuration`, `vanilla-tools`, `pk-craft`.
 
 ---
 
@@ -50,14 +51,14 @@ java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercon
 - `-g` desactiva la GUI (modo consola); instala en la carpeta actual.
 - `-s server` aplica la variante de servidor.
 
-Los **34 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Oculus`, `Embeddium`, `Nirvana Library`, `Common Network`, `Ok Zoomer`, `Loot Beams: Refork`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
+Los **36 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Oculus`, `Embeddium`, `Ok Zoomer`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
 
 ### Cliente ligero solo-multiplayer (opcional)
 
-Hoy los 37 "Solo Server" van como `both` para que Kannodi y amigos puedan jugar singleplayer con todo. Para un cliente liviano que solo se conecta al servidor:
+Hoy los 38 "Solo Server" van como `both` para que Kannodi y amigos puedan jugar singleplayer con todo. Para un cliente liviano que solo se conecta al servidor:
 
 ```bash
-python3 scripts/refresh-index.py --apply-server-only   # pasa esos 37 mods a side = "server"
+python3 scripts/refresh-index.py --apply-server-only   # pasa esos 38 mods a side = "server"
 python3 scripts/refresh-index.py --restore-both        # vuelve al modo pruebas
 ```
 
@@ -68,7 +69,7 @@ Ambos comandos regeneran `index.toml` y el hash de `pack.toml`. Revisa el result
 ## Guías y documentación
 
 - **[Checklist de pruebas en juego](docs/checklist-testeo.md)** — qué probar antes de abrir el servidor (arranque, keybinds, combate, worldgen, shaders, QoL).
-- [Catálogo de mods](docs/mods.md) · [TODO de configuración](docs/TODO.md) · [Cambios de Kannodi](docs/cambios-kannodi.md) · [Bitácora técnica](docs/bitacora-configs.md)
+- [Catálogo de mods](docs/mods.md) · [Vida de los mobs y escalado](docs/vida-mobs.md) · [TODO de configuración](docs/TODO.md) · [Cambios de Kannodi](docs/cambios-kannodi.md) · [Bitácora técnica](docs/bitacora-configs.md)
 
 > **Regla de documentación (Kannodi y cualquier asistente IA que lea este repo):**
 > cada cambio de configs, datapacks, mods o pruebas **se documenta en dos sitios, no en uno**:
@@ -103,6 +104,13 @@ Cuando Kannodi (o su asistente) cambia una config, un datapack o un mod, o termi
 `scripts/refresh-index.py` reescribe `index.toml` y el hash de `pack.toml`; es idempotente cuando no hay cambios reales.
 
 Dentro de un clon de git indexa **solo los archivos que git conoce** (versionados o añadidos con `git add`), filtrados por `.packwizignore`. Así el repo puede vivir directamente en la carpeta `minecraft/` de una instancia de Prism: los `.jar`, `options.txt`, `saves/` y los configs que generan los mods al arrancar no entran al pack hasta que se añaden a git a propósito. En esa configuración no uses `packwiz refresh`, que indexaría todo lo que haya en la carpeta.
+
+En ese modo, además:
+
+- **Los hashes salen del contenido que tiene git** (lo preparado con `git add`), así `index.toml` siempre coincide con lo que se sube a GitHub.
+- **Saltos de línea:** en Windows, Forge reescribe los configs con CRLF al arrancar. Si esa es la única diferencia con git (que los guarda con LF), el script los devuelve a LF en disco.
+- **Protección:** si queda algún archivo del pack modificado sin `git add`, el script se detiene y lo lista. O va al pack (`git add`) o se descarta (`git restore`).
+- **Ajustes locales que no van al pack** (por ejemplo `config/oculus.properties` con tus gráficos): márcalos con `git update-index --skip-worktree <archivo>` para que git y el script los ignoren.
 
 ### Archivos con `preserve = true`
 

@@ -1,0 +1,13 @@
+name = "Raids:Enhanced"
+filename = "raidsenhanced-1.0.2-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jxtyw6LI/versions/DSDvdmYP/raidsenhanced-1.0.2-1.20.1.jar"
+hash-format = "sha512"
+hash = "0981680e51369172fafe2a9a99e9162bb1f3db98f0110054179a3ee63a2ba9b4c9626c11a8b3c043e10606fb7686201ecdd90677a7f427c459d41fc78398ef6e"
+
+[update]
+[update.modrinth]
+mod-id = "jxtyw6LI"
+version = "DSDvdmYP"

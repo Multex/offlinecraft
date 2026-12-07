@@ -37,7 +37,7 @@
 
 [invoker]
 	#Does this illager take part in village raids.
-	participate_in_raids = false
+	participate_in_raids = true
 	#Show a yellow boss bar when fighting an invoker.
 	invoker_boss_bar = true
 

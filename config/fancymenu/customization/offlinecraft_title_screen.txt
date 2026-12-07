@@ -1,0 +1,59 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1796515200000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+deep_element {
+  element_type = title_screen_logo
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_splash
+  is_hidden = true
+}
+
+element {
+  element_type = image
+  instance_identifier = offlinecraft_logo
+  source = [source:local]/config/fancymenu/assets/offlinecraft_logo.png
+  anchor_point = top-centered
+  sticky_anchor = true
+  x = 0
+  y = 44
+  width = 254
+  height = 107
+  auto_sizing = true
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1058
+  auto_sizing_base_gui_scale = 2.0
+  stay_on_screen = true
+  repeat_texture = false
+}
+
+element {
+  element_type = splash_text
+  instance_identifier = offlinecraft_splash
+  source_mode = vanilla
+  anchor_point = top-centered
+  x = {"placeholder":"calc","values":{"decimal":"false","expression":"86*{"placeholder":"minnum","values":{"first":"{"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}/960"}}","second":"{"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"}/529"}}"}}+18"}}
+  y = {"placeholder":"calc","values":{"decimal":"false","expression":"44+70*{"placeholder":"minnum","values":{"first":"{"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"}/960"}}","second":"{"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"}/529"}}"}}"}}
+  width = 100
+  height = 20
+  scale = 1.0
+  rotation = -20.0
+  shadow = true
+  bouncing = true
+  refresh = false
+  base_color = #FFFF00
+  stay_on_screen = true
+}
+

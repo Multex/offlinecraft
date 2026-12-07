@@ -2,6 +2,8 @@
 
 Lista separada de [mods.md](./mods.md) para el **Lote 6** en **Prism Launcher** (instancia `Offlinecraft 2026` · Minecraft `1.20.1` · Forge `47.4.28`).
 
+> **⚠️ Actualización 2026-12-06:** `Loot Beams: Refork`, `Nirvana Library` y `Common Network` se **eliminaron** del pack por un crash con `Simply Swords 1.70.2` (ver [mods.md](./mods.md) §13). Esta lista se conserva como historial del Lote 6.
+>
 > **Nota de elecciones cerradas:** el **Lote 6 está completo**. Se instalaron los **12 jars de Modrinth** (con sus `.pw.toml`) más `Elysium API`, `Nirvana Library` y `Common Network`, y `Kung Fu Kitty` se descargó manualmente desde CurseForge. Total: **192 `.jar`** en `mods/`.
 
 ---

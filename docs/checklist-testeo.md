@@ -1,6 +1,6 @@
 # Checklist de pruebas en juego — Offlinecraft 2026
 
-Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.20.1` · Forge `47.4.28` · **192 mods**.
+Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.20.1` · Forge `47.4.28` · **197 mods**.
 
 > **Cómo usar:** copia esta lista a un mundo creativo nuevo y a una copia del mundo de supervivencia. Marca `- [x]` lo que ya probaste y anota cualquier decisión en [cambios-kannodi.md](./cambios-kannodi.md) o [bitacora-configs.md](./bitacora-configs.md).
 
@@ -13,7 +13,14 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 - [ ] **Arranque:** el logo de Offlinecraft se ve en Prism y el mundo nuevo carga sin crashes (revisar `logs/latest.log`).
 - [ ] **Keybinds de Kannodi:** `G` rueda de hechizos de *Iron's Spells*, `F8` árbol de skills (*Pufferfish's Skills*), `H` carcaj de *Nyf's Quiver*, `Caps Lock` boost/transmit de *Deeper and Darker*.
 - [ ] **Keybinds del Lote 6:** `C` de *Ok Zoomer* y `Left Alt` de *Nullnite's Echo*; confirmar que no chocan con *Relics* ni con los atajos de *Create* (si estorban, reasignar en Opciones → Controles).
-- [ ] **Datapacks:** en creativo ejecutar `/datapack list` y confirmar que aparecen activos `file/kannodi-gliders` y `file/kannodi-skills`.
+- [ ] **Datapacks:** en creativo ejecutar `/datapack list` y confirmar que aparecen activos `file/kannodi-gliders`, `file/kannodi-skills` y `file/kannodi-mobs`.
+- [ ] **Árboles +10 %:** abrir cada árbol (F8) y comprobar que la XP para el siguiente nivel es un 10 % mayor (p. ej. Mining nivel 1 = 330, Magic I = 330) y que Magic II / School I/II cargan sin errores en el log.
+- [ ] **Campanas:** colocar una campana, tocarla (clic derecho y con cadena de Amendments) y comprobar que se ve y se balancea; en una raid, que marca a los illagers.
+- [ ] **Sodium Dynamic Lights:** antorcha en mano ilumina; su página aparece en *Opciones → Vídeo* (Embeddium) y no baja mucho los FPS.
+- [ ] **Vanilla+ Tools:** craftear un martillo y una excavadora; pican 3×3 y no rompen bloques protegidos ni de estructuras raras.
+- [ ] **Skin Restorer (server dedicado):** `/skin set <nombre>` cambia la skin y otros jugadores la ven.
+- [ ] **Immersive Melodies:** craftear un instrumento, tocar una melodía y comprobar que otro jugador la oye (y que suena con Sound Physics).
+- [ ] **P.E.K.K.A. Craft:** invocar el Mini P.E.K.K.A., que siga y defienda; probar que no ataca a mascotas ni aldeanos y que la descarga desde CurseForge funciona en Prism.
 - [ ] **JEI — paragliders:** buscar `paraglider` y comprobar que las recetas nuevas piden **2 del material + 1 cuero** (más 2 hilos, 4 palos y 1 pluma) y que **no** aparece ningún `reinforced_paper*`.
 - [ ] **GUI de atributos (Apothic):** abrir la pestaña de atributos y confirmar que quedó limpia (38 visibles). Si ves un stat que debería estar oculto, pulsa **F3+H** para ver su ID (revisar sobre todo `puffish_attributes:jump` o algún stat nuevo) y anotarlo para `config/attributeslib.cfg`.
 
@@ -33,10 +40,16 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
   - [ ] Revisar la config de *Relics / Reliquified* para las botas convertidas (los gamerules pueden no aplicarles).
 - [ ] **Contenido de combate:**
   - [ ] *Soul Fire'd*: daño del fuego de almas en el Nether y en PvP.
-  - [ ] *Kung Fu Kitty* (`punchingcats`): puños y comportamiento con `wolfLikeCats = false`.
+  - [ ] *Kung Fu Kitty* (`punchingcats`): con `wolfLikeCats = true`, un gato domesticado debe atacar al mob (o jugador, con PvP) que te pega y al que tú golpeas; no debe atacar creepers ni otras mascotas tuyas.
   - [ ] *Wither: Reincarnated*: pelea completa y escalado con *Majrusz's Progressive Difficulty*.
   - [ ] Jefes de *Dungeon Now Loading* (vigilar escalado con Majrusz).
-  - [ ] Raids y *Undead Army*: *It Takes A Pillage*, *Illager Invasion*, *Friends & Foes*, *Raided*, *Orcz* + *Majrusz's Progressive Difficulty* (que no se acumulen en exceso).
+  - [ ] Raids y *Undead Army*: *It Takes A Pillage*, *Illager Invasion*, *Friends & Foes*, *Raided*, *Raids: Enhanced* (minijefes), *Orcz* + *Majrusz's Progressive Difficulty* (que no se acumulen en exceso).
+  - [ ] *Born in Chaos*: mobs y eventos nuevos; si saturan, ajustar con *Born In Configuration*.
+  - [ ] **Raid completa en Difícil** con los cambios de 2026-12-06: en cada oleada deben aparecer illagers de *Raided* (Electromancer desde la 1), el *Invoker* como jefe y los minijefes de *Raids: Enhanced*. Anotar si alguna oleada es imposible.
+  - [ ] **Balance de jefes (2026-12-06):** invocar `orcz:bigorcboss` y ver con `/data get entity @e[type=orcz:bigorcboss,limit=1] Health` que tiene 200 (o más con Majrusz); Fallen Chaos Knight con 90 y Supreme Bonescaller con 120.
+  - [ ] **Ender Dragon con Ender Trigon:** 3 cabezas, ataques nuevos (atrapar, embestida, huevos de dragones bebé) y vida 450 (~518 en Expert) con `/data get entity @e[type=minecraft:ender_dragon,limit=1] Health`. Probar también con el dragón reinvocado y que las torres de YUNG's Better End Island aguanten.
+  - [ ] **Taller Trees (`treeHeight = 4`):** en chunks nuevos, los árboles salen 4 bloques más altos que vanilla sin cortarse ni chocar con estructuras; plantar un brote y ver que crece igual.
+  - [ ] **Undead Army completa** (25 kills de no muertos la primera vez): confirmar que salen los mobs de *Born in Chaos* en las 6 oleadas y el *Supreme Bonescaller* en la última.
 
 ---
 
@@ -44,7 +57,7 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 
 - [ ] **Overworld** (*Tectonic 3.0.17* + *Regions Unexplored* + *Terralith* + *Climate Rivers* + *YUNG's Better Caves*): comprobar si *Climate Rivers* pisa ríos/terreno o si conviene quitarlo.
 - [ ] **Aldeas CTOV 3.3.3:** usar `/locate structure minecraft:village_plains` (y otras variantes) y revisar integración con *Chef's Delight*, *Friends & Foes* y *Waystones*. Decidir si se mantiene `3.3.3` + compat packs o se vuelve a `3.4.14`.
-- [ ] **Densidad de estructuras:** con `/locate` (o el autocompletado de `/place structure` para sacar IDs) revisar *MVS*, *YUNG's*, *IDA* y *Dungeon Now Loading*. Si satura el Overworld, valorar el **Config Pack de MVS** como datapack del mundo.
+- [ ] **Densidad de estructuras:** con `/locate` (o el autocompletado de `/place structure` para sacar IDs) revisar *MVS*, *YUNG's*, *IDA*, *Dungeon Now Loading* e *Integrated Villages* (sus aldeas se suman a las de *CTOV*). Si satura el Overworld, valorar el **Config Pack de MVS** como datapack del mundo.
 - [ ] **Nether:** revisar la proporción de biomas de *Jaden's Nether Expansion* junto a *Regions Unexplored*; si hace falta, ajustar `vanilla_nether_region_weight` en `config/terrablender.toml`. No mezclar con *Nether Descent*.
 - [ ] **End:** probar *End Remastered* (12 ojos) + *Lootr* + *YUNG's Better Strongholds* + *YUNG's Better End Island* + *End's Phantasm* (confirmar torres limpias con `obsidian_tower.beautify = false`) + *Nullnite's Echo*.
 - [ ] **Deeper and Darker:** entrar a *The Otherside* y confirmar si conviene que cualquier dimensión (`{regex}.*` en `majruszsdifficulty.json`) active el modo **Expert** (hoy sí lo hace; decidir si se limita).
@@ -54,7 +67,8 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 ## 4. Gráficos, Shaders (`Oculus` ON/OFF), Cámara y Audio
 
 - [ ] **Create 6.0.8 + Colorwheel + MTR 4.0.5 + ImmediatelyFast:** probar con shaders **ON y OFF** (vigilar parpadeo del HUD de Create y el render de trenes).
-- [ ] **Loot Beams: Refork** e **Immersive Paintings** con shaders ON/OFF. Anotar los límites a poner en `config/immersive_paintings.json`: `maxUserImages`, `maxUserImageWidth` / `maxUserImageHeight` y `maxPaintingResolution`.
+  - [ ] Con el filtro nuevo: bloques y objetos normales (tablones, herramientas de hierro) en el suelo **no** muestran haz ni recuadro al mirarlos; un arma de *Simply Swords* y un objeto encantado sí tienen haz (sin etiqueta encima). Al mirar una armadura o espada en el suelo, Jade solo muestra el nombre, sin stats ni descripción. Haces de colores distintos (hierro gris, oro, diamante cian, netherite rojizo, rúnica azul, únicas moradas) y visibles a más de 7 bloques, también con el objeto tapado por una colina.
+- [ ] **Immersive Paintings** con shaders ON/OFF. Anotar los límites a poner en `config/immersive_paintings.json`: `maxUserImages`, `maxUserImageWidth` / `maxUserImageHeight` y `maxPaintingResolution`.
 - [ ] **Enhanced Block Entities:** cofres, camas y carteles de `deeperdarker` en *Amendments* (si hay bugs visuales, bajar `experimental_chests`, `experimental_beds` o `experimental_signs` en `config/enhanced_bes.properties`).
 - [ ] **YUNG's Cave Biomes:** medir FPS con partículas de tormentas de arena (si cae, bajar `Render Extra Particles During Sandstorms`).
 - [ ] **Farsight:** decidir si bajar `maxRenderDistance` de `64` a `16`–`24` para PCs modestas (`config/farsight.json`).
@@ -66,10 +80,12 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 ## 5. Reglas Multiplayer y QoL (antes de abrir el dedicado)
 
 - [ ] **From The Fog:** verificar y desactivar eventos/estructuras destructivas cerca de bases.
+- [ ] **Crawl on Demand:** mantener `Alt izq.` gatea y al soltar se levanta (si hay techo bajo, sigue gateando); en multijugador los demás ven la postura. Create usa ahora `Y` (revisar junto al modificador de barra de *Iron's Spells*) y el colgante de Nullnite's Echo `X`; el HUD de habilidades de Relics se abre con `P`.
+- [ ] **Logo de Offlinecraft (FancyMenu):** el menú principal muestra OFFLINE con CRAFT justo debajo, sin el logo vanilla, con el splash amarillo a la derecha de CRAFT sin tapar OFFLINE; sin barra de FancyMenu arriba ni pantalla de bienvenida. Probar también con ventana pequeña (854×480) y escala de interfaz 3/4: el logo se encoge y no pisa *Un jugador*.
 - [ ] **Waystones:** definir coste de XP, cooldown y `spawnInVillages` en `config/waystones-*.toml`.
 - [ ] **Carry On:** decidir si bloquear `minecraft:villager` u otros mobs en `forbiddenEntities` (`config/carryon-common.toml`).
 - [ ] **Mods QoL:** probar *Brewin' and Chewin'* y *Diagonal Fences*.
-- [ ] **Prueba final cliente ↔ servidor dedicado:** conectar con los **34 mods Solo Cliente excluidos** y validar *Better Third Person* (¿`MATCH_VERSION`?) y *Presence Footsteps* en el server.
+- [ ] **Prueba final cliente ↔ servidor dedicado:** conectar con los **32 mods Solo Cliente excluidos** y validar *Better Third Person* (¿`MATCH_VERSION`?) y *Presence Footsteps* en el server.
 
 ---
 

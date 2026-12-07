@@ -2,7 +2,7 @@
   "experience_per_level": {
     "type": "expression",
     "data": {
-      "expression": "720 + 300 * level"
+      "expression": "1.1 * (720 + 300 * level)"
     }
   },
   "sources": [

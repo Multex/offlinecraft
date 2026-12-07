@@ -4,7 +4,7 @@ logs/
 crash-reports/
 shaderpacks/
 instance.cfg
-options.txt
+/options.txt
 config/jei/world/
 config/embeddium-fingerprint.json
 __pycache__/
