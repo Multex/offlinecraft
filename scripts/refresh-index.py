@@ -3,7 +3,7 @@
 
 Uso: refresh-index.py [--apply-server-only | --restore-both]
 """
-import hashlib, json, re, sys, tomllib
+import hashlib, json, re, subprocess, sys, tomllib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -38,14 +38,85 @@ def load_ignores():
     return [compile_pattern(p) for p in pats]
 
 
+IN_GIT = (ROOT / ".git").exists()
+
+
+def git(*args, data=None):
+    return subprocess.run(["git", "-C", str(ROOT), *args], input=data,
+                          capture_output=True, check=True).stdout
+
+
+def git_entries():
+    """{ruta: blob} de lo que está en el índice de git (versionado o añadido con `git add`)."""
+    out = {}
+    for rec in git("ls-files", "-s", "-z").decode("utf-8").split("\0"):
+        if rec:
+            meta, rel = rec.split("\t", 1)
+            out[rel] = meta.split()[1]
+    return out
+
+
+def read_blobs(blobs):
+    """Contenido de cada blob vía `git cat-file --batch` (una sola llamada)."""
+    raw = git("cat-file", "--batch", data="".join(b + "\n" for b in blobs).encode())
+    res, i = {}, 0
+    for b in blobs:
+        nl = raw.index(b"\n", i)
+        size = int(raw[i:nl].split()[2])
+        res[b] = raw[nl + 1:nl + 1 + size]
+        i = nl + 1 + size + 1
+    return res
+
+
+def candidate_files():
+    """Rutas relativas a indexar. En un clon de git solo cuenta lo que git conoce
+    (tracked + staged con `git add`), así el repo puede vivir dentro de la carpeta
+    minecraft/ de una instancia sin indexar jars, options.txt ni configs generados."""
+    if IN_GIT:
+        return sorted(git_entries())
+    return sorted(p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*")
+                  if p.is_file() and ".git" not in p.relative_to(ROOT).parts)
+
+
+def git_contents(ign):
+    """Modo git: el pack es exactamente lo que hay en el índice de git.
+
+    1. Los mods reescriben sus configs con saltos de línea CRLF al arrancar en Windows:
+       si git guarda el archivo con LF y la única diferencia es el CRLF, se devuelve a LF
+       en disco (los mods leen igual ambos formatos).
+    2. Si queda algún archivo del pack modificado sin `git add`, se aborta: o va al pack
+       (git add) o se descarta (git restore). Así index.toml nunca declara un hash que
+       no coincida con lo que se sube a GitHub.
+    3. Los hashes se calculan sobre el contenido del índice de git."""
+    entries = {r: b for r, b in git_entries().items() if not any(rx.match(r) for rx in ign)}
+    blobs = read_blobs(sorted(set(entries.values())))
+    fixed = 0
+    for rel, b in entries.items():
+        f = ROOT / rel
+        if f.is_file() and b"\r" not in blobs[b]:
+            work = f.read_bytes()
+            if b"\r\n" in work and work.replace(b"\r\n", b"\n") == blobs[b]:
+                f.write_bytes(blobs[b])
+                fixed += 1
+    if fixed:
+        print(f"{fixed} archivos devueltos de CRLF a LF (reescritos por el juego)")
+    dirty = [r for r in git("diff", "--name-only", "-z").decode("utf-8").split("\0")
+             if r and r in entries]
+    if dirty:
+        die("archivos del pack modificados sin `git add`:\n  " + "\n  ".join(dirty[:20])
+            + ("\n  ..." if len(dirty) > 20 else "")
+            + "\n-> `git add <archivo>` si el cambio va al pack, o `git restore <archivo>` para descartarlo.")
+    return {rel: blobs[b] for rel, b in sorted(entries.items())}
+
+
 def die(msg):
     sys.exit(f"ERROR: {msg}")
 
 
 def validate():
-    jars = [p for p in ROOT.rglob("*.jar") if ".git" not in p.relative_to(ROOT).parts]
+    jars = [rel for rel in candidate_files() if rel.endswith(".jar")]
     if jars:
-        die(f"hay .jar en el repo: {[str(j.relative_to(ROOT)) for j in jars[:5]]}")
+        die(f"hay .jar en el repo: {jars[:5]}")
     for f in sorted((ROOT / "mods").glob("*.pw.toml")):
         try:
             t = tomllib.loads(f.read_text(encoding="utf-8"))
@@ -71,14 +142,16 @@ def set_sides(side):
 def refresh():
     validate()
     ign = load_ignores()
-    files = sorted(
-        p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*")
-        if p.is_file() and not any(r.match(p.relative_to(ROOT).as_posix()) for r in ign)
-    )
+    if IN_GIT:
+        contents = git_contents(ign)
+    else:
+        contents = {rel: (ROOT / rel).read_bytes() for rel in candidate_files()
+                    if not any(r.match(rel) for r in ign)}
+    files = list(contents)
     out = ['hash-format = "sha256"']
     for rel in files:
         out += ["", "[[files]]", f"file = {q(rel, ensure_ascii=False)}",
-                f'hash = "{hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()}"']
+                f'hash = "{hashlib.sha256(contents[rel]).hexdigest()}"']
         if rel.startswith("mods/") and rel.endswith(".pw.toml"):
             out.append("metafile = true")
         if rel in PRESERVE:

@@ -2,6 +2,8 @@
 
 Lista separada de [mods.md](./mods.md) para el **Lote 6** en **Prism Launcher** (instancia `Offlinecraft 2026` · Minecraft `1.20.1` · Forge `47.4.28`).
 
+> **⚠️ Actualización 2026-12-06:** `Loot Beams: Refork`, `Nirvana Library` y `Common Network` se **eliminaron** del pack por un crash con `Simply Swords 1.70.2` (ver [mods.md](./mods.md) §13). Esta lista se conserva como historial del Lote 6.
+>
 > **Nota de elecciones cerradas:** el **Lote 6 está completo**. Se instalaron los **12 jars de Modrinth** (con sus `.pw.toml`) más `Elysium API`, `Nirvana Library` y `Common Network`, y `Kung Fu Kitty` se descargó manualmente desde CurseForge. Total: **192 `.jar`** en `mods/`.
 
 ---
@@ -14,7 +16,7 @@ Lista separada de [mods.md](./mods.md) para el **Lote 6** en **Prism Launcher** 
 
 ## 2. Ya descargados automáticamente en Prism Launcher — Lote 6 (12 — Modrinth)
 
-*(Guardados en `/home/ruginit/.local/share/PrismLauncher/instances/Offlinecraft 2026/minecraft/mods/` con su `.index/*.pw.toml`.)*
+*(Metadatos en `mods/*.pw.toml` del repo; packwiz descarga los `.jar` al instalar.)*
 
 ### Contenido, Visual, QoL y Worldgen (9)
 - [x] **Diagonal Fences** (`v8.1.5-1.20.1-Forge` · Ambos) — **Modrinth** *(Dep: `Puzzles Lib` ✅; embebe `Diagonal Blocks`; añade bloques nuevos)* — `DiagonalFences-v8.1.5-1.20.1-Forge.jar`
@@ -32,4 +34,4 @@ Lista separada de [mods.md](./mods.md) para el **Lote 6** en **Prism Launcher** 
 - [x] **Nirvana Library** (`forge-1.20.1-2.2.0` · Solo Cliente) — **Modrinth** *(requerido por `Loot Beams: Refork`; deps `Fzzy Config` ✅ + `Common Network` ✅)* — `Nirvana Lib-forge-1.20.1-2.2.0.jar`
 - [x] **Common Network** (`1.0.6-1.20.1` · Solo Cliente) — **Modrinth** *(requerido por `Nirvana Library`)* — `common-networking-forge-1.0.6-1.20.1.jar`
 
-> **⚠️ Ojo al armar el server:** `Nirvana Library` y `Common Network` se verificaron **seguros como `Solo Cliente` en bytecode** (canal acepta `ABSENT` y `isRemotePresent`), pero su `.pw.toml` de Prism/Modrinth figura como `both`. **Exclúyelos manualmente** del modpack del servidor dedicado.
+> **✅ Servidor dedicado:** `Nirvana Library` y `Common Network` se verificaron **seguros como `Solo Cliente` en bytecode** (canal acepta `ABSENT` y `isRemotePresent`). Su `.pw.toml` del repo ya tiene `side = "client"`, así que packwiz no los instala con `-s server`; no hay que excluirlos a mano. *(El aviso anterior de `both` venía de la ficha de Prism/Modrinth, antes de pasar el pack a packwiz.)*

@@ -1,6 +1,6 @@
 # TODO de Configuración — Offlinecraft 2026
 
-Checklist viva basada en la auditoría de `/home/ruginit/.local/share/PrismLauncher/instances/Offlinecraft 2026/minecraft/` (**192 `.jar` instalados**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md) y balance/contenido en [cambios-kannodi.md](./cambios-kannodi.md)).
+Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **214 `.jar` instalados**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md) y balance/contenido en [cambios-kannodi.md](./cambios-kannodi.md)).
 
 > **Handoff para configuración (división de trabajo):** comparte [mods.md](./mods.md), [TODO.md](./TODO.md), [bitacora-configs.md](./bitacora-configs.md) y tu carpeta `config/` (o el export de la instancia en Prism) para partir sobre los ajustes ya aplicados. Los puntos marcados con **(Amigo)** son de balance/contenido, y conviene anotar cualquier cambio nuevo de config en [bitacora-configs.md](./bitacora-configs.md).
 
@@ -23,7 +23,14 @@ Checklist viva basada en la auditoría de `/home/ruginit/.local/share/PrismLaunc
 - [x] **Reinstalación de `Tectonic 3.0.17` + configs P1 y worldgen aplicadas:** ver detalle exacto en [bitacora-configs.md](./bitacora-configs.md) (`terrablender.toml`, `tectonic.json`, `structure_layout_optimizer.jsonc`, `lithium.properties`, `carryon-common.toml`).
 - [x] **Validación post-ajuste de worldgen y mixins:** confirmado en juego que `Tectonic 3.0.17` + `Regions Unexplored` + `Terralith` cargan limpios (`overlay.terratonic`) con buen balance de biomas, y confirmado en `logs/latest.log` **0 conflictos `@Overwrite` entre `Radium` y `ModernFix`**.
 - [x] **Consolidación de los cambios de Kannodi:** `attributeslib.cfg` corregido (`combatroll:*` + `puffish_attributes:jump`), `combatroll/*` y `majruszsdifficulty.json` aplicados, datapacks globales `kannodi-gliders` + `kannodi-skills` en `moonlight-global-datapacks/`, y eliminados `Redirected 1.0.0` + `TxniLib 1.0.24` + `CTOV – Farmer's Delight Compat 2.1` (ver [cambios-kannodi.md](./cambios-kannodi.md)).
+- [x] **Árboles de habilidades +10 % de coste (Kannodi, 2026-12-06):** `experience_per_level` ×1.1 en los 8 árboles (Combat, Mining, Class/Weapon Skills, Magic I/II, School I/II) en `kannodi-skills`.
+- [x] **Campana invisible al tocarla (2026-12-06):** choque *Enhanced Block Entities* + *Amendments*; `render_enhanced_bells = false` en `config/enhanced_bes.properties`.
+- [x] **Lote 8 instalado (Kannodi, 2026-12-06):** `Toni's Immersive Lanterns 1.0.6` + `TxniLib` *(quitados después: TxniLib embebe Fabric API)*, `Sodium Dynamic Lights` + `Sodium Options API` (solo cliente), `Vanilla+ Tools 1.0.4` (CurseForge) `Skin Restorer 2.11.1` (Solo Server), `Immersive Melodies 0.8.6` y `P.E.K.K.A. Craft 1.1` (CurseForge) → **207 jars**.
+- [x] **Lote 9 (Kannodi, 2026-12-06):** `Croptopia` + `EpheroLib` + `Croptopia Delight`, `Small Ships`, `Towns and Towers` + `Cristel Lib`, `Dungeons and Taverns`, `Integrated Stronghold`, `Ragdollified`; quitados `YUNG's Better Strongholds` y `YUNG's Better End Island` → **214 jars**.
+- [x] **Farol en el cinturón que alumbre (Kannodi, 2026-12-06):** instalados `Equipable Lanterns 1.0.0` + `Radiant Gear 2.2.0` + resource pack `resourcepacks/kannodi-luces/` (luz 15 / 10). Probado en juego: funciona. Pendiente decidir cómo activar el resource pack por defecto para los amigos (hoy: a mano, o volver a añadir `Resource Pack Overrides`).
 - [x] **Lote 6 cerrado + icono/keybinds y arranque validado:** `Kung Fu Kitty 1.0.0` instalado desde CurseForge (**192 jars** totales: 121 Ambos · 34 Solo Cliente · 37 Solo Server), icono oficial de Kannodi (`iconKey` + `.webp`) y 20 keybinds mergeados en `options.txt`, y `phantasm.json` con `obsidian_tower.beautify = false`. Arranque en mundo nuevo validado: **0 crashes** (48.5 s), `moonlight-global-datapacks` cargó `kannodi-gliders` + `kannodi-skills` automáticamente, **0** conflictos `Radium`/`ModernFix` y `Ribbits` + `GeckoLib` limpios.
+
+- [x] **Lote 7 instalado (Kannodi, 2026-12-06) con el CLI de packwiz:** `Integrated Villages 1.4.0` (Solo Server), `Raids: Enhanced 1.0.2` + `FDLib 1.0.9`, `Alpha Below 1.0.3` *(quitado después)*, `Born in Chaos 1.7.5` y `Born In Configuration 4.0` (CurseForge, descarga automática) → **198 jars**. Dependencias verificadas en el `mods.toml` de cada jar (ver [mods.md](./mods.md) §15).
 
 ---
 
@@ -43,7 +50,15 @@ Checklist viva basada en la auditoría de `/home/ruginit/.local/share/PrismLaunc
     - `/gamerule artifacts.cowboy_hat.speedLevel 0`
     - `/gamerule artifacts.aqua_dashers.enabled false` *(opcional, si también rompe chunks en agua)*
   - [ ] **Probar in-game las botas convertidas por `Reliquified Artifacts`:** al reescribir ~35% de los Artifacts como Relics, esos gamerules pueden no aplicarles — revisar también la config de *Relics / Reliquified* para limitar velocidad máxima.
-- [ ] **Pruebas pendientes con los 192 mods actuales:**
+- [x] **Crash de `Loot Beams: Refork 3.4.7` con `Simply Swords 1.70.2`** *(2026-12-06, `crash-reports/crash-2026-12-06_15.17.39-client.txt`)*: al renderizar en el suelo un ítem de Simply Swords, el módulo `SimpleSwordCompatModule` de Loot Beams llama a `HelperMethods.getStyle(String)`, que ya no existe en Simply Swords 1.70.2 (`NoSuchMethodError`). El módulo se activa solo si Simply Swords está cargado y no tiene opción de config; `3.4.7` es la última versión para Forge 1.20.1. Decidir: quitar `Loot Beams: Refork` (+ `Nirvana Library` + `Common Network`, que solo usa él), cambiarlo por otro mod de haces de botín, o bajar Simply Swords (descartado: rama `1.70.2` elegida). ✅ **Resuelto (2026-12-06):** eliminados `Loot Beams: Refork` + `Nirvana Library` + `Common Network` y `config/lootbeams/` (195 jars).
+- [x] **Buscar reemplazo de `Loot Beams`** *(Kannodi)*: un mod de haces/brillo de botín para Forge 1.20.1 que **no** tenga integración con `Simply Swords` (o que funcione con la `1.70.2`). Antes de añadirlo, revisar en su jar si trae módulos de compat que llamen a clases de Simply Swords, y probar a tirar al suelo un arma de Simply Swords. ✅ Se probó `Loot Beams: Relooted! 1.2.6` y **se quitó el 2026-12-06** (no gustó el haz; el pack queda sin mod de haces) (CurseForge, Solo Cliente): revisado en el jar: sin dependencias (solo Forge), **ninguna referencia a Simply Swords**; su única compat es con Apotheosis (no instalado) y solo se activa con `ModList.isLoaded("apotheosis")`.
+  - [x] **Jade (2026-12-06):** `item_tooltip = false` (sin stats al mirar objetos en el suelo).
+- [ ] **`Crawl on Demand` (2026-12-06):** gatear manteniendo `Alt izq.` (Toggle sin asignar). *Create* (menú de herramienta y cinturón) pasó a `Y` y el colgante de *Nullnite's Echo* a `X`. *Relics* (`ability_list`, HUD de habilidades activas) pasó a `P`. Pendiente: `Y` choca con el modificador de barra de hechizos de *Iron's Spells*.
+- [ ] **Pruebas pendientes con los 214 mods actuales:**
+  - [ ] **Lote 7 (2026-12-06):**
+    - [ ] `Integrated Villages 1.4.0`: comprobar con `/locate structure #minecraft:village` y `/locate structure integrated_villages:…` que sus aldeas conviven con las de `CTOV 3.3.3` (son estructuras propias, no reemplazan las de CTOV) sin saturar el Overworld.
+    - [ ] `Born in Chaos 1.7.5` + `Born In Configuration 4.0`: densidad de spawns y eventos junto a `Majrusz`, `Orcz` y `From The Fog`; ajustar en la config de Born In Configuration si satura.
+    - [ ] `Raids: Enhanced 1.0.2`: minijefes en raids junto a los otros 5 mods de raids y la *Undead Army*.
   - [ ] **Revisar ríos (`Climate Rivers`) y cuevas (`YUNG's Better Caves`)** junto al combo ya validado `Tectonic 3.0.17 + Regions Unexplored + Terralith` (`Structure Layout Optimizer 1.0.12`, `Chunk Sending 4.1`, `ServerCore 1.5.2` y `Radium`/`ModernFix` ya comprobados sin choques de log) — decidir si quitar `Climate Rivers` si se pisan.
   - [ ] **Revisar situación de CTOV (`ctov-3.3.3.jar` + 2 compat packs):**
     - [ ] Al instalar los compat packs desde Prism, Prism hizo downgrade automático de `CTOV 3.4.14` → `3.3.3` (`Lithostitched 1.4.12` quedó instalado pero inofensivo); decidir si mantener `3.3.3` con sus compat packs o volver a `3.4.14`.
@@ -56,15 +71,15 @@ Checklist viva basada en la auditoría de `/home/ruginit/.local/share/PrismLaunc
   - [x] Confirmar en creativo que `Default Skill Trees` (`1.1`, oct-2024) carga bien sus árboles bajo `Pufferfish's Skills 0.19.2` (confirmado en `logs/latest.log`; queda pendiente solo verificar visualmente las recetas de `kannodi-gliders` en JEI).
   - [ ] Probar el combo `Better Combat 1.9.0` + `Simply Swords 1.70.2` + `Combat Roll` + `Spell Engine` (animaciones y swings).
   - [ ] Probar `Minecraft Transit Railway 4.0.5` y `Create 6.0.8 + Colorwheel` con **Oculus shaders ON y OFF** (y si parpadea la UI de Create, ajustar el batching de HUD en `ImmediatelyFast`).
-  - [ ] Probar `End Remastered` en mundo test junto a `Lootr` + `YUNG's Better Strongholds` + `YUNG's Better End Island`.
+  - [ ] Probar `End Remastered` en mundo test junto a `Lootr` + `Integrated Stronghold` (sustituye a YUNG's Better Strongholds desde el Lote 9).
 - [x] **Lote 6 — Instalado completo (ver [checklist-descargas-lote6.md](./checklist-descargas-lote6.md)):**
   - [x] **Instalar los 12 jars de Modrinth del Lote 6** (`Diagonal Fences`, `Brewin' and Chewin'`, `Ok Zoomer`, `Immersive Paintings`, `Dungeon Now Loading`, `Jaden's Nether Expansion` + `Elysium API 1.1.3`, `End's Phantasm`, `Nullnite's Echo`, `Loot Beams: Refork` + `Nirvana Library 2.2.0` + `Common Network`) con sus `.pw.toml`.
-  - [x] **`Kung Fu Kitty 1.0.0`** instalado manualmente desde CurseForge (`kung-fu-kitty-1.20.1-forge-1.0.0.jar` · `modId: punchingcats` · `0` deps extra); `wolfLikeCats: false` ya viene por defecto en `config/punchingcats-server.json`.
+  - [x] **`Kung Fu Kitty 1.0.0`** instalado manualmente desde CurseForge (`kung-fu-kitty-1.20.1-forge-1.0.0.jar` · `modId: punchingcats` · `0` deps extra); `wolfLikeCats` venía en `false`; **activado (`true`) el 2026-12-06** en `config/punchingcats-server.json`: los gatos domesticados atacan como lobos: a quien ataca a su dueño, a lo que ataca su dueño y a quien les pega (mobs y también jugadores si el PvP lo permite). Nunca a creepers, ghasts, soportes de armadura ni mascotas del mismo dueño.
   - [x] **`End's Phantasm` (`config/phantasm.json`):** `general.dragon_fight.obsidian_tower.beautify = false` aplicado (`no_crystal_cages: false` y `extra_height: 0` ya por defecto) para no chocar con `YUNG's Better End Island`.
   - [ ] **`Immersive Paintings` (`config/immersive_paintings.json`):** limitar `maxUserImageWidth` / `maxUserImageHeight` (default `4096`), `maxUserImages` (`1000`) y `maxPaintingResolution` (`256`), y probar render bajo `Oculus`.
   - [ ] **`Jaden's Nether Expansion`:** revisar proporción de biomas del Nether junto a `Regions Unexplored` (ajustar `vanilla_nether_region_weight` en `config/terrablender.toml` si hace falta) y **no** mezclarlo con `Nether Descent`.
   - [ ] **`Dungeon Now Loading`:** `toggle_destructive_blocks = false` y `toggle_pvp = false` ya vienen así por defecto en `serverconfig/dungeonnowloading-server.toml` ✅ — queda vigilar el escalado de jefes con `Majrusz's Progressive Difficulty`.
-  - [ ] **`Loot Beams: Refork`:** probar con `Oculus` shaders + `ImmediatelyFast` (ya verificado en bytecode que `Nirvana Library` + `Common Network` no exigen presencia en el servidor).
+  - [x] ~~**`Loot Beams: Refork`:** probar con `Oculus` shaders + `ImmediatelyFast`~~ — eliminado del pack por crash con Simply Swords (2026-12-06).
 
 ---
 
@@ -87,7 +102,15 @@ Checklist viva basada en la auditoría de `/home/ruginit/.local/share/PrismLaunc
 
 ## 4. Balance de gameplay, visuales y audio
 
-- [ ] **Balancear combo de Illagers / Pillagers / Mobs + escalado (5 mods de raids + Orcz + Majrusz):** *(Amigo)*
+- [ ] **Balancear combo de Illagers / Pillagers / Mobs + escalado (6 mods de raids con `Raids: Enhanced` + Orcz + `Born in Chaos` + Majrusz):** *(Amigo)*
+  - [x] **Raids más difíciles y variadas (2026-12-06):** oleadas de `Raided` redistribuidas, `Invoker` de Illager Invasion en raids y mobs de Born in Chaos en las 6 oleadas de la *Undead Army* — ver [cambios-kannodi.md](./cambios-kannodi.md) §0.4.
+  - [x] `MISSIONER_RAID_ENABLED` ya es `true` por defecto en `config/borninconfiguration-general.toml` (Missioner en raids).
+  - [ ] Revisar `raidDrill` en la config de Raids: Enhanced (se genera al cargar un mundo).
+  - [ ] Probar raid en Difícil y Undead Army completa con los cambios (que Majrusz acepte los mobs de Born in Chaos y que no sea imposible).
+  - [x] **Balance de minijefes y jefes (2026-12-06):** Fallen Chaos Knight 90, Supreme Bonescaller 120/100 (Born In Configuration) y Big Orc Boss 200 (datapack `kannodi-mobs`). Majrusz sigue escalando a todos (+15/+30 %); criterio de Kannodi: los jefes deben tener **450 de vida o más**.
+  - [x] **Ender Dragon (2026-12-06):** `Ender Trigon 1.20.1-1.1` (ataques nuevos, compatible con YUNG's Better End Island) + vida base 450 en `kannodi-mobs`. Descartados: `True Ending` (YUNG's lo marca no recomendado), `Mob AI Tweaks` (pide Sinytra Connector y rehace el Wither, choca con Wither: Reincarnated), `BeyondBosses`, `Savage Ender Dragon` y `Dragons Revamped` (sin versión Forge 1.20.1 confirmada o no compatibles con servidor).
+  - [ ] Probar la pelea con Ender Trigon: `config/endertrigon-common.toml` (se genera al arrancar) tiene `crashPhaseDestroysBlocks`, `maxBabyEnderDragons` (4), `attacksUntilPerch` (4) y `skipLandingPhase`; decidir si la embestida rompe bloques de las torres de YUNG's.
+  - [ ] Krampus (250): subir a 450 por Born In Configuration si se confirma que es raro. El resto (Invoker, Cerberus, Stalker, Sir Pumpkinhead, Missioner, Wildfire) se queda: aparecen con frecuencia y subirlos haría tediosas las peleas.
   - [ ] `config/takesapillage-common.toml`: `"Replace Iron Golems" = true` (`0.5` Normal / `1.0` Hard) y `"Enable Pillage Sieges" = true`.
   - [ ] `config/illagerinvasion-server.toml`: revisar `participate_in_raids` por tipo de illager.
   - [ ] `config/friendsandfoes.json`: pesos de Mauler, Illusioner/Iceologer en raids, `generateCitadelStructure` y `enableWildfire`.
@@ -100,6 +123,9 @@ Checklist viva basada en la auditoría de `/home/ruginit/.local/share/PrismLaunc
   - [ ] Decidir qué packs de `Pufferfish's Skills` quedan activos (`Default` vs `Iron's Dynamic` vs `Skill Tree RPG Series`) para no saturar stats ni la UI (`K`). *(Kannodi ya balanceó `combat`, `mining`, `magic1`, `class_skills` y `weapon_skills` en `kannodi-skills`; queda decidir el tope de nivel/puntos de Combat — `spent_points_limit` — y validar en juego la Fortuna `+0.5` de Mining.)*
   - [ ] Testear DPS real con **`MmmMmmMmmMmm`** (Target Dummy) combinando `Apothic Attributes` (*Gateways*), 2 sistemas de magia (`Iron's Spells` + `Spell Engine`), 2 mods de Relics (`Relics` + `Relics RPG`), `Artifacts`, `Jewelry` y `Better Combat`.
 - [ ] **`From The Fog`:** *(Amigo)* desactivar o limitar eventos que coloquen bloques/estructuras destructivas cerca de bases de jugadores.
+- [x] **`Alpha Below` quitado (2026-12-06):** mod, `config/alpha_below.json`, su parte de `kannodi-mobs` y la dimensión del mundo de pruebas. `Architectury` se queda.
+  - [x] **Logo de Offlinecraft en el menú principal (2026-12-06):** con *FancyMenu* (layout `config/fancymenu/customization/offlinecraft_title_screen.txt`): oculta el logo de Alpha Below y el splash vanilla, dibuja el logo apilado (OFFLINE / CRAFT) escalado según la ventana y pone el splash a la derecha de CRAFT. Antes se probó un resource pack con *Resource Pack Overrides*, pero vanilla limita el logo a 256×44 y quedaba pequeño. La marca de agua del HUD (`alphaVersionWatermark`) es texto fijo en código (`"Minecraft Alpha v" + versión`), no una imagen: solo se puede dejar o apagar (sigue en `true`).
+  - [ ] Revisar `data/watching/functions/check.mcfunction` de From The Fog: solo contiene `check lol` y da `Failed to load function watching:check` en el log (fallo del propio mod, sin efecto).
 - [ ] **`Waystones` (`config/waystones-*.toml`):** *(Amigo)* ajustar coste en XP, cooldown y `spawnInVillages` para que no anule la exploración ni el transporte en trenes/caballos.
 - [ ] **`Nyf's Spiders`:** tener en cuenta en el server que las arañas escalan techos y rompen granjas clásicas de arañas.
 - [ ] **Ocean's Delight (`guardian_soup`):** `latest.log` reporta textura faltante (`farmersdelight:block/tray_pie_leftover`); revisar update o resourcepack fix si molesta.
@@ -113,13 +139,13 @@ Checklist viva basada en la auditoría de `/home/ruginit/.local/share/PrismLaunc
 ## 5. Armado final de los Modpacks (Server vs Client)
 
 - [ ] **Modpack de Server (100% Forge puro):**
-  - [ ] Excluir los **34 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Colorwheel`, `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `MezzConfigGUI`, `Ok Zoomer`, `Loot Beams: Refork`, `Nirvana Library` y `Common Network` — recordar excluir estas 2 últimas manualmente al armar el server porque su `.pw.toml` figura como `both`).
-  - [ ] **NO** meter `Continuity`, `Sinytra Connector` ni `Forgified Fabric API` en el server.
+  - [x] Excluir los **37 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Colorwheel`, `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `MezzConfigGUI`, `Ok Zoomer`, `Loot Beams: Relooted!` y `FancyMenu` + `Konkrete` + `Melody`). ✅ Automático: los 35 tienen `side = "client"` en su `.pw.toml` y packwiz no los instala con `-s server`.
+  - [x] **NO** meter `Continuity`, `Sinytra Connector` ni `Forgified Fabric API` en el server. ✅ Automático: los 3 son `side = "client"`.
 - [ ] **Modpack de Client:**
-  - [ ] Decidir si excluir los **37 mods Solo Server** (incluye `ServerCore`, `Chunk Sending`, `Structure Layout Optimizer`, `Tectonic`, `Terralith`, `CTOV` + 2 compat packs, `Lithostitched`, `MVS` y `Moog's Structure Lib`; más `Chunky` al armar el dedicado) para ahorrar RAM o dejarlos para singleplayer.
+  - [ ] Decidir si excluir los **38 mods Solo Server** (incluye `ServerCore`, `Chunk Sending`, `Structure Layout Optimizer`, `Tectonic`, `Terralith`, `CTOV` + 2 compat packs, `Lithostitched`, `MVS` y `Moog's Structure Lib`; más `Chunky` al armar el dedicado) para ahorrar RAM o dejarlos para singleplayer.
 - [ ] **Servidor dedicado:**
   - [ ] Mantener `config/NoChatReports/NCR-Common.json` (`demandOnClient: false`) + `config/connectivity.json` (`disableChatVerificationDisconnect: true`).
-  - [ ] Empaquetar `moonlight-global-datapacks/` (`kannodi-gliders` + `kannodi-skills`) en la raíz del server dedicado para que se carguen sin depender de `world/datapacks/`.
+  - [x] `moonlight-global-datapacks/` (`kannodi-gliders` + `kannodi-skills` + `kannodi-mobs`) en la raíz del server dedicado: lo instala packwiz automáticamente con `-s server` (ver README), sin copiar nada a `world/datapacks/`.
   - [ ] Añadir **`Chunky` (`1.3.146`, Solo Server, 0 deps)** en el dedicado para pregenerar un radio de 3.000–5.000 bloques alrededor del spawn antes de abrirlo.
   - [ ] Configurar `server.properties` (`online-mode`, `view-distance`, `simulation-distance`, `motd`), RAM/JVM flags (con `Create` + `MTR` + `RPG Series` + `YUNG's` + `IDA` + `Terralith/Regions Unexplored/Tectonic` considerar **8–12 GB** y G1GC/Aikar) y empaquetar configs finales (`config/`, `serverconfig/`, `defaultconfigs/`).
   - [ ] *(Al descartarse `Simple Voice Chat`, no hace falta abrir el puerto UDP 24454.)*

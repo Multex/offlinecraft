@@ -1,0 +1,13 @@
+name = "P.E.K.K.A. Craft"
+filename = "mpekka-1.1-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "32bd0237bf406fce47bb37cad0f78d0aa97cf1ae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7902624
+project-id = 1382404

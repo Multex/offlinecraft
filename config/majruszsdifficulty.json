@@ -445,6 +445,10 @@
             "type": "minecraft:skeleton",
             "equipment": "majruszsdifficulty:undead_army/wave_1_mob",
             "count": 2
+          },
+          {
+            "type": "born_in_chaos_v1:decaying_zombie",
+            "count": 2
           }
         ],
         "game_stage": "normal",
@@ -471,6 +475,14 @@
             "type": "minecraft:skeleton",
             "equipment": "majruszsdifficulty:undead_army/wave_2_mob",
             "count": 2
+          },
+          {
+            "type": "born_in_chaos_v1:decrepit_skeleton",
+            "count": 2
+          },
+          {
+            "type": "born_in_chaos_v1:barrel_zombie",
+            "count": 1
           }
         ],
         "game_stage": "normal",
@@ -497,6 +509,14 @@
             "type": "minecraft:stray",
             "equipment": "majruszsdifficulty:undead_army/wave_3_skeleton",
             "count": 3
+          },
+          {
+            "type": "born_in_chaos_v1:zombie_bruiser",
+            "count": 1
+          },
+          {
+            "type": "born_in_chaos_v1:skeleton_thrasher",
+            "count": 1
           }
         ],
         "boss": {
@@ -551,6 +571,14 @@
             "type": "minecraft:wither_skeleton",
             "equipment": "majruszsdifficulty:undead_army/wave_4_mob",
             "count": 1
+          },
+          {
+            "type": "born_in_chaos_v1:bonescaller",
+            "count": 1
+          },
+          {
+            "type": "born_in_chaos_v1:zombie_bruiser",
+            "count": 2
           }
         ],
         "game_stage": "expert",
@@ -590,6 +618,14 @@
           {
             "type": "minecraft:wither_skeleton",
             "equipment": "majruszsdifficulty:undead_army/wave_5_mob",
+            "count": 2
+          },
+          {
+            "type": "born_in_chaos_v1:fallen_chaos_knight",
+            "count": 1
+          },
+          {
+            "type": "born_in_chaos_v1:skeleton_thrasher",
             "count": 2
           }
         ],
@@ -633,6 +669,14 @@
           },
           {
             "type": "majruszsdifficulty:cerberus",
+            "count": 1
+          },
+          {
+            "type": "born_in_chaos_v1:supreme_bonescaller",
+            "count": 1
+          },
+          {
+            "type": "born_in_chaos_v1:fallen_chaos_knight",
             "count": 1
           }
         ],

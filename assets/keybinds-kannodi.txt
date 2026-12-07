@@ -1,4 +1,4 @@
-# Teclas personalizadas de Kannodi (20 líneas key_* de su options.txt).
+# Teclas personalizadas de Kannodi (26 líneas key_* de su options.txt).
 # options.txt no se versiona; para aplicarlas, copiar estas líneas al options.txt de la instancia
 # con el juego cerrado (reemplazando las líneas con la misma clave).
 key_iris.keybind.reload:key.keyboard.unknown
@@ -21,3 +21,9 @@ key_quark.keybind.change_hotbar:key.keyboard.unknown
 key_quark.keybind.lock_rotation:key.keyboard.unknown
 key_quark.keybind.variant_selector:key.keyboard.unknown
 key_supplementaries.keybind.quiver:key.keyboard.unknown
+key_key.crawlondemand.crawl:key.keyboard.left.alt
+key_key.crawlondemand.toggle_crawl:key.keyboard.unknown
+key_create.keyinfo.toolmenu:key.keyboard.y
+key_create.keyinfo.toolbelt:key.keyboard.y
+key_key.nullnite_echo.pendant_ability:key.keyboard.x
+key_key.relics.ability_list:key.keyboard.p

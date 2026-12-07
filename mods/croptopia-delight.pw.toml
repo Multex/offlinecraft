@@ -1,0 +1,13 @@
+name = "Croptopia Delight"
+filename = "croptopiadelight-2.0.0-1.16.5-1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2a8a4014700f334969a12214c957892c30ac3019"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9905034
+project-id = 932098

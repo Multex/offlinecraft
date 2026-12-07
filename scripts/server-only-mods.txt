@@ -1,4 +1,4 @@
-# Los 37 mods marcados 'Solo Server' en docs/mods.md.
+# Los 41 mods marcados 'Solo Server' en docs/mods.md.
 # Hoy van con side = "both" (fase de pruebas: singleplayer con worldgen, estructuras y skills).
 # Para un cliente liviano solo-multiplayer, cambiarlos a side = "server":
 #   python3 scripts/refresh-index.py --apply-server-only   (revertir: --restore-both)
@@ -14,6 +14,7 @@ mods/icterine.pw.toml
 mods/integrated-dungeons-arise.pw.toml
 mods/integrated-patches.pw.toml
 mods/integrated-seven-seas.pw.toml
+mods/integrated-villages.pw.toml
 mods/lithostitched.pw.toml
 mods/moogs-structure-lib.pw.toml
 mods/moogs-voyager-structures.pw.toml
@@ -30,12 +31,15 @@ mods/when-dungeons-arise-seven-seas.pw.toml
 mods/yungs-better-caves.pw.toml
 mods/yungs-better-desert-temples.pw.toml
 mods/yungs-better-dungeons.pw.toml
-mods/yungs-better-end-island.pw.toml
 mods/yungs-better-jungle-temples.pw.toml
 mods/yungs-better-mineshafts.pw.toml
 mods/yungs-better-nether-fortresses.pw.toml
 mods/yungs-better-ocean-monuments.pw.toml
-mods/yungs-better-strongholds.pw.toml
 mods/yungs-better-witch-huts.pw.toml
 mods/yungs-bridges.pw.toml
 mods/yungs-extras.pw.toml
+mods/skinrestorer.pw.toml
+mods/towns-and-towers.pw.toml
+mods/cristel-lib.pw.toml
+mods/dungeons-and-taverns.pw.toml
+mods/integrated-stronghold.pw.toml
