@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **207 jars** (**131 Ambos** · **37 Solo Cliente** · **39 Solo Server**)
+- **Instalados actualmente (`✅`):** **214 jars** (**136 Ambos** · **37 Solo Cliente** · **41 Solo Server**)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -49,10 +49,11 @@
 
 ---
 
-## 3. Visual / Gráficos / Audio (14)
+## 3. Visual / Gráficos / Audio (15)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Ragdollified | `1.1.1-hotfix-RELEASE` | Ambos | ✅ | Lote 9 — sin deps (Curios opcional) — muertes con física de muñeco de trapo |
 | Immersive Melodies | `0.8.6+1.20.1` | Ambos | ✅ | Lote 8 — sin deps — instrumentos para tocar melodías (y MIDI) |
 | Sodium Dynamic Lights | `1.0.10` | Solo Cliente | ✅ | Lote 8 — Dep: `Sodium Options API` ✅; funciona sobre `Embeddium` — luz dinámica |
 | Oculus | `1.8.0` | Solo Cliente | ✅ | Shaders (requiere `Embeddium`; puente `Colorwheel` instalado) |
@@ -70,10 +71,11 @@
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (25)
+## 4. UI / QoL / Utilidad / Transporte (26)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Small Ships | `2.0.2` | Ambos | ✅ | Lote 9 — sin deps — barcos con velas y cañones |
 | Skin Restorer | `2.11.1+1.20-forge` | Solo Server | ✅ | Lote 8 — sin deps — skins en el server offline (`/skin set`); en `scripts/server-only-mods.txt` |
 | Jade | `11.13.3` | Ambos | ✅ | Inspector HUD (server envía info extra de bloques/entidades) |
 | AppleSkin | `2.5.1+mc1.20.1` | Ambos | ✅ | Opcional en server (sincroniza saturación exacta al cliente) |
@@ -120,10 +122,12 @@
 
 ---
 
-## 6. Comida / Agricultura (6)
+## 6. Comida / Agricultura (8)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Croptopia | `4.0.1` | Ambos | ✅ | Lote 9 — CurseForge — Dep: `EpheroLib` ✅ — cultivos y comidas |
+| Croptopia Delight | `2.0.0` | Ambos | ✅ | Lote 9 — CurseForge — Deps: `Croptopia` ✅, `Farmer's Delight` ✅ |
 | Farmer's Delight | `1.20.1-1.3.4` | Ambos | ✅ | Mod base de cocina/cultivos |
 | Chef's Delight | `1.0.5` | Ambos | ✅ | Dep: `Farmer's Delight` — aldeanos Cook/Chef y casas culinarias |
 | My Nether's Delight | `1.10.4-backport.1` | Ambos | ✅ | Dep: `Farmer's Delight` — cocina y cultivos del Nether |
@@ -216,19 +220,20 @@
 
 ---
 
-## 11. Worldgen / Estructuras (28)
+## 11. Worldgen / Estructuras (29)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Towns and Towers | `1.12` | Solo Server | ✅ | Lote 9 — Dep: `Cristel Lib` ✅ — pueblos y torres de saqueadores |
+| Dungeons and Taverns | `3.0.3.f` | Solo Server | ✅ | Lote 9 — sin deps (datapack como mod) — mazmorras y tabernas |
+| Integrated Stronghold | `1.1.1+1.20.1` | Solo Server | ✅ | Lote 9 — Deps: `Integrated API`, `Create`, `Supplementaries`, `Quark`, `Zeta` ✅ — sustituye a `YUNG's Better Strongholds` (quitado, igual que `YUNG's Better End Island`) |
 | YUNG's Better Caves | `1.20.1-Forge-2.0.7` | Solo Server | ✅ | Dep: `YUNG's API` |
 | YUNG's Better Desert Temples | `1.20-Forge-3.0.3` | Solo Server | ✅ | Dep: `YUNG's API` |
 | YUNG's Better Dungeons | `1.20-Forge-4.0.4` | Solo Server | ✅ | Dep: `YUNG's API` |
-| YUNG's Better End Island | `1.20-Forge-2.0.6` | Solo Server | ✅ | Dep: `YUNG's API` |
 | YUNG's Better Jungle Temples | `1.20-Forge-2.0.5` | Solo Server | ✅ | Dep: `YUNG's API` |
 | YUNG's Better Mineshafts | `1.20-Forge-4.0.4` | Solo Server | ✅ | Dep: `YUNG's API` |
 | YUNG's Better Nether Fortresses | `1.20-Forge-2.0.6` | Solo Server | ✅ | Dep: `YUNG's API` |
 | YUNG's Better Ocean Monuments | `1.20-Forge-3.0.4` | Solo Server | ✅ | Dep: `YUNG's API` |
-| YUNG's Better Strongholds | `1.20-Forge-4.0.3` | Solo Server | ✅ | Dep: `YUNG's API` |
 | YUNG's Better Witch Huts | `1.20-Forge-3.0.3` | Solo Server | ✅ | Dep: `YUNG's API` |
 | YUNG's Bridges | `1.20-Forge-4.0.3` | Solo Server | ✅ | Dep: `YUNG's API` |
 | YUNG's Extras | `1.20-Forge-4.0.3` | Solo Server | ✅ | Dep: `YUNG's API` |
@@ -253,11 +258,13 @@
 
 ## 12. Librerías / APIs y dependencias
 
-### Instaladas actualmente (49)
+### Instaladas actualmente (51)
 | Mod | Versión 1.20.1 | Lado | Estado | Usado por |
 | :--- | :--- | :--- | :--- | :--- |
 | Sinytra Connector | `1.0.0-beta.49+1.20.1` | Solo Cliente | ✅ | `Continuity` (único mod Fabric instalado) |
 | Konkrete | `1.8.0` | Solo Cliente | ✅ | `FancyMenu` (Lote 7) |
+| EpheroLib | `1.2.0` | Ambos | ✅ | `Croptopia` (Lote 9) |
+| Cristel Lib | `1.1.6` | Solo Server | ✅ | `Towns and Towers` (Lote 9) |
 | Sodium Options API | `1.0.10` | Solo Cliente | ✅ | `Sodium Dynamic Lights` (Lote 8) |
 | Radiant Gear | `2.2.0+1.20.1` | Solo Cliente | ✅ | `Equipable Lanterns` (Lote 8) — dep: `Curios`; puente Curios → luz dinámica (`Sodium Dynamic Lights`) |
 | Melody | `1.0.3` | Solo Cliente | ✅ | `FancyMenu` (Lote 7) |
@@ -298,7 +305,7 @@
 | Simply Tooltips | `0.1.5-1.20.1` | Ambos | ✅ | `Simply Swords 1.70.2` |
 | Majrusz Library | `7.0.8` | Ambos | ✅ | `Majrusz's Progressive Difficulty` |
 | NightLib | `1.4.0` | Ambos | ✅ | `Custom Nether Portals 3.0.0` |
-| Integrated API | `1.10.1` | Ambos | ✅ | `Integrated Dungeons Arise`, `Integrated Seven Seas`, `Integrated Villages` |
+| Integrated API | `1.10.1` | Ambos | ✅ | `Integrated Dungeons Arise`, `Integrated Seven Seas`, `Integrated Villages`, `Integrated Stronghold` |
 | Zeta | `1.0-31` | Ambos | ✅ | `Quark` |
 | Framework | `0.8.0` *(beta)* | Ambos | ✅ | `Backpacked 3.0.9` |
 | Cobweb | `1.0.1` | Ambos | ✅ | `Soul Fire'd 4.0.11` |
@@ -377,3 +384,18 @@ Añadidos con el CLI de `packwiz`: **5 mods + 1 librería** (+1 mod y 1 librerí
 | P.E.K.K.A. Craft `1.1-1.20.1` | CurseForge | Ambos | 9 |
 | Equipable Lanterns `1.0.0` + Radiant Gear `2.2.0` *(+ resource pack `kannodi-luces`)* | Modrinth | Ambos · Solo Cliente | 7 · 12 |
 
+---
+
+## 17. Lote 9 — Kannodi (2026-12-06)
+
+Instalados por Kannodi desde Prism y empaquetados con `packwiz` (mismas versiones): **7 mods + 2 librerías**; quitados `YUNG's Better Strongholds` y `YUNG's Better End Island`. Recuento: 207 → 213 → **214** con `Ragdollified`. Dependencias leídas del `mods.toml` de cada jar.
+
+| Mod | Fuente | Lado | Sección |
+| :--- | :--- | :--- | :--- |
+| Croptopia `4.0.1` + EpheroLib `1.2.0` | CurseForge | Ambos | 6 · 12 |
+| Croptopia Delight `2.0.0` | CurseForge | Ambos | 6 |
+| Small Ships `2.0.2` | Modrinth | Ambos | 4 |
+| Towns and Towers `1.12` + Cristel Lib `1.1.6` | Modrinth | Solo Server | 11 · 12 |
+| Dungeons and Taverns `3.0.3.f` | Modrinth | Solo Server | 11 |
+| Integrated Stronghold `1.1.1` | Modrinth | Solo Server | 11 |
+| Ragdollified `1.1.1-hotfix` | Modrinth | Ambos | 3 |

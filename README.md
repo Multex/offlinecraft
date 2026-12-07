@@ -2,9 +2,9 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **207 mods**: 189 desde Modrinth y 18 desde CurseForge.
-- **37 solo cliente** (`side = "client"`) y **170 para ambos lados** (`side = "both"`): 131 "Ambos" + 39 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
-- Los **39 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
+- **214 mods**: 193 desde Modrinth y 21 desde CurseForge.
+- **37 solo cliente** (`side = "client"`) y **177 para ambos lados** (`side = "both"`): 136 "Ambos" + 41 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
+- Los **41 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills` y `kannodi-mobs`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
 - **Resource pack `kannodi-luces`** (en `resourcepacks/`): da luz al farol de cinturón de *Equipable Lanterns*. Cada jugador lo activa una vez en *Opciones → Paquetes de recursos*.
@@ -29,7 +29,7 @@ Funciona igual en **Windows** y **Linux**.
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 207 mods, **206 se descargan solos** (189 Modrinth + 17 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 214 mods, **213 se descargan solos** (193 Modrinth + 20 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 207 mo
 
 Guárdalo con ese nombre exacto dentro de `minecraft/mods/` (cliente) o `mods/` (servidor) y vuelve a lanzar. Hasta que el archivo esté, el instalador **cancela toda la actualización** (no baja ningún otro mod) e imprime el enlace y el nombre del `.jar`; con GUI abre una ventana con lo mismo.
 
-Los 18 de CurseForge: `farsight`, `connectivity`, `fastasyncworldsave`, `smoothchunk`, `chunksending`, `weatherglass`, `Custom Nether Portals`, `studious-keybinds`, `backpacked`, `fairylights`, `Orcz`, `kung-fu-kitty`, `tallertrees`, `cupboard`, `framework`, `born-in-configuration`, `vanilla-tools`, `pk-craft`.
+Los 21 de CurseForge: `farsight`, `connectivity`, `fastasyncworldsave`, `smoothchunk`, `chunksending`, `weatherglass`, `Custom Nether Portals`, `studious-keybinds`, `backpacked`, `fairylights`, `Orcz`, `kung-fu-kitty`, `tallertrees`, `cupboard`, `framework`, `born-in-configuration`, `vanilla-tools`, `pk-craft`, `croptopia`, `epherolib`, `croptopia-delight`.
 
 ---
 

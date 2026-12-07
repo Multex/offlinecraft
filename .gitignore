@@ -11,3 +11,7 @@ __pycache__/
 *.bak
 .DS_Store
 config/resourceful-config-web.json
+
+# Generado por Prism (metadata de mods instalados desde su navegador) y por FancyMenu
+/mods/.index/
+/fancymenu_data/

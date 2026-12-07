@@ -531,7 +531,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "f6dc83db6179c30b1e0223f76771a73e48d32b4e52700a570a5ab08bc86842da"
+hash = "25228244ce7b81d9ab81140c2ffc14e5badb8308e582353cd7bdca649c30fffc"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -850,7 +850,7 @@ hash = "bc029afc200ba2fba522a27245d65c8e5db0f20cd0eddd5873a316054d962923"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "ebe7bde834850cdbf6a8fbd97cfa5c77fa91d54a7003450b0768e861633b915d"
+hash = "ef4b5ac0bf3c9aaa2421c19079ff21e446c01f378f34bc7a3505620cbf58ec56"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -1176,6 +1176,21 @@ hash = "fb5c251cf4997fa65ca043bab7c9ecbd02e108031584a3e26276b77d212de23c"
 metafile = true
 
 [[files]]
+file = "mods/cristel-lib.pw.toml"
+hash = "88325807c01b522a76d686f39c442da99b73a90ae3ec9b5434fea5f79baa4d49"
+metafile = true
+
+[[files]]
+file = "mods/croptopia-delight.pw.toml"
+hash = "5826998f7d3efe7bbb4aa4995bfd2bd3604deb49f975b416fee303e7af35b561"
+metafile = true
+
+[[files]]
+file = "mods/croptopia.pw.toml"
+hash = "4db6798a1586cee047fc2290ad1e5754fdbec8dd4226fd96594556501b2d7ab6"
+metafile = true
+
+[[files]]
 file = "mods/ct-overhaul-village.pw.toml"
 hash = "66e2b95abff0c736cbf0d64944c15d66fe34605d790fb2a6f4647b29f6c8a3ae"
 metafile = true
@@ -1241,6 +1256,11 @@ hash = "306dea279b3cb393c9cd9aac3cd9aa82b093bc909600ebbb06234d5350eea7b8"
 metafile = true
 
 [[files]]
+file = "mods/dungeons-and-taverns.pw.toml"
+hash = "a6af059766ea70358690d048898d19e493108e2e06a97542fac696fd5e03589a"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "b67251b53eb4685d349bda68fde30b021e99900fe4d445e6c0f3e9fa0a908580"
 metafile = true
@@ -1298,6 +1318,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "b029a0376e3d2c81c7bf4de2429b6ae3004698f8d71110413122f3f302750186"
+metafile = true
+
+[[files]]
+file = "mods/epherolib.pw.toml"
+hash = "fadaae47087ff0af2442bed6c9978eaa14f2926990738d81b5ce382d4c4a86fa"
 metafile = true
 
 [[files]]
@@ -1453,6 +1478,11 @@ metafile = true
 [[files]]
 file = "mods/integrated-seven-seas.pw.toml"
 hash = "622dcb490dfc54040340ad7e918289829f8df9136088be6c4f1c11f32c096d95"
+metafile = true
+
+[[files]]
+file = "mods/integrated-stronghold.pw.toml"
+hash = "6a3e8217b2009309ea78ab26a1cbaf6ce53e154846efab841c61467426d27562"
 metafile = true
 
 [[files]]
@@ -1716,6 +1746,11 @@ hash = "bbdd40b650286973d44b1931d4b8c4bcc02b02f2c5583545709347503bd13057"
 metafile = true
 
 [[files]]
+file = "mods/ragdollified.pw.toml"
+hash = "0794d8d67349ba8b0665a8a8384d9bb95785093a2017b04c27ec4a2677d4739c"
+metafile = true
+
+[[files]]
 file = "mods/raided.pw.toml"
 hash = "94f4fd269933ab74cd4ecdd9042164fdb1feeb218e35f6bb3316fb877d9b0285"
 metafile = true
@@ -1816,6 +1851,11 @@ hash = "394fd2d96eed940e9cca0c2c8bb2fdf39c39d2544c7eed04b9028b5854f8ebab"
 metafile = true
 
 [[files]]
+file = "mods/small-ships.pw.toml"
+hash = "94496c76ed94dd7170681e9fafc4125c7f8405318fbadbbb1a0044e5bec7423d"
+metafile = true
+
+[[files]]
 file = "mods/smooth-chunk-save.pw.toml"
 hash = "0c2cd461ed11bfabf53d22540e582270e18b7a111706f19a02bbf4c85933414b"
 metafile = true
@@ -1891,6 +1931,11 @@ hash = "3b61fcf1c80cfdd79282be71ddfa9cce02fc13f8d87a760db455e2a97b801f40"
 metafile = true
 
 [[files]]
+file = "mods/towns-and-towers.pw.toml"
+hash = "7b7108d879e1e1c141b24d0d8fa268a6bbcd5c227875d156fcc62c3beec55f63"
+metafile = true
+
+[[files]]
 file = "mods/vanilla-tools.pw.toml"
 hash = "476146f2c1cbf360a7e3385cfc10eea85afcd0fc1a79bd61cdc226e3b133ba2b"
 metafile = true
@@ -1961,11 +2006,6 @@ hash = "3b896ddf7389ad7d403b354cd94966c65f4989c9675ec245681b5c78d5208317"
 metafile = true
 
 [[files]]
-file = "mods/yungs-better-end-island.pw.toml"
-hash = "d9e05e164bb61c2bcecc58702c46e59c2721928a3b355050d1e84736d74fe6fc"
-metafile = true
-
-[[files]]
 file = "mods/yungs-better-jungle-temples.pw.toml"
 hash = "ad5edce3b2c6d7eb7a260f4b712ef43583eec3a5e83638fd44f11e6d583e7366"
 metafile = true
@@ -1983,11 +2023,6 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-ocean-monuments.pw.toml"
 hash = "49e2bdc9e40c50894dff3013463f5236e7d40c8df3db6ece0a81c00f7c34de48"
-metafile = true
-
-[[files]]
-file = "mods/yungs-better-strongholds.pw.toml"
-hash = "aa463005ddcc4f556053f9e897393c358a070fef3669598a7850f3e7e9865a64"
 metafile = true
 
 [[files]]

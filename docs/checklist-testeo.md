@@ -10,20 +10,24 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 
 ## 1. Arranque, UI, Keybinds y Datapacks
 
-- [ ] **Arranque:** el logo de Offlinecraft se ve en Prism y el mundo nuevo carga sin crashes (revisar `logs/latest.log`).
-- [ ] **Keybinds de Kannodi:** `G` rueda de hechizos de *Iron's Spells*, `F8` árbol de skills (*Pufferfish's Skills*), `H` carcaj de *Nyf's Quiver*, `Caps Lock` boost/transmit de *Deeper and Darker*.
-- [ ] **Keybinds del Lote 6:** `C` de *Ok Zoomer* y `Left Alt` de *Nullnite's Echo*; confirmar que no chocan con *Relics* ni con los atajos de *Create* (si estorban, reasignar en Opciones → Controles).
-- [ ] **Datapacks:** en creativo ejecutar `/datapack list` y confirmar que aparecen activos `file/kannodi-gliders`, `file/kannodi-skills` y `file/kannodi-mobs`.
-- [ ] **Árboles +10 %:** abrir cada árbol (F8) y comprobar que la XP para el siguiente nivel es un 10 % mayor (p. ej. Mining nivel 1 = 330, Magic I = 330) y que Magic II / School I/II cargan sin errores en el log.
-- [ ] **Campanas:** colocar una campana, tocarla (clic derecho y con cadena de Amendments) y comprobar que se ve y se balancea; en una raid, que marca a los illagers.
-- [ ] **Sodium Dynamic Lights:** antorcha en mano ilumina; su página aparece en *Opciones → Vídeo* (Embeddium) y no baja mucho los FPS.
-- [ ] **Vanilla+ Tools:** craftear un martillo y una excavadora; pican 3×3 y no rompen bloques protegidos ni de estructuras raras.
-- [ ] **Skin Restorer (server dedicado):** `/skin set <nombre>` cambia la skin y otros jugadores la ven.
-- [ ] **Immersive Melodies:** craftear un instrumento, tocar una melodía y comprobar que otro jugador la oye (y que suena con Sound Physics).
-- [ ] **P.E.K.K.A. Craft:** invocar el Mini P.E.K.K.A., que siga y defienda; probar que no ataca a mascotas ni aldeanos y que la descarga desde CurseForge funciona en Prism.
+- [x] **Arranque:** el logo de Offlinecraft se ve en Prism y el mundo nuevo carga sin crashes (revisar `logs/latest.log`).
+- [x] **Keybinds de Kannodi:** `G` rueda de hechizos de *Iron's Spells*, `F8` árbol de skills (*Pufferfish's Skills*), `H` carcaj de *Nyf's Quiver*, `Caps Lock` boost/transmit de *Deeper and Darker*.
+- [x] **Keybinds del Lote 6:** `C` de *Ok Zoomer* y `Left Alt` de *Nullnite's Echo*; confirmar que no chocan con *Relics* ni con los atajos de *Create* (si estorban, reasignar en Opciones → Controles).
+- [x] **Datapacks:** en creativo ejecutar `/datapack list` y confirmar que aparecen activos `file/kannodi-gliders`, `file/kannodi-skills` y `file/kannodi-mobs`.
+- [x] **Árboles +10 %:** abrir cada árbol (F8) y comprobar que la XP para el siguiente nivel es un 10 % mayor (p. ej. Mining nivel 1 = 330, Magic I = 330) y que Magic II / School I/II cargan sin errores en el log.
+- [x] **Campanas:** colocar una campana, tocarla (clic derecho y con cadena de Amendments) y comprobar que se ve y se balancea; en una raid, que marca a los illagers.
+- [x] **Sodium Dynamic Lights:** antorcha en mano ilumina; su página aparece en *Opciones → Vídeo* (Embeddium) y no baja mucho los FPS.
+- [x] **Vanilla+ Tools:** craftear un martillo y una excavadora; pican 3×3 y no rompen bloques protegidos ni de estructuras raras.
+- [x] **Skin Restorer (server dedicado):** `/skin set <nombre>` cambia la skin y otros jugadores la ven.
+- [x] **Immersive Melodies:** craftear un instrumento, tocar una melodía y comprobar que otro jugador la oye (y que suena con Sound Physics).
+- [x] **P.E.K.K.A. Craft:** invocar el Mini P.E.K.K.A., que siga y defienda; probar que no ataca a mascotas ni aldeanos y que la descarga desde CurseForge funciona en Prism.
 - [x] **Farol de cinturón** *(probado 2026-12-06: se ve y alumbra)*: craftear *Belt Lantern* (y la de alma), ponerla en el slot de cinturón de Curios: debe verse colgada y alumbrar alrededor al moverte de noche o en cuevas (resource pack `kannodi-luces` activo). En agua la normal se apaga y la de alma no.
-- [ ] **JEI — paragliders:** buscar `paraglider` y comprobar que las recetas nuevas piden **2 del material + 1 cuero** (más 2 hilos, 4 palos y 1 pluma) y que **no** aparece ningún `reinforced_paper*`.
-- [ ] **GUI de atributos (Apothic):** abrir la pestaña de atributos y confirmar que quedó limpia (38 visibles). Si ves un stat que debería estar oculto, pulsa **F3+H** para ver su ID (revisar sobre todo `puffish_attributes:jump` o algún stat nuevo) y anotarlo para `config/attributeslib.cfg`.
+- [x] **JEI — paragliders:** buscar `paraglider` y comprobar que las recetas nuevas piden **2 del material + 1 cuero** (más 2 hilos, 4 palos y 1 pluma) y que **no** aparece ningún `reinforced_paper*`.
+- [x] **GUI de atributos (Apothic):** abrir la pestaña de atributos y confirmar que quedó limpia (38 visibles). Si ves un stat que debería estar oculto, pulsa **F3+H** para ver su ID (revisar sobre todo `puffish_attributes:jump` o algún stat nuevo) y anotarlo para `config/attributeslib.cfg`.
+- [ ] **Lote 9 — estructuras:** en un mundo nuevo, `/locate structure` de *Towns and Towers*, *Dungeons and Taverns* e *Integrated Stronghold* (y que el ojo de Ender lleva a la nueva fortaleza); que no se pisan con CTOV, MVS y YUNG's.
+- [ ] **Lote 9 — Croptopia + Croptopia Delight:** semillas y cultivos salen al romper hierba/en aldeas; las recetas aparecen en la tabla de cortar y la olla de Farmer's Delight.
+- [ ] **Lote 9 — Small Ships:** construir un barco, poner velas, navegar y disparar un cañón; que se guarda al salir del mundo.
+- [ ] **Ragdollified:** matar mobs (zombi, araña, jefe) y ver que caen con física sin bajar mucho los FPS; probar con shaders y con Better Combat.
 
 ---
 
