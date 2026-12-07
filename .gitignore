@@ -11,6 +11,8 @@ __pycache__/
 *.bak
 .DS_Store
 config/resourceful-config-web.json
+# Caché que Sound Physics Remastered regenera en cada cliente
+config/sound_physics_remastered/sound_rates.properties
 
 # Generado por Prism (metadata de mods instalados desde su navegador) y por FancyMenu
 /mods/.index/

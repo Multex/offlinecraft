@@ -1,10 +1,10 @@
 # Checklist de pruebas en juego — Offlinecraft 2026
 
-Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.20.1` · Forge `47.4.28` · **197 mods**.
+Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.20.1` · Forge `47.4.28` · **214 mods**.
 
 > **Cómo usar:** copia esta lista a un mundo creativo nuevo y a una copia del mundo de supervivencia. Marca `- [x]` lo que ya probaste y anota cualquier decisión en [cambios-kannodi.md](./cambios-kannodi.md) o [bitacora-configs.md](./bitacora-configs.md).
 
-**Ya cerrado — no hace falta volver a probarlo:** `Ribbits` + `GeckoLib` (sin warnings), `Radium` + `ModernFix` (0 conflictos `@Overwrite`), `Default Skill Trees` (carga bien en `logs/latest.log`), `End's Phantasm` (`obsidian_tower.beautify = false` ya aplicado), arranque en mundo nuevo (0 crashes, `kannodi-gliders` y `kannodi-skills` cargan solos).
+**Ya cerrado — no hace falta volver a probarlo:** `Ribbits` + `GeckoLib` (sin warnings), `Radium` + `ModernFix` (0 conflictos `@Overwrite`), `Default Skill Trees` (carga bien en `logs/latest.log`), arranque en mundo nuevo (0 crashes, `kannodi-gliders` y `kannodi-skills` cargan solos).
 
 ---
 
@@ -52,7 +52,7 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
   - [ ] *Born in Chaos*: mobs y eventos nuevos; si saturan, ajustar con *Born In Configuration*.
   - [ ] **Raid completa en Difícil** con los cambios de 2026-12-06: en cada oleada deben aparecer illagers de *Raided* (Electromancer desde la 1), el *Invoker* como jefe y los minijefes de *Raids: Enhanced*. Anotar si alguna oleada es imposible.
   - [ ] **Balance de jefes (2026-12-06):** invocar `orcz:bigorcboss` y ver con `/data get entity @e[type=orcz:bigorcboss,limit=1] Health` que tiene 200 (o más con Majrusz); Fallen Chaos Knight con 90 y Supreme Bonescaller con 120.
-  - [ ] **Ender Dragon con Ender Trigon:** 3 cabezas, ataques nuevos (atrapar, embestida, huevos de dragones bebé) y vida 450 (~518 en Expert) con `/data get entity @e[type=minecraft:ender_dragon,limit=1] Health`. Probar también con el dragón reinvocado y que las torres de YUNG's Better End Island aguanten.
+  - [ ] **Ender Dragon con Ender Trigon:** 3 cabezas, ataques nuevos (atrapar, embestida, huevos de dragones bebé) y vida 450 (~518 en Expert) con `/data get entity @e[type=minecraft:ender_dragon,limit=1] Health`. Probar también con el dragón reinvocado y que las torres de obsidiana aguanten.
   - [ ] **Taller Trees (`treeHeight = 4`):** en chunks nuevos, los árboles salen 4 bloques más altos que vanilla sin cortarse ni chocar con estructuras; plantar un brote y ver que crece igual.
   - [ ] **Undead Army completa** (25 kills de no muertos la primera vez): confirmar que salen los mobs de *Born in Chaos* en las 6 oleadas y el *Supreme Bonescaller* en la última.
 
@@ -64,7 +64,7 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 - [ ] **Aldeas CTOV 3.3.3:** usar `/locate structure minecraft:village_plains` (y otras variantes) y revisar integración con *Chef's Delight*, *Friends & Foes* y *Waystones*. Decidir si se mantiene `3.3.3` + compat packs o se vuelve a `3.4.14`.
 - [ ] **Densidad de estructuras:** con `/locate` (o el autocompletado de `/place structure` para sacar IDs) revisar *MVS*, *YUNG's*, *IDA*, *Dungeon Now Loading* e *Integrated Villages* (sus aldeas se suman a las de *CTOV*). Si satura el Overworld, valorar el **Config Pack de MVS** como datapack del mundo.
 - [ ] **Nether:** revisar la proporción de biomas de *Jaden's Nether Expansion* junto a *Regions Unexplored*; si hace falta, ajustar `vanilla_nether_region_weight` en `config/terrablender.toml`. No mezclar con *Nether Descent*.
-- [ ] **End:** probar *End Remastered* (12 ojos) + *Lootr* + *YUNG's Better Strongholds* + *YUNG's Better End Island* + *End's Phantasm* (confirmar torres limpias con `obsidian_tower.beautify = false`) + *Nullnite's Echo*.
+- [ ] **End:** en un mundo nuevo, buscar la fortaleza de *Integrated Stronghold* (`/locate structure integrated_stronghold:stronghold`) y confirmar que la sala del portal tiene los 12 marcos antiguos de *End Remastered*, vacíos, y que el portal abre con los 12 ojos. Probar junto a *Lootr*, *End's Phantasm* (torres decoradas, `obsidian_tower.beautify = true`) y *Nullnite's Echo*.
 - [ ] **Deeper and Darker:** entrar a *The Otherside* y confirmar si conviene que cualquier dimensión (`{regex}.*` en `majruszsdifficulty.json`) active el modo **Expert** (hoy sí lo hace; decidir si se limita).
 
 ---
@@ -90,7 +90,7 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 - [ ] **Waystones:** definir coste de XP, cooldown y `spawnInVillages` en `config/waystones-*.toml`.
 - [ ] **Carry On:** decidir si bloquear `minecraft:villager` u otros mobs en `forbiddenEntities` (`config/carryon-common.toml`).
 - [ ] **Mods QoL:** probar *Brewin' and Chewin'* y *Diagonal Fences*.
-- [ ] **Prueba final cliente ↔ servidor dedicado:** conectar con los **32 mods Solo Cliente excluidos** y validar *Better Third Person* (¿`MATCH_VERSION`?) y *Presence Footsteps* en el server.
+- [ ] **Prueba final cliente ↔ servidor dedicado:** conectar con los **38 mods Solo Cliente excluidos** (incluye *Simply Tooltips*: el tooltip de un arma de *Simply Swords* se ve bien conectado al server) y validar *Better Third Person* (¿`MATCH_VERSION`?) y *Presence Footsteps* en el server.
 
 ---
 

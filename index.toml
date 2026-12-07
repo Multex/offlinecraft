@@ -142,10 +142,6 @@ file = "config/betterdungeons-forge-1_20.toml"
 hash = "61bddf5e2cdd86d220a56c7e79de8f49a16b269294e859a884a318834009e6ab"
 
 [[files]]
-file = "config/betterendisland-forge-1_20.toml"
-hash = "ce07dcc8f1e6d751f1c79f03ea7132ad06cac0d21e2a5cfd01eb3a7dc265cb80"
-
-[[files]]
 file = "config/betterfortresses-forge-1_20.toml"
 hash = "f2f62d4aeb0accb643062ecd12a24e5697e99a50bb8a258bb31d1b82e60636bb"
 
@@ -172,34 +168,6 @@ hash = "1d7adabcca64c0d0dca4494cfee67081cc2a3071e734594b2afe56559467211c"
 [[files]]
 file = "config/betteroceanmonuments-forge-1_20.toml"
 hash = "3fc30fb36ba5fc5cabbecb82aa5a9800d7e30539212ec88246be179ede48f382"
-
-[[files]]
-file = "config/betterstrongholds-forge-1_20.toml"
-hash = "b1a6d4c96bbfc7bd824427d25bcf41a3e165f156c61eb5fa5351928474a7a635"
-
-[[files]]
-file = "config/betterstrongholds/README.txt"
-hash = "13c5f6bd52bf778533a100453d8b295802f923109e0a2951446a00674113700b"
-
-[[files]]
-file = "config/betterstrongholds/forge-1_20/README.txt"
-hash = "5aad271e60a03218eb5207dd78df8d1d36c676f212bf823701e33646010d2f19"
-
-[[files]]
-file = "config/betterstrongholds/forge-1_20/armorstands.json"
-hash = "d87865bd51a76e45289e45b63caab72b21838569ddd66d94ecdd569f8f005ae5"
-
-[[files]]
-file = "config/betterstrongholds/forge-1_20/itemframes.json"
-hash = "84c4da95106b9f0f9427b6b56c830197a0eb3243376b668f8cd262971dde0728"
-
-[[files]]
-file = "config/betterstrongholds/forge-1_20/ores.json"
-hash = "30b91c4e418da69f40e7305f24fb54f09d3627798ec3d7ad94e0725df191304e"
-
-[[files]]
-file = "config/betterstrongholds/forge-1_20/rareblocks.json"
-hash = "89a9e8ca3be505dbf6d91ee5d287f79ba5c93699a074da4bcf3b7ad9303c5f9d"
 
 [[files]]
 file = "config/betterthirdperson-common.toml"
@@ -531,7 +499,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "25228244ce7b81d9ab81140c2ffc14e5badb8308e582353cd7bdca649c30fffc"
+hash = "e30b9756c7a54e1dca0c0fe5e6e84e85ead4ff4c918715a0654d9b6db954abb3"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -685,7 +653,7 @@ hash = "1f055f8cdc62d4035fecc05af7a1b6398ff0f9efdacc4422c4e58d8ec0a253bb"
 
 [[files]]
 file = "config/phantasm.json"
-hash = "92070c5849e958e7a1d08e968ee549bb67f3d42c2c4afce6506f650589d3907e"
+hash = "01ea70ebdb5822ab6f464ae64bca293bc1aecb7715675eb383698bc691f26413"
 
 [[files]]
 file = "config/ponder-client.toml"
@@ -847,10 +815,6 @@ hash = "cb08fad009eefaaf888bb4324c351ac426a49fb0db7cb75c4fddbcdcf8d8f414"
 [[files]]
 file = "config/sound_physics_remastered/reflectivity.properties"
 hash = "bc029afc200ba2fba522a27245d65c8e5db0f20cd0eddd5873a316054d962923"
-
-[[files]]
-file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "ef4b5ac0bf3c9aaa2421c19079ff21e446c01f378f34bc7a3505620cbf58ec56"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -1832,7 +1796,7 @@ metafile = true
 
 [[files]]
 file = "mods/simply-tooltips.pw.toml"
-hash = "ea509d33d41d755192ff201ccc5bd4c8e9afd9975867558aae674b7de2992568"
+hash = "58b6c58f8c7b8886048fd2028079d4a58162b4ca9bdc997882d2f8ae1be6aabb"
 metafile = true
 
 [[files]]
@@ -2170,6 +2134,14 @@ hash = "314531f4ac83f1ff397fc86afabae2ad182ca8f6c16cf93ea20a774f715cddda"
 [[files]]
 file = "moonlight-global-datapacks/kannodi-skills/pack.mcmeta"
 hash = "03f2a9607f77b7c9b06225752a7ce4e76b763a0ab51393197657e4a90478d0a8"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-endrem/data/integrated_stronghold/worldgen/template_pool/portal_room/portal_room.json"
+hash = "3e6080fc45c31d4e232e8f444421fa614af361a5ae0a9f477825ec6b685f48ab"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-endrem/pack.mcmeta"
+hash = "49f173a4ffdb76b7559ba84513051cafa290d8d0596cb375d5494229a3ec70b6"
 
 [[files]]
 file = "resourcepacks/kannodi-luces/assets/equipablelanterns/dynamiclights/item/belt_lantern.json"

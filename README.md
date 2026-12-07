@@ -3,9 +3,9 @@
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
 - **214 mods**: 193 desde Modrinth y 21 desde CurseForge.
-- **37 solo cliente** (`side = "client"`) y **177 para ambos lados** (`side = "both"`): 136 "Ambos" + 41 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
+- **38 solo cliente** (`side = "client"`) y **176 para ambos lados** (`side = "both"`): 135 "Ambos" + 41 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
 - Los **41 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
-- **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills` y `kannodi-mobs`), cargados por Moonlight Lib.
+- **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs` y `offlinecraft-endrem`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
 - **Resource pack `kannodi-luces`** (en `resourcepacks/`): da luz al farol de cinturón de *Equipable Lanterns*. Cada jugador lo activa una vez en *Opciones → Paquetes de recursos*.
 
@@ -52,14 +52,14 @@ java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercon
 - `-g` desactiva la GUI (modo consola); instala en la carpeta actual.
 - `-s server` aplica la variante de servidor.
 
-Los **37 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Oculus`, `Embeddium`, `Ok Zoomer`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
+Los **38 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Oculus`, `Embeddium`, `Ok Zoomer`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
 
 ### Cliente ligero solo-multiplayer (opcional)
 
-Hoy los 38 "Solo Server" van como `both` para que Kannodi y amigos puedan jugar singleplayer con todo. Para un cliente liviano que solo se conecta al servidor:
+Hoy los 41 "Solo Server" van como `both` para que Kannodi y amigos puedan jugar singleplayer con todo. Para un cliente liviano que solo se conecta al servidor:
 
 ```bash
-python3 scripts/refresh-index.py --apply-server-only   # pasa esos 38 mods a side = "server"
+python3 scripts/refresh-index.py --apply-server-only   # pasa esos 41 mods a side = "server"
 python3 scripts/refresh-index.py --restore-both        # vuelve al modo pruebas
 ```
 
@@ -84,7 +84,7 @@ Flujo recomendado:
 1. `git pull`
 2. Edita `config/` o `moonlight-global-datapacks/`, o añade/actualiza un `.pw.toml` en `mods/`.
 3. Documenta el cambio (ver regla de abajo).
-4. Si tocaste `config/`, `mods/` o `moonlight-global-datapacks/`, regenera el índice: `python3 scripts/refresh-index.py` (en Windows, `python`). Los archivos **nuevos** hay que añadirlos antes con `git add`: el script solo indexa lo que git conoce.
+4. Si tocaste `config/`, `mods/` o `moonlight-global-datapacks/`, regenera el índice: `python3 scripts/refresh-index.py` (en Windows, `python`). Los archivos **nuevos** hay que añadirlos antes con `git add`: el script solo indexa lo que git conoce y se detiene si encuentra alguno sin añadir.
 5. `git add` + `commit` + `push` (o abre una rama/PR).
 
 ### Qué documentos actualizar
@@ -111,6 +111,7 @@ En ese modo, además:
 - **Los hashes salen del contenido que tiene git** (lo preparado con `git add`), así `index.toml` siempre coincide con lo que se sube a GitHub.
 - **Saltos de línea:** en Windows, Forge reescribe los configs con CRLF al arrancar. Si esa es la única diferencia con git (que los guarda con LF), el script los devuelve a LF en disco.
 - **Protección:** si queda algún archivo del pack modificado sin `git add`, el script se detiene y lo lista. O va al pack (`git add`) o se descarta (`git restore`).
+- **Archivos nuevos:** si hay un archivo sin `git add` en una carpeta del pack (`config/`, `mods/`, `moonlight-global-datapacks/`, `resourcepacks/`, `defaultconfigs/`), el script también se detiene. Si es un config que generó el juego y no va al pack, anota su ruta en `.git/info/exclude` (ignorado solo en tu clon).
 - **Ajustes locales que no van al pack** (por ejemplo `config/oculus.properties` con tus gráficos): márcalos con `git update-index --skip-worktree <archivo>` para que git y el script los ignoren.
 
 ### Archivos con `preserve = true`

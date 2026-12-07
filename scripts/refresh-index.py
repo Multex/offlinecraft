@@ -100,6 +100,14 @@ def git_contents(ign):
                 fixed += 1
     if fixed:
         print(f"{fixed} archivos devueltos de CRLF a LF (reescritos por el juego)")
+    # git ls-files no ve los archivos sin `git add`: sin este aviso quedan fuera del pack en silencio.
+    areas = {r.split("/")[0] for r in entries} | {"defaultconfigs"}
+    new = [r for r in git("ls-files", "-z", "--others", "--exclude-standard").decode("utf-8").split("\0")
+           if r.split("/")[0] in areas and not any(rx.match(r) for rx in ign)]
+    if new:
+        die("archivos nuevos sin `git add` (quedarían fuera del pack):\n  " + "\n  ".join(new[:20])
+            + ("\n  ..." if len(new) > 20 else "")
+            + "\n-> `git add <archivo>` si va al pack, o bórralo / añádelo a .gitignore.")
     dirty = [r for r in git("diff", "--name-only", "-z").decode("utf-8").split("\0")
              if r and r in entries]
     if dirty:

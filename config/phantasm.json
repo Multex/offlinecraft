@@ -77,7 +77,7 @@
 
        "obsidian_tower": {
          // Should the main island's obsidian towers be prettified with crying obsidian
-         "beautify": false,
+         "beautify": true,
          // Should the main island's obsidian towers never have iron bars around the End Crystal
          "no_crystal_cages": false,
          // Height to be added to the towers, mostly useful in case of datapacks raising the main island level

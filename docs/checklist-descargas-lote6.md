@@ -25,7 +25,7 @@ Lista separada de [mods.md](./mods.md) para el **Lote 6** en **Prism Launcher** 
 - [x] **Immersive Paintings** (`0.6.13+1.20.1` · Ambos) — **Modrinth** *(Sin deps — limitar `maxUserImages`/`maxUserImageWidth`/`maxPaintingResolution` en `config/immersive_paintings.json` y probar bajo `Oculus`)* — `immersive_paintings-0.6.13+1.20.1-forge.jar`
 - [x] **Dungeon Now Loading** (`2.2` · Ambos) — **Modrinth** *(Sin deps — espaciado 64–80 chunks, compat `Lootr`; vigilar jefes con `Majrusz` y `toggle_destructive_blocks`)* — `Dungeon Now Loading-forge-1.20.1-2.2.jar`
 - [x] **Jaden's Nether Expansion** (`2.3.5` · Ambos) — **Modrinth** *(Dep: `Elysium API` ✅ — revisar peso del Nether junto a `Regions Unexplored`)* — `Jadens-Nether-Expansion-2.3.5.jar`
-- [x] **End's Phantasm** (`1.4-forge` · Ambos) — **Modrinth** *(Sin deps — desactivar `general.dragon_fight.obsidian_tower.beautify` en `config/phantasm.json` por `YUNG's Better End Island`)* — `phantasm-1.4.jar`
+- [x] **End's Phantasm** (`1.4-forge` · Ambos) — **Modrinth** *(Sin deps — desactivar `general.dragon_fight.obsidian_tower.beautify` en `config/phantasm.json` por `YUNG's Better End Island`)* — `phantasm-1.4.jar` — *2026-12-07: `beautify` vuelve a `true`, `YUNG's Better End Island` se quitó*
 - [x] **Nullnite's Echo** (`1.1-forge` · Ambos) — **Modrinth** *(Deps: `End's Phantasm` ✅, `playerAnimator` ✅ — addon pequeño de `End's Phantasm`)* — `nullnite_echo-1.1.jar`
 - [x] **Loot Beams: Refork** (`forge-1.20.1-3.4.7` · Solo Cliente) — **Modrinth** *(Dep: `Nirvana Library` ✅ — `DisplayTest` seguro `IGNORESERVERONLY`; probar con `Oculus` + `ImmediatelyFast`)* — `Loot Beams Refork-forge-1.20.1-3.4.7.jar`
 
