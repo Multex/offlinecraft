@@ -89,7 +89,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
   - [x] **Instalar los 12 jars de Modrinth del Lote 6** (`Diagonal Fences`, `Brewin' and Chewin'`, `Ok Zoomer`, `Immersive Paintings`, `Dungeon Now Loading`, `Jaden's Nether Expansion` + `Elysium API 1.1.3`, `End's Phantasm`, `Nullnite's Echo`, `Loot Beams: Refork` + `Nirvana Library 2.2.0` + `Common Network`) con sus `.pw.toml`.
   - [x] **`Kung Fu Kitty 1.0.0`** instalado manualmente desde CurseForge (`kung-fu-kitty-1.20.1-forge-1.0.0.jar` · `modId: punchingcats` · `0` deps extra); `wolfLikeCats` venía en `false`; **activado (`true`) el 2026-12-06** en `config/punchingcats-server.json`: los gatos domesticados atacan como lobos: a quien ataca a su dueño, a lo que ataca su dueño y a quien les pega (mobs y también jugadores si el PvP lo permite). Nunca a creepers, ghasts, soportes de armadura ni mascotas del mismo dueño.
   - [x] **`End's Phantasm` (`config/phantasm.json`):** `general.dragon_fight.obsidian_tower.beautify` vuelve a `true` (2026-12-07): el `false` era solo para no chocar con `YUNG's Better End Island`, ya quitado. Pendiente ver las torres en juego.
-  - [ ] **`Immersive Paintings` (`config/immersive_paintings.json`):** limitar `maxUserImageWidth` / `maxUserImageHeight` (default `4096`), `maxUserImages` (`1000`) y `maxPaintingResolution` (`256`), y probar render con `Embeddium`.
+  - [x] ~~**`Immersive Paintings`**~~ — mod retirado (2026-12-08), junto con su config y carpetas de imágenes.
   - [ ] **`Jaden's Nether Expansion`:** revisar proporción de biomas del Nether junto a `Regions Unexplored` (ajustar `vanilla_nether_region_weight` en `config/terrablender.toml` si hace falta) y **no** mezclarlo con `Nether Descent`.
   - [ ] **`Dungeon Now Loading`:** `toggle_destructive_blocks = false` y `toggle_pvp = false` ya vienen así por defecto en `serverconfig/dungeonnowloading-server.toml` ✅ — queda vigilar el escalado de jefes con `Majrusz's Progressive Difficulty`.
   - [x] ~~**`Loot Beams: Refork`:** probar con `Oculus` shaders + `ImmediatelyFast`~~ — eliminado del pack por crash con Simply Swords (2026-12-06).
@@ -179,3 +179,6 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 - [ ] **Bugs menores de mods nuevos:**
   - [ ] `wrathofpaimon`: tag de pico con coma mal puesta. *(Los bloques `impaled_player_1/2/3` ya tienen su textura corregida por `resourcepacks/wrathofpaimon-fix/`; los diálogos de MCA ya no aplican, MCA retirado.)*
   - [ ] `devourer-of-gods`: warning de invisibilidad con `view-distance=10`.
+
+- [ ] **Jewelry `unique_lightning_necklace/ring` y `unique_soul_necklace/ring`:** sin modelo de item en el jar y sin atributos en `config/jewelry/items_v8.json`. Revisar en juego que aparecen con textura y que tienen efecto; si no, decidir si se quitan de la pesca.
+- [ ] **Raids con pillagers voladores (gyrodyne):** hoy solo salen en las hordas de Immersive Pillagers (`ticksBetweenWaves = 240000`), no en las raids de aldea. Decidir si se acortan las hordas o se meten en las raids por datapack.

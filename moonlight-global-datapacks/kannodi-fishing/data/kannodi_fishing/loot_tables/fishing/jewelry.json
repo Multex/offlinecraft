@@ -1,0 +1,312 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:citrine",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:citrine_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:citrine_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:copper_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:diamond_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:diamond_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:emerald_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:gold_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:iron_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:jade",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:jade_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:jade_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:netherite_citrine_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:netherite_citrine_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:netherite_jade_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:netherite_jade_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:netherite_ruby_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:netherite_ruby_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:netherite_sapphire_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:netherite_sapphire_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:netherite_tanzanite_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:netherite_tanzanite_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:netherite_topaz_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:netherite_topaz_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:ruby",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:ruby_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:ruby_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:sapphire",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:sapphire_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:sapphire_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:tanzanite",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:tanzanite_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:tanzanite_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:topaz",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:topaz_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:topaz_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_arcane_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_arcane_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_archer_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_archer_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_attack_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_attack_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_crit_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_crit_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_dex_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_dex_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_fire_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_fire_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_frost_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_frost_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_healing_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_healing_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_lightning_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_lightning_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_soul_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_soul_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_spell_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_spell_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_tank_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "jewelry:unique_tank_ring",
+          "weight": 1
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "kannodi_fishing:fishing/jewelry"
+}

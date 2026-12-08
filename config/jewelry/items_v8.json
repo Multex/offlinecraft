@@ -4,7 +4,7 @@
       "attributes": [
         {
           "id": "generic.max_health",
-          "value": 2.0,
+          "value": 2.1,
           "operation": "ADDITION"
         }
       ]
@@ -13,17 +13,17 @@
       "attributes": [
         {
           "id": "spell_power:fire",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:critical_chance",
-          "value": 0.03,
+          "value": 0.0315,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:critical_damage",
-          "value": 0.1,
+          "value": 0.105,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -32,7 +32,7 @@
       "attributes": [
         {
           "id": "generic.max_health",
-          "value": 2.0,
+          "value": 2.1,
           "operation": "ADDITION"
         }
       ]
@@ -41,12 +41,12 @@
       "attributes": [
         {
           "id": "spell_power:frost",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:soul",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -55,7 +55,7 @@
       "attributes": [
         {
           "id": "ranged_weapon:damage",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -64,12 +64,12 @@
       "attributes": [
         {
           "id": "spell_power:generic",
-          "value": 0.099999994,
+          "value": 0.105,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:critical_damage",
-          "value": 0.1,
+          "value": 0.105,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -78,12 +78,12 @@
       "attributes": [
         {
           "id": "generic.max_health",
-          "value": 6.0,
+          "value": 6.3,
           "operation": "ADDITION"
         },
         {
           "id": "generic.armor_toughness",
-          "value": 1.0,
+          "value": 1.05,
           "operation": "ADDITION"
         }
       ]
@@ -92,12 +92,12 @@
       "attributes": [
         {
           "id": "generic.attack_damage",
-          "value": 0.12,
+          "value": 0.126,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "generic.knockback_resistance",
-          "value": 0.1,
+          "value": 0.105,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -106,7 +106,7 @@
       "attributes": [
         {
           "id": "ranged_weapon:damage",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -115,17 +115,17 @@
       "attributes": [
         {
           "id": "spell_power:frost",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:haste",
-          "value": 0.03,
+          "value": 0.0315,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:critical_damage",
-          "value": 0.1,
+          "value": 0.105,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -137,7 +137,7 @@
       "attributes": [
         {
           "id": "generic.max_health",
-          "value": 4.0,
+          "value": 4.2,
           "operation": "ADDITION"
         }
       ]
@@ -146,12 +146,12 @@
       "attributes": [
         {
           "id": "spell_power:arcane",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:fire",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -160,12 +160,12 @@
       "attributes": [
         {
           "id": "generic.max_health",
-          "value": 6.0,
+          "value": 6.3,
           "operation": "ADDITION"
         },
         {
           "id": "generic.armor_toughness",
-          "value": 1.0,
+          "value": 1.05,
           "operation": "ADDITION"
         }
       ]
@@ -174,12 +174,12 @@
       "attributes": [
         {
           "id": "spell_power:healing",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:lightning",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -188,17 +188,17 @@
       "attributes": [
         {
           "id": "spell_power:arcane",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:critical_chance",
-          "value": 0.03,
+          "value": 0.0315,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:haste",
-          "value": 0.03,
+          "value": 0.0315,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -217,7 +217,7 @@
       "attributes": [
         {
           "id": "generic.attack_speed",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -226,17 +226,17 @@
       "attributes": [
         {
           "id": "spell_power:generic",
-          "value": 0.06,
+          "value": 0.063,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:critical_chance",
-          "value": 0.03,
+          "value": 0.0315,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:haste",
-          "value": 0.03,
+          "value": 0.0315,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -245,7 +245,7 @@
       "attributes": [
         {
           "id": "generic.max_health",
-          "value": 4.0,
+          "value": 4.2,
           "operation": "ADDITION"
         }
       ]
@@ -254,12 +254,12 @@
       "attributes": [
         {
           "id": "spell_power:healing",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:lightning",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -268,7 +268,7 @@
       "attributes": [
         {
           "id": "generic.attack_damage",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -277,12 +277,12 @@
       "attributes": [
         {
           "id": "spell_power:healing",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:lightning",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -311,17 +311,17 @@
       "attributes": [
         {
           "id": "ranged_weapon:damage",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "generic.movement_speed",
-          "value": 0.1,
+          "value": 0.105,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "ranged_weapon:haste",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -330,12 +330,12 @@
       "attributes": [
         {
           "id": "spell_power:arcane",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:fire",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -344,12 +344,12 @@
       "attributes": [
         {
           "id": "spell_power:healing",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:haste",
-          "value": 0.06,
+          "value": 0.063,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -358,12 +358,12 @@
       "attributes": [
         {
           "id": "spell_power:arcane",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:fire",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -372,7 +372,7 @@
       "attributes": [
         {
           "id": "generic.attack_damage",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -381,12 +381,12 @@
       "attributes": [
         {
           "id": "generic.attack_damage",
-          "value": 0.12,
+          "value": 0.126,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "generic.knockback_resistance",
-          "value": 0.1,
+          "value": 0.105,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -395,12 +395,12 @@
       "attributes": [
         {
           "id": "spell_power:healing",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:haste",
-          "value": 0.06,
+          "value": 0.063,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -409,7 +409,7 @@
       "attributes": [
         {
           "id": "generic.attack_damage",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -418,7 +418,7 @@
       "attributes": [
         {
           "id": "generic.armor",
-          "value": 1.0,
+          "value": 1.05,
           "operation": "ADDITION"
         }
       ]
@@ -427,17 +427,17 @@
       "attributes": [
         {
           "id": "ranged_weapon:damage",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "ranged_weapon:velocity",
-          "value": 0.5,
+          "value": 0.525,
           "operation": "ADDITION"
         },
         {
           "id": "ranged_weapon:haste",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -456,7 +456,7 @@
       "attributes": [
         {
           "id": "generic.attack_speed",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -465,7 +465,7 @@
       "attributes": [
         {
           "id": "ranged_weapon:damage",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -474,7 +474,7 @@
       "attributes": [
         {
           "id": "generic.armor",
-          "value": 0.5,
+          "value": 0.525,
           "operation": "ADDITION"
         }
       ]
@@ -483,12 +483,12 @@
       "attributes": [
         {
           "id": "spell_power:frost",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:soul",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -517,17 +517,17 @@
       "attributes": [
         {
           "id": "generic.attack_speed",
-          "value": 0.06,
+          "value": 0.063,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "generic.attack_damage",
-          "value": 0.06,
+          "value": 0.063,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "generic.movement_speed",
-          "value": 0.1,
+          "value": 0.105,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -536,7 +536,7 @@
       "attributes": [
         {
           "id": "generic.attack_damage",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -560,7 +560,7 @@
       "attributes": [
         {
           "id": "generic.attack_damage",
-          "value": 0.15,
+          "value": 0.1575,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -569,12 +569,12 @@
       "attributes": [
         {
           "id": "spell_power:healing",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:lightning",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -583,12 +583,12 @@
       "attributes": [
         {
           "id": "spell_power:frost",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:soul",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -597,12 +597,12 @@
       "attributes": [
         {
           "id": "spell_power:frost",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:soul",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -611,7 +611,7 @@
       "attributes": [
         {
           "id": "ranged_weapon:damage",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -620,17 +620,17 @@
       "attributes": [
         {
           "id": "spell_power:arcane",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:critical_chance",
-          "value": 0.03,
+          "value": 0.0315,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:haste",
-          "value": 0.03,
+          "value": 0.0315,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -639,17 +639,17 @@
       "attributes": [
         {
           "id": "spell_power:frost",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:haste",
-          "value": 0.03,
+          "value": 0.0315,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:critical_damage",
-          "value": 0.1,
+          "value": 0.105,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -658,17 +658,17 @@
       "attributes": [
         {
           "id": "spell_power:fire",
-          "value": 0.08,
+          "value": 0.084,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:critical_chance",
-          "value": 0.03,
+          "value": 0.0315,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:critical_damage",
-          "value": 0.1,
+          "value": 0.105,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -677,12 +677,12 @@
       "attributes": [
         {
           "id": "spell_power:arcane",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "spell_power:fire",
-          "value": 0.04,
+          "value": 0.042,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -711,17 +711,17 @@
       "attributes": [
         {
           "id": "generic.attack_speed",
-          "value": 0.06,
+          "value": 0.063,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "generic.attack_damage",
-          "value": 0.06,
+          "value": 0.063,
           "operation": "MULTIPLY_BASE"
         },
         {
           "id": "generic.movement_speed",
-          "value": 0.1,
+          "value": 0.105,
           "operation": "MULTIPLY_BASE"
         }
       ]
@@ -730,7 +730,7 @@
       "attributes": [
         {
           "id": "generic.luck",
-          "value": 1.0,
+          "value": 1.05,
           "operation": "ADDITION"
         }
       ]
@@ -754,7 +754,7 @@
       "attributes": [
         {
           "id": "generic.attack_damage",
-          "value": 0.15,
+          "value": 0.1575,
           "operation": "MULTIPLY_BASE"
         }
       ]

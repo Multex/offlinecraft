@@ -490,10 +490,6 @@ file = "config/immersive_aircraft.json"
 hash = "bbf39a21c80cd1a3713cc9d59468c8ac78e92fd30681b9ff147ac3f8a3ba0176"
 
 [[files]]
-file = "config/immersive_paintings.json"
-hash = "65503c4720dd1017227041ee6ce26650a75a123af7331d66c5fac0a2cdace94c"
-
-[[files]]
 file = "config/immersive_pillagers.json"
 hash = "845bd89998d299149792394daf32aaeec9356b1397bd20a08492d1c6de13d5e4"
 
@@ -576,7 +572,7 @@ hash = "729cd9f0817c7870e5c22d77b4db4b5f98d78c86c6f3214dcb777f5e720ee703"
 
 [[files]]
 file = "config/jewelry/items_v8.json"
-hash = "02133d1d1217d9044876e6f4f7b65193e6a489e7c2fddaf5e4b62e7e47c8ab99"
+hash = "1b9e997e40cc23ec4ff7872488d35680a2390d31524b6870e0a47260a6dc3ac3"
 
 [[files]]
 file = "config/jewelry/villages.json"
@@ -604,7 +600,7 @@ hash = "cb33d48e8c3d60d977d6957a29baad2b219b447cdf2c7bcb3f9cb93961df4c50"
 
 [[files]]
 file = "config/majruszsdifficulty.json"
-hash = "f0a77c6954aca889985ff359530ef18fe284527d6577d56b40074dc04f2f2115"
+hash = "2137e4d0f344237f2cbd26d4eeaa86ae27e5e36839e0da2d6bfaae8aac216477"
 
 [[files]]
 file = "config/matlib/matlib.properties"
@@ -1201,6 +1197,11 @@ hash = "f2cfd748f6563a086f3194561b54e02728d26d1d53584fbb5ca0901baa4c229e"
 metafile = true
 
 [[files]]
+file = "mods/attributefix.pw.toml"
+hash = "1af0f2515f459bc59ac0f489ef94bf2d6e0453e57831d5711c64da695929bde9"
+metafile = true
+
+[[files]]
 file = "mods/attributes.pw.toml"
 hash = "8e48eaef578cb2c42a8ca7135fef522c73dee071209aac49083482526ca2975a"
 metafile = true
@@ -1666,11 +1667,6 @@ hash = "40b14e7ecf430e5f5d2dc4098c19ffaec57f738b5262f149c3e44615a608a9c0"
 metafile = true
 
 [[files]]
-file = "mods/immersive-paintings.pw.toml"
-hash = "24545661045627a8badd9ce705979a85cb1d0d32ff95f4de4ebbbf5e5d503cc7"
-metafile = true
-
-[[files]]
 file = "mods/immersive-pillagers.pw.toml"
 hash = "24994880c2e8d035423673a9bbef3b517048150208f5998c0599908daaedfb22"
 metafile = true
@@ -2096,6 +2092,11 @@ hash = "3e2d7a46dc4d6a3eb0679c64588b31c217a4ed35b661de2a70e7cf979f2342e4"
 metafile = true
 
 [[files]]
+file = "mods/soulslike-weaponry.pw.toml"
+hash = "751966b115a05b55a27f0300218f9f67202892947be704a46ac388513c568333"
+metafile = true
+
+[[files]]
 file = "mods/sound-physics-remastered.pw.toml"
 hash = "aa662713661e95a7fdd6bd4fc3bb8231a615dc144b7825fde504355dc0698a31"
 metafile = true
@@ -2317,8 +2318,12 @@ file = "moonlight-global-datapacks/kannodi-fishing/data/kannodi_fishing/loot_tab
 hash = "dff482c77ceca908244da62e51a3645866743418b0eb54d34b66a591124508a2"
 
 [[files]]
+file = "moonlight-global-datapacks/kannodi-fishing/data/kannodi_fishing/loot_tables/fishing/jewelry.json"
+hash = "5d5f075ad21ec167b6663ef9329d3f4e1d5d42d16532ad3eed1a070606b2b514"
+
+[[files]]
 file = "moonlight-global-datapacks/kannodi-fishing/data/minecraft/loot_tables/gameplay/fishing.json"
-hash = "df06659bb49b2334fcab149a1e7770b8c0658a60ee4968eeb08293119754a709"
+hash = "74508fc74fe4219da166e736316243ce8b08b69eff12301e6831f60017f3c8bf"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-fishing/pack.mcmeta"

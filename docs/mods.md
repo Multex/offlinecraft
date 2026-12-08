@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **230 jars** (**150 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 194 Modrinth + 36 CurseForge)
+- **Instalados actualmente (`✅`):** **231 jars** (**151 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 195 Modrinth + 36 CurseForge)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -121,7 +121,6 @@
 | Supplementaries | `3.1.45` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA`/`ISS` |
 | Amendments | `2.2.6` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA` |
 | Diagonal Fences | `v8.1.5-1.20.1-Forge` | Ambos | ✅ | Dep: `Puzzles Lib` ✅ — embebe `Diagonal Blocks`; añade bloques nuevos |
-| Immersive Paintings | `0.6.13+1.20.1` | Ambos | ✅ | Sin deps — limitar `maxUserImages`/`maxUserImageWidth`/`maxPaintingResolution` en `config/immersive_paintings.json` y probar render con `Embeddium` |
 
 ---
 
@@ -141,7 +140,7 @@
 
 ---
 
-## 7. Combate / Equipamiento / Accesorios (22)
+## 7. Combate / Equipamiento / Accesorios (23)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -158,7 +157,7 @@
 | Reliquified Artifacts | `0.5` | Ambos | ✅ | Deps: `Relics`, `Artifacts`, `Curios API`, `OctoLib` — reescribe ~35% de Artifacts |
 | Elytra Slot | `6.4.4+1.20.1` | Ambos | ✅ | Deps: `Curios API`, `Caelus API` |
 | Charm of Undying | `6.5.0+1.20.1` | Ambos | ✅ | Dep: `Curios API` |
-| Gliders | `1.2.0` | Ambos | ✅ | Embebe `PalladiumCore` + `playerAnimator` (arrancó sin conflictos) |
+| Gliders | `1.2.0` | Ambos | ✅ | Embebe `PalladiumCore` + `playerAnimator` (arrancó sin conflictos) Netherite y diamante indestructibles (KubeJS `gliders_fire_resistant.js`). |
 | Jewelry (RPG Series) | `2.4.0+1.20.1` | Ambos | ✅ | Deps: `Spell Power Attributes`, `Structure Pool API` |
 | Cult of Azazel | `1.1.4.12` | Ambos | ✅ | Lote 12 — CurseForge (`modId` `netherman`) — estructura tipo mansión en el Nether; dep. obligatoria de `Wrath of Paimon`. Sin deps propias |
 | Entropy Lib / Cosmic Entropy | `0.0.2` | Ambos | ✅ | Lote 12 — CurseForge (`modId` `cosmicentropy`) — framework de shaders/luces/partículas; dep. obligatoria de `Wrath of Paimon` (`[0.0.1,)`). Exige Forge `[47.4.10,48)` |
@@ -167,6 +166,7 @@
 | Cult of Azazel: Wrath of Paimon | `0.0.3` | Ambos | ✅ | Lote 12 — CurseForge — addon de `Cult of Azazel` (Paimon, misiones, recompensas, castillo); requiere `geckolib [4.4.9,5.0.0)` ✓, `netherman` y `cosmicentropy` |
 | Devourer of Gods | `1.2.0-hotfix1` | Ambos | ✅ | Lote 12 — CurseForge (`modId` `dog`) — jefe de Terraria Calamity; requiere `geckolib [4.8,5.0)` ✓ y `cloth_config` opcional. Incompat con `Entity Culling` (5 entidades en whitelist) |
 | Cosmetic Armor Reworked | `1.20.1-v1a` | Ambos | ✅ | CurseForge (`modId` `cosmeticarmorreworked`) — set visual + funcional y armadura oculta en la skin; sin deps propias (solo `forge [47,)`). Tecla `cos.key.opencosarmorinventory` |
+| Marium's Soulslike Weaponry | `1.4.10-1.20.1-forge` | Ambos | ✅ | Armas estilo Soulslike. Deps: `Geckolib` ✅, `AttributeFix` ✅, `Ranged Weapon API` ✅ |
 
 ---
 
@@ -273,7 +273,7 @@
 
 ## 12. Librerías / APIs y dependencias
 
-### Instaladas actualmente (52)
+### Instaladas actualmente (53)
 | Mod | Versión 1.20.1 | Lado | Estado | Usado por |
 | :--- | :--- | :--- | :--- | :--- |
 | Collective | `8.88` | Ambos | ✅ | `Villager Names` |
@@ -313,6 +313,7 @@
 | Armor Model API | `1.0.0+1.20.1` | Ambos | ✅ | `Archers`, `Rogues & Warriors`, `Wizards`, `Paladins & Priests` |
 | Structure Pool API | `1.2.1+1.20.1` | Ambos | ✅ | `Jewelry`, `Archers`, `Rogues & Warriors`, `Wizards`, `Paladins & Priests` |
 | Ranged Weapon API | `2.3.4+1.20.1` | Ambos | ✅ | `Archers` (opcional en `Jewelry` y `Relics RPG`) |
+| AttributeFix | `21.0.5` | Ambos | ✅ | Dep de `Marium's Soulslike Weaponry` (`[21.0.4,)`) |
 | Shield API | `2.2.0+1.20.1` | Ambos | ✅ | `Paladins & Priests` |
 | Pufferfish's Attributes | `0.8.4` | Ambos | ✅ | `Default Skill Trees`, `Iron's Dynamic Skill Trees`, `Skill Tree (RPG Series)` |
 | Pufferfish's Unofficial Additions | `2.2.4` | Ambos | ✅ | `Iron's Spells Dynamic Skill Trees` |
