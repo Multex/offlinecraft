@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **222 jars** (**142 Ambos** · **38 Solo Cliente** · **42 Solo Server**)
+- **Instalados actualmente (`✅`):** **224 jars** (**144 Ambos** · **38 Solo Cliente** · **42 Solo Server**)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -405,7 +405,7 @@ Instalados por Kannodi desde Prism y empaquetados con `packwiz` (mismas versione
 
 ## 18. Lote 10 — Kannodi (2026-12-07)
 
-Añadidos para pruebas de combate y QoL (**3 mods**; quitados `Equipable Lanterns`, `Radiant Gear` y `kannodi-luces`): recuento 214 → **215** (hoy **222** tras quitar `Nyf's Quivers` en §19, añadir `Stardew Fishing` en §20, la cadena de jefes en §21 y *Mofu's Subnauticraft* en §22).
+Añadidos para pruebas de combate y QoL (**3 mods**; quitados `Equipable Lanterns`, `Radiant Gear` y `kannodi-luces`): recuento 214 → **215** (hoy **224** tras quitar `Nyf's Quivers` en §19, añadir `Stardew Fishing` en §20, la cadena de jefes en §21 y el lote de mobs en §22).
 
 | Mod | Fuente | Lado | Sección |
 | :--- | :--- | :--- | :--- |
@@ -456,14 +456,15 @@ Cuatro mods pedidos por Kannodi; dos de ellos arrastran dependencias obligatoria
 
 ---
 
-## 22. Mofu's Subnauticraft (2026-12-07)
+## 22. Lote 13 — Mobs de Kannodi (2026-12-07)
 
-Mod pedido por Kannodi (**1 mod**, sin dependencias). Recuento 221 → **222** (**142 Ambos** · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 29 CurseForge).
+Dos mods de mobs pedidos por Kannodi; uno arrastra una librería obligatoria, así que se instala la cadena completa (**3 mods**). Recuento 221 → **224** (**144 Ambos** · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 31 CurseForge).
 
 | Mod | Versión | Fuente | Lado | Sección | Notas |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Mofu's Subnauticraft | `1.0.2` | CurseForge | Ambos | 7 | `modId` **subnauticraft** (MCreator). Trae el *Seamoth*, leviatanes (*Reaper* y *Ghost*), coleccionista y estructuras del océano. Sin dependencias (solo `minecraft [1.20.1]`). **Incompat con Entity Culling**: se añadieron sus 15 entidades a `config/entityculling.json` (render y tick). |
+| Hedge's Bestiary | `1.1.6` | CurseForge | Ambos | 9 | `modId` **hedges_bestiary**. Bestiario de criaturas con monturas y combate. Sin deps propias (solo `forge` y `minecraft [1.20.1]`). Tecla `key.hedges_bestiary.mountSpecialKey`. |
+| Spectacular Mobs of Peligoro (Legacy) | `1.0.2` | CurseForge | Ambos | 9 | `modId` **smop**. Mobs espectaculares de Peligoro. Requiere `deluxelib` `[1.0.3,1.1)` (el pack trae 1.0.3). Teclas `key.smop.descend`, `key.smop.open_inventory`, `key.smop.toggle_hitboxes`. |
+| Deluxe_Lib | `1.0.3` | CurseForge | Ambos | 12 | `modId` **deluxelib**. Librería de animación, IA, combate y render de Darkblade. Dependencia obligatoria de *SMOP*. Sin deps propias. |
 
-- Archivo: `subnauticraft-1.0.2-forge-1.20.1.jar` (`file-id` 8519640, `project-id` 1538403; SHA-1 `87b1cf2a53c86e23df54ae46d3352c26818e8699`).
-- Teclas nuevas: `key.subnauticraft.seamoth_forward` / `seamoth_up` / `seamoth_down` (controles del Seamoth).
-- Dependencias verificadas en `META-INF/mods.toml` (solo `minecraft [1.20.1]`, `side=BOTH`); hash SHA-1 comprobado tras copiar a `mods/`.
+- Archivos: `hedges_bestiary-1.1.6-forge.jar` (`file-id` 9521248, `project-id` 1689358; SHA-1 `7b996574c169f740343f56120db608524330d734`), `smop-1.0.2-1.20.1.jar` (`file-id` 9926190, `project-id` 1671283; SHA-1 `48a9ad16fda554e775e10b11d95db061d667660c`), `deluxelib-1.0.3-1.20.1.jar` (`file-id` 9926061, `project-id` 1594910; SHA-1 `4be3115c2c4d57f3c00f84d9f49d02c388bc3b56`).
+- Dependencias verificadas en `META-INF/mods.toml`; hashes SHA-1 comprobados tras copiar a `mods/`.

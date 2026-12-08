@@ -252,6 +252,10 @@ file = "config/continuity.json"
 hash = "00267a602028cbb037dcb0b5f803db31bed284235ca9c1ea189ad4179311a2f4"
 
 [[files]]
+file = "config/cosmicentropy-client.toml"
+hash = "c590acc23ceb97368e6d542e9bc5936dabb1def89ee57cb571ee191cc4f43ad1"
+
+[[files]]
 file = "config/create-client.toml"
 hash = "5b9ee8bee23d0f12b926567309802eed6f1f46a195726b2b034d692deb833b65"
 
@@ -308,6 +312,14 @@ file = "config/displaydelight-common.toml"
 hash = "f82396610cbc2b96a6be4dcbd03e9d4f36759083d45d31e362e61d79172c5880"
 
 [[files]]
+file = "config/dog-client.toml"
+hash = "1f5eb95855419933933f409565c8205886d5995c7b49cf78f5181d96e30a2e33"
+
+[[files]]
+file = "config/dog-common.toml"
+hash = "a9213eb1d8cc12129e478a77efd74b29266654253d9f7fdcb5b27c36f46c265e"
+
+[[files]]
 file = "config/dummmmmmy-client.toml"
 hash = "d5b71b436c0b6da3d474a125319fd3063589e0f41c25cc9d34dbdb1e23f466e2"
 
@@ -362,7 +374,7 @@ hash = "de624df4edcb84b74c71d976f68d388c889bba84985595821faa094b112b1422"
 
 [[files]]
 file = "config/entityculling.json"
-hash = "e28a6b350edaf6ed76f7833e1af27463c8dd99e83adf9945af424ee88882dc20"
+hash = "413b01685bc4683758681486221dac8fa53d9042609d8c3467336034ab50d60d"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
@@ -440,6 +452,10 @@ hash = "c9517fc0bbf4c4052db7689755ea94bef982dff968d59ab23f3b0c7212106b2d"
 [[files]]
 file = "config/fzzy_config/keybinds.toml"
 hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
+
+[[files]]
+file = "config/hadean_breathe-common.toml"
+hash = "da580e7c899c739e1d3dd89762fbf1aa14315dc82dcfac08c641b2a29575f604"
 
 [[files]]
 file = "config/horseman-client.toml"
@@ -523,7 +539,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "86729cb3affbef8ef2724bccac12381b982ba4b9d6da7722cc7882d7f15a9a68"
+hash = "97ed4649453805e5c8cf49d29c9387fa176d1fbdd3e63549b530de2e1c65622b"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -620,6 +636,10 @@ hash = "dceda831a1a2585df3fb5f3baae348eb43a7179ced0609a8a47869dfb0243d71"
 [[files]]
 file = "config/netherexp-common.toml"
 hash = "51bc660c2bb1d56f039f8f7e544c4f72e7277847f7269e18001bc09a95d9538e"
+
+[[files]]
+file = "config/netherman-common.toml"
+hash = "81195e6ce7b1fc10740c1d14477876e87466374f5a28db65536e6cbed4aacd8a"
 
 [[files]]
 file = "config/notenoughanimations.json"
@@ -890,6 +910,10 @@ file = "config/spell_power/enchantments.json"
 hash = "e9be824f9a870abc43b91392273980278dac502054256f9eaf6f5da877192eeb"
 
 [[files]]
+file = "config/stardew_fishing-client.toml"
+hash = "77c7abb6da5274ebb9503001729b4c43c074e937e333a355b4f5b06308de3280"
+
+[[files]]
 file = "config/structure_layout_optimizer.jsonc"
 hash = "8d65916d55009b95df3520f2ccca91e9c4f798214113e831aa5804a263458108"
 
@@ -940,6 +964,10 @@ hash = "7885b862b10bf4b14d3103909971114a736d14a52e4a7994ace0d66a2474c14c"
 [[files]]
 file = "config/visualworkbench-client.toml"
 hash = "090cf77a65d58c12bc3e95d79f04a1f81f8859dd46cc66b82e92fcf2e2a995f1"
+
+[[files]]
+file = "config/vzling-client.toml"
+hash = "a954db925e538906010421830ca746afd126b50a4b06700319b1c92c0702ab24"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -1255,6 +1283,11 @@ hash = "bd5044206dc78d8b5dba24aa8f64ef27f97da205e464ed678d818f2efa29c5a6"
 metafile = true
 
 [[files]]
+file = "mods/deluxe-lib.pw.toml"
+hash = "61eb93ecc78e3d2022eb318485b48feb2c363997e281393ad2297711921fa48b"
+metafile = true
+
+[[files]]
 file = "mods/devourer-of-gods.pw.toml"
 hash = "3278d977d4ba1b61e524a1f9ab8c81686c26094ae54012c769b54dd49df95b78"
 metafile = true
@@ -1457,6 +1490,11 @@ metafile = true
 [[files]]
 file = "mods/hadean-breathe.pw.toml"
 hash = "c9aa8cbcae16785222d5be2109ccb7960d00f97ce987f75329f53ea2c488d413"
+metafile = true
+
+[[files]]
+file = "mods/hedges-bestiary.pw.toml"
+hash = "e02bbb19286b7ddcb9410a828fb4feb3910cc42418c617be09c945c3aae7698c"
 metafile = true
 
 [[files]]
@@ -1905,6 +1943,11 @@ hash = "aa662713661e95a7fdd6bd4fc3bb8231a615dc144b7825fde504355dc0698a31"
 metafile = true
 
 [[files]]
+file = "mods/spectacular-mobs-of-peligro.pw.toml"
+hash = "1e710ff33b09f825627b8a6cccb41d555e72c22f2f0ca9ca99d876588b9a983a"
+metafile = true
+
+[[files]]
 file = "mods/spell-engine.pw.toml"
 hash = "eafacb7b5d7250b79bba3e5e1f901f004556450f312ca7ad0be466a307a73546"
 metafile = true
@@ -1932,11 +1975,6 @@ metafile = true
 [[files]]
 file = "mods/studious-keybinds.pw.toml"
 hash = "7bd948dabf14dc5a7eee97ca2c68aa7df5ca0063e5e7031a2b19aca9cc95d655"
-metafile = true
-
-[[files]]
-file = "mods/subnauticraft.pw.toml"
-hash = "89974b6671cad184e7f1c890032f9c4bb39bd1de5a88951078413b7337835ae8"
 metafile = true
 
 [[files]]
