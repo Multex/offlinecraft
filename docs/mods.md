@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **214 jars** (**135 Ambos** · **38 Solo Cliente** · **41 Solo Server**)
+- **Instalados actualmente (`✅`):** **222 jars** (**142 Ambos** · **38 Solo Cliente** · **42 Solo Server**)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -122,7 +122,7 @@
 
 ---
 
-## 6. Comida / Agricultura (8)
+## 6. Comida / Agricultura / Pesca (9)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -134,14 +134,17 @@
 | Ocean's Delight | `1.0.2-1.20` | Ambos | ✅ | Dep: `Farmer's Delight` — ⚠️ textura faltante en `guardian_soup` |
 | Display Delight | `1.7.0` | Ambos | ✅ | Dep: `Farmer's Delight` — variante normal instalada |
 | Brewin' and Chewin' | `1.20.1-3.2.1` | Ambos | ✅ | Dep: `Farmer's Delight` ✅ — barriles, bebidas y quesos |
+| Stardew Fishing | `3.9` | Ambos | ✅ | Lote 11 — CurseForge, sin deps — minijuego de pesca estilo *Stardew Valley* (integración opcional con *Aquaculture*, *Tide*, *Quality Food* y *Nether Depths Upgrade* si están) |
 
 ---
 
-## 7. Combate / Equipamiento / Accesorios (14)
+## 7. Combate / Equipamiento / Accesorios (15)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
-| Equipable Lanterns | `1.0.0` | Ambos | ✅ | Lote 8 — faroles de cinturón (slot `belt` de `Curios`, visibles); luz con `Radiant Gear` + `Sodium Dynamic Lights` + resource pack `kannodi-luces` (activarlo a mano) |
+| Dynamic Lantern | `2.0.0-mc1.20.1` | Ambos | ✅ | Lote 10 — CurseForge — Deps: `Curios API` ✅, `Architectury` ✅ — farol vanilla en la cintura con físicas y soporte de shaders/luz dinámica |
+| Responsive Shields | `2.3` | Solo Server | ✅ | Lote 10 — sin deps — elimina el delay de 5 ticks al levantar escudo; en `scripts/server-only-mods.txt` |
+| Cut Through | `8.0.2` | Solo Cliente | ✅ | Lote 10 — Dep: `Puzzles Lib` ✅ — permite golpear mobs a través de bloques sin colisión (ej. pasto alto) |
 | Vanilla+ Tools | `1.20-1.0.4` | Ambos | ✅ | Lote 8 — CurseForge, sin deps — martillos/excavadoras 3×3 estilo vanilla |
 | Simply Swords | `1.70.2-1.20.1` | Ambos | ✅ | Deps: `Architectury`, `Fzzy Config`, `Kotlin for Forge`, `Simply Tooltips` |
 | Better Combat | `1.9.0+1.20.1` | Ambos | ✅ | Combate/animaciones elegido junto a `Simply Swords` |
@@ -153,7 +156,6 @@
 | Elytra Slot | `6.4.4+1.20.1` | Ambos | ✅ | Deps: `Curios API`, `Caelus API` |
 | Charm of Undying | `6.5.0+1.20.1` | Ambos | ✅ | Dep: `Curios API` |
 | Gliders | `1.2.0` | Ambos | ✅ | Embebe `PalladiumCore` + `playerAnimator` (arrancó sin conflictos) |
-| Nyf's Quivers | `1.0.1` | Ambos | ✅ | Dep: `Curios API` — build de ago-2023 (sin updates recientes en Forge 1.20.1) |
 | Jewelry (RPG Series) | `2.4.0+1.20.1` | Ambos | ✅ | Deps: `Spell Power Attributes`, `Structure Pool API` |
 
 ---
@@ -266,7 +268,6 @@
 | EpheroLib | `1.2.0` | Ambos | ✅ | `Croptopia` (Lote 9) |
 | Cristel Lib | `1.1.6` | Solo Server | ✅ | `Towns and Towers` (Lote 9) |
 | Sodium Options API | `1.0.10` | Solo Cliente | ✅ | `Sodium Dynamic Lights` (Lote 8) |
-| Radiant Gear | `2.2.0+1.20.1` | Solo Cliente | ✅ | `Equipable Lanterns` (Lote 8) — dep: `Curios`; puente Curios → luz dinámica (`Sodium Dynamic Lights`) |
 | Melody | `1.0.3` | Solo Cliente | ✅ | `FancyMenu` (Lote 7) |
 | Forgified Fabric API | `0.92.6+1.11.15+1.20.1` | Solo Cliente | ✅ | `Continuity` |
 | MatLib | `1.0.2` | Solo Cliente | ✅ | `Enhanced Block Entities Reloaded` |
@@ -277,16 +278,16 @@
 | Integrated Patches | `1.3.0` | Solo Server | ✅ | Fixes worldgen de `Integrated API` (`IDA` / `ISS`) |
 | Lithostitched | `1.4.12` | Solo Server | ✅ | `CTOV ≥3.4.4` *(inofensivo con `CTOV 3.3.3`)* |
 | Moog's Structure Lib | `4.1.0` | Solo Server | ✅ | `MVS - Moog's Voyager Structures` |
-| Architectury | `9.2.14` | Ambos | ✅ | `Not Enough Recipe Book`, `OctoLib`, `Artifacts`, `Simply Swords`, `Custom Nether Portals`, `Cave Dust` |
+| Architectury | `9.2.14` | Ambos | ✅ | `Not Enough Recipe Book`, `OctoLib`, `Artifacts`, `Simply Swords`, `Custom Nether Portals`, `Cave Dust`, `Dynamic Lantern` |
 | Cupboard | `1.20.1-4.2` | Ambos | ✅ | `Connectivity`, `Farsight`, `Fast Async World Save`, `Smooth Chunk Save`, `Chunk Sending` |
 | GeckoLib 4 | `4.8.6` | Ambos | ✅ | `YUNG's Cave Biomes`, `Whimsy Deco`, `Fantasy Armor`, `Iron's Spells`, `Enderman Overhaul`, `Ribbits`, `Born in Chaos`, `P.E.K.K.A. Craft` |
 | OctoLib | `0.5.0.2` | Ambos | ✅ | `Not Enough Recipe Book`, `Relics`, `Reliquified Artifacts` |
 | Placebo | `8.6.3` | Ambos | ✅ | `Fast Suite`, `Gateways to Eternity` |
-| Puzzles Lib | `8.1.36` | Ambos | ✅ | `Easy Magic`, `Visual Workbench`, `Illager Invasion`, `Climate Rivers`, `Death Finder` (`puzzlesaccessapi` embebida) |
+| Puzzles Lib | `8.1.36` | Ambos | ✅ | `Easy Magic`, `Visual Workbench`, `Illager Invasion`, `Climate Rivers`, `Death Finder`, `Cut Through` (`puzzlesaccessapi` embebida) |
 | Resourceful Lib | `2.1.29` | Ambos | ✅ | `Friends & Foes`, `Enderman Overhaul` |
 | TerraBlender | `3.0.1.11` | Ambos | ✅ | `YUNG's Cave Biomes`, `Climate Rivers`, `Regions Unexplored` |
 | YUNG's API | `1.20-Forge-4.0.6` | Ambos | ✅ | 14 mods de YUNG + `Ribbits` (en cliente por `Cave Biomes`, `Menu Tweaks` y `Ribbits`) |
-| Curios API | `5.14.1+1.20.1` | Ambos | ✅ | `Artifacts`, `Relics`, `Reliquified Artifacts`, `Elytra Slot`, `Charm of Undying`, `Iron's Spells`, `Nyf's Quivers` |
+| Curios API | `5.14.1+1.20.1` | Ambos | ✅ | `Artifacts`, `Relics`, `Reliquified Artifacts`, `Elytra Slot`, `Charm of Undying`, `Iron's Spells`, `Dynamic Lantern` |
 | Cloth Config | `11.1.136` | Ambos | ✅ | `Combat Roll`, `Artifacts`, `Spell Engine` |
 | playerAnimator | `1.0.2-rc1+1.20` | Ambos | ✅ | `Iron's Spells`, `Spell Engine`, `Combat Roll` |
 | Balm | `7.3.44` | Ambos | ✅ | `Waystones` |
@@ -382,7 +383,7 @@ Añadidos con el CLI de `packwiz`: **5 mods + 1 librería** (+1 mod y 1 librerí
 | Skin Restorer `2.11.1+1.20-forge` | Modrinth | Solo Server *(en `scripts/server-only-mods.txt`)* | 4 |
 | Immersive Melodies `0.8.6+1.20.1` | Modrinth | Ambos | 3 |
 | P.E.K.K.A. Craft `1.1-1.20.1` | CurseForge | Ambos | 9 |
-| Equipable Lanterns `1.0.0` + Radiant Gear `2.2.0` *(+ resource pack `kannodi-luces`)* | Modrinth | Ambos · Solo Cliente | 7 · 12 |
+| Equipable Lanterns `1.0.0` + Radiant Gear `2.2.0` *(+ resource pack `kannodi-luces`)* | Modrinth | Ambos · Solo Cliente | *(quitados luego)* |
 
 ---
 
@@ -399,3 +400,70 @@ Instalados por Kannodi desde Prism y empaquetados con `packwiz` (mismas versione
 | Dungeons and Taverns `3.0.3.f` | Modrinth | Solo Server | 11 |
 | Integrated Stronghold `1.1.1` | Modrinth | Solo Server | 11 |
 | Ragdollified `1.1.1-hotfix` | Modrinth | Ambos | 3 |
+
+---
+
+## 18. Lote 10 — Kannodi (2026-12-07)
+
+Añadidos para pruebas de combate y QoL (**3 mods**; quitados `Equipable Lanterns`, `Radiant Gear` y `kannodi-luces`): recuento 214 → **215** (hoy **222** tras quitar `Nyf's Quivers` en §19, añadir `Stardew Fishing` en §20, la cadena de jefes en §21 y *Mofu's Subnauticraft* en §22).
+
+| Mod | Fuente | Lado | Sección |
+| :--- | :--- | :--- | :--- |
+| Responsive Shields `2.3` | Modrinth | Solo Server | 7 |
+| Cut Through `8.0.2` | Modrinth | Solo Cliente | 7 |
+| Dynamic Lantern `2.0.0-mc1.20.1` | CurseForge | Ambos | 7 |
+
+---
+
+## 19. Quitados — Kannodi (2026-12-07)
+
+| Mod | Versión | Fuente | Motivo |
+| :--- | :--- | :--- | :--- |
+| Nyf's Quivers | `1.0.1` | Modrinth | Redundante: *Archers* ya trae su propio carcaj (`data/archers/tags/items/quivers.json`, `QuiverCurioItem`). Recuento 215 → **214**. |
+
+Se eliminaron también `config/nyfsquiver-client.toml` y `config/nyfsquiver-common.toml`, y las 3 teclas `keys.nyfsquiver.*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (`H` queda libre).
+
+---
+
+## 20. Lote 11 — Kannodi (2026-12-07)
+
+| Mod | Versión | Fuente | Lado | Sección | Notas |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Stardew Fishing | `3.9` | CurseForge | Ambos | 6 | Minijuego de pesca inspirado en *Stardew Valley*; sin dependencias obligatorias. Recuento 214 → **215** (135 Ambos · 38 Solo Cliente · 42 Solo Server). |
+
+- Archivo: `mods/stardew_fishing-3.9-1.20.1.jar` (`file-id` `9695555`, `project-id` `1066037`); descarga automática desde CurseForge verificada.
+- Genera al primer arranque `config/stardew_fishing-server.toml` y `config/stardew_fishing-client.toml` (aún no versionados; se añaden cuando se pruebe en juego).
+- Nueva tecla `key.stardew_fishing.minigame_button` (entrada del minijuego, por defecto clic izquierdo; ver [keybinds.md](./keybinds.md)).
+
+---
+
+## 21. Lote 12 — Jefes de Kannodi (2026-12-07)
+
+Cuatro mods pedidos por Kannodi; dos de ellos arrastran dependencias obligatorias, así que se instala la cadena completa (**6 mods**). Recuento 215 → **221** (**141 Ambos** · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 28 CurseForge).
+
+| Mod | Versión | Fuente | Lado | Sección | Notas |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Cult of Azazel | `1.1.4.12` | CurseForge | Ambos | 7 | `modId` **netherman**; estructura tipo mansión en el Nether. Dependencia obligatoria de *Wrath of Paimon*. Sin deps propias. |
+| Entropy Lib / Cosmic Entropy | `0.0.2` | CurseForge | Ambos | 7 | `modId` **cosmicentropy**; framework de shaders/luces/partículas. Dependencia obligatoria de *Wrath of Paimon* (`[0.0.1,)`). Exige Forge `[47.4.10,48)` → **47.4.28** OK. |
+| VzlingLib | `0.98.8` | Modrinth | Ambos | 7 | `modId` **vzling**; librería de Vzling. Dependencia obligatoria de *Hadean Breathe* (`[0.98.8,)`). Sin deps propias. |
+| Hadean Breathe | `0.25.7` | CurseForge | Ambos | 7 | Jefes del Nether. Requiere `vzling` ≥ 0.98.8 (VzlingLib). |
+| Cult of Azazel: Wrath of Paimon | `0.0.3` | CurseForge | Ambos | 7 | Addon de *Cult of Azazel* (Paimon, misiones, recompensas, castillo). Requiere `geckolib` `[4.4.9,5.0.0)` (pack tiene 4.8.6 ✓), `netherman` y `cosmicentropy`. |
+| Devourer of Gods (DoG) | `1.2.0` (hotfix1) | CurseForge | Ambos | 7 | Jefe *DoG* de Terraria Calamity (`modId` **dog**). Requiere `geckolib` `[4.8,5.0)` (4.8.6 ✓) y `cloth_config` opcional `[11.0,12.0)` (11.1.136 ✓). **Incompat con Entity Culling**: se añadieron sus 5 entidades a `config/entityculling.json` (render y tick). |
+
+- Archivos: `cultofazazelforge-1.1.4.12.jar` (`file-id` 8655335), `cosmicentropy-forge-1.20.1-0.0.2.jar` (`file-id` 9653174), `vzling-0.98.8-1.20.1-forge.jar` (Modrinth `mIKxdWeC`), `hadean_breathe-0.25.7-1.20.1-forge.jar` (`file-id` 9154096), `wrathofpaimon-0.0.3.jar` (`file-id` 9670595), `dog-1.2.0-hotfix1.jar` (`file-id` 9517811, `project-id` 1630975).
+- **Nota sobre `dog`:** el proyecto `dog` (`1630975`) *es* Devourer of Gods. cfwidget lo confunde con un mod antiguo de 1.15.2 (`project 393409`), así que se añadió por **id de proyecto**, no por slug.
+- Dependencias verificadas leyendo `META-INF/mods.toml` de cada jar; hashes SHA-1/SHA-512 comprobados tras copiar a `mods/`.
+
+---
+
+## 22. Mofu's Subnauticraft (2026-12-07)
+
+Mod pedido por Kannodi (**1 mod**, sin dependencias). Recuento 221 → **222** (**142 Ambos** · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 29 CurseForge).
+
+| Mod | Versión | Fuente | Lado | Sección | Notas |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Mofu's Subnauticraft | `1.0.2` | CurseForge | Ambos | 7 | `modId` **subnauticraft** (MCreator). Trae el *Seamoth*, leviatanes (*Reaper* y *Ghost*), coleccionista y estructuras del océano. Sin dependencias (solo `minecraft [1.20.1]`). **Incompat con Entity Culling**: se añadieron sus 15 entidades a `config/entityculling.json` (render y tick). |
+
+- Archivo: `subnauticraft-1.0.2-forge-1.20.1.jar` (`file-id` 8519640, `project-id` 1538403; SHA-1 `87b1cf2a53c86e23df54ae46d3352c26818e8699`).
+- Teclas nuevas: `key.subnauticraft.seamoth_forward` / `seamoth_up` / `seamoth_down` (controles del Seamoth).
+- Dependencias verificadas en `META-INF/mods.toml` (solo `minecraft [1.20.1]`, `side=BOTH`); hash SHA-1 comprobado tras copiar a `mods/`.
