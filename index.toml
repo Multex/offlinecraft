@@ -17,15 +17,6 @@ file = "config/YungsCaveBiomes-forge-1_20_1.toml"
 hash = "1106f174658cdf06203205d51ddd9f2daaedc0266e904ec327f5d4aa6ec5e35e"
 
 [[files]]
-file = "config/ad_astra-client.jsonc"
-hash = "eff1be886673bc30e4dde7030f6970915c5c1c648d671f81bae5c941025705b3"
-preserve = true
-
-[[files]]
-file = "config/ad_astra.jsonc"
-hash = "52e9c20de34fd2fd4c0410697538922c8a63591da58117c40c88c681e08f7264"
-
-[[files]]
 file = "config/advancednetherite-client.toml"
 hash = "c8870680773d7de66be0c1d9e1fd6513444df339d10fa27502f8afb675d33308"
 
@@ -574,7 +565,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "b1625a8e38560c982261e161bd0c555b9830b3ddec005ad3247a18b672191faf"
+hash = "5c31d768e05dcaa03cf6a6a5973846b2335556f5c36807c5a63e5d8c66a82ab6"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -582,7 +573,7 @@ hash = "8657537a27c2baa882c8074daa02dbf9821e56eb57156b0641277e91eecb6acd"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "7b86717d2de64e1f162b8ee291bb58aebba4c06c9220085b8be0741679bdf288"
+hash = "4deae0bc0209a218cf7e213d53f5d2365c37431c0dfeca623e88aeebbcb9b14e"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -613,11 +604,6 @@ file = "config/lootr-common.toml"
 hash = "67a6571c1a4b6a371507cca4a71dceb710b8842d9aa1318a63751b4cf042d0a2"
 
 [[files]]
-file = "config/luxium-client.toml"
-hash = "b28656741eb98a4a8dbbcd1cc82f6b3e3ba30b0952b7a7a8c720af0cf941bbe8"
-preserve = true
-
-[[files]]
 file = "config/majruszlibrary.json"
 hash = "cb33d48e8c3d60d977d6957a29baad2b219b447cdf2c7bcb3f9cb93961df4c50"
 
@@ -628,10 +614,6 @@ hash = "f0a77c6954aca889985ff359530ef18fe284527d6577d56b40074dc04f2f2115"
 [[files]]
 file = "config/matlib/matlib.properties"
 hash = "cd017108d36b017276d841d2155df07c261260b3cb0751ca2ea8a722ac30cdd0"
-
-[[files]]
-file = "config/mca.json"
-hash = "20d11b5d18d089a073e352bd8ab0d323d56883e14fbfcf946f6d2468d4224a80"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -1179,11 +1161,6 @@ hash = "f986d94797b462c1997d27969bfacb25cb56b28ab0740077a9dfece019d281cf"
 metafile = true
 
 [[files]]
-file = "mods/ad-astra.pw.toml"
-hash = "d94f5fd662671e6f6f4bda5d89234aded7461a8a90d9f9fe3d5b8a7f17c25b54"
-metafile = true
-
-[[files]]
 file = "mods/advanced-netherite.pw.toml"
 hash = "23d1f02609141455a96cbe51a39992598616606aa10a82b199c77b0b99699fbe"
 metafile = true
@@ -1276,11 +1253,6 @@ metafile = true
 [[files]]
 file = "mods/borninchaos.pw.toml"
 hash = "f908d8ee3c83f1c9ec7a5f7170b750fa2834203beaf5226bf4116458e14b9f44"
-metafile = true
-
-[[files]]
-file = "mods/botarium.pw.toml"
-hash = "440a806e54d48cd4c5ef447ff8f1a6cd9a99d53d02ab90d50204be9b31c2f30d"
 metafile = true
 
 [[files]]
@@ -1819,11 +1791,6 @@ hash = "66bcfe786e6bbdee6f7ea0805ec3d2561b41285a5c77f1e465e80f4c2fd9200c"
 metafile = true
 
 [[files]]
-file = "mods/luxium.pw.toml"
-hash = "5901dfea1685cbbf26c14190fd721e60e04a7d07772727dd5e6447940c4fc809"
-metafile = true
-
-[[files]]
 file = "mods/majrusz-library.pw.toml"
 hash = "bc6a2458b8337e76c0636142242ef36f75ff13e65f977fdd81bb5cc823e5b360"
 metafile = true
@@ -1856,11 +1823,6 @@ metafile = true
 [[files]]
 file = "mods/midnightlib.pw.toml"
 hash = "467f78b797190cf249eeeed1814d6a6dbb5515d6f46f5fdb89139020095b3e44"
-metafile = true
-
-[[files]]
-file = "mods/minecraft-comes-alive.pw.toml"
-hash = "25d0c315326daba1a2ffc61884f17adeaf5ed4eecca83b10f3fedcc8e9cb9c97"
 metafile = true
 
 [[files]]
@@ -2495,3 +2457,11 @@ hash = "3e6080fc45c31d4e232e8f444421fa614af361a5ae0a9f477825ec6b685f48ab"
 [[files]]
 file = "moonlight-global-datapacks/offlinecraft-endrem/pack.mcmeta"
 hash = "49f173a4ffdb76b7559ba84513051cafa290d8d0596cb375d5494229a3ec70b6"
+
+[[files]]
+file = "resourcepacks/wrathofpaimon-fix/assets/wrathofpaimon/models/block/empty.json"
+hash = "3fbfb6eef374b28423331e53a170b84e1a7fa94c7eebbc3204096c9beae2d95d"
+
+[[files]]
+file = "resourcepacks/wrathofpaimon-fix/pack.mcmeta"
+hash = "4ba1e0594767f2edb8e5f6bb2aa9e365f13171dc2a0dc4c4d0275b03f05f6c9b"

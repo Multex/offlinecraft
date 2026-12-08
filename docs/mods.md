@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **235 jars** (**154 Ambos** · **39 Solo Cliente** · **42 Solo Server**)
+- **Instalados actualmente (`✅`):** **231 jars** (**151 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 192 Modrinth + 39 CurseForge)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -14,11 +14,10 @@
 
 ---
 
-## 1. Optimización — Cliente (9)
+## 1. Optimización — Cliente (8)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
-| Luxium | `2.8.6-pre-alpha` | Solo Cliente | ✅ | Iluminacion dinamica sin shaders. Deps: `Embeddium [0.3.31,0.4)`, `Forge [47.1.3,)` |
 | Ixeris | `4.6.11+1.20.1-forge` | Solo Cliente | ✅ | Optimizacion de renderizado multihilo (solo cliente; `server_side = unsupported`). Sin deps |
 | Embeddium | `0.3.31+mc1.20.1` | Solo Cliente | ✅ | Motor de renderizado (fork de Sodium) |
 | EntityCulling | `1.12.2` | Solo Cliente | ✅ | Oculta entidades/bloques fuera de visión |
@@ -77,7 +76,7 @@
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
 | Villager Names | `9.0` | Ambos | ✅ | Nombres de aldeanos; lista propia en `config/serilum/villagernames/customnames.txt`. Dep: `Collective [8.84,)` |
-| Immersive Aircraft | `1.5.0` | Ambos | ✅ | Biplanos, zeppelines y aeronaves. Dep: `Ad Astra [1.15.6,)` |
+| Immersive Aircraft | `1.5.0` | Ambos | ✅ | Biplanos, zeppelines y aeronaves. Dep **opcional**: `Ad Astra [1.15.6,)` (`mandatory = false`, no instalado) |
 | Small Ships | `2.0.2` | Ambos | ✅ | Lote 9 — sin deps — barcos con velas y cañones |
 | Skin Restorer | `2.11.1+1.20-forge` | Solo Server | ✅ | Lote 8 — sin deps — skins en el server offline (`/skin set`); en `scripts/server-only-mods.txt` |
 | Jade | `11.13.3` | Ambos | ✅ | Inspector HUD (server envía info extra de bloques/entidades) |
@@ -192,12 +191,11 @@
 
 ---
 
-## 9. Mobs / Raids / Dificultad / Eventos (23)
+## 9. Mobs / Raids / Dificultad / Eventos (22)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
 | Immersive Pillagers | `0.1.6` | Ambos | ✅ | Saqueadores con asedios y estructuras. Deps: `Immersive Aircraft [1.4.1,)`, `Immersive Melodies [0,)` |
-| MCA Reborn (Minecraft Comes Alive) | `7.7.3+1.20.1` | Ambos | ✅ | Aldeanos con relaciones, familias y misiones. Cambio de contenido grande; probar junto a `Villager Names` e `Immersive Pillagers` |
 | P.E.K.K.A. Craft | `1.1-1.20.1` | Ambos | ✅ | Lote 8 — CurseForge — Dep: `GeckoLib` ✅ — Mini P.E.K.K.A. compañero invocable |
 | Illager Invasion | `8.0.7` | Ambos | ✅ | Dep: `Puzzles Lib` — nuevos illagers y raids |
 | It Takes A Pillage | `1.0.3` | Ambos | ✅ | Pillagers, asedios y campamentos |
@@ -222,11 +220,10 @@
 
 ---
 
-## 10. Dimensión / Biomas / Progresión del End (9)
+## 10. Dimensión / Biomas / Progresión del End (8)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
-| Ad Astra | `1.15.21` | Ambos | ✅ | Dimensiones espaciales (Luna, Marte...). Deps: `Resourceful Lib`, `Resourceful Config`, `Botarium` |
 | Deeper and Darker | `1.3.3` | Ambos | ✅ | Dimensión *The Otherside*, mobs y equipo sculk |
 | YUNG's Cave Biomes | `1.20.1-Forge-2.0.5` | Ambos | ✅ | Deps: `YUNG's API`, `TerraBlender`, `GeckoLib` |
 | End Remastered | `5.3.3-R-1.20.1` | Ambos | ✅ | 12 ojos para el End — probar interacción con `Lootr` e `Integrated Stronghold` (marcos antiguos vía datapack `offlinecraft-endrem`) |
@@ -277,10 +274,9 @@
 
 ## 12. Librerías / APIs y dependencias
 
-### Instaladas actualmente (53)
+### Instaladas actualmente (52)
 | Mod | Versión 1.20.1 | Lado | Estado | Usado por |
 | :--- | :--- | :--- | :--- | :--- |
-| Botarium | `2.3.4` | Ambos | ✅ | `Ad Astra` |
 | Collective | `8.88` | Ambos | ✅ | `Villager Names` |
 | Sinytra Connector | `1.0.0-beta.49+1.20.1` | Solo Cliente | ✅ | `Continuity` (único mod Fabric instalado) |
 | Konkrete | `1.8.0` | Solo Cliente | ✅ | `FancyMenu` (Lote 7) |
@@ -365,7 +361,11 @@
 | `Forge Config API Port` | No existe para Forge 1.20.1 (Forge ya trae su sistema nativo) | Descartado |
 | `TexTrue's Embeddium Options` | Obsoleto e incompatible desde Embeddium 0.3.16+ (ya integrado) | Eliminado de `mods/` |
 | `Loot Beams: Refork` (`3.4.7`) + `Nirvana Library` (`2.2.0`) + `Common Network` (`1.0.6`) | Crash en juego (2026-12-06): `NoSuchMethodError`: el módulo `SimpleSwordCompatModule` de Loot Beams llama a `HelperMethods.getStyle(String)`, que no existe en Simply Swords 1.70.2, al renderizar en el suelo un ítem de Simply Swords. El módulo se activa solo y no tiene opción de config; `3.4.7` es la última versión para Forge 1.20.1. Las 2 librerías solo las usaba Loot Beams | Eliminados (`.pw.toml` + `config/lootbeams/`) — reemplazado por `Loot Beams: Relooted! 1.2.6` (sin compat con Simply Swords, ver §3) |
-| `Psycho Villagers` (`0.8.4`) + `config/psycho_villagers-common.toml` | Su compatibilidad con MCA está rota en MCA 7.7.3: el log da `MCA was found but its API could not be read. Compatibility disabled.` | Eliminado de `mods/` (2026-12-07) — `MCA Reborn 7.7.3` se queda |
+| `Psycho Villagers` (`0.8.4`) + `config/psycho_villagers-common.toml` | Su compatibilidad con MCA está rota en MCA 7.7.3: el log da `MCA was found but its API could not be read. Compatibility disabled.` | Eliminado de `mods/` (2026-12-07) — después también se retiró `MCA Reborn 7.7.3` |
+| `Minecraft Comes Alive (MCA)` (`7.7.3+1.20.1`) + `config/mca.json` | Retirado del pack: aldeanos con relaciones/familias/misiones de gran alcance que no se terminó de balancear, y su `integrated_api` `AsyncLocator` lanzaba `RejectedExecutionException` al apagar el servidor dedicado sin guardar aldeanos | Eliminado de `mods/` (2026-12-07, Modrinth, `both`). Cierra también la incompatibilidad con `Psycho Villagers` (ya retirado). Recuento 235 → 234 |
+| `Luxium` (`2.8.6-pre-alpha`) + `config/luxium-client.toml` | Bugs visuales en fase pre-alpha (iluminación dinámica sin shaders inestable) | Eliminado de `mods/` (2026-12-07, CurseForge, `client`). Buscar alternativa ligera para PC potata (`Sodium Dynamic Lights` sigue instalado). Recuento 234 → 233 |
+| `Ad Astra` (`1.15.21`) + `config/ad_astra*.jsonc` | Retirado: dimensiones espaciales (Luna, Marte…) que no se iban a usar; `immersive_aircraft` solo lo tenía como dependencia **opcional** (`mods.toml`: `mandatory = false`) | Eliminado de `mods/` (2026-12-07, Modrinth, `both`). Recuento 233 → 232 |
+| `Botarium` (`2.3.4`) | Librería huérfana: solo la usaba `Ad Astra` | Eliminado de `mods/` (2026-12-07, Modrinth, `both`). `resourcefullib` y `resourcefulconfig` se quedan (los requieren `endermanoverhaul`, `friendsandfoes` y `structure_layout_optimizer`). Recuento 232 → **231** |
 
 ---
 
@@ -426,7 +426,7 @@ Instalados por Kannodi desde Prism y empaquetados con `packwiz` (mismas versione
 
 ## 18. Lote 10 — Kannodi (2026-12-07)
 
-Añadidos para pruebas de combate y QoL (**3 mods**; quitados `Equipable Lanterns`, `Radiant Gear` y `kannodi-luces`): recuento 214 → **215** (hoy **235** tras quitar `Nyf's Quivers` en §19, añadir `Stardew Fishing` en §20, la cadena de jefes en §21, el lote de mobs en §22 y el Lote 14 en §25, menos `Psycho Villagers` retirado en §13).
+Añadidos para pruebas de combate y QoL (**3 mods**; quitados `Equipable Lanterns`, `Radiant Gear` y `kannodi-luces`): recuento 214 → **215** (hoy **231** tras quitar `Nyf's Quivers` en §19, añadir `Stardew Fishing` en §20, la cadena de jefes en §21, el lote de mobs en §22 y el Lote 14 en §25, menos `Psycho Villagers` y los 4 mods retirados en §26).
 
 | Mod | Fuente | Lado | Sección |
 | :--- | :--- | :--- | :--- |
@@ -534,3 +534,21 @@ Pedido por Kannodi. Recuento 226 → **235** final (**154 Ambos** · **39 Solo C
 - Archivos: `immersive_pillagers-forge-0.1.6-1.20.1.jar` (CF 9866639/1645962; SHA-1 `6e7345840ac909e74280ef18e52464d12e265eb3`), `betterbloodoverlay-forge-1.20.1-3.0.1.jar` (CF 9579220/1332112; SHA-1 `a8c80dd83b6d1b7d25adccd078c249f900764cd4`), `psycho_villagers-0.8.4.jar` (CF 9915553/1359884; SHA-1 `da80c3936783c3f62c1af249d06d8a7ab7015856`), `villagernames-1.20.1-9.0.jar` (CF 9510913/345854; SHA-1 `be31be9378b90fe95ec3476dd91e52d581ce3f14`), `Luxium-Let-there-be-light-2.8.6-pre-alpha-forge-fabric-1.20.1.jar` (CF 9978550/1463807; SHA-1 `f31669e929f109e70265edd342b281d8a1df1485`), `immersive_aircraft-1.5.0+1.20.1-forge.jar` (CF 8865821/666014; SHA-1 `dceb59fc5dbfa30625bfa56256480708e0c58419`), `minecraft-comes-alive-7.7.3+1.20.1-universal.jar` (Modrinth `1W98a849`/`jcaQPEz7`), `ad_astra-forge-1.20.1-1.15.21.jar` (Modrinth `3ufwT9JF`/`8EwzHQkx`), `botarium-forge-1.20.1-2.3.4.jar` (Modrinth `2u6LRnMa`/`O7D6FTfW`), `collective-1.20.1-8.88.jar` (CF 9754850/342584; SHA-1 `8f67948eaed0744bbc3731fab8d024c0445dc2d1`), `Ixeris-4.6.11+1.20.1-forge.jar` (Modrinth `p8RJPJIC`/`3Rq06zkB`), `StreamsReflowing-1.20.1-forge-2.17.5.jar` (CF 1581408/9639262; SHA-1 `ef17f2e65210a99a929bf80d3faeafbc3edf5fab`).
 - Auditoria de cierre sobre las 235 jars: **0 dependencias obligatorias faltantes**. El unico aviso restante (*Amendments 2.2.6 → moonlight `1.20-2.16.0`*) es un falso positivo del comparador: esa pareja ya estaba instalada y funciona en juego.
 - Nota: *MCA Reborn*, *Ad Astra* y *Streams Reflowing* cambian mundo/aldeanos de forma notable; conviene probar rendimiento y RAM (Streams genera rios en chunks nuevos).
+
+---
+
+## 26. Limpieza de mods retirados (2026-12-07)
+
+Recuento 235 → **231** (**151 Ambos** · **38 Solo Cliente** · **42 Solo Server**; **192 Modrinth + 39 CurseForge**). Detalle de cada retirada en §13.
+
+| Mod retirado | Fuente | Lado | Motivo |
+| :--- | :--- | :--- | :--- |
+| Minecraft Comes Alive (MCA) `7.7.3+1.20.1` | Modrinth | Ambos | Aldeanos de gran alcance sin balancear; `AsyncLocator` (`integrated_api`) no guardaba aldeanos al apagar el server dedicado |
+| Luxium `2.8.6-pre-alpha` | CurseForge | Solo Cliente | Bugs visuales en pre-alpha; buscar alternativa ligera para PC potata (`Sodium Dynamic Lights` sigue) |
+| Ad Astra `1.15.21` | Modrinth | Ambos | Sin uso; `immersive_aircraft` solo lo pedía como dep opcional (`mandatory = false`) |
+| Botarium `2.3.4` | Modrinth | Ambos | Librería huérfana que solo usaba `Ad Astra` |
+
+- También se quitaron sus configs (`config/mca.json`, `config/luxium-client.toml`, `config/ad_astra*.jsonc`) y sus entradas en `PRESERVE` de [`scripts/refresh-index.py`](../scripts/refresh-index.py) (13 → 11 archivos).
+- Limpieza de entradas muertas de mods ya retirados en `config/jei/client/ingredient-list-mod-sort-order.ini`.
+- Nuevo [resourcepacks/wrathofpaimon-fix/](../resourcepacks/wrathofpaimon-fix) (`pack_format: 15`): `assets/wrathofpaimon/models/block/empty.json` apunta a `minecraft:block/chiseled_polished_blackstone` para corregir la textura morada/negra faltante de los bloques `impaled_player_1/2/3` de *Wrath of Paimon 0.0.3*.
+- Auditoría final: **0 dependencias obligatorias faltantes** sobre las 231 jars.

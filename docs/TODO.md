@@ -1,6 +1,6 @@
 # TODO de Configuración — Offlinecraft 2026
 
-Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **235 `.jar` instalados**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
+Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **231 `.jar` instalados**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
 
 > **Handoff para configuración (división de trabajo):** comparte [mods.md](./mods.md), [TODO.md](./TODO.md), [bitacora-configs.md](./bitacora-configs.md) y tu carpeta `config/` (o el export de la instancia en Prism) para partir sobre los ajustes ya aplicados. Los puntos marcados con **(Amigo)** son de balance/contenido, y conviene anotar cualquier cambio nuevo de config en [bitacora-configs.md](./bitacora-configs.md).
 
@@ -66,7 +66,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 - [x] **Buscar reemplazo de `Loot Beams`** *(Kannodi)*: un mod de haces/brillo de botín para Forge 1.20.1 que **no** tenga integración con `Simply Swords` (o que funcione con la `1.70.2`). Antes de añadirlo, revisar en su jar si trae módulos de compat que llamen a clases de Simply Swords, y probar a tirar al suelo un arma de Simply Swords. ✅ Se probó `Loot Beams: Relooted! 1.2.6` y **se quitó el 2026-12-06** (no gustó el haz; el pack queda sin mod de haces) (CurseForge, Solo Cliente): revisado en el jar: sin dependencias (solo Forge), **ninguna referencia a Simply Swords**; su única compat es con Apotheosis (no instalado) y solo se activa con `ModList.isLoaded("apotheosis")`.
   - [x] **Jade (2026-12-06):** `item_tooltip = false` (sin stats al mirar objetos en el suelo).
 - [ ] **`Crawl on Demand` (2026-12-06):** gatear manteniendo `Alt izq.` (Toggle sin asignar). *Create* (menú de herramienta y cinturón) pasó a `Y` y el colgante de *Nullnite's Echo* a `X`. *Relics* (`ability_list`, HUD de habilidades activas) pasó a `P`. Pendiente: `Y` choca con el modificador de barra de hechizos de *Iron's Spells*.
-- [ ] **Pruebas pendientes con los 235 mods actuales:**
+- [ ] **Pruebas pendientes con los 231 mods actuales:**
   - [ ] **Lote 7 (2026-12-06):**
     - [ ] `Integrated Villages 1.4.0`: comprobar con `/locate structure #minecraft:village` y `/locate structure integrated_villages:…` que sus aldeas conviven con las de `CTOV 3.3.3` (son estructuras propias, no reemplazan las de CTOV) sin saturar el Overworld.
     - [ ] `Born in Chaos 1.7.5` + `Born In Configuration 4.0`: densidad de spawns y eventos junto a `Majrusz`, `Orcz` y `From The Fog`; ajustar en la config de Born In Configuration si satura.
@@ -152,7 +152,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 ## 5. Armado final de los Modpacks (Server vs Client)
 
 - [ ] **Modpack de Server (100% Forge puro):**
-  - [x] Excluir los **39 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `MezzConfigGUI`, `Ok Zoomer`, `Simply Tooltips` y `FancyMenu` + `Konkrete` + `Melody`). ✅ Automático: los 39 tienen `side = "client"` en su `.pw.toml` y packwiz no los instala con `-s server`.
+  - [x] Excluir los **38 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `MezzConfigGUI`, `Ok Zoomer`, `Simply Tooltips` y `FancyMenu` + `Konkrete` + `Melody`). ✅ Automático: los 38 tienen `side = "client"` en su `.pw.toml` y packwiz no los instala con `-s server`.
   - [x] **NO** meter `Continuity`, `Sinytra Connector` ni `Forgified Fabric API` en el server. ✅ Automático: los 3 son `side = "client"`.
 - [ ] **Modpack de Client:**
   - [ ] Decidir si excluir los **42 mods Solo Server** (incluye `ServerCore`, `Chunk Sending`, `Structure Layout Optimizer`, `Tectonic`, `Terralith`, `CTOV` + 2 compat packs, `Lithostitched`, `MVS` y `Moog's Structure Lib`; más `Chunky` al armar el dedicado) para ahorrar RAM o dejarlos para singleplayer.
@@ -165,16 +165,17 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 
 ## 6. Lote 14 - Aldeanos, aeronaves y optimizacion (2026-12-07)
 
-- [ ] **Immersive Pillagers + MCA:** generar aldea y comprobar que los aldeanos de MCA conviven con los saqueadores; revisar asedios/estructuras y que no haya crash por mixins de aldeanos.
+- [x] ~~**Immersive Pillagers + MCA:**~~ *MCA retirado (2026-12-07), ya no aplica.*
 - [ ] **Immersive Pillagers vs raids:** balancear sus asedios junto a `Raided` e `Illager Invasion` (¿se acumulan oleadas o se vuelve imposible?).
-- [ ] **Immersive Aircraft + Ad Astra:** fabricar biplano/zeppelin; lanzar cohete y visitar Luna/Marte; vigilar RAM y tiempos de carga (contenido grande).
+- [x] ~~**Immersive Aircraft + Ad Astra:**~~ *Ad Astra retirado (2026-12-07); `immersive_aircraft` solo lo pedía como dep opcional (`mandatory = false`).*
 - [ ] **Streams Reflowing + Climate Rivers:** explorar chunks nuevos y comprobar visualmente que los ríos/arroyos con corriente no se pisan con los de `Climate Rivers` ni cortan el terreno; decidir si sobra uno.
-- [ ] **Luxium + Embeddium:** confirmar iluminacion dinamica sin shaders y FPS estables.
+- [x] ~~**Luxium + Embeddium:**~~ *Luxium retirado (2026-12-07) por bugs visuales en pre-alpha.*
+- [ ] **Buscar alternativa ligera a Luxium para PC potata:** iluminación dinámica sin shaders con buen rendimiento (`Sodium Dynamic Lights 1.0.10` sigue instalado como base).
 - [ ] **Ixeris:** medir stutter en vuelo/carga de chunks; si hay conflicto con Embeddium, revisar `logs/latest.log`.
 - [ ] **Villager Names:** probar `/villagernames name` y editar `config/serilum/villagernames/customnames.txt` (nombres separados por comas).
-- [ ] **MCA en servidor dedicado:** al apagar el server, MCA no guarda los aldeanos (`integrated_api` `AsyncLocator` → `RejectedExecutionException`); reproducir y buscar config/versión que lo evite.
+- [x] ~~**MCA en servidor dedicado:**~~ *Cerrado/mitigado: MCA se retiró (2026-12-07), con lo que desaparece el `AsyncLocator` → `RejectedExecutionException` al apagar el server.*
 - [ ] **Sospecha Ixeris ↔ Oculus:** si se reinstala Oculus, probar si el render multihilo de `Ixeris` choca con sus mixins.
 - [ ] **Bugs menores de mods nuevos:**
-  - [ ] `wrathofpaimon`: tag de pico con coma mal puesta; diálogos de MCA conflictivos.
+  - [ ] `wrathofpaimon`: tag de pico con coma mal puesta. *(Los bloques `impaled_player_1/2/3` ya tienen su textura corregida por `resourcepacks/wrathofpaimon-fix/`; los diálogos de MCA ya no aplican, MCA retirado.)*
   - [ ] `hedges_bestiary`: revisar loot y el libro de Patchouli.
   - [ ] `devourer-of-gods`: warning de invisibilidad con `view-distance=10`.

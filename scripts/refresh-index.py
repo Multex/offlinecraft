@@ -14,9 +14,9 @@ PRESERVE = {
     "config/fabric/indigo-renderer.properties", "config/presencefootsteps/userconfig.json",
     "config/combatroll/client.json5", "config/combatroll/hud_config.json",
     "config/audioImprovementsConfig.json", "config/sound_physics_remastered/soundphysics.properties",
-    "config/ok_zoomer/config.json5", "config/luxium-client.toml",
+    "config/ok_zoomer/config.json5",
     "config/ixeris.toml", "config/betterbloodoverlay_1_20_1-client.toml",
-    "config/ad_astra-client.jsonc", "config/streamsreflowing-client.properties",
+    "config/streamsreflowing-client.properties",
 }
 q = json.dumps  # JSON string escaping is valid TOML basic-string escaping
 

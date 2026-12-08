@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Fix missing empty model for Wrath of Paimon impaled_player blocks"
+  }
+}
