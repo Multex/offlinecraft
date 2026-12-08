@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **225 jars** (**145 Ambos** · **38 Solo Cliente** · **42 Solo Server**)
+- **Instalados actualmente (`✅`):** **226 jars** (**146 Ambos** · **38 Solo Cliente** · **42 Solo Server**)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -479,3 +479,14 @@ Pedido por Kannodi: permite llevar un conjunto de armadura visible y otro funcio
 
 - Archivo: `cosmeticarmorreworked-1.20.1-v1a.jar` (`file-id` 4600191, `project-id` 237307; SHA-1 `afd9fa3fe95e8c086e8d439df403ed1e5ea5cbea`).
 - Dependencias verificadas en `META-INF/mods.toml` (solo `forge`); hash SHA-1 comprobado tras copiar a `mods/`.
+
+## 24. Ghost Villager (2026-12-07)
+
+Pedido por Kannodi: añade un aldeano fantasma. Recuento 225 → **226** (**146 Ambos** · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 33 CurseForge).
+
+| Mod | Versión | Fuente | Lado | Sección | Notas |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Ghost Villager | `1.0.0` | CurseForge | Ambos | 9 | `modId` **ghost_villager**. Aldeano fantasma. Requiere `architectury [9.2.14,)` (el pack trae 9.2.14). Sin más deps. |
+
+- Archivo: `ghost_villager-forge-1.0.0+1.20.1.jar` (`file-id` 8193063, `project-id` 1564000; SHA-1 `aaff83e61761d5e521be1b452347b83df0941a9f`).
+- Dependencias verificadas en `META-INF/mods.toml` (`forge [47,)`, `minecraft [1.20.1,)`, `architectury [9.2.14,)`); hash SHA-1 comprobado tras copiar a `mods/`.
