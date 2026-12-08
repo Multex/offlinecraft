@@ -21,7 +21,7 @@
 	#Render blood on the skin's outer overlay layer (hat/jacket/sleeves/pants)
 	bloodOnSkinOverlay = true
 	#Heavily bleeding entities leave fading blood trails on the ground while moving
-	bloodTrails = false
+	bloodTrails = true
 	#Maximum opacity of the vignette at full wound load
 	#Range: 0.0 ~ 1.0
 	vignetteMaxAlpha = 0.44999998807907104
@@ -31,7 +31,7 @@
 	#How MUCH blood the world gets: scales splatter count, pool size, death bursts and
 	#weapon puddles. 0 = none, 1.0 = realistic, up to 3.0 = very gory. Set in the setup screen too.
 	#Range: 0.0 ~ 3.0
-	bloodAmount = 0.5
+	bloodAmount = 1.0
 	#How long blood/decals stay before fading (pools, splatter, trails, drips, scars).
 	#1.0 = normal, lower = clears faster (0.1 = very fast, e.g. regeneration-themed
 	#packs), higher = lingers. Set in the setup screen too.
@@ -141,7 +141,7 @@
 	castOff = true
 	#Blood loss: heavy bleeding slowly greys and narrows your vision and
 	#speeds up the heartbeat; it recovers once the bleeding stops.
-	shockEffects = true
+	shockEffects = false
 	#Blood drops that fly into YOU land on your view as pixel splats that
 	#run down (instead of flying through the camera).
 	selfSpatter = true

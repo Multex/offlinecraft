@@ -108,7 +108,7 @@ En ese modo, además:
 
 ### Archivos con `preserve = true`
 
-Estos 11 archivos solo se copian si **no existen** en la instancia. Nunca sobrescriben las preferencias locales del jugador:
+Estos 10 archivos solo se copian si **no existen** en la instancia. Nunca sobrescriben las preferencias locales del jugador:
 
 - `config/embeddium-options.json`
 - `config/fabric/indigo-renderer.properties`
@@ -119,7 +119,6 @@ Estos 11 archivos solo se copian si **no existen** en la instancia. Nunca sobres
 - `config/sound_physics_remastered/soundphysics.properties`
 - `config/ok_zoomer/config.json5`
 - `config/ixeris.toml`
-- `config/betterbloodoverlay_1_20_1-client.toml`
 - `config/streamsreflowing-client.properties`
 
 Son ajustes gráficos, de HUD y de controles que dependen del equipo o del gusto de cada jugador.

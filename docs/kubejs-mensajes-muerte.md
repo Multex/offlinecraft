@@ -1,0 +1,27 @@
+# Mensajes de muerte aleatorios (KubeJS)
+
+Los mensajes de muerte de jugadores los genera **KubeJS** con el script [`kubejs/server_scripts/death_messages.js`](../kubejs/server_scripts/death_messages.js). Death Finder solo notifica mascotas (`player_deaths = false` en [`config/deathfinder-server.toml`](../config/deathfinder-server.toml)).
+
+## Qué se añadió
+- `mods/kubejs.pw.toml` (KubeJS `2001.6.5-build.26`, forge, both)
+- `mods/rhino.pw.toml` (Rhino `2001.2.3-build.10`, dependencia obligatoria de KubeJS)
+- `kubejs/server_scripts/death_messages.js` (el script)
+
+Dependencias comprobadas en el `mods.toml` del jar: `forge [47.1.0,)`, `rhino [2001.2.2-build.1,)`, `architectury [9.1.12,)` (pack: 9.2.14 ✅). JEI y REI son opcionales.
+
+## Cómo cambiar las frases
+1. Edita `FRASES_MUERTE` en `kubejs/server_scripts/death_messages.js`.
+2. Usa `{jugador}` (nombre) en la frase. No pongas `{coordenadas}`: las coordenadas se envían aparte, solo al jugador que murió.
+3. Reinicia el servidor/mundo (los scripts de servidor se cargan al arrancar). Con `/reload` de KubeJS también suele valer, pero no lo hemos probado.
+
+El mensaje se elige al azar en cada muerte. Todos ven la frase con el nombre; solo el jugador que murió recibe sus coordenadas en privado.
+
+## Cómo probarlo
+1. Arranca el mundo y comprueba en `logs/latest.log` que aparece `KubeJS` sin errores de script (`[kubejs]`).
+2. Muere con un personaje de prueba (`/kill @s`): los demás jugadores ven solo la frase con el nombre, y el que murió recibe "Coordenadas de tu muerte: X Y Z".
+3. Si sale el mensaje de Death Finder además del de KubeJS, revisa que `player_deaths` siga en `false`.
+4. Las mascotas siguen usando el mensaje de Death Finder; prueba matando un lobo/gato tuyo.
+
+## Limitaciones
+- El script no se ha ejecutado en juego todavía. Revisa `event.server.tell` y `jugador.name.string` en los logs.
+- Los mensajes se envían a todo el servidor en el chat del sistema; no van en el chat de muerte de vanilla.

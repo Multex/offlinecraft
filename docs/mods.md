@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **231 jars** (**151 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 192 Modrinth + 39 CurseForge)
+- **Instalados actualmente (`✅`):** **230 jars** (**150 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 194 Modrinth + 36 CurseForge)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -71,7 +71,7 @@
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (28)
+## 4. UI / QoL / Utilidad / Transporte (29)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -93,6 +93,7 @@
 | Waystones | `14.1.21` | Ambos | ✅ | Dep: `Balm` |
 | Lootr | `0.7.35.94` | Ambos | ✅ | Obligatorio en ambos lados — loot individual por jugador |
 | Death Finder | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` — cliente **obligatorio** (`MATCH_VERSION`) |
+| KubeJS | `2001.6.5-build.26` | Ambos | ✅ | Scripts de servidor. Deps: `Rhino` ✅, `Architectury` ✅. Usado para los mensajes de muerte aleatorios (`kubejs/server_scripts/death_messages.js`) |
 | Horseman | `1.3.17` | Ambos | ✅ | QoL de rienda/valla en caballos (cuerno es 1.21+) |
 | MmmMmmMmmMmm | `2.0.12-forge` | Ambos | ✅ | Dep: `Moonlight Lib` — Target Dummy para medir DPS |
 | Custom Nether Portals | `3.0.0` | Ambos | ✅ | Deps: `Architectury` ✅, `NightLib` ✅ |
@@ -191,7 +192,7 @@
 
 ---
 
-## 9. Mobs / Raids / Dificultad / Eventos (22)
+## 9. Mobs / Raids / Dificultad / Eventos (20)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -214,8 +215,6 @@
 | Born in Chaos | `1.7.5` | Ambos | ✅ | Lote 7 — Deps: `GeckoLib` ✅ (opcionales `Better Combat` ✅, `JEI` ✅) — mobs hostiles nuevos y eventos; vigilar densidad junto a `Majrusz` y los mods de raids |
 | Born In Configuration | `4.0` | Ambos | ✅ | Lote 7 — CurseForge (`modId: borninconfiguration`); config ampliada de `Born in Chaos` (pide `≥1.7.5`) |
 | Raids: Enhanced | `1.0.2` | Ambos | ✅ | Lote 7 — Dep: `FDLib` ✅ — minijefes en raids (6.º mod que toca raids — revisar dificultad) |
-| Hedge's Bestiary | `1.1.6` | Ambos | ✅ | Lote 13 — CurseForge (`modId` `hedges_bestiary`) — bestiario de criaturas con monturas y combate. Sin deps propias. Tecla `key.hedges_bestiary.mountSpecialKey` |
-| Spectacular Mobs of Peligoro (Legacy) | `1.0.2` | Ambos | ✅ | Lote 13 — CurseForge (`modId` `smop`) — mobs de Peligoro; requiere `deluxelib [1.0.3,1.1)` ✓. Teclas `key.smop.{descend,open_inventory,toggle_hitboxes}` |
 | Ghost Villager | `1.0.0` | Ambos | ✅ | CurseForge (`modId` `ghost_villager`) — aldeano fantasma; requiere `architectury [9.2.14,)` ✓. Sin más deps |
 
 ---
@@ -294,6 +293,7 @@
 | Lithostitched | `1.4.12` | Solo Server | ✅ | `CTOV ≥3.4.4` *(inofensivo con `CTOV 3.3.3`)* |
 | Moog's Structure Lib | `4.1.0` | Solo Server | ✅ | `MVS - Moog's Voyager Structures` |
 | Architectury | `9.2.14` | Ambos | ✅ | `Not Enough Recipe Book`, `OctoLib`, `Artifacts`, `Simply Swords`, `Custom Nether Portals`, `Cave Dust`, `Dynamic Lantern` |
+| Rhino | `2001.2.3-build.10` | Ambos | ✅ | Dependencia obligatoria de `KubeJS` (`[2001.2.2-build.1,)`) |
 | Cupboard | `1.20.1-4.2` | Ambos | ✅ | `Connectivity`, `Farsight`, `Fast Async World Save`, `Smooth Chunk Save`, `Chunk Sending` |
 | GeckoLib 4 | `4.8.6` | Ambos | ✅ | `YUNG's Cave Biomes`, `Whimsy Deco`, `Fantasy Armor`, `Iron's Spells`, `Enderman Overhaul`, `Ribbits`, `Born in Chaos`, `P.E.K.K.A. Craft` |
 | OctoLib | `0.5.0.2` | Ambos | ✅ | `Not Enough Recipe Book`, `Relics`, `Reliquified Artifacts` |
@@ -328,7 +328,6 @@
 | MezzConfig | `0.7.1` | Ambos | ✅ | `JEI 15.75.0.244` |
 | Elysium API | `1.20.1-1.1.3` | Ambos | ✅ | `Jaden's Nether Expansion` |
 | FDLib | `1.0.9-1.20.1` | Ambos | ✅ | `Raids: Enhanced` (Lote 7) |
-| Deluxe_Lib | `1.0.3` | Ambos | ✅ | `Spectacular Mobs of Peligoro` (Lote 13) |
 
 *(No hay dependencias obligatorias faltantes.)*
 
@@ -552,3 +551,5 @@ Recuento 235 → **231** (**151 Ambos** · **38 Solo Cliente** · **42 Solo Serv
 - Limpieza de entradas muertas de mods ya retirados en `config/jei/client/ingredient-list-mod-sort-order.ini`.
 - Nuevo [resourcepacks/wrathofpaimon-fix/](../resourcepacks/wrathofpaimon-fix) (`pack_format: 15`): `assets/wrathofpaimon/models/block/empty.json` apunta a `minecraft:block/chiseled_polished_blackstone` para corregir la textura morada/negra faltante de los bloques `impaled_player_1/2/3` de *Wrath of Paimon 0.0.3*.
 - Auditoría final: **0 dependencias obligatorias faltantes** sobre las 231 jars.
+
+- **Hedge's Bestiary** (`1.1.6`) + **Spectacular Mobs of Peligoro (Legacy)** (`1.0.2`) retirados (2026-12-08). Se quitó también **Deluxe_Lib** (`1.0.3`), su única dependencia en el pack (SMOP la requería; Hedge's no tenía deps). Sus configs `config/hedges_bestiary.toml` y `config/smop-client.toml` y la entrada de `ingredient-list-mod-sort-order.ini` también se eliminaron.

@@ -95,8 +95,7 @@ hash = "7a5947afb4d1d12074e93baa1a0a66e56c04062f91ae3609887c8683d6be3071"
 
 [[files]]
 file = "config/betterbloodoverlay_1_20_1-client.toml"
-hash = "a175da78fc989846d8a63c6aef4bfbae52cefb362f777c8f6e80ec260ba9678a"
-preserve = true
+hash = "939dbd0011b1e4097f9851b3dfdec4b8d8e8998c1d3afde7188ca9977adf5753"
 
 [[files]]
 file = "config/bettercaves/README.txt"
@@ -310,7 +309,7 @@ hash = "9201a4dfd77db79fd218fda2b83319f33484e775b1c33195013465d1d790f50b"
 
 [[files]]
 file = "config/deathfinder-server.toml"
-hash = "1492de2ecd1d0bfa2c8367ae5af8958ebd1537e0c50edbe1d3088b58ab896837"
+hash = "e481c16cd7fc1aa3713554d5bb859ebe949c527dc9a12356cf083334d3fe0d50"
 
 [[files]]
 file = "config/deeperdarker-common.toml"
@@ -467,10 +466,6 @@ file = "config/hadean_breathe-common.toml"
 hash = "da580e7c899c739e1d3dd89762fbf1aa14315dc82dcfac08c641b2a29575f604"
 
 [[files]]
-file = "config/hedges_bestiary.toml"
-hash = "8dcf2da19167054ea9ececd5d350d7be126025d148b275bf000413e1036ded96"
-
-[[files]]
 file = "config/horseman-client.toml"
 hash = "e767a44e27a1aa0778acc7853f2df679bd323fb625d2c9b2c603f013d82ba145"
 
@@ -565,7 +560,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "5c31d768e05dcaa03cf6a6a5973846b2335556f5c36807c5a63e5d8c66a82ab6"
+hash = "4fa24848b29fcd4ce8e5a49e02a4de38876ca903a3b5522a2c131b0fa4328017"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -831,7 +826,7 @@ hash = "4584c82a48d51ee7d20523768e44b1a28be056d10fdb76cbc90fe0fa8bb68c2e"
 
 [[files]]
 file = "config/serilum/villagernames/customnames.txt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "4d44a4abebd77c732e08aabf8bd33246ea11bf56dd11e0a71ccef47865067993"
 
 [[files]]
 file = "config/servercore/config.yml"
@@ -892,10 +887,6 @@ hash = "bb0b961d8334d10588b7d5543faf62e6f767a38225f75d04c772b113148cd81f"
 [[files]]
 file = "config/smoothchunk.json"
 hash = "e30108e6fc65c613926f9b6c28dd5595ec153845a01538e6e14ab7fd8f2a6b68"
-
-[[files]]
-file = "config/smop-client.toml"
-hash = "d84899f63461b133b1751018639480bda46b76b21e1d709cd6d066b1ea576b3f"
 
 [[files]]
 file = "config/soul_fire_d-common.toml"
@@ -1154,6 +1145,10 @@ hash = "68c9266286a43da177f1c3f8038722aaae74fb5b2ffa56fa65f13b714bda4848"
 [[files]]
 file = "config/zeta-common.toml"
 hash = "b5ae0f1685b3136c29758855f06e1eb4fa9878ef78d25b7adcbcd88391074c86"
+
+[[files]]
+file = "kubejs/server_scripts/death_messages.js"
+hash = "2d1fa3e84cb0b4ff3c34a13fde969a098552d7940cc89226e3a5ed1c1be46ce0"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -1431,11 +1426,6 @@ hash = "bd5044206dc78d8b5dba24aa8f64ef27f97da205e464ed678d818f2efa29c5a6"
 metafile = true
 
 [[files]]
-file = "mods/deluxe-lib.pw.toml"
-hash = "61eb93ecc78e3d2022eb318485b48feb2c363997e281393ad2297711921fa48b"
-metafile = true
-
-[[files]]
 file = "mods/devourer-of-gods.pw.toml"
 hash = "3278d977d4ba1b61e524a1f9ab8c81686c26094ae54012c769b54dd49df95b78"
 metafile = true
@@ -1646,11 +1636,6 @@ hash = "c9aa8cbcae16785222d5be2109ccb7960d00f97ce987f75329f53ea2c488d413"
 metafile = true
 
 [[files]]
-file = "mods/hedges-bestiary.pw.toml"
-hash = "e02bbb19286b7ddcb9410a828fb4feb3910cc42418c617be09c945c3aae7698c"
-metafile = true
-
-[[files]]
 file = "mods/horseman.pw.toml"
 hash = "6eb599bde0b9bff4299132ecc106694351e8b15dc037ddf504dc427f115b9ef3"
 metafile = true
@@ -1773,6 +1758,11 @@ metafile = true
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "70a4ecd9d0c04ad20aeb976c1ee28933ce48a0a1f43df42deafaeb2ad7235297"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "9ec37ad87c0c174bdafe7d52fc98f96b83aaef0ad42ae59e196655d3d784f31f"
 metafile = true
 
 [[files]]
@@ -2021,6 +2011,11 @@ hash = "c9e81f40ede609cf4180f1aca4cc0f053a41ee6df276f93dcafb628e12158cfe"
 metafile = true
 
 [[files]]
+file = "mods/rhino.pw.toml"
+hash = "5b92406160d9ea8a61ddf111caaecb7f6283678e2c40b08b72dce3eeaf20dc96"
+metafile = true
+
+[[files]]
 file = "mods/ribbits.pw.toml"
 hash = "ca5d254eded2a38a5db675f464d2fe355c633a2f774b9d4e2937163639a8b98e"
 metafile = true
@@ -2103,11 +2098,6 @@ metafile = true
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
 hash = "aa662713661e95a7fdd6bd4fc3bb8231a615dc144b7825fde504355dc0698a31"
-metafile = true
-
-[[files]]
-file = "mods/spectacular-mobs-of-peligro.pw.toml"
-hash = "1e710ff33b09f825627b8a6cccb41d555e72c22f2f0ca9ca99d876588b9a983a"
 metafile = true
 
 [[files]]
