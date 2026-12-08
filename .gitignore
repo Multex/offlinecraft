@@ -17,3 +17,9 @@ config/sound_physics_remastered/sound_rates.properties
 # Generado por Prism (metadata de mods instalados desde su navegador) y por FancyMenu
 /mods/.index/
 /fancymenu_data/
+
+# Nativos que Ragdollified extrae en el cliente
+/.ragdollified/
+
+# Volcados de la JVM (crash nativo) en la raiz de la instancia
+hs_err_pid*.log

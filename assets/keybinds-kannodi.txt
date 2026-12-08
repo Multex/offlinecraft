@@ -1,9 +1,6 @@
-# Teclas personalizadas de Kannodi (26 líneas key_* de su options.txt).
+# Teclas personalizadas de Kannodi (20 líneas key_* de su options.txt).
 # options.txt no se versiona; para aplicarlas, copiar estas líneas al options.txt de la instancia
 # con el juego cerrado (reemplazando las líneas con la misma clave).
-key_iris.keybind.reload:key.keyboard.unknown
-key_iris.keybind.shaderPackSelection:key.keyboard.unknown
-key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_key.backpacked.open_management:key.keyboard.unknown
 key_key.curios.open.desc:key.keyboard.unknown
 key_key.deeperdarker.boost:key.keyboard.caps.lock
@@ -14,16 +11,13 @@ key_key.simplytooltips.capture_gif:key.keyboard.unknown
 key_key.simplytooltips.cycle_tab:key.keyboard.unknown
 key_key.socialInteractions:key.keyboard.unknown
 key_keybindings.spell_engine.bypass_spell_hotbar:key.keyboard.unknown
-key_keys.nyfsquiver.nextslot:key.keyboard.unknown
-key_keys.nyfsquiver.openquiver:key.keyboard.h
-key_keys.nyfsquiver.previousslot:key.keyboard.unknown
 key_quark.keybind.change_hotbar:key.keyboard.unknown
 key_quark.keybind.lock_rotation:key.keyboard.unknown
 key_quark.keybind.variant_selector:key.keyboard.unknown
 key_supplementaries.keybind.quiver:key.keyboard.unknown
 key_key.crawlondemand.crawl:key.keyboard.left.alt
 key_key.crawlondemand.toggle_crawl:key.keyboard.unknown
-key_create.keyinfo.toolmenu:key.keyboard.y
-key_create.keyinfo.toolbelt:key.keyboard.y
+key_create.keyinfo.toolmenu:key.keyboard.comma
+key_create.keyinfo.toolbelt:key.keyboard.unknown
 key_key.nullnite_echo.pendant_ability:key.keyboard.x
 key_key.relics.ability_list:key.keyboard.p

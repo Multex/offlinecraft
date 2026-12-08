@@ -1,6 +1,6 @@
 # Checklist de pruebas en juego — Offlinecraft 2026
 
-Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.20.1` · Forge `47.4.28` · **214 mods**.
+Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.20.1` · Forge `47.4.28` · **238 mods**.
 
 > **Cómo usar:** copia esta lista a un mundo creativo nuevo y a una copia del mundo de supervivencia. Marca `- [x]` lo que ya probaste y anota cualquier decisión en [cambios-kannodi.md](./cambios-kannodi.md) o [bitacora-configs.md](./bitacora-configs.md).
 
@@ -11,9 +11,9 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 ## 1. Arranque, UI, Keybinds y Datapacks
 
 - [x] **Arranque:** el logo de Offlinecraft se ve en Prism y el mundo nuevo carga sin crashes (revisar `logs/latest.log`).
-- [x] **Keybinds de Kannodi:** `G` rueda de hechizos de *Iron's Spells*, `F8` árbol de skills (*Pufferfish's Skills*), `H` carcaj de *Nyf's Quiver*, `Caps Lock` boost/transmit de *Deeper and Darker*.
+- [x] **Keybinds de Kannodi:** `G` rueda de hechizos de *Iron's Spells*, `F8` árbol de skills (*Pufferfish's Skills*), `H` **libre** (quedó sin uso al quitar *Nyf's Quiver*), `Caps Lock` boost/transmit de *Deeper and Darker*.
 - [x] **Keybinds del Lote 6:** `C` de *Ok Zoomer* y `Left Alt` de *Nullnite's Echo*; confirmar que no chocan con *Relics* ni con los atajos de *Create* (si estorban, reasignar en Opciones → Controles).
-- [x] **Datapacks:** en creativo ejecutar `/datapack list` y confirmar que aparecen activos `file/kannodi-gliders`, `file/kannodi-skills` y `file/kannodi-mobs`.
+- [x] **Datapacks:** en creativo ejecutar `/datapack list` y confirmar que aparecen activos `file/kannodi-gliders`, `file/kannodi-skills`, `file/kannodi-mobs`, `file/kannodi-effects` y `file/kannodi-fishing`.
 - [x] **Árboles +10 %:** abrir cada árbol (F8) y comprobar que la XP para el siguiente nivel es un 10 % mayor (p. ej. Mining nivel 1 = 330, Magic I = 330) y que Magic II / School I/II cargan sin errores en el log.
 - [x] **Campanas:** colocar una campana, tocarla (clic derecho y con cadena de Amendments) y comprobar que se ve y se balancea; en una raid, que marca a los illagers.
 - [x] **Sodium Dynamic Lights:** antorcha en mano ilumina; su página aparece en *Opciones → Vídeo* (Embeddium) y no baja mucho los FPS.
@@ -21,22 +21,32 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 - [x] **Skin Restorer (server dedicado):** `/skin set <nombre>` cambia la skin y otros jugadores la ven.
 - [x] **Immersive Melodies:** craftear un instrumento, tocar una melodía y comprobar que otro jugador la oye (y que suena con Sound Physics).
 - [x] **P.E.K.K.A. Craft:** invocar el Mini P.E.K.K.A., que siga y defienda; probar que no ataca a mascotas ni aldeanos y que la descarga desde CurseForge funciona en Prism.
-- [x] **Farol de cinturón** *(probado 2026-12-06: se ve y alumbra)*: craftear *Belt Lantern* (y la de alma), ponerla en el slot de cinturón de Curios: debe verse colgada y alumbrar alrededor al moverte de noche o en cuevas (resource pack `kannodi-luces` activo). En agua la normal se apaga y la de alma no.
+- [x] ~~**Farol de cinturón**~~ *(quitado 2026-12-07: eliminados `Equipable Lanterns`, `Radiant Gear` y `kannodi-luces`)*.
+- [x] **Dynamic Lantern (`2.0.0-mc1.20.1`):** *(probado 2026-12-07: funciona a la perfección)* farol vanilla en el slot `belt` de Curios con físicas en cintura y luz dinámica.
+- [x] **Responsive Shields (`2.3`) + Cut Through (`8.0.2`):** *(probados 2026-12-07)* escudo instantáneo y golpes a través de pasto/bloques sin colisión.
 - [x] **JEI — paragliders:** buscar `paraglider` y comprobar que las recetas nuevas piden **2 del material + 1 cuero** (más 2 hilos, 4 palos y 1 pluma) y que **no** aparece ningún `reinforced_paper*`.
 - [x] **GUI de atributos (Apothic):** abrir la pestaña de atributos y confirmar que quedó limpia (38 visibles). Si ves un stat que debería estar oculto, pulsa **F3+H** para ver su ID (revisar sobre todo `puffish_attributes:jump` o algún stat nuevo) y anotarlo para `config/attributeslib.cfg`.
-- [ ] **Lote 9 — estructuras:** en un mundo nuevo, `/locate structure` de *Towns and Towers*, *Dungeons and Taverns* e *Integrated Stronghold* (y que el ojo de Ender lleva a la nueva fortaleza); que no se pisan con CTOV, MVS y YUNG's.
-- [ ] **Lote 9 — Croptopia + Croptopia Delight:** semillas y cultivos salen al romper hierba/en aldeas; las recetas aparecen en la tabla de cortar y la olla de Farmer's Delight.
-- [ ] **Lote 9 — Small Ships:** construir un barco, poner velas, navegar y disparar un cañón; que se guarda al salir del mundo.
-- [ ] **Ragdollified:** matar mobs (zombi, araña, jefe) y ver que caen con física sin bajar mucho los FPS; probar con shaders y con Better Combat.
+- [x] **Lote 9 — estructuras:** *(probado 2026-12-07)* `/locate structure` de *Towns and Towers*, *Dungeons and Taverns* e *Integrated Stronghold* funcionan; los ojos custom de *End Remastered* localizan `integrated_stronghold:stronghold` y activan el portal con los 12 ojos.
+- [x] **Lote 9 — Croptopia + Croptopia Delight:** *(probado 2026-12-07)* semillas/cultivos y cosecha rápida con clic derecho funcionan (Quark `Simple Harvest` + `Do Harvesting Search = true`).
+- [x] **Lote 9 — Small Ships:** construir un barco, poner velas, navegar y disparar un cañón; que se guarda al salir del mundo.
+- [x] **Ragdollified:** matar mobs (zombi, araña, jefe) y ver que caen con física sin bajar mucho los FPS; probar con shaders y con Better Combat.
+- [ ] **Stardew Fishing (`3.9`):** pescar con caña y comprobar que aparece el minijuego estilo *Stardew Valley* (barra verde + pez); que la entrada responde al clic izquierdo (`key.stardew_fishing.minigame_button`), que se puede cerrar y que el pez capturado entra al inventario. Revisar en `logs/latest.log` que no haya errores de *mixins* (afecta a `FishingHook`/bobbers).
+- [ ] **Pool de pesca propia (`kannodi-fishing`):** pescar en **agua abierta** (5x4x5 de agua, sin bloques encima) muchas veces y comprobar que además del tesoro vanilla salen los ítems de `custom_treasure` (`nautilus_shell`, `heart_of_the_sea`, `emerald` 2-6, `diamond`, `experience_bottle` 1-3); verificar con `/datapack list` que `file/kannodi-fishing` está activo. Para probar rápido, subir temporalmente el `weight` a 100 en `fishing.json` y recargar con `/reload`.
+- [ ] **Lote 12 — jefes (`Cult of Azazel`, `Wrath of Paimon`, `Hadean Breathe`, `Devourer of Gods`):** arrancar y confirmar en `logs/latest.log` que cargan `netherman`, `cosmicentropy`, `vzling`, `hadean_breathe`, `wrathofpaimon` y `dog` sin crash (ojo a errores de *Cosmic Entropy* en shaders/OpenGL y a *GeckoLib*). En creativo, buscar la mansión de *Cult of Azazel* y el castillo de Paimon (estructuras del Nether), comprobar que los jefes de *Hadean Breathe* aparecen y pelean, y probar la invocación de DoG (gusano cósmico) viendo que sus segmentos/láseres no desaparecen (Entity Culling ya excluye `dog:*`); revisar que las misiones/recompensas de Paimon funcionan.
+- [ ] **Lote 13 — mobs (`Hedge's Bestiary`, `Spectacular Mobs of Peligoro`, `Deluxe_Lib`):** arrancar y confirmar en `logs/latest.log` que cargan `hedges_bestiary`, `smop` y `deluxelib` sin crash. En creativo, invocar/probar los mobs de *Hedge's Bestiary* (incluida la montura con `key.hedges_bestiary.mountSpecialKey`) y los de *SMOP* (teclas `descend`/`open_inventory`/`toggle_hitboxes`), y comprobar que las animaciones, hitboxes y IA de *Deluxe_Lib* se ven bien.
+- [ ] **Cosmetic Armor Reworked:** abrir el inventario de armadura cosmética (tecla `cos.key.opencosarmorinventory`), poner un set visual sobre otro funcional y comprobar que la protección/stats vienen del funcional y la skin muestra el visual; probar ocultar la armadura y que se mantiene al salir y entrar.
+- [ ] **Ghost Villager:** confirmar en `logs/latest.log` que carga `ghost_villager` sin crash; en creativo/localizar un aldeano fantasma y comprobar aparición, sonidos e IA, y que las aldeas normales siguen bien.
 
 ---
 
 ## 2. Combate, Magia, Skills y Balance
 
-- [ ] **Combo de combate:** *Better Combat 1.9.0* + *Simply Swords 1.70.2* + *Combat Roll* (0.6 s de invulnerabilidad al rodar) + *Spell Engine*. Probar swings, animaciones y que el roll cubra el ataque.
-- [ ] **Pufferfish's Skills (`F8`):** probar el ritmo de subida en `Combat`, `Mining`, `Magic I`, `Class Skills` y `Weapon Skills`.
-  - [ ] Decidir tope de nivel / `spent_points_limit` en **Combat**.
-  - [ ] Verificar si la **Fortuna `+0.5` por nodo** de Mining rompe la economía de menas (probar una sesión de minería real).
+- [x] **Combo de combate:** *Better Combat 1.9.0* + *Simply Swords 1.70.2* + *Combat Roll* (0.6 s de invulnerabilidad al rodar) + *Spell Engine*. Probar swings, animaciones y que el roll cubra el ataque.
+- [ ] **Rotten Stink (Born in Chaos):** dejar que un *Decaying Zombie*, *Swarmer* o *Zombie Fisherman* golpee y comprobar que el efecto `born_in_chaos_v1:rotten_smell` **no aparece** (ni moscas/peces cadáver). Con `/effect give @s born_in_chaos_v1:rotten_smell` se ve que el datapack lo quita casi al instante.
+- [ ] **Carcaj de Archers:** comprobar que el carcaj de *Archers* (`small/medium/large_quiver`) se equipa en Curios y funciona, ahora que *Nyf's Quivers* ya no está.
+- [x] **Pufferfish's Skills (`F8`):** probar el ritmo de subida en `Combat`, `Mining`, `Magic I`, `Class Skills` y `Weapon Skills`.
+  - [x] Decidir tope de nivel / `spent_points_limit` en **Combat**.
+  - [x] Verificar si la **Fortuna `+0.5` por nodo** de Mining rompe la economía de menas (probar una sesión de minería real).
 - [ ] **DPS real con Target Dummy** (*MmmMmmMmmMmm*): combinar *Iron's Spells* + *Spell Engine* + *Relics* + *Relics RPG* + *Artifacts* + *Jewelry* + *Apothic Attributes* (incluido *Gateways to Eternity*) y anotar el daño por golpe/hechizo.
 - [ ] **Bug de velocidad — Artifacts + Reliquified Artifacts:** probar `Running Shoes`, `Cowboy Hat` y `Aqua Dashers` y comprobar si la velocidad extrema rompe la carga de chunks:
   - [ ] `/gamerule artifacts.running_shoes.speedBonus 10`
@@ -69,7 +79,7 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 
 ---
 
-## 4. Gráficos, Shaders (`Oculus` ON/OFF), Cámara y Audio
+## 4. Gráficos, Shaders, Cámara y Audio
 
 - [ ] **Create 6.0.8 + Colorwheel + MTR 4.0.5 + ImmediatelyFast:** probar con shaders **ON y OFF** (vigilar parpadeo del HUD de Create y el render de trenes).
   - [ ] Con el filtro nuevo: bloques y objetos normales (tablones, herramientas de hierro) en el suelo **no** muestran haz ni recuadro al mirarlos; un arma de *Simply Swords* y un objeto encantado sí tienen haz (sin etiqueta encima). Al mirar una armadura o espada en el suelo, Jade solo muestra el nombre, sin stats ni descripción. Haces de colores distintos (hierro gris, oro, diamante cian, netherite rojizo, rúnica azul, únicas moradas) y visibles a más de 7 bloques, también con el objeto tapado por una colina.
@@ -107,3 +117,14 @@ Cuando termines una ronda de pruebas (o un cambio de config, datapack o mod), ha
 
 3. Si tocaste `config/`, `mods/` o `moonlight-global-datapacks/`, corre `python3 scripts/refresh-index.py` antes de commitear.
 4. `git add` + `git commit` + `git push`.
+
+## 7. Lote 14 - Aldeanos, aeronaves y optimizacion
+
+- [ ] Immersive Pillagers: encontrar un asedio/estructura y comprobar spawns y botin.
+- [ ] Psycho Villagers + MCA: aldea con MCA y aldeanos hostiles; verificar que no se rompen interacciones/familias.
+- [ ] Immersive Aircraft: volar biplano y zeppelin; aterrizar y revisar colisiones.
+- [ ] Ad Astra: crear cohete, viajar a la Luna y volver; comprobar oxigeno/trajes y rendimiento.
+- [ ] Streams Reflowing: generar chunks nuevos y verificar rios con corriente y sin lag.
+- [ ] Luxium: iluminacion dinamica con Embeddium (sin shaders) sin crash.
+- [ ] Ixeris: vuelo largo/carga de chunks sin stutter ni crash.
+- [ ] Villager Names: nombres visibles y `/villagernames rename`; editar `customnames.txt` y recargar.

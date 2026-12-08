@@ -1,0 +1,13 @@
+name = "Spectacular Mobs of Peligoro (Legacy)"
+filename = "smop-1.0.2-1.20.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "48a9ad16fda554e775e10b11d95db061d667660c"
+
+[update]
+[update.curseforge]
+file-id = 9926190
+project-id = 1671283

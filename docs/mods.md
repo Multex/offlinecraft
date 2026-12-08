@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **214 jars** (**135 Ambos** · **38 Solo Cliente** · **41 Solo Server**)
+- **Instalados actualmente (`✅`):** **236 jars** (**155 Ambos** · **39 Solo Cliente** · **42 Solo Server**)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -18,6 +18,8 @@
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Luxium | `2.8.6-pre-alpha` | Solo Cliente | ✅ | Iluminacion dinamica sin shaders. Deps: `Embeddium [0.3.31,0.4)`, `Forge [47.1.3,)` |
+| Ixeris | `4.6.11+1.20.1-forge` | Solo Cliente | ✅ | Optimizacion de renderizado multihilo (solo cliente; `server_side = unsupported`). Sin deps |
 | Embeddium | `0.3.31+mc1.20.1` | Solo Cliente | ✅ | Motor de renderizado (fork de Sodium) |
 | EntityCulling | `1.12.2` | Solo Cliente | ✅ | Oculta entidades/bloques fuera de visión |
 | ImmediatelyFast | `1.5.5+1.20.4` | Solo Cliente | ✅ | Soporta MC `1.20`–`1.20.4` (aunque el archivo diga `+1.20.4`) |
@@ -25,7 +27,6 @@
 | Enhanced Block Entities Reloaded | `0.13.3` | Solo Cliente | ✅ | Dep: `MatLib`. Campanas mejoradas desactivadas (`render_enhanced_bells = false`, 2026-12-06): con Amendments la campana se volvía invisible al tocarla |
 | Cull Leaves | `4.1.1` | Solo Cliente | ✅ | Dep: `MidnightLib` |
 | Farsight | `1.20.1-5.8` | Solo Cliente | ✅ | Dep: `Cupboard` (suave en metadata) |
-| Colorwheel | `1.3.3+mc1.20.1` | Solo Cliente | ✅ | Puente elegido para `Create 6` + `Oculus` |
 
 ---
 
@@ -49,14 +50,14 @@
 
 ---
 
-## 3. Visual / Gráficos / Audio (15)
+## 3. Visual / Gráficos / Audio (16)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Better Blood Overlay | `3.0.1` | Solo Cliente | ✅ | Superposicion de sangre (overlay). Solo cliente, sin deps |
 | Ragdollified | `1.1.1-hotfix-RELEASE` | Ambos | ✅ | Lote 9 — sin deps (Curios opcional) — muertes con física de muñeco de trapo |
 | Immersive Melodies | `0.8.6+1.20.1` | Ambos | ✅ | Lote 8 — sin deps — instrumentos para tocar melodías (y MIDI) |
 | Sodium Dynamic Lights | `1.0.10` | Solo Cliente | ✅ | Lote 8 — Dep: `Sodium Options API` ✅; funciona sobre `Embeddium` — luz dinámica |
-| Oculus | `1.8.0` | Solo Cliente | ✅ | Shaders (requiere `Embeddium`; puente `Colorwheel` instalado) |
 | Continuity | `3.0.0+1.20.1.forge` | Solo Cliente | ✅ | **Mod Fabric vía Connector** (Deps: `Sinytra Connector`, `Forgified Fabric API`) |
 | Not Enough Animations | `1.12.7` | Solo Cliente | ✅ | Animaciones extra en tercera persona |
 | 3D Skin Layers | `1.11.4` | Solo Cliente | ✅ | Capas 3D en skins |
@@ -71,10 +72,12 @@
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (26)
+## 4. UI / QoL / Utilidad / Transporte (28)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Villager Names | `9.0` | Ambos | ✅ | Nombres de aldeanos; lista propia en `config/serilum/villagernames/customnames.txt`. Dep: `Collective [8.84,)` |
+| Immersive Aircraft | `1.5.0` | Ambos | ✅ | Biplanos, zeppelines y aeronaves. Dep: `Ad Astra [1.15.6,)` |
 | Small Ships | `2.0.2` | Ambos | ✅ | Lote 9 — sin deps — barcos con velas y cañones |
 | Skin Restorer | `2.11.1+1.20-forge` | Solo Server | ✅ | Lote 8 — sin deps — skins en el server offline (`/skin set`); en `scripts/server-only-mods.txt` |
 | Jade | `11.13.3` | Ambos | ✅ | Inspector HUD (server envía info extra de bloques/entidades) |
@@ -122,7 +125,7 @@
 
 ---
 
-## 6. Comida / Agricultura (8)
+## 6. Comida / Agricultura / Pesca (9)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -134,14 +137,17 @@
 | Ocean's Delight | `1.0.2-1.20` | Ambos | ✅ | Dep: `Farmer's Delight` — ⚠️ textura faltante en `guardian_soup` |
 | Display Delight | `1.7.0` | Ambos | ✅ | Dep: `Farmer's Delight` — variante normal instalada |
 | Brewin' and Chewin' | `1.20.1-3.2.1` | Ambos | ✅ | Dep: `Farmer's Delight` ✅ — barriles, bebidas y quesos |
+| Stardew Fishing | `3.9` | Ambos | ✅ | Lote 11 — CurseForge, sin deps — minijuego de pesca estilo *Stardew Valley* (integración opcional con *Aquaculture*, *Tide*, *Quality Food* y *Nether Depths Upgrade* si están) |
 
 ---
 
-## 7. Combate / Equipamiento / Accesorios (14)
+## 7. Combate / Equipamiento / Accesorios (15)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
-| Equipable Lanterns | `1.0.0` | Ambos | ✅ | Lote 8 — faroles de cinturón (slot `belt` de `Curios`, visibles); luz con `Radiant Gear` + `Sodium Dynamic Lights` + resource pack `kannodi-luces` (activarlo a mano) |
+| Dynamic Lantern | `2.0.0-mc1.20.1` | Ambos | ✅ | Lote 10 — CurseForge — Deps: `Curios API` ✅, `Architectury` ✅ — farol vanilla en la cintura con físicas y soporte de shaders/luz dinámica |
+| Responsive Shields | `2.3` | Solo Server | ✅ | Lote 10 — sin deps — elimina el delay de 5 ticks al levantar escudo; en `scripts/server-only-mods.txt` |
+| Cut Through | `8.0.2` | Solo Cliente | ✅ | Lote 10 — Dep: `Puzzles Lib` ✅ — permite golpear mobs a través de bloques sin colisión (ej. pasto alto) |
 | Vanilla+ Tools | `1.20-1.0.4` | Ambos | ✅ | Lote 8 — CurseForge, sin deps — martillos/excavadoras 3×3 estilo vanilla |
 | Simply Swords | `1.70.2-1.20.1` | Ambos | ✅ | Deps: `Architectury`, `Fzzy Config`, `Kotlin for Forge`, `Simply Tooltips` |
 | Better Combat | `1.9.0+1.20.1` | Ambos | ✅ | Combate/animaciones elegido junto a `Simply Swords` |
@@ -153,7 +159,6 @@
 | Elytra Slot | `6.4.4+1.20.1` | Ambos | ✅ | Deps: `Curios API`, `Caelus API` |
 | Charm of Undying | `6.5.0+1.20.1` | Ambos | ✅ | Dep: `Curios API` |
 | Gliders | `1.2.0` | Ambos | ✅ | Embebe `PalladiumCore` + `playerAnimator` (arrancó sin conflictos) |
-| Nyf's Quivers | `1.0.1` | Ambos | ✅ | Dep: `Curios API` — build de ago-2023 (sin updates recientes en Forge 1.20.1) |
 | Jewelry (RPG Series) | `2.4.0+1.20.1` | Ambos | ✅ | Deps: `Spell Power Attributes`, `Structure Pool API` |
 
 ---
@@ -180,10 +185,13 @@
 
 ---
 
-## 9. Mobs / Raids / Dificultad / Eventos (18)
+## 9. Mobs / Raids / Dificultad / Eventos (21)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Immersive Pillagers | `0.1.6` | Ambos | ✅ | Saqueadores con asedios y estructuras. Deps: `Immersive Aircraft [1.4.1,)`, `Immersive Melodies [0,)` |
+| Psycho Villagers | `0.8.4` | Ambos | ✅ | Aldeanos hostiles/psicopatas. Dep: `MCA [7.0,)` |
+| MCA Reborn (Minecraft Comes Alive) | `7.7.3+1.20.1` | Ambos | ✅ | Aldeanos con relaciones, familias y misiones. Cambio de contenido grande; dep. obligatoria de Psycho Villagers |
 | P.E.K.K.A. Craft | `1.1-1.20.1` | Ambos | ✅ | Lote 8 — CurseForge — Dep: `GeckoLib` ✅ — Mini P.E.K.K.A. compañero invocable |
 | Illager Invasion | `8.0.7` | Ambos | ✅ | Dep: `Puzzles Lib` — nuevos illagers y raids |
 | It Takes A Pillage | `1.0.3` | Ambos | ✅ | Pillagers, asedios y campamentos |
@@ -205,10 +213,11 @@
 
 ---
 
-## 10. Dimensión / Biomas / Progresión del End (8)
+## 10. Dimensión / Biomas / Progresión del End (9)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Ad Astra | `1.15.21` | Ambos | ✅ | Dimensiones espaciales (Luna, Marte...). Deps: `Resourceful Lib`, `Resourceful Config`, `Botarium` |
 | Deeper and Darker | `1.3.3` | Ambos | ✅ | Dimensión *The Otherside*, mobs y equipo sculk |
 | YUNG's Cave Biomes | `1.20.1-Forge-2.0.5` | Ambos | ✅ | Deps: `YUNG's API`, `TerraBlender`, `GeckoLib` |
 | End Remastered | `5.3.3-R-1.20.1` | Ambos | ✅ | 12 ojos para el End — probar interacción con `Lootr` e `Integrated Stronghold` (marcos antiguos vía datapack `offlinecraft-endrem`) |
@@ -220,10 +229,11 @@
 
 ---
 
-## 11. Worldgen / Estructuras (29)
+## 11. Worldgen / Estructuras (30)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Streams Reflowing | `2.17.5` | Ambos | ✅ | Rios y arroyos con corriente en cualquier terreno (worldgen). Sin deps |
 | Towns and Towers | `1.12` | Solo Server | ✅ | Lote 9 — Dep: `Cristel Lib` ✅ — pueblos y torres de saqueadores |
 | Dungeons and Taverns | `3.0.3.f` | Solo Server | ✅ | Lote 9 — sin deps (datapack como mod) — mazmorras y tabernas |
 | Integrated Stronghold | `1.1.1+1.20.1` | Solo Server | ✅ | Lote 9 — Deps: `Integrated API`, `Create`, `Supplementaries`, `Quark`, `Zeta` ✅ — sustituye a `YUNG's Better Strongholds` (quitado). Desactiva la fortaleza vanilla; el datapack `offlinecraft-endrem` pone en su sala del portal los marcos de `End Remastered` |
@@ -258,15 +268,16 @@
 
 ## 12. Librerías / APIs y dependencias
 
-### Instaladas actualmente (51)
+### Instaladas actualmente (53)
 | Mod | Versión 1.20.1 | Lado | Estado | Usado por |
 | :--- | :--- | :--- | :--- | :--- |
+| Botarium | `2.3.4` | Ambos | ✅ | `Ad Astra` |
+| Collective | `8.88` | Ambos | ✅ | `Villager Names` |
 | Sinytra Connector | `1.0.0-beta.49+1.20.1` | Solo Cliente | ✅ | `Continuity` (único mod Fabric instalado) |
 | Konkrete | `1.8.0` | Solo Cliente | ✅ | `FancyMenu` (Lote 7) |
 | EpheroLib | `1.2.0` | Ambos | ✅ | `Croptopia` (Lote 9) |
 | Cristel Lib | `1.1.6` | Solo Server | ✅ | `Towns and Towers` (Lote 9) |
 | Sodium Options API | `1.0.10` | Solo Cliente | ✅ | `Sodium Dynamic Lights` (Lote 8) |
-| Radiant Gear | `2.2.0+1.20.1` | Solo Cliente | ✅ | `Equipable Lanterns` (Lote 8) — dep: `Curios`; puente Curios → luz dinámica (`Sodium Dynamic Lights`) |
 | Melody | `1.0.3` | Solo Cliente | ✅ | `FancyMenu` (Lote 7) |
 | Forgified Fabric API | `0.92.6+1.11.15+1.20.1` | Solo Cliente | ✅ | `Continuity` |
 | MatLib | `1.0.2` | Solo Cliente | ✅ | `Enhanced Block Entities Reloaded` |
@@ -277,16 +288,16 @@
 | Integrated Patches | `1.3.0` | Solo Server | ✅ | Fixes worldgen de `Integrated API` (`IDA` / `ISS`) |
 | Lithostitched | `1.4.12` | Solo Server | ✅ | `CTOV ≥3.4.4` *(inofensivo con `CTOV 3.3.3`)* |
 | Moog's Structure Lib | `4.1.0` | Solo Server | ✅ | `MVS - Moog's Voyager Structures` |
-| Architectury | `9.2.14` | Ambos | ✅ | `Not Enough Recipe Book`, `OctoLib`, `Artifacts`, `Simply Swords`, `Custom Nether Portals`, `Cave Dust` |
+| Architectury | `9.2.14` | Ambos | ✅ | `Not Enough Recipe Book`, `OctoLib`, `Artifacts`, `Simply Swords`, `Custom Nether Portals`, `Cave Dust`, `Dynamic Lantern` |
 | Cupboard | `1.20.1-4.2` | Ambos | ✅ | `Connectivity`, `Farsight`, `Fast Async World Save`, `Smooth Chunk Save`, `Chunk Sending` |
 | GeckoLib 4 | `4.8.6` | Ambos | ✅ | `YUNG's Cave Biomes`, `Whimsy Deco`, `Fantasy Armor`, `Iron's Spells`, `Enderman Overhaul`, `Ribbits`, `Born in Chaos`, `P.E.K.K.A. Craft` |
 | OctoLib | `0.5.0.2` | Ambos | ✅ | `Not Enough Recipe Book`, `Relics`, `Reliquified Artifacts` |
 | Placebo | `8.6.3` | Ambos | ✅ | `Fast Suite`, `Gateways to Eternity` |
-| Puzzles Lib | `8.1.36` | Ambos | ✅ | `Easy Magic`, `Visual Workbench`, `Illager Invasion`, `Climate Rivers`, `Death Finder` (`puzzlesaccessapi` embebida) |
+| Puzzles Lib | `8.1.36` | Ambos | ✅ | `Easy Magic`, `Visual Workbench`, `Illager Invasion`, `Climate Rivers`, `Death Finder`, `Cut Through` (`puzzlesaccessapi` embebida) |
 | Resourceful Lib | `2.1.29` | Ambos | ✅ | `Friends & Foes`, `Enderman Overhaul` |
 | TerraBlender | `3.0.1.11` | Ambos | ✅ | `YUNG's Cave Biomes`, `Climate Rivers`, `Regions Unexplored` |
 | YUNG's API | `1.20-Forge-4.0.6` | Ambos | ✅ | 14 mods de YUNG + `Ribbits` (en cliente por `Cave Biomes`, `Menu Tweaks` y `Ribbits`) |
-| Curios API | `5.14.1+1.20.1` | Ambos | ✅ | `Artifacts`, `Relics`, `Reliquified Artifacts`, `Elytra Slot`, `Charm of Undying`, `Iron's Spells`, `Nyf's Quivers` |
+| Curios API | `5.14.1+1.20.1` | Ambos | ✅ | `Artifacts`, `Relics`, `Reliquified Artifacts`, `Elytra Slot`, `Charm of Undying`, `Iron's Spells`, `Dynamic Lantern` |
 | Cloth Config | `11.1.136` | Ambos | ✅ | `Combat Roll`, `Artifacts`, `Spell Engine` |
 | playerAnimator | `1.0.2-rc1+1.20` | Ambos | ✅ | `Iron's Spells`, `Spell Engine`, `Combat Roll` |
 | Balm | `7.3.44` | Ambos | ✅ | `Waystones` |
@@ -382,7 +393,7 @@ Añadidos con el CLI de `packwiz`: **5 mods + 1 librería** (+1 mod y 1 librerí
 | Skin Restorer `2.11.1+1.20-forge` | Modrinth | Solo Server *(en `scripts/server-only-mods.txt`)* | 4 |
 | Immersive Melodies `0.8.6+1.20.1` | Modrinth | Ambos | 3 |
 | P.E.K.K.A. Craft `1.1-1.20.1` | CurseForge | Ambos | 9 |
-| Equipable Lanterns `1.0.0` + Radiant Gear `2.2.0` *(+ resource pack `kannodi-luces`)* | Modrinth | Ambos · Solo Cliente | 7 · 12 |
+| Equipable Lanterns `1.0.0` + Radiant Gear `2.2.0` *(+ resource pack `kannodi-luces`)* | Modrinth | Ambos · Solo Cliente | *(quitados luego)* |
 
 ---
 
@@ -399,3 +410,116 @@ Instalados por Kannodi desde Prism y empaquetados con `packwiz` (mismas versione
 | Dungeons and Taverns `3.0.3.f` | Modrinth | Solo Server | 11 |
 | Integrated Stronghold `1.1.1` | Modrinth | Solo Server | 11 |
 | Ragdollified `1.1.1-hotfix` | Modrinth | Ambos | 3 |
+
+---
+
+## 18. Lote 10 — Kannodi (2026-12-07)
+
+Añadidos para pruebas de combate y QoL (**3 mods**; quitados `Equipable Lanterns`, `Radiant Gear` y `kannodi-luces`): recuento 214 → **215** (hoy **224** tras quitar `Nyf's Quivers` en §19, añadir `Stardew Fishing` en §20, la cadena de jefes en §21 y el lote de mobs en §22).
+
+| Mod | Fuente | Lado | Sección |
+| :--- | :--- | :--- | :--- |
+| Responsive Shields `2.3` | Modrinth | Solo Server | 7 |
+| Cut Through `8.0.2` | Modrinth | Solo Cliente | 7 |
+| Dynamic Lantern `2.0.0-mc1.20.1` | CurseForge | Ambos | 7 |
+
+---
+
+## 19. Quitados — Kannodi (2026-12-07)
+
+| Mod | Versión | Fuente | Motivo |
+| :--- | :--- | :--- | :--- |
+| Nyf's Quivers | `1.0.1` | Modrinth | Redundante: *Archers* ya trae su propio carcaj (`data/archers/tags/items/quivers.json`, `QuiverCurioItem`). Recuento 215 → **214**. |
+
+Se eliminaron también `config/nyfsquiver-client.toml` y `config/nyfsquiver-common.toml`, y las 3 teclas `keys.nyfsquiver.*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (`H` queda libre).
+
+---
+
+## 20. Lote 11 — Kannodi (2026-12-07)
+
+| Mod | Versión | Fuente | Lado | Sección | Notas |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Stardew Fishing | `3.9` | CurseForge | Ambos | 6 | Minijuego de pesca inspirado en *Stardew Valley*; sin dependencias obligatorias. Recuento 214 → **215** (135 Ambos · 38 Solo Cliente · 42 Solo Server). |
+
+- Archivo: `mods/stardew_fishing-3.9-1.20.1.jar` (`file-id` `9695555`, `project-id` `1066037`); descarga automática desde CurseForge verificada.
+- Genera al primer arranque `config/stardew_fishing-server.toml` y `config/stardew_fishing-client.toml` (aún no versionados; se añaden cuando se pruebe en juego).
+- Nueva tecla `key.stardew_fishing.minigame_button` (entrada del minijuego, por defecto clic izquierdo; ver [keybinds.md](./keybinds.md)).
+
+---
+
+## 21. Lote 12 — Jefes de Kannodi (2026-12-07)
+
+Cuatro mods pedidos por Kannodi; dos de ellos arrastran dependencias obligatorias, así que se instala la cadena completa (**6 mods**). Recuento 215 → **221** (**141 Ambos** · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 28 CurseForge).
+
+| Mod | Versión | Fuente | Lado | Sección | Notas |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Cult of Azazel | `1.1.4.12` | CurseForge | Ambos | 7 | `modId` **netherman**; estructura tipo mansión en el Nether. Dependencia obligatoria de *Wrath of Paimon*. Sin deps propias. |
+| Entropy Lib / Cosmic Entropy | `0.0.2` | CurseForge | Ambos | 7 | `modId` **cosmicentropy**; framework de shaders/luces/partículas. Dependencia obligatoria de *Wrath of Paimon* (`[0.0.1,)`). Exige Forge `[47.4.10,48)` → **47.4.28** OK. |
+| VzlingLib | `0.98.8` | Modrinth | Ambos | 7 | `modId` **vzling**; librería de Vzling. Dependencia obligatoria de *Hadean Breathe* (`[0.98.8,)`). Sin deps propias. |
+| Hadean Breathe | `0.25.7` | CurseForge | Ambos | 7 | Jefes del Nether. Requiere `vzling` ≥ 0.98.8 (VzlingLib). |
+| Cult of Azazel: Wrath of Paimon | `0.0.3` | CurseForge | Ambos | 7 | Addon de *Cult of Azazel* (Paimon, misiones, recompensas, castillo). Requiere `geckolib` `[4.4.9,5.0.0)` (pack tiene 4.8.6 ✓), `netherman` y `cosmicentropy`. |
+| Devourer of Gods (DoG) | `1.2.0` (hotfix1) | CurseForge | Ambos | 7 | Jefe *DoG* de Terraria Calamity (`modId` **dog**). Requiere `geckolib` `[4.8,5.0)` (4.8.6 ✓) y `cloth_config` opcional `[11.0,12.0)` (11.1.136 ✓). **Incompat con Entity Culling**: se añadieron sus 5 entidades a `config/entityculling.json` (render y tick). |
+
+- Archivos: `cultofazazelforge-1.1.4.12.jar` (`file-id` 8655335), `cosmicentropy-forge-1.20.1-0.0.2.jar` (`file-id` 9653174), `vzling-0.98.8-1.20.1-forge.jar` (Modrinth `mIKxdWeC`), `hadean_breathe-0.25.7-1.20.1-forge.jar` (`file-id` 9154096), `wrathofpaimon-0.0.3.jar` (`file-id` 9670595), `dog-1.2.0-hotfix1.jar` (`file-id` 9517811, `project-id` 1630975).
+- **Nota sobre `dog`:** el proyecto `dog` (`1630975`) *es* Devourer of Gods. cfwidget lo confunde con un mod antiguo de 1.15.2 (`project 393409`), así que se añadió por **id de proyecto**, no por slug.
+- Dependencias verificadas leyendo `META-INF/mods.toml` de cada jar; hashes SHA-1/SHA-512 comprobados tras copiar a `mods/`.
+
+---
+
+## 22. Lote 13 — Mobs de Kannodi (2026-12-07)
+
+Dos mods de mobs pedidos por Kannodi; uno arrastra una librería obligatoria, así que se instala la cadena completa (**3 mods**). Recuento 221 → **224** (**144 Ambos** · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 31 CurseForge).
+
+| Mod | Versión | Fuente | Lado | Sección | Notas |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Hedge's Bestiary | `1.1.6` | CurseForge | Ambos | 9 | `modId` **hedges_bestiary**. Bestiario de criaturas con monturas y combate. Sin deps propias (solo `forge` y `minecraft [1.20.1]`). Tecla `key.hedges_bestiary.mountSpecialKey`. |
+| Spectacular Mobs of Peligoro (Legacy) | `1.0.2` | CurseForge | Ambos | 9 | `modId` **smop**. Mobs espectaculares de Peligoro. Requiere `deluxelib` `[1.0.3,1.1)` (el pack trae 1.0.3). Teclas `key.smop.descend`, `key.smop.open_inventory`, `key.smop.toggle_hitboxes`. |
+| Deluxe_Lib | `1.0.3` | CurseForge | Ambos | 12 | `modId` **deluxelib**. Librería de animación, IA, combate y render de Darkblade. Dependencia obligatoria de *SMOP*. Sin deps propias. |
+
+- Archivos: `hedges_bestiary-1.1.6-forge.jar` (`file-id` 9521248, `project-id` 1689358; SHA-1 `7b996574c169f740343f56120db608524330d734`), `smop-1.0.2-1.20.1.jar` (`file-id` 9926190, `project-id` 1671283; SHA-1 `48a9ad16fda554e775e10b11d95db061d667660c`), `deluxelib-1.0.3-1.20.1.jar` (`file-id` 9926061, `project-id` 1594910; SHA-1 `4be3115c2c4d57f3c00f84d9f49d02c388bc3b56`).
+- Dependencias verificadas en `META-INF/mods.toml`; hashes SHA-1 comprobados tras copiar a `mods/`.
+
+## 23. Cosmetic Armor Reworked (2026-12-07)
+
+Pedido por Kannodi: permite llevar un conjunto de armadura visible y otro funcional, y ocultar la armadura para la skin. Recuento 224 → **225** (**145 Ambos** · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 32 CurseForge).
+
+| Mod | Versión | Fuente | Lado | Sección | Notas |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Cosmetic Armor Reworked | `1.20.1-v1a` | CurseForge | Ambos | 7 | `modId` **cosmeticarmorreworked**. Dos sets (visual + funcional) y armadura oculta en la skin. Sin deps propias (solo `forge [47,)`). Tecla `cos.key.opencosarmorinventory`. |
+
+- Archivo: `cosmeticarmorreworked-1.20.1-v1a.jar` (`file-id` 4600191, `project-id` 237307; SHA-1 `afd9fa3fe95e8c086e8d439df403ed1e5ea5cbea`).
+- Dependencias verificadas en `META-INF/mods.toml` (solo `forge`); hash SHA-1 comprobado tras copiar a `mods/`.
+
+## 24. Ghost Villager (2026-12-07)
+
+Pedido por Kannodi: añade un aldeano fantasma. Recuento 225 → **226** (**146 Ambos** · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 33 CurseForge).
+
+| Mod | Versión | Fuente | Lado | Sección | Notas |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Ghost Villager | `1.0.0` | CurseForge | Ambos | 9 | `modId` **ghost_villager**. Aldeano fantasma. Requiere `architectury [9.2.14,)` (el pack trae 9.2.14). Sin más deps. |
+
+- Archivo: `ghost_villager-forge-1.0.0+1.20.1.jar` (`file-id` 8193063, `project-id` 1564000; SHA-1 `aaff83e61761d5e521be1b452347b83df0941a9f`).
+- Dependencias verificadas en `META-INF/mods.toml` (`forge [47,)`, `minecraft [1.20.1,)`, `architectury [9.2.14,)`); hash SHA-1 comprobado tras copiar a `mods/`.
+
+## 25. Lote 14 - Aldeanos, aeronaves y optimizacion (2026-12-07)
+
+Pedido por Kannodi. Recuento 226 → **238** (**155 Ambos** — **41 Solo Cliente** — **42 Solo Server**; 197 Modrinth + 41 CurseForge). *Resourceful Lib 2.1.29* y *Resourceful Config 2.1.3* ya estaban instalados (deps de otros mods), asi que no cuentan como nuevos.
+
+| Mod | Version | Fuente | Lado | Seccion | Notas |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Streams Reflowing | `2.17.5` | CurseForge | Ambos | 11 | `modId` **streamsreflowing**. Rios/arroyos con corriente en cualquier terreno (worldgen). Sin deps. |
+| Immersive Pillagers | `0.1.6` | CurseForge | Ambos | 9 | `modId` **immersive_pillagers**. Saqueadores con asedios/estructuras. Deps: `immersive_aircraft [1.4.1,)`, `immersive_melodies [0,)` (0.8.6 instalado). |
+| Better Blood Overlay | `3.0.1` | CurseForge | Solo Cliente | 3 | `modId` **betterbloodoverlay_1_20_1**. Overlay de sangre. Sin deps. |
+| Psycho Villagers | `0.8.4` | CurseForge | Ambos | 9 | `modId` **psycho_villagers**. Aldeanos hostiles. Dep: `mca [7.0,)`. |
+| Villager Names | `9.0` | CurseForge | Ambos | 4 | `modId` **villagernames**. Nombres de aldeanos; lista en `config/serilum/villagernames/customnames.txt` (separados por comas). Dep: `collective [8.84,)`. |
+| Luxium | `2.8.6-pre-alpha` | CurseForge | Solo Cliente | 1 | `modId` **luxium**. Iluminacion dinamica sin shaders. Deps: `embeddium [0.3.31,0.4)` (0.3.31 instalado), `forge [47.1.3,)`. |
+| Immersive Aircraft | `1.5.0` | CurseForge | Ambos | 4 | `modId` **immersive_aircraft**. Aeronaves. Dep: `ad_astra [1.15.6,)`. |
+| MCA Reborn | `7.7.3+1.20.1` | Modrinth | Ambos | 9 | `modId` **mca**. Rehace aldeanos (relaciones, familias, misiones). Sin deps obligatorias (solo `minecraft`, `forge`). Cambio de contenido grande. |
+| Ad Astra | `1.15.21` | Modrinth | Ambos | 10 | `modId` **ad_astra**. Dimensiones espaciales. Deps: `resourcefullib [2.1.23,)`, `resourcefulconfig [2.1.0,)`, `botarium [2.3.0,)`. |
+| Botarium | `2.3.4` | Modrinth | Ambos | 12 | `modId` **botarium**. Libreria de Ad Astra. Deps: `resourcefullib`, `resourcefulconfig`. |
+| Collective | `8.88` | CurseForge | Ambos | 12 | `modId` **collective**. Libreria de Serilum. Dep: `forge`. |
+| Ixeris | `4.6.11+1.20.1-forge` | Modrinth | Solo Cliente | 1 | `modId` **ixeris**. Optimizacion de renderizado multihilo (cliente obligatorio, server no soportado). Sin deps. |
+
+- Archivos: `immersive_pillagers-forge-0.1.6-1.20.1.jar` (CF 9866639/1645962; SHA-1 `6e7345840ac909e74280ef18e52464d12e265eb3`), `betterbloodoverlay-forge-1.20.1-3.0.1.jar` (CF 9579220/1332112; SHA-1 `a8c80dd83b6d1b7d25adccd078c249f900764cd4`), `psycho_villagers-0.8.4.jar` (CF 9915553/1359884; SHA-1 `da80c3936783c3f62c1af249d06d8a7ab7015856`), `villagernames-1.20.1-9.0.jar` (CF 9510913/345854; SHA-1 `be31be9378b90fe95ec3476dd91e52d581ce3f14`), `Luxium-Let-there-be-light-2.8.6-pre-alpha-forge-fabric-1.20.1.jar` (CF 9978550/1463807; SHA-1 `f31669e929f109e70265edd342b281d8a1df1485`), `immersive_aircraft-1.5.0+1.20.1-forge.jar` (CF 8865821/666014; SHA-1 `dceb59fc5dbfa30625bfa56256480708e0c58419`), `minecraft-comes-alive-7.7.3+1.20.1-universal.jar` (Modrinth `1W98a849`/`jcaQPEz7`), `ad_astra-forge-1.20.1-1.15.21.jar` (Modrinth `3ufwT9JF`/`8EwzHQkx`), `botarium-forge-1.20.1-2.3.4.jar` (Modrinth `2u6LRnMa`/`O7D6FTfW`), `collective-1.20.1-8.88.jar` (CF 9754850/342584; SHA-1 `8f67948eaed0744bbc3731fab8d024c0445dc2d1`), `Ixeris-4.6.11+1.20.1-forge.jar` (Modrinth `p8RJPJIC`/`3Rq06zkB`), `StreamsReflowing-1.20.1-forge-2.17.5.jar` (CF 1581408/9639262; SHA-1 `ef17f2e65210a99a929bf80d3faeafbc3edf5fab`).
+- Auditoria de cierre sobre las 238 jars: **0 dependencias obligatorias faltantes**. El unico aviso restante (*Amendments 2.2.6 → moonlight `1.20-2.16.0`*) es un falso positivo del comparador: esa pareja ya estaba instalada y funciona en juego.
+- Nota: *MCA Reborn*, *Ad Astra* y *Streams Reflowing* cambian mundo/aldeanos de forma notable; conviene probar rendimiento y RAM (Streams genera rios en chunks nuevos).

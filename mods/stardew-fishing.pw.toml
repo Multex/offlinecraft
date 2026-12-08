@@ -1,0 +1,13 @@
+name = "Stardew Fishing"
+filename = "stardew_fishing-3.9-1.20.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "02299630ec0e3d043460ac25b5a003e640d3b515"
+
+[update]
+[update.curseforge]
+file-id = 9695555
+project-id = 1066037
