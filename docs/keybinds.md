@@ -5,7 +5,7 @@ Lista de todas las teclas del pack, sacada del `options.txt` de la instancia DEV
 - **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
 
-Resumen: **88 asignadas** y **104 sin asignar** (192 en total).
+Resumen: **91 asignadas** y **104 sin asignar** (195 en total).
 
 ---
 
@@ -309,8 +309,6 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 ### ModernFix (1)
 
 - Abrir pantalla de configuración — `key.modernfix.config`
-
-- Recargar Shaders — `iris.keybind.reload`
 
 ### Ok Zoomer (3)
 
