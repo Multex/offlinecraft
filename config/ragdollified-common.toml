@@ -42,7 +42,7 @@
 	#Eases down to 60% at 8+ blocks from the blast, independent of the victim's health.
 	#Higher = bodies thrown further.
 	#Range: 0.0 ~ 90.0
-	explosionLaunchSpeed = 35.0
+	explosionLaunchSpeed = 28.0
 	#Blasts also throw ragdolls already lying within reach, not only the bodies they kill.
 	explosionsPushRagdolls = true
 	#Knockback on a living player whom an addon has ragdolled pushes their body.
@@ -56,7 +56,7 @@
 	#Upward kick as a fraction of the hit's horizontal strength, added on top of verticalBias.
 	#Lifts the feet off the ground so bodies tumble instead of sliding. 0 = flat bias only.
 	#Range: 0.0 ~ 4.0
-	verticalLift = 0.55
+	verticalLift = 0.45
 	#Scale the impulse by sqrt(damage / damageReference).
 	damageScaling = false
 	#Damage value at which the impulse equals the base magnitude.
@@ -121,16 +121,16 @@
 	deathPartMultiplierHead = 2.0
 	#Knockback multiplier on the killing blow forleft leg hits.
 	#Range: 0.0 ~ 10.0
-	deathPartMultiplierLeftLeg = 8.0
+	deathPartMultiplierLeftLeg = 7.0
 	#Knockback multiplier on the killing blow forright leg hits.
 	#Range: 0.0 ~ 10.0
-	deathPartMultiplierRightLeg = 8.0
+	deathPartMultiplierRightLeg = 7.0
 	#Knockback multiplier on the killing blow forleft arm hits.
 	#Range: 0.0 ~ 10.0
-	deathPartMultiplierLeftArm = 8.0
+	deathPartMultiplierLeftArm = 7.0
 	#Knockback multiplier on the killing blow forright arm hits.
 	#Range: 0.0 ~ 10.0
-	deathPartMultiplierRightArm = 8.0
+	deathPartMultiplierRightArm = 7.0
 
 #Humanoid Joint Limits
 #How far each humanoid joint can bend, in degrees: pitch (forward/back), twist (about

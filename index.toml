@@ -95,7 +95,7 @@ hash = "7a5947afb4d1d12074e93baa1a0a66e56c04062f91ae3609887c8683d6be3071"
 
 [[files]]
 file = "config/betterbloodoverlay_1_20_1-client.toml"
-hash = "939dbd0011b1e4097f9851b3dfdec4b8d8e8998c1d3afde7188ca9977adf5753"
+hash = "bf43124cd9225e85d1729b7e342dca7d6ded49cf05f3a8a15b548deeec00abb1"
 
 [[files]]
 file = "config/bettercaves/README.txt"
@@ -309,7 +309,7 @@ hash = "9201a4dfd77db79fd218fda2b83319f33484e775b1c33195013465d1d790f50b"
 
 [[files]]
 file = "config/deathfinder-server.toml"
-hash = "e481c16cd7fc1aa3713554d5bb859ebe949c527dc9a12356cf083334d3fe0d50"
+hash = "77e982244773a06eae06767928be6695b888aa5a73ee08a63b3220a50a7dd7aa"
 
 [[files]]
 file = "config/deeperdarker-common.toml"
@@ -734,11 +734,11 @@ hash = "f2ddd3f0123871c223162ea6e7f4b6e4c8fd744977274bbeb815a0074fbc0254"
 
 [[files]]
 file = "config/ragdollified-client.toml"
-hash = "0a55fabd244937b7b98c08a48d64baceb5952d56fea9101299c9dc3a026073d4"
+hash = "a4c8cefa982c2999f71592bf538d925a31f598301d8bf2345a2132538df9c7a7"
 
 [[files]]
 file = "config/ragdollified-common.toml"
-hash = "2d381da637cb01e635704cfb1ed2f64484cc8e8c924494c7f7ade206e6ba65a4"
+hash = "6ed6cd5cd51c2da75a8142b8ef28c080a417912ca6b3db2ffa14e80c7be6a51b"
 
 [[files]]
 file = "config/raided-common.toml"

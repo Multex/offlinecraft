@@ -34,8 +34,8 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 - [ ] **Ajustar pesos/tesoros de la pool de pesca (Kannodi):** decidir el `weight` de `kannodi_fishing:fishing/custom_treasure` (hoy 5) y qué ítems/tesoros añadir; valorar *Tide 2* o *Aquaculture 2* solo si se quiere contenido de pesca extra (no necesario para la pool).
 - [x] **Lote 12 — jefes instalados (Kannodi, 2026-12-07):** *Cult of Azazel* `1.1.4.12` + *Entropy Lib/Cosmic Entropy* `0.0.2` + *VzlingLib* `0.98.8` + *Hadean Breathe* `0.25.7` + *Cult of Azazel: Wrath of Paimon* `0.0.3` + *Devourer of Gods* `1.2.0` → **221 jars** (141 Ambos · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 28 CurseForge). Dependencias obligatorias resueltas (GeckoLib 4.8.6 y Forge 47.4.28 cumplen los rangos). Ver [mods.md](./mods.md) §21. El proyecto `dog` (1630975) es Devourer of Gods.
 - [ ] **Probar Lote 12 en juego:** arrancar y comprobar que *Cult of Azazel*, *Wrath of Paimon*, *Hadean Breathe*, *Devourer of Gods* y sus librerías cargan sin crash; visitar la estructura/mansión del Nether, el castillo de Paimon y probar la invocación de DoG (gusano cósmico); revisar `logs/latest.log` por errores de *Cosmic Entropy* (shaders) o *GeckoLib*, y que las entidades de DoG no desaparecen (Entity Culling ya las excluye).
-- [x] **Lote 13 — mobs instalados (Kannodi, 2026-12-07):** *Hedge's Bestiary* `1.1.6` + *Spectacular Mobs of Peligoro (Legacy)* `1.0.2` + *Deluxe_Lib* `1.0.3` → **224 jars** (144 Ambos · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 31 CurseForge). Dependencias resueltas (`smop` → `deluxelib [1.0.3,1.1)`). Ver [mods.md](./mods.md) §22.
-- [ ] **Probar Lote 13 en juego:** arrancar y comprobar en `logs/latest.log` que cargan `hedges_bestiary`, `smop` y `deluxelib` sin crash; en creativo invocar/probar los mobs de *Hedge's Bestiary* (montura con `mountSpecialKey`) y de *SMOP* (teclas `descend`/`open_inventory`/`toggle_hitboxes`), y revisar que las animaciones/IA de *Deluxe_Lib* no den errores.
+- [x] ~~**Lote 13 — mobs instalados (Kannodi, 2026-12-07):**~~ *Hedge's Bestiary*, *SMOP (Legacy)* y *Deluxe_Lib* retirados (2026-12-08). Ver [mods.md](./mods.md) §26.
+- [x] ~~**Probar Lote 13 en juego**~~ — retirado (2026-12-08).
 - [x] **Cosmetic Armor Reworked instalado (Kannodi, 2026-12-07):** *Cosmetic Armor Reworked* `1.20.1-v1a` (CF `project-id` 237307, `file-id` 4600191) → **225 jars** (145 Ambos · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 32 CurseForge). Sin deps (solo `forge`). Tecla `cos.key.opencosarmorinventory`. Ver [mods.md](./mods.md) §23.
 - [ ] **Probar Cosmetic Armor Reworked en juego:** abrir la pestaña de armadura cosmética (tecla `cos.key.opencosarmorinventory`), equipar un set visual distinto del funcional y comprobar que stats/protección salen del set funcional y la skin muestra el visual; probar ocultar la armadura y que persiste al reconectar.
 - [x] **Ghost Villager instalado (Kannodi, 2026-12-07):** *Ghost Villager* `1.0.0` (CF `project-id` 1564000, `file-id` 8193063) → **226 jars** (146 Ambos · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 33 CurseForge). Requiere `architectury [9.2.14,)` (pack tiene 9.2.14). Ver [mods.md](./mods.md) §24.
@@ -82,7 +82,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
   - [ ] **Mantener `blacklist_async_jei_plugins` de `ModernFix` por defecto** con `JEI 15.75.0.244`.
   - [x] Confirmar en creativo que `Default Skill Trees` (`1.1`, oct-2024) carga bien sus árboles bajo `Pufferfish's Skills 0.19.2` (confirmado en `logs/latest.log`; queda pendiente solo verificar visualmente las recetas de `kannodi-gliders` en JEI).
   - [ ] Probar el combo `Better Combat 1.9.0` + `Simply Swords 1.70.2` + `Combat Roll` + `Spell Engine` (animaciones y swings).
-  - [ ] Probar `Minecraft Transit Railway 4.0.5` y `Create 6.0.8` con **shaders ON y OFF** (y si parpadea la UI de Create, ajustar el batching de HUD en `ImmediatelyFast`).
+  - [ ] Probar `Minecraft Transit Railway 4.0.5` y `Create 6.0.8` en render con `Embeddium` (sin shaders: Oculus retirado 2026-12-07).
   - [ ] Probar `End Remastered` en mundo test junto a `Lootr` + `Integrated Stronghold` (sustituye a YUNG's Better Strongholds desde el Lote 9): la sala del portal debe traer 12 marcos antiguos vacíos (datapack `offlinecraft-endrem`) y el portal abrir con los 12 ojos. Solo afecta a fortalezas en chunks nuevos.
   - [ ] **Revisión 2026-12-07:** conectar un cliente (con `Simply Tooltips`) al dedicado (sin él) y mirar el tooltip de un arma de `Simply Swords`; comprobar que `Sound Physics Remastered` regenera `sound_rates.properties` al arrancar.
 - [x] **Lote 6 — Instalado completo:**
@@ -175,8 +175,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 - [ ] **Ixeris:** medir stutter en vuelo/carga de chunks; si hay conflicto con Embeddium, revisar `logs/latest.log`.
 - [ ] **Villager Names:** probar `/villagernames name` y editar `config/serilum/villagernames/customnames.txt` (nombres separados por comas).
 - [x] ~~**MCA en servidor dedicado:**~~ *Cerrado/mitigado: MCA se retiró (2026-12-07), con lo que desaparece el `AsyncLocator` → `RejectedExecutionException` al apagar el server.*
-- [ ] **Sospecha Ixeris ↔ Oculus:** si se reinstala Oculus, probar si el render multihilo de `Ixeris` choca con sus mixins.
+- [x] ~~**Sospecha Ixeris ↔ Oculus**~~ — Oculus retirado (2026-12-07), ya no aplica.
 - [ ] **Bugs menores de mods nuevos:**
   - [ ] `wrathofpaimon`: tag de pico con coma mal puesta. *(Los bloques `impaled_player_1/2/3` ya tienen su textura corregida por `resourcepacks/wrathofpaimon-fix/`; los diálogos de MCA ya no aplican, MCA retirado.)*
-  - [ ] `hedges_bestiary`: revisar loot y el libro de Patchouli.
   - [ ] `devourer-of-gods`: warning de invisibilidad con `view-distance=10`.

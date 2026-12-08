@@ -2,8 +2,8 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **231 mods**: 192 desde Modrinth y 39 desde CurseForge.
-- **38 solo cliente** (`side = "client"`) y **193 para ambos lados** (`side = "both"`): 151 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
+- **230 mods**: 194 desde Modrinth y 36 desde CurseForge.
+- **38 solo cliente** (`side = "client"`) y **192 para ambos lados** (`side = "both"`): 150 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
 - Los **42 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing` y `offlinecraft-endrem`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
@@ -24,11 +24,11 @@ Funciona igual en **Windows** y **Linux**.
    ```
 
    El instalador descarga y actualiza el pack en cada arranque.
-4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 20 líneas `key_*` (23 con comentarios) de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave). Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
+4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 210 líneas `key_*` de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave). Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 231 mods, **230 se descargan solos** (192 Modrinth + 38 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 230 mods, **229 se descargan solos** (194 Modrinth + 35 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 231 mo
 
 Guárdalo con ese nombre exacto dentro de `minecraft/mods/` (cliente) o `mods/` (servidor) y vuelve a lanzar. Hasta que el archivo esté, el instalador **cancela toda la actualización** (no baja ningún otro mod) e imprime el enlace y el nombre del `.jar`; con GUI abre una ventana con lo mismo.
 
-Los 39 de CurseForge: `backpacked`, `better-blood-overlay`, `born-in-configuration`, `chunk-sending-forge-fabric`, `collective`, `connectivity`, `cosmetic-armor-reworked`, `croptopia`, `croptopia-delight`, `cult-of-azazel`, `cupboard`, `custom-nether-portals`, `deluxe-lib`, `devourer-of-gods`, `dynamiclantern`, `entropy-lib`, `epherolib`, `fairy-lights`, `farsight`, `fast-async-world-save-forge-fabric`, `framework`, `ghost-villager`, `hadean-breathe`, `hedges-bestiary`, `immersive-aircraft`, `immersive-pillagers`, `kung-fu-kitty`, `orcz`, `pk-craft`, `smooth-chunk-save`, `spectacular-mobs-of-peligro`, `stardew-fishing`, `streams-reflowing`, `studious-keybinds`, `taller-trees`, `vanilla-tools`, `villager-names`, `weather-glass`, `wrath-of-paimon`.
+Los 36 de CurseForge: `backpacked`, `better-blood-overlay`, `born-in-configuration`, `chunk-sending-forge-fabric`, `collective`, `connectivity`, `cosmetic-armor-reworked`, `croptopia`, `croptopia-delight`, `cult-of-azazel`, `cupboard`, `custom-nether-portals`, `devourer-of-gods`, `dynamiclantern`, `entropy-lib`, `epherolib`, `fairy-lights`, `farsight`, `fast-async-world-save-forge-fabric`, `framework`, `ghost-villager`, `hadean-breathe`, `immersive-aircraft`, `immersive-pillagers`, `kung-fu-kitty`, `orcz`, `pk-craft`, `smooth-chunk-save`, `stardew-fishing`, `streams-reflowing`, `studious-keybinds`, `taller-trees`, `vanilla-tools`, `villager-names`, `weather-glass`, `wrath-of-paimon`.
 
 ---
 

@@ -5,7 +5,7 @@ Lista de todas las teclas del pack, sacada del `options.txt` de la instancia DEV
 - **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **20 líneas `key_*`**, 23 contando comentarios) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
 
-Resumen de la lista completa: **91 asignadas** y **104 sin asignar** (195 en total); el archivo de Kannodi solo guarda sus 20 overrides.
+Resumen de la lista completa: **82 asignadas** y **128 sin asignar** (210 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
 
 ---
 
@@ -80,7 +80,7 @@ Resumen de la lista completa: **91 asignadas** y **104 sin asignar** (195 en tot
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `Bloq Mayús` | Impulso del Soul Elytra | `key.deeperdarker.boost` |
-| `Bloq Mayús` | Usar el transmisor de Sculk | `key.deeperdarker.transmit` |
+| `I` | Usar el transmisor de Sculk | `key.deeperdarker.transmit` |
 
 ### EP: Nullnite's Echo
 
@@ -156,39 +156,45 @@ Resumen de la lista completa: **91 asignadas** y **104 sin asignar** (195 en tot
 | `P` | Mostrar el HUD de habilidades activas | `key.relics.ability_list` |
 | `Shift izq.` | Investigar la reliquia bajo el cursor | `key.relics.research_relic` |
 
+### Immersive Aircraft
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `Bloq Mayús` | Impulso de la aeronave | `key.immersive_aircraft.boost` |
+| `Shift izq.` | Desmontar aeronave | `key.immersive_aircraft.dismount` |
+
+### Hadean Breathe
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `T` | Usar habilidad | `key.hadean_breathe.use_skill` |
+
+### Small Ships
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `F` | Entrar al cañón | `key.smallships.cannon_barrel_enter` |
+| `Z` | Desplegar vela | `key.smallships.ship_sail` |
+
 ### Just Enough Items *(dentro de inventarios y recetas)*
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `A` | Alternar marcador | `key.jei.bookmark` |
-| `Alt + Clic der.` | Dar un ítem al inventario | `key.jei.cheatOneItemToInventory` |
-| `Alt + Clic izq.` | Dar un stack al inventario | `key.jei.cheatItemStackToInventory` |
 | `Alt + ↑` | Búsqueda anterior | `key.jei.previousSearch` |
 | `Alt + ↓` | Búsqueda siguiente | `key.jei.nextSearch` |
 | `Av Pág` | Página de recetas siguiente | `key.jei.nextRecipePage` |
-| `Clic central` | Dar un stack (alternativo, creativo) | `key.jei.cheatItemStack2` |
-| `Clic der.` | Dar un ítem (alternativo, creativo) | `key.jei.cheatOneItem2` |
 | `Clic der.` | Limpiar filtro de búsqueda | `key.jei.clearSearchBar` |
 | `Clic der.` | Mostrar usos | `key.jei.showUses2` |
-| `Clic izq.` | Dar un ítem (creativo) | `key.jei.cheatOneItem` |
 | `Clic izq.` | Mostrar receta | `key.jei.showRecipe2` |
-| `Ctrl + Clic der.` | Ocultar ingrediente (comodín) | `key.jei.toggleWildcardHideIngredient` |
-| `Ctrl + Clic der.` | Ocultar ingredientes si no se busca | `key.jei.toggleHideIngredientsWhenNotSearching` |
-| `Ctrl + Clic izq.` | Alternar modo trampa | `key.jei.toggleCheatModeConfigButton` |
 | `Ctrl + Clic izq.` | Craftear receta marcada (varias) | `key.jei.maxTransferRecipeBookmark` |
-| `Ctrl + Clic izq.` | Ocultar ingrediente | `key.jei.toggleHideIngredient` |
 | `Ctrl + F` | Selecionar barra de búsqueda | `key.jei.focusSearch` |
-| `Ctrl + O` | Alternar superposiciones de JEI | `key.jei.toggleOverlay` |
 | `Esc` | Cerrar la ventana de recetas | `key.jei.closeRecipeGui` |
 | `R` | Mostrar receta | `key.jei.showRecipe` |
 | `Re Pág` | Página de recetas anterior | `key.jei.previousRecipePage` |
-| `Retroceso` | Receta anterior | `key.jei.recipeBack` |
 | `Shift + Av Pág` | Categoría de recetas siguiente | `key.jei.nextCategory` |
 | `Shift + Clic izq.` | Craftear receta marcada (una) | `key.jei.transferRecipeBookmark` |
-| `Shift + Clic izq.` | Dar un stack (creativo) | `key.jei.cheatItemStack` |
 | `Shift + Clic izq.` | Mover ítem fantasma | `key.jei.quickMove` |
 | `Shift + Re Pág` | Categoría de recetas anterior | `key.jei.previousCategory` |
-| `Shift izq.` | Pausar el ciclo de ingredientes | `key.jei.pauseRecipeCycling` |
 | `U` | Mostrar usos | `key.jei.showUses` |
 
 ### Stardew Fishing
@@ -201,14 +207,15 @@ Resumen de la lista completa: **91 asignadas** y **104 sin asignar** (195 en tot
 
 ## 2. Teclas compartidas (fuera de JEI)
 
-La misma tecla hace varias cosas. Casi siempre es intencionado porque se usan en contextos distintos (p. ej. `Bloq Mayús` en el Soul Elytra y en el transmisor), pero conviene revisarlas.
+La misma tecla hace varias cosas. Casi siempre es intencionado porque se usan en contextos distintos, pero conviene revisarlas.
 
 | Tecla | Acciones |
 | :--- | :--- |
-| `Bloq Mayús` | Impulso del Soul Elytra (Deeper and Darker)<br>Usar el transmisor de Sculk (Deeper and Darker) |
+| `Bloq Mayús` | Impulso del Soul Elytra (Deeper and Darker)<br>Impulso de la aeronave (Immersive Aircraft) |
+| `F` | Cambiar objeto de mano (Minecraft)<br>Entrar al cañón (Small Ships) |
 | `Num 8` | Alas de supporter (Placebo) (Placebo)<br>Depurar Campo 2 (Añadir) (Minecraft Transit Railway) |
 | `Num 9` | Estelas de supporter (Placebo) (Placebo)<br>Depurar Campo 3 (Añadir) (Minecraft Transit Railway) |
-| `Shift izq.` | Agacharse (Minecraft)<br>Investigar la reliquia bajo el cursor (Relics)<br>Agarrar (Carry On) |
+| `Shift izq.` | Agacharse (Minecraft)<br>Investigar la reliquia bajo el cursor (Relics)<br>Agarrar (Carry On)<br>Desmontar aeronave (Immersive Aircraft) |
 | `W` | Caminar hacia delante (Minecraft)<br>Ponder: mantener sobre un ítem para ver su tutorial animado (Create) |
 
 ---
@@ -293,17 +300,31 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 - Show Uses — `key.jade.show_uses`
 - Toggle Fluid — `key.jade.toggle_liquid`
 
-### Just Enough Items (10)
+### Just Enough Items (24)
 
 - Alternar el modo de ocultar ingredientes — `key.jei.toggleEditMode`
 - Alternar ingredientes marcados — `key.jei.toggleBookmarkOverlay`
+- Alternar marcador — `key.jei.bookmark`
 - Alternar modo trampa — `key.jei.toggleCheatMode`
+- Alternar modo trampa — `key.jei.toggleCheatModeConfigButton`
+- Alternar superposiciones de JEI — `key.jei.toggleOverlay`
 - Copiar ID de la receta en portapapeles — `key.jei.copy.recipe.id`
 - Craft Hovered Recipe (Many) — `key.jei.maxTransferRecipeGui`
 - Craft Hovered Recipe (One) — `key.jei.transferRecipeGui`
+- Dar un stack (alternativo, creativo) — `key.jei.cheatItemStack2`
+- Dar un stack (creativo) — `key.jei.cheatItemStack`
+- Dar un stack al inventario — `key.jei.cheatItemStackToInventory`
+- Dar un ítem (alternativo, creativo) — `key.jei.cheatOneItem2`
+- Dar un ítem (creativo) — `key.jei.cheatOneItem`
+- Dar un ítem al inventario — `key.jei.cheatOneItemToInventory`
 - Next Recipe — `key.jei.recipeForward`
+- Ocultar ingrediente (comodín) — `key.jei.toggleWildcardHideIngredient`
+- Ocultar ingrediente — `key.jei.toggleHideIngredient`
+- Ocultar ingredientes si no se busca — `key.jei.toggleHideIngredientsWhenNotSearching`
+- Pausar el ciclo de ingredientes — `key.jei.pauseRecipeCycling`
 - Página anterior — `key.jei.previousPage`
 - Página siguiente — `key.jei.nextPage`
+- Receta anterior — `key.jei.recipeBack`
 - Share Item to Chat — `key.jei.shareToChat`
 
 ### ModernFix (1)
@@ -380,3 +401,20 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 ### Supplementaries (1)
 
 - Carcaj - Menú de selección de flechas — `supplementaries.keybind.quiver`
+
+
+### Cosmetic Armor Reworked (1)
+
+- Abrir inventario de armadura cosmética — `cos.key.opencosarmorinventory`
+
+### Immersive Aircraft (10)
+
+- Control de respaldo: izquierda — `key.immersive_aircraft.fallback_control_left`
+- Control de respaldo: derecha — `key.immersive_aircraft.fallback_control_right`
+- Control de respaldo: adelante — `key.immersive_aircraft.fallback_control_forward`
+- Control de respaldo: atrás — `key.immersive_aircraft.fallback_control_backward`
+- Control de respaldo: subir — `key.immersive_aircraft.fallback_control_up`
+- Control de respaldo: bajar — `key.immersive_aircraft.fallback_control_down`
+- Control de respaldo: tirar — `key.immersive_aircraft.fallback_control_pull`
+- Control de respaldo: empujar — `key.immersive_aircraft.fallback_control_push`
+- Usar (respaldo) — `key.immersive_aircraft.fallback_use`
