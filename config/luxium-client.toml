@@ -811,5 +811,5 @@ luxiumEnabled = true
 
 [ui]
 	#Set to true after the alpha warning screen has been acknowledged. Do not change manually.
-	alphaWarningShown = false
+	alphaWarningShown = true
 
