@@ -2,8 +2,8 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **232 mods**: 196 desde Modrinth y 36 desde CurseForge.
-- **38 solo cliente** (`side = "client"`) y **194 para ambos lados** (`side = "both"`): 152 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
+- **238 mods**: 202 desde Modrinth y 36 desde CurseForge.
+- **38 solo cliente** (`side = "client"`) y **200 para ambos lados** (`side = "both"`): 158 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
 - Los **42 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing` y `offlinecraft-endrem`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
@@ -28,7 +28,7 @@ Funciona igual en **Windows** y **Linux**.
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 232 mods, **231 se descargan solos** (196 Modrinth + 35 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 238 mods, **237 se descargan solos** (202 Modrinth + 35 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |

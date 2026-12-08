@@ -65,6 +65,10 @@ file = "config/artifacts/common.json5"
 hash = "736bec8c910558091bb749ac7adb013822a253a02f1f70637eb193952768d2b1"
 
 [[files]]
+file = "config/attributefix.json"
+hash = "434a6ba6b5f8d02defad07d53c3f5920d86149cd4ae61177f138fa6a080b8270"
+
+[[files]]
 file = "config/attributeslib.cfg"
 hash = "8dd08fcb8e7add1e2d089b1218654fb5c2881215fa164a6c212654d14badaa5e"
 
@@ -199,7 +203,7 @@ hash = "099145bca17d3a362f8c5078438c29a14db444ee354757d42aff232094e8a10c"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "6750037d5f5dc0f005b007cc7143cab10b5c67def8c2e62701e05e8b56a9a9ee"
+hash = "cde1235cef52d174b98aa6a44389e641ff931565ae857c80efa865b9703e5bcf"
 
 [[files]]
 file = "config/cavedust.toml"
@@ -556,7 +560,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "4fa24848b29fcd4ce8e5a49e02a4de38876ca903a3b5522a2c131b0fa4328017"
+hash = "0432fd977d9a255b9fe9b79af2991602fd90280930b2bc8c2e829ea6b20c54e5"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -734,7 +738,7 @@ hash = "a4c8cefa982c2999f71592bf538d925a31f598301d8bf2345a2132538df9c7a7"
 
 [[files]]
 file = "config/ragdollified-common.toml"
-hash = "6ed6cd5cd51c2da75a8142b8ef28c080a417912ca6b3db2ffa14e80c7be6a51b"
+hash = "4d7f434e6273fc6b39cf0561f31fb0f0edcb4af9238fcea3957275f58938491e"
 
 [[files]]
 file = "config/raided-common.toml"
@@ -887,6 +891,22 @@ hash = "e30108e6fc65c613926f9b6c28dd5595ec153845a01538e6e14ab7fd8f2a6b68"
 [[files]]
 file = "config/soul_fire_d-common.toml"
 hash = "2a59c7eec10a06bd35c9cfbc1d615a7319bd46d1ed3d9f2de1696f07770066eb"
+
+[[files]]
+file = "config/soulsweapons/soulsweapons.json"
+hash = "2ef922c768e4569cba0abf99d40591e5e52ab4b622a38bbd74e452d5da21a6d5"
+
+[[files]]
+file = "config/soulsweapons/soulsweapons_boss_config.json"
+hash = "9101dabc8b9a350ae226e5dd9d8d069d465fb4ab11c1c72790c56e3095351c52"
+
+[[files]]
+file = "config/soulsweapons/soulsweapons_chungus_tonic_whitelist.json"
+hash = "774b553576a62a67ff029185fb346fea4eb3770d4b197a8151d141f25c6fe547"
+
+[[files]]
+file = "config/soulsweapons/soulsweapons_client.json"
+hash = "7b4c84615f3a11c8313f215f1fe9388186baea251124059a04d12acb1fb1dbd6"
 
 [[files]]
 file = "config/sound_physics_remastered/occlusion.properties"
@@ -1147,6 +1167,10 @@ file = "kubejs/server_scripts/death_messages.js"
 hash = "2d1fa3e84cb0b4ff3c34a13fde969a098552d7940cc89226e3a5ed1c1be46ce0"
 
 [[files]]
+file = "kubejs/startup_scripts/gliders_fire_resistant.js"
+hash = "a77c071159ecb93c97d8e5ccc54583d47da50632ae7e14fdf294f9682ceba3a1"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "f986d94797b462c1997d27969bfacb25cb56b28ab0740077a9dfece019d281cf"
 metafile = true
@@ -1174,6 +1198,11 @@ metafile = true
 [[files]]
 file = "mods/appleskin.pw.toml"
 hash = "793693a85f3c87d4e899ee0c58deabc53690bf5a70f17343f28fd5063ce8a1e1"
+metafile = true
+
+[[files]]
+file = "mods/aquamirae.pw.toml"
+hash = "a7fd2f5b6c173e0a6fe5aa0e49dbd7cb39821b052cee6441898ad58b6a1170a0"
 metafile = true
 
 [[files]]
@@ -1577,8 +1606,18 @@ hash = "902bac905b93271f02bd0951a22bac06a3da24f5c237fcaeb469e14a7679e508"
 metafile = true
 
 [[files]]
+file = "mods/fireproof-boats.pw.toml"
+hash = "a8ee5b19b10875fd3ebfc0a459e8ebb68f3f7637f7885b8f2d9fa2c232204c25"
+metafile = true
+
+[[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "9b76695752efbca983f1ae2becf02dc3fca11d5e01dfc6d460606bfcfee07a08"
+metafile = true
+
+[[files]]
+file = "mods/fragmentum.pw.toml"
+hash = "30fdfebd69586a1ccad63720bf885341977de93b75624088175e3006dcf0950b"
 metafile = true
 
 [[files]]
@@ -1649,6 +1688,11 @@ metafile = true
 [[files]]
 file = "mods/illager-invasion.pw.toml"
 hash = "de2f38aea5766676305ffff2000100c889b9278583379cfa04bba375ff45b6ec"
+metafile = true
+
+[[files]]
+file = "mods/illager-warship.pw.toml"
+hash = "031b6fe6c3ab1e7ee54823b76593c4c50cec73bdf51b98400d71100accadb27a"
 metafile = true
 
 [[files]]
@@ -2042,6 +2086,11 @@ hash = "068e2d9234c8ef7b51000b95ee52c3526d32eab18ee296009a39485b09bb1491"
 metafile = true
 
 [[files]]
+file = "mods/shield-expansion.pw.toml"
+hash = "fe9c92d1e6ab3deab0dbea685043c79ed11e4586525894e254bdb068b19dd435"
+metafile = true
+
+[[files]]
 file = "mods/simply-swords.pw.toml"
 hash = "29068859ba1ef7215264705703de009d57730c059ad963ec5d54bedfa65c5861"
 metafile = true
@@ -2117,6 +2166,11 @@ hash = "9df02917bf37ccdd643c7cb2ea098874c019b5b5cf6d5f3521413cca4354f519"
 metafile = true
 
 [[files]]
+file = "mods/storage-drawers.pw.toml"
+hash = "7d8f3a08fd4332475ce3930c7fd775c6cfc044ef8c81b8368fbd7bd19ead2012"
+metafile = true
+
+[[files]]
 file = "mods/streams-reflowing.pw.toml"
 hash = "8ce2f5a1896d67977dc433888dfa8fdf71ed50899adbc69cfa2f0acf62aea304"
 metafile = true
@@ -2159,6 +2213,11 @@ metafile = true
 [[files]]
 file = "mods/terralith.pw.toml"
 hash = "3b61fcf1c80cfdd79282be71ddfa9cce02fc13f8d87a760db455e2a97b801f40"
+metafile = true
+
+[[files]]
+file = "mods/too-many-bows.pw.toml"
+hash = "ee6cbe3a9d8d5431dc02faf66c4f2b5c7d615dafd663503d319057a0789d5cbb"
 metafile = true
 
 [[files]]

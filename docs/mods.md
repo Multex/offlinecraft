@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **231 jars** (**151 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 195 Modrinth + 36 CurseForge)
+- **Instalados actualmente (`✅`):** **238 jars** (**158 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 202 Modrinth + 36 CurseForge)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -71,7 +71,7 @@
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (29)
+## 4. UI / QoL / Utilidad / Transporte (31)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -104,6 +104,8 @@
 | Ok Zoomer | `5.4.0-beta.9+forge` | Solo Cliente | ✅ | Sin deps externas; embebe `wrench_wrapper` — zoom configurable |
 | FancyMenu | `3.11.1` | Solo Cliente | ✅ | Deps: `Konkrete` ✅, `Melody` ✅. Logo de Offlinecraft en el menú principal (layout en `config/fancymenu/customization/`) — Lote 7 |
 | Crawl on Demand | `1.3.0` | Ambos | ✅ | Sin deps (solo Forge). Gatear con tecla: *Crawl* (mantener) en `Alt izq.`, *Toggle Crawl* sin asignar (teclas de Kannodi) — Lote 7 |
+| Fireproof Boats | `1.20.1-1.0.3` | Ambos | ✅ | Barcos que no se queman en lava/fuego. Sin deps |
+| Storage Drawers | `1.20.1-12.15.1` | Ambos | ✅ | Cajones de almacenamiento. Sin deps |
 
 ---
 
@@ -140,7 +142,7 @@
 
 ---
 
-## 7. Combate / Equipamiento / Accesorios (23)
+## 7. Combate / Equipamiento / Accesorios (26)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -167,6 +169,9 @@
 | Devourer of Gods | `1.2.0-hotfix1` | Ambos | ✅ | Lote 12 — CurseForge (`modId` `dog`) — jefe de Terraria Calamity; requiere `geckolib [4.8,5.0)` ✓ y `cloth_config` opcional. Incompat con `Entity Culling` (5 entidades en whitelist) |
 | Cosmetic Armor Reworked | `1.20.1-v1a` | Ambos | ✅ | CurseForge (`modId` `cosmeticarmorreworked`) — set visual + funcional y armadura oculta en la skin; sin deps propias (solo `forge [47,)`). Tecla `cos.key.opencosarmorinventory` |
 | Marium's Soulslike Weaponry | `1.4.10-1.20.1-forge` | Ambos | ✅ | Armas estilo Soulslike. Deps: `Geckolib` ✅, `AttributeFix` ✅, `Ranged Weapon API` ✅ |
+| Too Many Bows | `4.2.3` | Ambos | ✅ | Arcos y ballestas nuevas. Deps: `Curios` ✅ (`[5.7.0+1.20.1,)`), `Architectury` ✅ |
+| Shield Expansion | `1.3.7` | Ambos | ✅ | Escudos nuevos. Deps **opcionales**: `Cloth Config`, `Better Combat`, `Savage & Ravage`, `Mining Master` |
+| Aquamirae | `7.1.14` (beta) | Ambos | ✅ | Armas/aventura. Deps: `Fragmentum` ✅ (`[5.0.0,)`), `Geckolib` ✅ (`[4.8.0,)`) |
 
 ---
 
@@ -192,7 +197,7 @@
 
 ---
 
-## 9. Mobs / Raids / Dificultad / Eventos (20)
+## 9. Mobs / Raids / Dificultad / Eventos (21)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -216,6 +221,7 @@
 | Born In Configuration | `4.0` | Ambos | ✅ | Lote 7 — CurseForge (`modId: borninconfiguration`); config ampliada de `Born in Chaos` (pide `≥1.7.5`) |
 | Raids: Enhanced | `1.0.2` | Ambos | ✅ | Lote 7 — Dep: `FDLib` ✅ — minijefes en raids (6.º mod que toca raids — revisar dificultad) |
 | Ghost Villager | `1.0.0` | Ambos | ✅ | CurseForge (`modId` `ghost_villager`) — aldeano fantasma; requiere `architectury [9.2.14,)` ✓. Sin más deps |
+| Illager Warship | `1.0.1` | Ambos | ✅ | Barco de ilagers (mobs). Sin deps |
 
 ---
 
@@ -273,7 +279,7 @@
 
 ## 12. Librerías / APIs y dependencias
 
-### Instaladas actualmente (53)
+### Instaladas actualmente (54)
 | Mod | Versión 1.20.1 | Lado | Estado | Usado por |
 | :--- | :--- | :--- | :--- | :--- |
 | Collective | `8.88` | Ambos | ✅ | `Villager Names` |
@@ -329,6 +335,7 @@
 | MezzConfig | `0.7.1` | Ambos | ✅ | `JEI 15.75.0.244` |
 | Elysium API | `1.20.1-1.1.3` | Ambos | ✅ | `Jaden's Nether Expansion` |
 | FDLib | `1.0.9-1.20.1` | Ambos | ✅ | `Raids: Enhanced` (Lote 7) |
+| Fragmentum | `5.6.0` | Ambos | ✅ | Dep de `Aquamirae` (`[5.0.0,)`) |
 
 *(No hay dependencias obligatorias faltantes.)*
 

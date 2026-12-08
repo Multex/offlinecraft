@@ -2,7 +2,7 @@
 ["Ragdoll Settings"]
 	#How long ragdolls last before despawning, in ticks.
 	#Range: 20 ~ 12000
-	ragdollLifetime = 600
+	ragdollLifetime = 800
 	#Maximum ragdolls that can exist at once; the oldest is removed past this.
 	#Raise it if your hardware can handle more (watch physics= in the perf log).
 	#Range: 1 ~ 1000
