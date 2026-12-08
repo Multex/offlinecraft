@@ -94,6 +94,9 @@ Registro cronológico de cambios aplicados sobre [`config/`](../config) para con
 | `2026-12-07` | [refresh-index.py](../scripts/refresh-index.py) | `PRESERVE` | − `config/luxium-client.toml`, `config/ad_astra-client.jsonc` (13 → **11** archivos) | — | Dejar de preservar configs de mods retirados |
 | `2026-12-07` | [ingredient-list-mod-sort-order.ini](../config/jei/client/ingredient-list-mod-sort-order.ini) | entradas muertas | eliminadas | Solo Cliente | Limpieza de entradas de mods ya retirados del pack |
 | `2026-12-07` | [resourcepacks/wrathofpaimon-fix/](../resourcepacks/wrathofpaimon-fix) *(nuevo)* | `pack.mcmeta` + `assets/wrathofpaimon/models/block/empty.json` | `pack_format: 15`; modelo vacío → `minecraft:block/chiseled_polished_blackstone` | Ambos | Corrige la textura morada/negra faltante de los bloques `impaled_player_1/2/3` de *Wrath of Paimon 0.0.3* |
+| `2026-12-07` | [modernfix-mixins.properties](../config/modernfix-mixins.properties) | `mixin.perf.dynamic_resources`<br>`mixin.perf.deduplicate_location` | `false` → `true`<br>`false` → `true` | Ambos | Optimización para PCs modestas: fuerte ahorro de RAM y arranque más rápido (vigilar modelos de Create/Continuity/FancyMenu en pruebas) |
+| `2026-12-07` | [ixeris.toml](../config/ixeris.toml) | `allowBusyWaitInFramerateLimiter` | `true` → `false` | Solo Cliente | Reduce uso de CPU y temperatura en CPUs de 2–4 núcleos al evitar busy-wait en el limitador de FPS |
+| `2026-12-07` | [entityculling.json](../config/entityculling.json) | `tracingDistance` | `128` → `64` | Solo Cliente | Menos coste de CPU en el hilo de raytracing de oclusión a distancias normales de render (8–10 chunks) |
 
 ---
 

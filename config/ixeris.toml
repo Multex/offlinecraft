@@ -8,7 +8,7 @@ enabledOnLinux = true
 enabledOnOtherPlatforms = true
 #Enable to allow busy-waiting in the framerate limiter, which improves FPS stability. Disable for lower CPU usage.
 #This option has no effect on 26.1 and above.
-allowBusyWaitInFramerateLimiter = true
+allowBusyWaitInFramerateLimiter = false
 #Enable to use some experimental GLFW state cache, which may improve performance with some mods
 aggressiveCaching = false
 #Enable to use a more flexible threading model, which improves performance while obeying threading requirements of the underlying operating system.

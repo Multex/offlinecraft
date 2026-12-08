@@ -383,7 +383,7 @@ hash = "de624df4edcb84b74c71d976f68d388c889bba84985595821faa094b112b1422"
 
 [[files]]
 file = "config/entityculling.json"
-hash = "413b01685bc4683758681486221dac8fa53d9042609d8c3467336034ab50d60d"
+hash = "3a5fcc41fb09f08dcd4e737e5fe7e16a501fcaa1b1a69a076270762fda6aca7f"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
@@ -520,7 +520,7 @@ hash = "1676a5c52cdd196c18a08bba97c51835b57aa6334ed5b571fbb3c3d628b3da03"
 
 [[files]]
 file = "config/ixeris.toml"
-hash = "810f91cae7e452a10172f45635dd0ea2e5f24d8490c2dab8a289a7afcdab1b06"
+hash = "90f9a5403fcac5ea6eb92dffd097c5624d1e369fe5ee8c617b44270f4c955072"
 preserve = true
 
 [[files]]
@@ -633,7 +633,7 @@ hash = "d40a0510a5eaf56e3c48e881348d7d826c5a1f61aa29b69cf0fc33dd96d6fdcd"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "388368aaad0482a6b7632190e4e5df6d23531efabf80ddcb112a4470c2bcdfa7"
+hash = "c8684e7ea8122fe0a24ba70eccecfd57947a7c426efff28f5fd66160f2fd6859"
 
 [[files]]
 file = "config/moogs_structures.json"

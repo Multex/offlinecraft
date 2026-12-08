@@ -21,7 +21,7 @@
     "dog:laser_volley",
     "dog:fireball"
   ],
-  "tracingDistance": 128,
+  "tracingDistance": 64,
   "debugMode": false,
   "sleepDelay": 10,
   "hitboxLimit": 50,
