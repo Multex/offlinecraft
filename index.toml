@@ -1671,6 +1671,11 @@ hash = "6d77ca16224ccb8e09232b19a323f9e1c84e51b573684102a1f1015787bcdf90"
 metafile = true
 
 [[files]]
+file = "mods/goblin-traders.pw.toml"
+hash = "7d99e5f71949a62e797885e394c15c623d76a4a8300d56c82ccb0ed5d5b38a59"
+metafile = true
+
+[[files]]
 file = "mods/hadean-breathe.pw.toml"
 hash = "c9aa8cbcae16785222d5be2109ccb7960d00f97ce987f75329f53ea2c488d413"
 metafile = true
@@ -2088,6 +2093,11 @@ metafile = true
 [[files]]
 file = "mods/shield-expansion.pw.toml"
 hash = "fe9c92d1e6ab3deab0dbea685043c79ed11e4586525894e254bdb068b19dd435"
+metafile = true
+
+[[files]]
+file = "mods/simple-online-radio.pw.toml"
+hash = "87000bf1ab63d90b85c8f4412a4a8e5008e2529b64a47b86c46fb11e881279e4"
 metafile = true
 
 [[files]]

@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **238 jars** (**158 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 202 Modrinth + 36 CurseForge)
+- **Instalados actualmente (`✅`):** **240 jars** (**160 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 202 Modrinth + 38 CurseForge)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -71,7 +71,7 @@
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (31)
+## 4. UI / QoL / Utilidad / Transporte (32)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -106,6 +106,7 @@
 | Crawl on Demand | `1.3.0` | Ambos | ✅ | Sin deps (solo Forge). Gatear con tecla: *Crawl* (mantener) en `Alt izq.`, *Toggle Crawl* sin asignar (teclas de Kannodi) — Lote 7 |
 | Fireproof Boats | `1.20.1-1.0.3` | Ambos | ✅ | Barcos que no se queman en lava/fuego. Sin deps |
 | Storage Drawers | `1.20.1-12.15.1` | Ambos | ✅ | Cajones de almacenamiento. Sin deps |
+| Simple Online Radio | `9.1` | Ambos | ✅ | CurseForge (NMSRB95). Radio en bloque/ítem portátil. Sin deps. **Se conecta a `nmsrb95.com`** (comprobación de actualizaciones, lista de emisoras, favoritos y votos) |
 
 ---
 
@@ -197,7 +198,7 @@
 
 ---
 
-## 9. Mobs / Raids / Dificultad / Eventos (21)
+## 9. Mobs / Raids / Dificultad / Eventos (22)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -222,6 +223,7 @@
 | Raids: Enhanced | `1.0.2` | Ambos | ✅ | Lote 7 — Dep: `FDLib` ✅ — minijefes en raids (6.º mod que toca raids — revisar dificultad) |
 | Ghost Villager | `1.0.0` | Ambos | ✅ | CurseForge (`modId` `ghost_villager`) — aldeano fantasma; requiere `architectury [9.2.14,)` ✓. Sin más deps |
 | Illager Warship | `1.0.1` | Ambos | ✅ | Barco de ilagers (mobs). Sin deps |
+| Goblin Traders | `1.11.5` | Ambos | ✅ | CurseForge (MrCrayfish, MIT). Goblins comerciantes. Deps: `Framework` ✅ (`[0.6.13,)`); opcionales `Catalogue` y `Configured` no instalados |
 
 ---
 
