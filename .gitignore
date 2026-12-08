@@ -21,5 +21,8 @@ config/sound_physics_remastered/sound_rates.properties
 # Nativos que Ragdollified extrae en el cliente
 /.ragdollified/
 
+# Caché de cascadas que Streams Reflowing genera al jugar
+/streamsreflowing/
+
 # Volcados de la JVM (crash nativo) en la raiz de la instancia
 hs_err_pid*.log

@@ -19,6 +19,7 @@ hash = "1106f174658cdf06203205d51ddd9f2daaedc0266e904ec327f5d4aa6ec5e35e"
 [[files]]
 file = "config/ad_astra-client.jsonc"
 hash = "eff1be886673bc30e4dde7030f6970915c5c1c648d671f81bae5c941025705b3"
+preserve = true
 
 [[files]]
 file = "config/ad_astra.jsonc"
@@ -103,7 +104,8 @@ hash = "7a5947afb4d1d12074e93baa1a0a66e56c04062f91ae3609887c8683d6be3071"
 
 [[files]]
 file = "config/betterbloodoverlay_1_20_1-client.toml"
-hash = "31ffe5930255e4ff20f2cca53c656fb60eb15df7c7e20d1a58cbbe93cb09d742"
+hash = "a175da78fc989846d8a63c6aef4bfbae52cefb362f777c8f6e80ec260ba9678a"
+preserve = true
 
 [[files]]
 file = "config/bettercaves/README.txt"
@@ -228,10 +230,6 @@ hash = "8ebfbb7b6a212920031cc85b9d872a0f974fc704a30dcc39a7bdd0b10fe94aa6"
 [[files]]
 file = "config/chunksending.json"
 hash = "1d16073bee95b48dff7f4e167fdb5343bd488818aba86b9caa1d73f081e4f826"
-
-[[files]]
-file = "config/colorwheel-client.toml"
-hash = "7d48a41644192ae0099bc5f336ddc538cad84dfc846010f827de39ccf1ee7672"
 
 [[files]]
 file = "config/combatroll/client.json5"
@@ -532,6 +530,7 @@ hash = "1676a5c52cdd196c18a08bba97c51835b57aa6334ed5b571fbb3c3d628b3da03"
 [[files]]
 file = "config/ixeris.toml"
 hash = "810f91cae7e452a10172f45635dd0ea2e5f24d8490c2dab8a289a7afcdab1b06"
+preserve = true
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -575,7 +574,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "97ed4649453805e5c8cf49d29c9387fa176d1fbdd3e63549b530de2e1c65622b"
+hash = "b1625a8e38560c982261e161bd0c555b9830b3ddec005ad3247a18b672191faf"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -583,7 +582,7 @@ hash = "8657537a27c2baa882c8074daa02dbf9821e56eb57156b0641277e91eecb6acd"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "4deae0bc0209a218cf7e213d53f5d2365c37431c0dfeca623e88aeebbcb9b14e"
+hash = "7b86717d2de64e1f162b8ee291bb58aebba4c06c9220085b8be0741679bdf288"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -615,7 +614,8 @@ hash = "67a6571c1a4b6a371507cca4a71dceb710b8842d9aa1318a63751b4cf042d0a2"
 
 [[files]]
 file = "config/luxium-client.toml"
-hash = "bd19d14607a91a5c26db2c97174e28a7cebb63c412e1fa366552623af3060b3e"
+hash = "b28656741eb98a4a8dbbcd1cc82f6b3e3ba30b0952b7a7a8c720af0cf941bbe8"
+preserve = true
 
 [[files]]
 file = "config/majruszlibrary.json"
@@ -694,11 +694,6 @@ file = "config/nyfsspiders.toml"
 hash = "d3677ed2cee0a1837f12ce661727a7b2eeda9eaad2ff6c5e398ae95b477165a4"
 
 [[files]]
-file = "config/oculus.properties"
-hash = "9f927220d07bbfffcd5f02b11de0ac9f471fde183bc08d2e55d9ee0641d06560"
-preserve = true
-
-[[files]]
 file = "config/ok_zoomer/config.json5"
 hash = "77ad8c63a215bfec82bb2402d808fa02086ce7b9a500a7fb2fe2792dc68d5e67"
 preserve = true
@@ -743,10 +738,6 @@ hash = "7508f3f5ceed80c7c606d01ee2dc93e2c72a8afa199ccb691fc5225c894d5bbd"
 file = "config/presencefootsteps/userconfig.json"
 hash = "8cf6192eda81b3a27737440cfdedc05c40a8c1b552583114c1aa6fb2673ca907"
 preserve = true
-
-[[files]]
-file = "config/psycho_villagers-common.toml"
-hash = "2d1c2b3a0b98405d39415122b3df329961554b7d5b715e503775bb153a618125"
 
 [[files]]
 file = "config/puffish_skills/config.json"
@@ -984,6 +975,7 @@ hash = "77c7abb6da5274ebb9503001729b4c43c074e937e333a355b4f5b06308de3280"
 [[files]]
 file = "config/streamsreflowing-client.properties"
 hash = "2dd8f247eb461ab94683e87e466c1bea3d2c12ebb318eb9a26252a44a874d77f"
+preserve = true
 
 [[files]]
 file = "config/streamsreflowing.properties"
@@ -1992,11 +1984,6 @@ hash = "54936963c5dd1d34a4b6539fedd9200e4520ebb1a78d55fd55448b6a99955630"
 metafile = true
 
 [[files]]
-file = "mods/psycho-villagers.pw.toml"
-hash = "eaa7a714542345a61118c816171e1b489548296341520ad32a8acf9beb119de2"
-metafile = true
-
-[[files]]
 file = "mods/pufferfishs-unofficial-additions.pw.toml"
 hash = "532ff2808290f391ea369dcad1d3a5ca1ed95850aa4ff7d7c3ae49b06cae23c9"
 metafile = true
@@ -2363,7 +2350,7 @@ metafile = true
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-effects/data/kannodi_effects/functions/tick.mcfunction"
-hash = "b42edc20cd7d6728f41dd70b9aee829b50a37eb884443996e96c2ffe926c1278"
+hash = "8d67a2cf78bb150500ec47d8eea3239633f3303c386a9b55184364fbee9a7b87"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-effects/data/minecraft/tags/functions/tick.json"

@@ -1,6 +1,6 @@
 # Checklist de pruebas en juego — Offlinecraft 2026
 
-Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.20.1` · Forge `47.4.28` · **238 mods**.
+Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.20.1` · Forge `47.4.28` · **235 mods**.
 
 > **Cómo usar:** copia esta lista a un mundo creativo nuevo y a una copia del mundo de supervivencia. Marca `- [x]` lo que ya probaste y anota cualquier decisión en [cambios-kannodi.md](./cambios-kannodi.md) o [bitacora-configs.md](./bitacora-configs.md).
 
@@ -81,7 +81,7 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 
 ## 4. Gráficos, Shaders, Cámara y Audio
 
-- [ ] **Create 6.0.8 + Colorwheel + MTR 4.0.5 + ImmediatelyFast:** probar con shaders **ON y OFF** (vigilar parpadeo del HUD de Create y el render de trenes).
+- [ ] **Create 6.0.8 + MTR 4.0.5 + ImmediatelyFast:** probar con shaders **ON y OFF** (vigilar parpadeo del HUD de Create y el render de trenes).
   - [ ] Con el filtro nuevo: bloques y objetos normales (tablones, herramientas de hierro) en el suelo **no** muestran haz ni recuadro al mirarlos; un arma de *Simply Swords* y un objeto encantado sí tienen haz (sin etiqueta encima). Al mirar una armadura o espada en el suelo, Jade solo muestra el nombre, sin stats ni descripción. Haces de colores distintos (hierro gris, oro, diamante cian, netherite rojizo, rúnica azul, únicas moradas) y visibles a más de 7 bloques, también con el objeto tapado por una colina.
 - [ ] **Immersive Paintings** con shaders ON/OFF. Anotar los límites a poner en `config/immersive_paintings.json`: `maxUserImages`, `maxUserImageWidth` / `maxUserImageHeight` y `maxPaintingResolution`.
 - [ ] **Enhanced Block Entities:** cofres, camas y carteles de `deeperdarker` en *Amendments* (si hay bugs visuales, bajar `experimental_chests`, `experimental_beds` o `experimental_signs` en `config/enhanced_bes.properties`).
@@ -100,7 +100,7 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 - [ ] **Waystones:** definir coste de XP, cooldown y `spawnInVillages` en `config/waystones-*.toml`.
 - [ ] **Carry On:** decidir si bloquear `minecraft:villager` u otros mobs en `forbiddenEntities` (`config/carryon-common.toml`).
 - [ ] **Mods QoL:** probar *Brewin' and Chewin'* y *Diagonal Fences*.
-- [ ] **Prueba final cliente ↔ servidor dedicado:** conectar con los **38 mods Solo Cliente excluidos** (incluye *Simply Tooltips*: el tooltip de un arma de *Simply Swords* se ve bien conectado al server) y validar *Better Third Person* (¿`MATCH_VERSION`?) y *Presence Footsteps* en el server.
+- [ ] **Prueba final cliente ↔ servidor dedicado:** conectar con los **39 mods Solo Cliente excluidos** (incluye *Simply Tooltips*: el tooltip de un arma de *Simply Swords* se ve bien conectado al server) y validar *Better Third Person* (¿`MATCH_VERSION`?) y *Presence Footsteps* en el server.
 
 ---
 
@@ -121,10 +121,11 @@ Cuando termines una ronda de pruebas (o un cambio de config, datapack o mod), ha
 ## 7. Lote 14 - Aldeanos, aeronaves y optimizacion
 
 - [ ] Immersive Pillagers: encontrar un asedio/estructura y comprobar spawns y botin.
-- [ ] Psycho Villagers + MCA: aldea con MCA y aldeanos hostiles; verificar que no se rompen interacciones/familias.
+- [ ] **MCA + Villager Names:** en una aldea, comprobar que los aldeanos de MCA aparecen con nombre de *Villager Names*, que las interacciones/familias de MCA siguen funcionando y que no hay crash por mixins de aldeanos.
+- [ ] **Immersive Pillagers:** encontrar un asedio/estructura y comprobar spawns y botin; balancear junto a *Raided* e *Illager Invasion*.
 - [ ] Immersive Aircraft: volar biplano y zeppelin; aterrizar y revisar colisiones.
 - [ ] Ad Astra: crear cohete, viajar a la Luna y volver; comprobar oxigeno/trajes y rendimiento.
-- [ ] Streams Reflowing: generar chunks nuevos y verificar rios con corriente y sin lag.
+- [ ] Streams Reflowing + Climate Rivers: generar chunks nuevos y verificar visualmente rios con corriente sin pisarse con los de Climate Rivers, sin cortes ni lag.
 - [ ] Luxium: iluminacion dinamica con Embeddium (sin shaders) sin crash.
 - [ ] Ixeris: vuelo largo/carga de chunks sin stutter ni crash.
 - [ ] Villager Names: nombres visibles y `/villagernames rename`; editar `customnames.txt` y recargar.

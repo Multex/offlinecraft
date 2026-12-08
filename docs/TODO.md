@@ -1,6 +1,6 @@
 # TODO de Configuración — Offlinecraft 2026
 
-Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **238 `.jar` instalados**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md) y balance/contenido en [cambios-kannodi.md](./cambios-kannodi.md)).
+Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **235 `.jar` instalados**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md) y balance/contenido en [cambios-kannodi.md](./cambios-kannodi.md)).
 
 > **Handoff para configuración (división de trabajo):** comparte [mods.md](./mods.md), [TODO.md](./TODO.md), [bitacora-configs.md](./bitacora-configs.md) y tu carpeta `config/` (o el export de la instancia en Prism) para partir sobre los ajustes ya aplicados. Los puntos marcados con **(Amigo)** son de balance/contenido, y conviene anotar cualquier cambio nuevo de config en [bitacora-configs.md](./bitacora-configs.md).
 
@@ -13,7 +13,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 - [x] **`NightLib` (`1.4.0`):** instalado en `mods/` para `Custom Nether Portals 3.0.0`.
 - [x] **Escalado por tiempo:** `Majrusz's Progressive Difficulty 1.9.10` + `Majrusz Library 7.0.8` *(descartado `Scaling Health` + `Silent Lib`)*.
 - [x] **Simply Swords + Combate:** rama `1.70.2` + `Fzzy Config 0.7.7` + `Kotlin for Forge 4.12.0` + `Simply Tooltips 0.1.5` + `Better Combat 1.9.0+1.20.1` *(descartada `1.56.0`)*.
-- [x] **Puente `Create 6` + `Oculus`:** `Colorwheel 1.3.3+mc1.20.1` *(descartado `Iris & Oculus Flywheel Compat`)*.
+- [x] **Puente `Create 6` + `Oculus`:** `Colorwheel 1.3.3+mc1.20.1` *(descartado `Iris & Oculus Flywheel Compat`)*. *Oculus y Colorwheel se retiraron el 2026-12-07 (ver §3).*
 - [x] **Extras definidos:** `Display Delight 1.7.0` (variante normal) y `From The Fog 1.9.2` (`.jar` de mod Forge-Fabric).
 - [x] **Chat / Teléfonos:** descartados `Mobile Networks` + `Simple Voice Chat` (se conserva el chat normal y `Sound Physics Remastered` queda solo cliente).
 - [x] **Lote 5 instalado completo (25 jars nuevos):** se mantuvo `Noisiumed 3.0.6` *(descartado `ZFastNoise`)*, `Tectonic 3.0.17` + `Terralith 2.5.4` *(en vez de `Terratonic`)*, `CTOV 3.3.3` + 3 compat packs *(descartado `Better Village`)*, `MVS 5.2.0` + `Moog's Structure Lib 4.1.0` *(descartado `Repurposed Structures`)*, `JEI 15.75.0.244` (`MezzConfig 0.7.1` + `MezzConfigGUI 0.7.2`), `Backpacked 3.0.9` (`Framework 0.8.0`), `Soul Fire'd 4.0.11` (`Cobweb 1.0.1`), `Presence Footsteps [FORGE] 1.0.0`, `Cave Dust 2.0.4`, `Ribbits 3.0.5`, `Wither: Reincarnated 1.0.5`, `Studious Keybinds 1.0.10-beta.1`, `Weather Glass 0.6.2`, `Falling Leaves 2.1.2`, `Better Third Person 1.9.0` y `Neko's Enchanted Books 1.19.3-2.0.3`.
@@ -66,7 +66,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 - [x] **Buscar reemplazo de `Loot Beams`** *(Kannodi)*: un mod de haces/brillo de botín para Forge 1.20.1 que **no** tenga integración con `Simply Swords` (o que funcione con la `1.70.2`). Antes de añadirlo, revisar en su jar si trae módulos de compat que llamen a clases de Simply Swords, y probar a tirar al suelo un arma de Simply Swords. ✅ Se probó `Loot Beams: Relooted! 1.2.6` y **se quitó el 2026-12-06** (no gustó el haz; el pack queda sin mod de haces) (CurseForge, Solo Cliente): revisado en el jar: sin dependencias (solo Forge), **ninguna referencia a Simply Swords**; su única compat es con Apotheosis (no instalado) y solo se activa con `ModList.isLoaded("apotheosis")`.
   - [x] **Jade (2026-12-06):** `item_tooltip = false` (sin stats al mirar objetos en el suelo).
 - [ ] **`Crawl on Demand` (2026-12-06):** gatear manteniendo `Alt izq.` (Toggle sin asignar). *Create* (menú de herramienta y cinturón) pasó a `Y` y el colgante de *Nullnite's Echo* a `X`. *Relics* (`ability_list`, HUD de habilidades activas) pasó a `P`. Pendiente: `Y` choca con el modificador de barra de hechizos de *Iron's Spells*.
-- [ ] **Pruebas pendientes con los 224 mods actuales:**
+- [ ] **Pruebas pendientes con los 235 mods actuales:**
   - [ ] **Lote 7 (2026-12-06):**
     - [ ] `Integrated Villages 1.4.0`: comprobar con `/locate structure #minecraft:village` y `/locate structure integrated_villages:…` que sus aldeas conviven con las de `CTOV 3.3.3` (son estructuras propias, no reemplazan las de CTOV) sin saturar el Overworld.
     - [ ] `Born in Chaos 1.7.5` + `Born In Configuration 4.0`: densidad de spawns y eventos junto a `Majrusz`, `Orcz` y `From The Fog`; ajustar en la config de Born In Configuration si satura.
@@ -82,14 +82,14 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
   - [ ] **Mantener `blacklist_async_jei_plugins` de `ModernFix` por defecto** con `JEI 15.75.0.244`.
   - [x] Confirmar en creativo que `Default Skill Trees` (`1.1`, oct-2024) carga bien sus árboles bajo `Pufferfish's Skills 0.19.2` (confirmado en `logs/latest.log`; queda pendiente solo verificar visualmente las recetas de `kannodi-gliders` en JEI).
   - [ ] Probar el combo `Better Combat 1.9.0` + `Simply Swords 1.70.2` + `Combat Roll` + `Spell Engine` (animaciones y swings).
-  - [ ] Probar `Minecraft Transit Railway 4.0.5` y `Create 6.0.8 + Colorwheel` con **Oculus shaders ON y OFF** (y si parpadea la UI de Create, ajustar el batching de HUD en `ImmediatelyFast`).
+  - [ ] Probar `Minecraft Transit Railway 4.0.5` y `Create 6.0.8` con **shaders ON y OFF** (y si parpadea la UI de Create, ajustar el batching de HUD en `ImmediatelyFast`).
   - [ ] Probar `End Remastered` en mundo test junto a `Lootr` + `Integrated Stronghold` (sustituye a YUNG's Better Strongholds desde el Lote 9): la sala del portal debe traer 12 marcos antiguos vacíos (datapack `offlinecraft-endrem`) y el portal abrir con los 12 ojos. Solo afecta a fortalezas en chunks nuevos.
   - [ ] **Revisión 2026-12-07:** conectar un cliente (con `Simply Tooltips`) al dedicado (sin él) y mirar el tooltip de un arma de `Simply Swords`; comprobar que `Sound Physics Remastered` regenera `sound_rates.properties` al arrancar.
 - [x] **Lote 6 — Instalado completo (ver [checklist-descargas-lote6.md](./checklist-descargas-lote6.md)):**
   - [x] **Instalar los 12 jars de Modrinth del Lote 6** (`Diagonal Fences`, `Brewin' and Chewin'`, `Ok Zoomer`, `Immersive Paintings`, `Dungeon Now Loading`, `Jaden's Nether Expansion` + `Elysium API 1.1.3`, `End's Phantasm`, `Nullnite's Echo`, `Loot Beams: Refork` + `Nirvana Library 2.2.0` + `Common Network`) con sus `.pw.toml`.
   - [x] **`Kung Fu Kitty 1.0.0`** instalado manualmente desde CurseForge (`kung-fu-kitty-1.20.1-forge-1.0.0.jar` · `modId: punchingcats` · `0` deps extra); `wolfLikeCats` venía en `false`; **activado (`true`) el 2026-12-06** en `config/punchingcats-server.json`: los gatos domesticados atacan como lobos: a quien ataca a su dueño, a lo que ataca su dueño y a quien les pega (mobs y también jugadores si el PvP lo permite). Nunca a creepers, ghasts, soportes de armadura ni mascotas del mismo dueño.
   - [x] **`End's Phantasm` (`config/phantasm.json`):** `general.dragon_fight.obsidian_tower.beautify` vuelve a `true` (2026-12-07): el `false` era solo para no chocar con `YUNG's Better End Island`, ya quitado. Pendiente ver las torres en juego.
-  - [ ] **`Immersive Paintings` (`config/immersive_paintings.json`):** limitar `maxUserImageWidth` / `maxUserImageHeight` (default `4096`), `maxUserImages` (`1000`) y `maxPaintingResolution` (`256`), y probar render bajo `Oculus`.
+  - [ ] **`Immersive Paintings` (`config/immersive_paintings.json`):** limitar `maxUserImageWidth` / `maxUserImageHeight` (default `4096`), `maxUserImages` (`1000`) y `maxPaintingResolution` (`256`), y probar render con `Embeddium`.
   - [ ] **`Jaden's Nether Expansion`:** revisar proporción de biomas del Nether junto a `Regions Unexplored` (ajustar `vanilla_nether_region_weight` en `config/terrablender.toml` si hace falta) y **no** mezclarlo con `Nether Descent`.
   - [ ] **`Dungeon Now Loading`:** `toggle_destructive_blocks = false` y `toggle_pvp = false` ya vienen así por defecto en `serverconfig/dungeonnowloading-server.toml` ✅ — queda vigilar el escalado de jefes con `Majrusz's Progressive Difficulty`.
   - [x] ~~**`Loot Beams: Refork`:** probar con `Oculus` shaders + `ImmediatelyFast`~~ — eliminado del pack por crash con Simply Swords (2026-12-06).
@@ -105,7 +105,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
   - [x] Desactivar spam de POIs con `Lootr` en `config/smoothchunk.json` (`"logPOIRepair": false`).
   - [ ] Configurar backups automáticos del server antes de dejar `fastasyncworldsave` activo.
   - [ ] Revisar `config/smoothchunk.json` (`chunkSaveDelay: 300`, `chunkUnloadLimit: 20`, `disableProtoSave: true`).
-- [ ] **Evitar culling duplicado (`EntityCulling` vs `Embeddium`):** `config/embeddium-options.json` tiene `performance.use_entity_culling: true` junto a `entityculling.json`; elegir cuál dejar activo para clientes sin Oculus.
+- [ ] **Evitar culling duplicado (`EntityCulling` vs `Embeddium`):** `config/embeddium-options.json` tiene `performance.use_entity_culling: true` junto a `entityculling.json`; elegir cuál dejar activo para clientes sin shaders.
 - [x] **Oculus eliminado (2026-12-07) junto con su puente `Colorwheel` (dependencia obligatoria):** incluso sin shaderpack desactiva mixins de Embeddium y marca la instancia como `tainted`.
 - [ ] **Enhanced Block Entities (`config/enhanced_bes.properties`):** bajar `experimental_chests`, `experimental_beds` o `experimental_signs` a `false` si aparecen bugs visuales.
 - [ ] **Dynamic FPS (`dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar`):** loguea un warning menor de `accessTransformers` por ser build `+1.20.0` — verificar si hay build 1.20.1 o dejarlo si es estable.
@@ -152,10 +152,10 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 ## 5. Armado final de los Modpacks (Server vs Client)
 
 - [ ] **Modpack de Server (100% Forge puro):**
-  - [x] Excluir los **38 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Colorwheel`, `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `MezzConfigGUI`, `Ok Zoomer`, `Simply Tooltips` y `FancyMenu` + `Konkrete` + `Melody`). ✅ Automático: los 38 tienen `side = "client"` en su `.pw.toml` y packwiz no los instala con `-s server`.
+  - [x] Excluir los **39 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `MezzConfigGUI`, `Ok Zoomer`, `Simply Tooltips` y `FancyMenu` + `Konkrete` + `Melody`). ✅ Automático: los 39 tienen `side = "client"` en su `.pw.toml` y packwiz no los instala con `-s server`.
   - [x] **NO** meter `Continuity`, `Sinytra Connector` ni `Forgified Fabric API` en el server. ✅ Automático: los 3 son `side = "client"`.
 - [ ] **Modpack de Client:**
-  - [ ] Decidir si excluir los **41 mods Solo Server** (incluye `ServerCore`, `Chunk Sending`, `Structure Layout Optimizer`, `Tectonic`, `Terralith`, `CTOV` + 2 compat packs, `Lithostitched`, `MVS` y `Moog's Structure Lib`; más `Chunky` al armar el dedicado) para ahorrar RAM o dejarlos para singleplayer.
+  - [ ] Decidir si excluir los **42 mods Solo Server** (incluye `ServerCore`, `Chunk Sending`, `Structure Layout Optimizer`, `Tectonic`, `Terralith`, `CTOV` + 2 compat packs, `Lithostitched`, `MVS` y `Moog's Structure Lib`; más `Chunky` al armar el dedicado) para ahorrar RAM o dejarlos para singleplayer.
 - [ ] **Servidor dedicado:**
   - [ ] Mantener `config/NoChatReports/NCR-Common.json` (`demandOnClient: false`) + `config/connectivity.json` (`disableChatVerificationDisconnect: true`).
   - [x] `moonlight-global-datapacks/` (`kannodi-gliders` + `kannodi-skills` + `kannodi-mobs` + `offlinecraft-endrem`) en la raíz del server dedicado: lo instala packwiz automáticamente con `-s server` (ver README), sin copiar nada a `world/datapacks/`.
@@ -165,9 +165,16 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 
 ## 6. Lote 14 - Aldeanos, aeronaves y optimizacion (2026-12-07)
 
-- [ ] **Immersive Pillagers + Psycho Villagers + MCA:** generar aldea y comprobar que los aldeanos de MCA conviven con los hostiles; revisar asedios/estructuras y que no haya crash por mixins de aldeanos.
+- [ ] **Immersive Pillagers + MCA:** generar aldea y comprobar que los aldeanos de MCA conviven con los saqueadores; revisar asedios/estructuras y que no haya crash por mixins de aldeanos.
+- [ ] **Immersive Pillagers vs raids:** balancear sus asedios junto a `Raided` e `Illager Invasion` (¿se acumulan oleadas o se vuelve imposible?).
 - [ ] **Immersive Aircraft + Ad Astra:** fabricar biplano/zeppelin; lanzar cohete y visitar Luna/Marte; vigilar RAM y tiempos de carga (contenido grande).
-- [ ] **Streams Reflowing:** explorar chunks nuevos y comprobar rios/arroyos con corriente, sin cortes ni lag al generar terreno.
-- [ ] **Luxium + Embeddium:** confirmar iluminacion dinamica sin shaders y FPS estables; probar con Oculus ON/OFF.
-- [ ] **Ixeris:** medir stutter en vuelo/carga de chunks; si hay conflicto con Embeddium/Oculus, revisar `logs/latest.log`.
+- [ ] **Streams Reflowing + Climate Rivers:** explorar chunks nuevos y comprobar visualmente que los ríos/arroyos con corriente no se pisan con los de `Climate Rivers` ni cortan el terreno; decidir si sobra uno.
+- [ ] **Luxium + Embeddium:** confirmar iluminacion dinamica sin shaders y FPS estables.
+- [ ] **Ixeris:** medir stutter en vuelo/carga de chunks; si hay conflicto con Embeddium, revisar `logs/latest.log`.
 - [ ] **Villager Names:** probar `/villagernames name` y editar `config/serilum/villagernames/customnames.txt` (nombres separados por comas).
+- [ ] **MCA en servidor dedicado:** al apagar el server, MCA no guarda los aldeanos (`integrated_api` `AsyncLocator` → `RejectedExecutionException`); reproducir y buscar config/versión que lo evite.
+- [ ] **Sospecha Ixeris ↔ Oculus:** si se reinstala Oculus, probar si el render multihilo de `Ixeris` choca con sus mixins.
+- [ ] **Bugs menores de mods nuevos:**
+  - [ ] `wrathofpaimon`: tag de pico con coma mal puesta; diálogos de MCA conflictivos.
+  - [ ] `hedges_bestiary`: revisar loot y el libro de Patchouli.
+  - [ ] `devourer-of-gods`: warning de invisibilidad con `view-distance=10`.

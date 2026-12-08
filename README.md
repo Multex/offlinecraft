@@ -2,8 +2,8 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **236 mods**: 195 desde Modrinth y 41 desde CurseForge.
-- **39 solo cliente** (`side = "client"`) y **197 para ambos lados** (`side = "both"`): 155 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
+- **235 mods**: 195 desde Modrinth y 40 desde CurseForge.
+- **39 solo cliente** (`side = "client"`) y **196 para ambos lados** (`side = "both"`): 154 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
 - Los **42 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing` y `offlinecraft-endrem`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
@@ -24,11 +24,11 @@ Funciona igual en **Windows** y **Linux**.
    ```
 
    El instalador descarga y actualiza el pack en cada arranque.
-4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 26 líneas de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave). Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
+4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 20 líneas `key_*` (23 con comentarios) de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave). Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 236 mods, **235 se descargan solos** (195 Modrinth + 40 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 235 mods, **234 se descargan solos** (195 Modrinth + 39 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 236 mo
 
 Guárdalo con ese nombre exacto dentro de `minecraft/mods/` (cliente) o `mods/` (servidor) y vuelve a lanzar. Hasta que el archivo esté, el instalador **cancela toda la actualización** (no baja ningún otro mod) e imprime el enlace y el nombre del `.jar`; con GUI abre una ventana con lo mismo.
 
-Los 41 de CurseForge: `backpacked`, `better-blood-overlay`, `born-in-configuration`, `chunk-sending-forge-fabric`, `collective`, `connectivity`, `cosmetic-armor-reworked`, `croptopia`, `croptopia-delight`, `cult-of-azazel`, `cupboard`, `custom-nether-portals`, `deluxe-lib`, `devourer-of-gods`, `dynamiclantern`, `entropy-lib`, `epherolib`, `fairy-lights`, `farsight`, `fast-async-world-save-forge-fabric`, `framework`, `ghost-villager`, `hadean-breathe`, `hedges-bestiary`, `immersive-aircraft`, `immersive-pillagers`, `kung-fu-kitty`, `luxium`, `orcz`, `pk-craft`, `psycho-villagers`, `smooth-chunk-save`, `spectacular-mobs-of-peligro`, `stardew-fishing`, `streams-reflowing`, `studious-keybinds`, `taller-trees`, `vanilla-tools`, `villager-names`, `weather-glass`, `wrath-of-paimon`.
+Los 40 de CurseForge: `backpacked`, `better-blood-overlay`, `born-in-configuration`, `chunk-sending-forge-fabric`, `collective`, `connectivity`, `cosmetic-armor-reworked`, `croptopia`, `croptopia-delight`, `cult-of-azazel`, `cupboard`, `custom-nether-portals`, `deluxe-lib`, `devourer-of-gods`, `dynamiclantern`, `entropy-lib`, `epherolib`, `fairy-lights`, `farsight`, `fast-async-world-save-forge-fabric`, `framework`, `ghost-villager`, `hadean-breathe`, `hedges-bestiary`, `immersive-aircraft`, `immersive-pillagers`, `kung-fu-kitty`, `luxium`, `orcz`, `pk-craft`, `smooth-chunk-save`, `spectacular-mobs-of-peligro`, `stardew-fishing`, `streams-reflowing`, `studious-keybinds`, `taller-trees`, `vanilla-tools`, `villager-names`, `weather-glass`, `wrath-of-paimon`.
 
 ---
 
@@ -111,14 +111,13 @@ En ese modo, además:
 - **Saltos de línea:** en Windows, Forge reescribe los configs con CRLF al arrancar. Si esa es la única diferencia con git (que los guarda con LF), el script los devuelve a LF en disco.
 - **Protección:** si queda algún archivo del pack modificado sin `git add`, el script se detiene y lo lista. O va al pack (`git add`) o se descarta (`git restore`).
 - **Archivos nuevos:** si hay un archivo sin `git add` en una carpeta del pack (`config/`, `mods/`, `moonlight-global-datapacks/`, `resourcepacks/`, `defaultconfigs/`), el script también se detiene. Si es un config que generó el juego y no va al pack, anota su ruta en `.git/info/exclude` (ignorado solo en tu clon).
-- **Ajustes locales que no van al pack** (por ejemplo `config/oculus.properties` con tus gráficos): márcalos con `git update-index --skip-worktree <archivo>` para que git y el script los ignoren.
+- **Ajustes locales que no van al pack** (por ejemplo `config/luxium-client.toml` con tus gráficos): márcalos con `git update-index --skip-worktree <archivo>` para que git y el script los ignoren.
 
 ### Archivos con `preserve = true`
 
-Estos 9 archivos solo se copian si **no existen** en la instancia. Nunca sobrescriben las preferencias locales del jugador:
+Estos 13 archivos solo se copian si **no existen** en la instancia. Nunca sobrescriben las preferencias locales del jugador:
 
 - `config/embeddium-options.json`
-- `config/oculus.properties`
 - `config/fabric/indigo-renderer.properties`
 - `config/presencefootsteps/userconfig.json`
 - `config/combatroll/client.json5`
@@ -126,5 +125,10 @@ Estos 9 archivos solo se copian si **no existen** en la instancia. Nunca sobresc
 - `config/audioImprovementsConfig.json`
 - `config/sound_physics_remastered/soundphysics.properties`
 - `config/ok_zoomer/config.json5`
+- `config/luxium-client.toml`
+- `config/ixeris.toml`
+- `config/betterbloodoverlay_1_20_1-client.toml`
+- `config/ad_astra-client.jsonc`
+- `config/streamsreflowing-client.properties`
 
 Son ajustes gráficos, de HUD y de controles que dependen del equipo o del gusto de cada jugador.
