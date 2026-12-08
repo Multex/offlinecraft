@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **224 jars** (**144 Ambos** · **38 Solo Cliente** · **42 Solo Server**)
+- **Instalados actualmente (`✅`):** **225 jars** (**145 Ambos** · **38 Solo Cliente** · **42 Solo Server**)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -468,3 +468,14 @@ Dos mods de mobs pedidos por Kannodi; uno arrastra una librería obligatoria, as
 
 - Archivos: `hedges_bestiary-1.1.6-forge.jar` (`file-id` 9521248, `project-id` 1689358; SHA-1 `7b996574c169f740343f56120db608524330d734`), `smop-1.0.2-1.20.1.jar` (`file-id` 9926190, `project-id` 1671283; SHA-1 `48a9ad16fda554e775e10b11d95db061d667660c`), `deluxelib-1.0.3-1.20.1.jar` (`file-id` 9926061, `project-id` 1594910; SHA-1 `4be3115c2c4d57f3c00f84d9f49d02c388bc3b56`).
 - Dependencias verificadas en `META-INF/mods.toml`; hashes SHA-1 comprobados tras copiar a `mods/`.
+
+## 23. Cosmetic Armor Reworked (2026-12-07)
+
+Pedido por Kannodi: permite llevar un conjunto de armadura visible y otro funcional, y ocultar la armadura para la skin. Recuento 224 → **225** (**145 Ambos** · 38 Solo Cliente · 42 Solo Server; 193 Modrinth + 32 CurseForge).
+
+| Mod | Versión | Fuente | Lado | Sección | Notas |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Cosmetic Armor Reworked | `1.20.1-v1a` | CurseForge | Ambos | 7 | `modId` **cosmeticarmorreworked**. Dos sets (visual + funcional) y armadura oculta en la skin. Sin deps propias (solo `forge [47,)`). Tecla `cos.key.opencosarmorinventory`. |
+
+- Archivo: `cosmeticarmorreworked-1.20.1-v1a.jar` (`file-id` 4600191, `project-id` 237307; SHA-1 `afd9fa3fe95e8c086e8d439df403ed1e5ea5cbea`).
+- Dependencias verificadas en `META-INF/mods.toml` (solo `forge`); hash SHA-1 comprobado tras copiar a `mods/`.

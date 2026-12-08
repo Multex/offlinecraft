@@ -1,6 +1,6 @@
 # Checklist de pruebas en juego — Offlinecraft 2026
 
-Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.20.1` · Forge `47.4.28` · **224 mods**.
+Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.20.1` · Forge `47.4.28` · **225 mods**.
 
 > **Cómo usar:** copia esta lista a un mundo creativo nuevo y a una copia del mundo de supervivencia. Marca `- [x]` lo que ya probaste y anota cualquier decisión en [cambios-kannodi.md](./cambios-kannodi.md) o [bitacora-configs.md](./bitacora-configs.md).
 
@@ -34,6 +34,7 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 - [ ] **Pool de pesca propia (`kannodi-fishing`):** pescar en **agua abierta** (5x4x5 de agua, sin bloques encima) muchas veces y comprobar que además del tesoro vanilla salen los ítems de `custom_treasure` (`nautilus_shell`, `heart_of_the_sea`, `emerald` 2-6, `diamond`, `experience_bottle` 1-3); verificar con `/datapack list` que `file/kannodi-fishing` está activo. Para probar rápido, subir temporalmente el `weight` a 100 en `fishing.json` y recargar con `/reload`.
 - [ ] **Lote 12 — jefes (`Cult of Azazel`, `Wrath of Paimon`, `Hadean Breathe`, `Devourer of Gods`):** arrancar y confirmar en `logs/latest.log` que cargan `netherman`, `cosmicentropy`, `vzling`, `hadean_breathe`, `wrathofpaimon` y `dog` sin crash (ojo a errores de *Cosmic Entropy* en shaders/OpenGL y a *GeckoLib*). En creativo, buscar la mansión de *Cult of Azazel* y el castillo de Paimon (estructuras del Nether), comprobar que los jefes de *Hadean Breathe* aparecen y pelean, y probar la invocación de DoG (gusano cósmico) viendo que sus segmentos/láseres no desaparecen (Entity Culling ya excluye `dog:*`); revisar que las misiones/recompensas de Paimon funcionan.
 - [ ] **Lote 13 — mobs (`Hedge's Bestiary`, `Spectacular Mobs of Peligoro`, `Deluxe_Lib`):** arrancar y confirmar en `logs/latest.log` que cargan `hedges_bestiary`, `smop` y `deluxelib` sin crash. En creativo, invocar/probar los mobs de *Hedge's Bestiary* (incluida la montura con `key.hedges_bestiary.mountSpecialKey`) y los de *SMOP* (teclas `descend`/`open_inventory`/`toggle_hitboxes`), y comprobar que las animaciones, hitboxes y IA de *Deluxe_Lib* se ven bien.
+- [ ] **Cosmetic Armor Reworked:** abrir el inventario de armadura cosmética (tecla `cos.key.opencosarmorinventory`), poner un set visual sobre otro funcional y comprobar que la protección/stats vienen del funcional y la skin muestra el visual; probar ocultar la armadura y que se mantiene al salir y entrar.
 
 ---
 

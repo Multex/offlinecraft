@@ -1198,6 +1198,11 @@ hash = "8cea6a7ec6b151f92a3a62261530bb1aefe173ad19840c0319aa10e0d8ab2386"
 metafile = true
 
 [[files]]
+file = "mods/cosmetic-armor-reworked.pw.toml"
+hash = "1d82bd0decf8fc2a7b6f71765c132850171e13f40878eca825abadf528f1c3ff"
+metafile = true
+
+[[files]]
 file = "mods/crawl-on-demand.pw.toml"
 hash = "ebf76818ec22cdd76490b36ae803f01af2d8bfc7db4fa993b40e2b49a4a350b3"
 metafile = true
