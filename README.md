@@ -68,12 +68,10 @@ Ambos comandos regeneran `index.toml` y el hash de `pack.toml`. Revisa el result
 
 ## Guías y documentación
 
-- **[Checklist de pruebas en juego](docs/checklist-testeo.md)** — qué probar antes de abrir el servidor (arranque, keybinds, combate, worldgen, shaders, QoL).
-- [Catálogo de mods](docs/mods.md) · [Vida de los mobs y escalado](docs/vida-mobs.md) · [TODO de configuración](docs/TODO.md) · [Cambios de Kannodi](docs/cambios-kannodi.md) · [Bitácora técnica](docs/bitacora-configs.md)
+- [Catálogo de mods](docs/mods.md) · [Vida de los mobs y escalado](docs/vida-mobs.md) · [TODO de configuración](docs/TODO.md) · [Bitácora técnica](docs/bitacora-configs.md) · [Keybinds](docs/keybinds.md)
 
 > **Regla de documentación (Kannodi y cualquier asistente IA que lea este repo):**
-> cada cambio de configs, datapacks, mods o pruebas **se documenta en dos sitios, no en uno**:
-> los **documentos principales** (`bitacora-configs.md`, `TODO.md`, `mods.md`, `checklist-testeo.md`) **y además** [`docs/cambios-kannodi.md`](docs/cambios-kannodi.md), que es la bitácora propia de Kannodi.
+> cada cambio de configs, datapacks o mods se documenta en los **documentos principales** (`bitacora-configs.md`, `TODO.md`, `mods.md`).
 > El detalle está en [Colaboración con Git](#colaboración-con-git-kannodi-y-multex).
 
 ## Colaboración con Git (Kannodi y Multex)
@@ -88,18 +86,13 @@ Flujo recomendado:
 
 ### Qué documentos actualizar
 
-Cuando Kannodi (o su asistente) cambia una config, un datapack o un mod, o termina una ronda de pruebas, hace **las dos cosas**:
-
-**1. Actualizar directamente los documentos principales del proyecto:**
+Cuando Kannodi (o su asistente) cambia una config, un datapack o un mod, actualiza directamente los documentos principales del proyecto:
 
 | Documento | Cuándo se toca |
 | --- | --- |
 | [`docs/bitacora-configs.md`](docs/bitacora-configs.md) | cada cambio de `config/` o de un datapack |
 | [`docs/TODO.md`](docs/TODO.md) | cerrar lo resuelto o abrir nuevos pendientes |
 | [`docs/mods.md`](docs/mods.md) | si se añade, quita o actualiza un mod, manteniendo el `side` coherente con su `.pw.toml` |
-| [`docs/checklist-testeo.md`](docs/checklist-testeo.md) | marcar `[x]` lo verificado en juego |
-
-**2. Y además registrar su resumen en [`docs/cambios-kannodi.md`](docs/cambios-kannodi.md):** es la bitácora propia de Kannodi y sirve para ver de un vistazo qué fue cambiando él y sus motivos de balance/diseño en cada ronda.
 
 `scripts/refresh-index.py` reescribe `index.toml` y el hash de `pack.toml`; es idempotente cuando no hay cambios reales.
 

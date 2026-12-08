@@ -371,7 +371,7 @@
 
 ## 14. Lote 6 — Completado (0 pendientes)
 
-Todos los mods del Lote 6 (10 mods + 3 librerías) están instalados y auditados en las secciones 3–12; `Kung Fu Kitty 1.0.0` se descargó manualmente desde CurseForge. Ver [checklist-descargas-lote6.md](./checklist-descargas-lote6.md).
+Todos los mods del Lote 6 (10 mods + 3 librerías) están instalados y auditados en las secciones 3–12; `Kung Fu Kitty 1.0.0` se descargó manualmente desde CurseForge.
 
 ---
 
@@ -389,7 +389,7 @@ Añadidos con el CLI de `packwiz` (`.pw.toml` en `mods/`): **7 mods + 3 librerí
 | FancyMenu `3.11.1` + Konkrete `1.8.0` + Melody `1.0.3` *(sustituyen a Resource Pack Overrides)* | Modrinth | Solo Cliente | 4 · 12 |
 | Crawl on Demand `1.3.0` | Modrinth | Ambos | 4 |
 
-> Nota: la ficha de Modrinth de `Raids: Enhanced 1.0.2` enlaza por error una versión NeoForge 1.21.1 de `FDLib`; el jar pide `fdlib [1.0.8, 2.0.0)` y se instaló `FDLib 1.0.9` para Forge 1.20.1. Las pruebas pendientes están en [TODO.md](./TODO.md) y [checklist-testeo.md](./checklist-testeo.md).
+> Nota: la ficha de Modrinth de `Raids: Enhanced 1.0.2` enlaza por error una versión NeoForge 1.21.1 de `FDLib`; el jar pide `fdlib [1.0.8, 2.0.0)` y se instaló `FDLib 1.0.9` para Forge 1.20.1. Las pruebas pendientes están en [TODO.md](./TODO.md).
 
 ---
 

@@ -2,10 +2,10 @@
 
 Registro cronológico de cambios aplicados sobre [`config/`](../config) para conservar historial y poder revertir o empaquetar las mismas reglas en el servidor dedicado.
 
-> **Referencias:** [Catálogo de mods (mods.md)](./mods.md) · [Checklist pendiente (TODO.md)](./TODO.md) · [Cambios Kannodi (cambios-kannodi.md)](./cambios-kannodi.md)
+> **Referencias:** [Catálogo de mods (mods.md)](./mods.md) · [Checklist pendiente (TODO.md)](./TODO.md) · [Vida de mobs (vida-mobs.md)](./vida-mobs.md)
 >
 > **Estado al momento del handoff:** **192 `.jar`** instalados (`121 Ambos · 34 Solo Cliente · 37 Solo Server`), **Lote 6 completo (13 jars)**, icono y 20 keybinds de Kannodi aplicados, y arranque en mundo nuevo validado **sin crashes** (48.5 s) en `logs/latest.log` — `kannodi-gliders` y `kannodi-skills` se cargan automáticamente vía `moonlight-global-datapacks/` (0 conflictos `@Overwrite` entre `Radium` y `ModernFix`).
-> **Estado actual (2026-12-07):** **235 `.jar`** (`154 Ambos · 39 Solo Cliente · 42 Solo Server`; 195 Modrinth + 40 CurseForge), 0 dependencias obligatorias faltantes, **6 datapacks globales** (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `offlinecraft-endrem`), menú principal con FancyMenu y `index.toml` resincronizado tras la auditoría del Lote 10-14. Lote 7, cambio de Loot Beams y balance de raids y jefes en [cambios-kannodi.md](./cambios-kannodi.md); vida de cada mob en [vida-mobs.md](./vida-mobs.md).
+> **Estado actual (2026-12-07):** **235 `.jar`** (`154 Ambos · 39 Solo Cliente · 42 Solo Server`; 195 Modrinth + 40 CurseForge), 0 dependencias obligatorias faltantes, **6 datapacks globales** (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `offlinecraft-endrem`), menú principal con FancyMenu y `index.toml` resincronizado tras la auditoría del Lote 10-14. Vida de cada mob en [vida-mobs.md](./vida-mobs.md).
 >
 > **Rutas:** todos los enlaces son relativos a la raíz del repo (= la carpeta `minecraft/` de la instancia de Prism). `instance.cfg` y `options.txt` son archivos locales de cada instancia y no forman parte del repo ni del pack.
 >
@@ -27,7 +27,7 @@ Registro cronológico de cambios aplicados sobre [`config/`](../config) para con
 | `2026-12-06` | [combatroll/server.json5](../config/combatroll/server.json5) | `invulnerable_ticks_upon_roll` | `0` → `12` ticks (0.6 s) | Solo Server | Invulnerabilidad al rodar (Kannodi) |
 | `2026-12-06` | [combatroll/client.json5](../config/combatroll/client.json5) + [combatroll/hud_config.json](../config/combatroll/hud_config.json) | `showKeybinding`, offset X | `true` → `false`, `108.0` → `95.0` | Solo Cliente | Ajuste visual del HUD de roll (Kannodi) |
 | `2026-12-06` | [majruszsdifficulty.json](../config/majruszsdifficulty.json) | `is_per_player_difficulty_enabled`<br>`blood_moon`<br>`bleeding.*` | dificultad por jugador `true`<br>Luna de Sangre `true` (`0.01`)<br>sangrado `4 s` con chances reducidas y mascotas/aldeanos en `immune_mobs` | Solo Server | Balance de progresión y sangrado (Kannodi) |
-| `2026-12-06` | [moonlight-global-datapacks/](../moonlight-global-datapacks) | `kannodi-gliders/`<br>`kannodi-skills/` | cargados globalmente vía `Moonlight Lib` (`global_datapacks_folder = "moonlight-global-datapacks"`) | `Solo Server` *(y singleplayer)* | Recetas de gliders sin papel reforzado + balance de skill trees; detalle completo en [cambios-kannodi.md](./cambios-kannodi.md) |
+| `2026-12-06` | [moonlight-global-datapacks/](../moonlight-global-datapacks) | `kannodi-gliders/`<br>`kannodi-skills/` | cargados globalmente vía `Moonlight Lib` (`global_datapacks_folder = "moonlight-global-datapacks"`) | `Solo Server` *(y singleplayer)* | Recetas de gliders sin papel reforzado + balance de skill trees |
 | `2026-12-06` | `instance.cfg` *(de la instancia, fuera del repo)* | `iconKey` | `default` → `3df2240e-7c7c-4f43-b58d-515f9b6ee812` *(+ `.webp` copiado a `PrismLauncher/icons/`)* | Solo Cliente | Activa el logo oficial de Offlinecraft creado por Kannodi preservando config Linux |
 | `2026-12-06` | `options.txt` *(local, fuera del pack; teclas en [assets/keybinds-kannodi.txt](../assets/keybinds-kannodi.txt))* | 20 `key_*` de Kannodi | 5 reasignadas (`spell_wheel`→`G`, `puffish_skills`→`F8`, `openquiver`→`H`, `deeperdarker.{boost,transmit}`→`Caps Lock`) + 15 desasignadas | Solo Cliente | Limpia colisiones de teclas sin pisar gráficos/fullscreen Linux ni teclas del Lote 6 |
 | `2026-12-06` | [phantasm.json](../config/phantasm.json) | `general.dragon_fight.obsidian_tower.beautify` | `true` → `false` *(verificado `no_crystal_cages: false`, `extra_height: 0`)* | `Solo Server` *(Ambos)* | Evita colisión de torres de obsidiana con `YUNG's Better End Island` |
@@ -86,6 +86,7 @@ Registro cronológico de cambios aplicados sobre [`config/`](../config) para con
 | `2026-12-07` | [ingredient-list-mod-sort-order.ini](../config/jei/client/ingredient-list-mod-sort-order.ini) | entradas `Equipable Lanterns`, `Subnauticraft`, `Psycho Villagers` | eliminadas | Solo Cliente | Mods fuera del pack; limpieza de entradas muertas del orden de JEI |
 | `2026-12-07` | **Datapack** [moonlight-global-datapacks/kannodi-effects/](../moonlight-global-datapacks/kannodi-effects/) | `data/kannodi_effects/functions/tick.mcfunction` | `effect clear @a born_in_chaos_v1:rotten_smell` (simplificado a un solo comando) | Solo Server *(datapack global)* | Optimización del tick: el mismo efecto se limpia para todos los jugadores con menos trabajo por tick |
 | `2026-12-07` | `index.toml` + `pack.toml` | índice completo | regenerados con [refresh-index.py](../scripts/refresh-index.py) | — | Resincronizar el índice tras la auditoría y limpieza del Lote 10-14 |
+| `2026-12-07` | `docs/cambios-kannodi.md`, `docs/checklist-testeo.md`, `docs/checklist-descargas-lote6.md` | archivos completos | eliminados | — | Limpieza de docs redundantes (las pruebas viven en el tracker y los cambios en `bitacora-configs.md` / `TODO.md` / `mods.md`) |
 
 ---
 
@@ -111,7 +112,6 @@ Registro cronológico de cambios aplicados sobre [`config/`](../config) para con
 
 ### 4. Balance, interfaz y datapacks globales (consolidación de Kannodi)
 - **Datapacks globales ([moonlight-global-datapacks/](../moonlight-global-datapacks))** (`Moonlight Lib`): con `global_datapacks_folder = "moonlight-global-datapacks"` en `config/moonlight-common.toml`, `kannodi-gliders` y `kannodi-skills` se cargan automáticamente en cualquier mundo nuevo o regenerado, por encima de los jars de mods. `kannodi-gliders` abarata las recetas de gliders y desactiva el papel reforzado; `kannodi-skills` rebalancea los árboles de `Pufferfish's Skills` (Combat, Mining, Magic I, Class Skills y Weapon Skills); `kannodi-mobs` fija la vida base de jefes con stats en código (Ender Dragon 450, Big Orc Boss 200) con una función que se repite cada 10 ticks; `kannodi-effects` corre en `#minecraft:tick` y quita `born_in_chaos_v1:rotten_smell` a los jugadores (el efecto de los golpes de *Born in Chaos*, que no se puede desactivar por config); `kannodi-fishing` sobrescribe `data/minecraft/loot_tables/gameplay/fishing.json` para añadir una pool de tesoros propia (`kannodi_fishing:fishing/custom_treasure`, `weight` 5, solo en agua abierta como el tesoro vanilla) que se edita a mano para añadir tesoros personalizados.
-- Detalle nodo por nodo, curvas de XP y valores anteriores → nuevos en [cambios-kannodi.md](./cambios-kannodi.md).
 
 ### 5. Icono, keybinds y arranque validado (Lote 6 cerrado)
 
