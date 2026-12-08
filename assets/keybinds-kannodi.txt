@@ -1,9 +1,6 @@
-# Teclas personalizadas de Kannodi (23 líneas key_* de su options.txt).
+# Teclas personalizadas de Kannodi (20 líneas key_* de su options.txt).
 # options.txt no se versiona; para aplicarlas, copiar estas líneas al options.txt de la instancia
 # con el juego cerrado (reemplazando las líneas con la misma clave).
-key_iris.keybind.reload:key.keyboard.unknown
-key_iris.keybind.shaderPackSelection:key.keyboard.unknown
-key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_key.backpacked.open_management:key.keyboard.unknown
 key_key.curios.open.desc:key.keyboard.unknown
 key_key.deeperdarker.boost:key.keyboard.caps.lock

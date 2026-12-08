@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **238 jars** (**155 Ambos** · **41 Solo Cliente** · **42 Solo Server**)
+- **Instalados actualmente (`✅`):** **236 jars** (**155 Ambos** · **39 Solo Cliente** · **42 Solo Server**)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 1. Optimización — Cliente (10)
+## 1. Optimización — Cliente (8)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -27,7 +27,6 @@
 | Enhanced Block Entities Reloaded | `0.13.3` | Solo Cliente | ✅ | Dep: `MatLib`. Campanas mejoradas desactivadas (`render_enhanced_bells = false`, 2026-12-06): con Amendments la campana se volvía invisible al tocarla |
 | Cull Leaves | `4.1.1` | Solo Cliente | ✅ | Dep: `MidnightLib` |
 | Farsight | `1.20.1-5.8` | Solo Cliente | ✅ | Dep: `Cupboard` (suave en metadata) |
-| Colorwheel | `1.3.3+mc1.20.1` | Solo Cliente | ✅ | Puente elegido para `Create 6` + `Oculus` |
 
 ---
 
@@ -59,7 +58,6 @@
 | Ragdollified | `1.1.1-hotfix-RELEASE` | Ambos | ✅ | Lote 9 — sin deps (Curios opcional) — muertes con física de muñeco de trapo |
 | Immersive Melodies | `0.8.6+1.20.1` | Ambos | ✅ | Lote 8 — sin deps — instrumentos para tocar melodías (y MIDI) |
 | Sodium Dynamic Lights | `1.0.10` | Solo Cliente | ✅ | Lote 8 — Dep: `Sodium Options API` ✅; funciona sobre `Embeddium` — luz dinámica |
-| Oculus | `1.8.0` | Solo Cliente | ✅ | Shaders (requiere `Embeddium`; puente `Colorwheel` instalado) |
 | Continuity | `3.0.0+1.20.1.forge` | Solo Cliente | ✅ | **Mod Fabric vía Connector** (Deps: `Sinytra Connector`, `Forgified Fabric API`) |
 | Not Enough Animations | `1.12.7` | Solo Cliente | ✅ | Animaciones extra en tercera persona |
 | 3D Skin Layers | `1.11.4` | Solo Cliente | ✅ | Capas 3D en skins |

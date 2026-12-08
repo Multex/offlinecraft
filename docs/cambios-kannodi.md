@@ -120,6 +120,8 @@ Los cambios que necesitan datapack viven en [`moonlight-global-datapacks/`](../m
 
 | Fecha | Mod (`.pw.toml`) | Versión | Lado | Motivo |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-07` | Oculus (`mods/oculus.pw.toml`) | `1.8.0` | Solo Cliente | Eliminado (Kannodi) para arrancar el cliente sin Oculus: el 2026-12-07 cerro con crash nativo `EXCEPTION_ACCESS_VIOLATION` en `nvoglv64.dll` (Render thread). Se borro tambien el jar |
+| `2026-12-07` | Colorwheel (`mods/colorwheel.pw.toml`) | `1.3.3+mc1.20.1` | Solo Cliente | Eliminado porque su dependencia obligatoria era Oculus (`oculus [1.7.0,)`); sin Oculus el juego no arrancaria. Se borro el jar |
 | `2026-12-06` | Loot Beams: Refork (`mods/loot-beams-refork.pw.toml`) + `config/lootbeams/` | `forge-1.20.1-3.4.7` | Solo Cliente | Crash al ver en el suelo un arma de Simply Swords: `NoSuchMethodError`: el módulo `SimpleSwordCompatModule` de Loot Beams llama a `HelperMethods.getStyle(String)`, que no existe en Simply Swords 1.70.2, al renderizar en el suelo un ítem de Simply Swords (`crash-2026-12-06_15.17.39-client.txt`) |
 | `2026-12-06` | Nirvana Library (`mods/nirvana-library.pw.toml`) | `forge-1.20.1-2.2.0` | Solo Cliente | Librería que solo usaba Loot Beams |
 | `2026-12-06` | Common Network (`mods/common-network.pw.toml`) | `1.0.6-1.20.1` | Solo Cliente | Dependencia de Nirvana Library, sin otros usuarios |

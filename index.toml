@@ -17,6 +17,14 @@ file = "config/YungsCaveBiomes-forge-1_20_1.toml"
 hash = "1106f174658cdf06203205d51ddd9f2daaedc0266e904ec327f5d4aa6ec5e35e"
 
 [[files]]
+file = "config/ad_astra-client.jsonc"
+hash = "eff1be886673bc30e4dde7030f6970915c5c1c648d671f81bae5c941025705b3"
+
+[[files]]
+file = "config/ad_astra.jsonc"
+hash = "52e9c20de34fd2fd4c0410697538922c8a63591da58117c40c88c681e08f7264"
+
+[[files]]
 file = "config/advancednetherite-client.toml"
 hash = "c8870680773d7de66be0c1d9e1fd6513444df339d10fa27502f8afb675d33308"
 
@@ -92,6 +100,10 @@ hash = "30ee5d915f3346661e5773db1db286045bdf018d28854e0c3c4fc88232be0722"
 [[files]]
 file = "config/betteradvancements-client.toml"
 hash = "7a5947afb4d1d12074e93baa1a0a66e56c04062f91ae3609887c8683d6be3071"
+
+[[files]]
+file = "config/betterbloodoverlay_1_20_1-client.toml"
+hash = "31ffe5930255e4ff20f2cca53c656fb60eb15df7c7e20d1a58cbbe93cb09d742"
 
 [[files]]
 file = "config/bettercaves/README.txt"
@@ -250,6 +262,14 @@ hash = "060e296a5fddce603e50034e3cdb6059c3a0e122d0aae3d85a0523341c82ea22"
 [[files]]
 file = "config/continuity.json"
 hash = "00267a602028cbb037dcb0b5f803db31bed284235ca9c1ea189ad4179311a2f4"
+
+[[files]]
+file = "config/cosmeticarmorreworked-client.toml"
+hash = "000b9988ecbe8b294dc3577d1867b09954e237775b3a252af45df0b4cb2c591c"
+
+[[files]]
+file = "config/cosmeticarmorreworked-common.toml"
+hash = "bbcc81de697b22295d1fb327a0fd0b1deebe86a33daba4713c341e15ecf89316"
 
 [[files]]
 file = "config/cosmicentropy-client.toml"
@@ -458,6 +478,10 @@ file = "config/hadean_breathe-common.toml"
 hash = "da580e7c899c739e1d3dd89762fbf1aa14315dc82dcfac08c641b2a29575f604"
 
 [[files]]
+file = "config/hedges_bestiary.toml"
+hash = "8dcf2da19167054ea9ececd5d350d7be126025d148b275bf000413e1036ded96"
+
+[[files]]
 file = "config/horseman-client.toml"
 hash = "e767a44e27a1aa0778acc7853f2df679bd323fb625d2c9b2c603f013d82ba145"
 
@@ -478,8 +502,16 @@ file = "config/immediatelyfast.json"
 hash = "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa"
 
 [[files]]
+file = "config/immersive_aircraft.json"
+hash = "bbf39a21c80cd1a3713cc9d59468c8ac78e92fd30681b9ff147ac3f8a3ba0176"
+
+[[files]]
 file = "config/immersive_paintings.json"
 hash = "65503c4720dd1017227041ee6ce26650a75a123af7331d66c5fac0a2cdace94c"
+
+[[files]]
+file = "config/immersive_pillagers.json"
+hash = "845bd89998d299149792394daf32aaeec9356b1397bd20a08492d1c6de13d5e4"
 
 [[files]]
 file = "config/integrated_api.properties"
@@ -496,6 +528,10 @@ hash = "7a8fd5e37e183cccd59a72a4af0b9e1fe1b4d930cd034b2f11da7307a8741580"
 [[files]]
 file = "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt"
 hash = "1676a5c52cdd196c18a08bba97c51835b57aa6334ed5b571fbb3c3d628b3da03"
+
+[[files]]
+file = "config/ixeris.toml"
+hash = "810f91cae7e452a10172f45635dd0ea2e5f24d8490c2dab8a289a7afcdab1b06"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -578,6 +614,10 @@ file = "config/lootr-common.toml"
 hash = "67a6571c1a4b6a371507cca4a71dceb710b8842d9aa1318a63751b4cf042d0a2"
 
 [[files]]
+file = "config/luxium-client.toml"
+hash = "bd19d14607a91a5c26db2c97174e28a7cebb63c412e1fa366552623af3060b3e"
+
+[[files]]
 file = "config/majruszlibrary.json"
 hash = "cb33d48e8c3d60d977d6957a29baad2b219b447cdf2c7bcb3f9cb93961df4c50"
 
@@ -588,6 +628,10 @@ hash = "f0a77c6954aca889985ff359530ef18fe284527d6577d56b40074dc04f2f2115"
 [[files]]
 file = "config/matlib/matlib.properties"
 hash = "cd017108d36b017276d841d2155df07c261260b3cb0751ca2ea8a722ac30cdd0"
+
+[[files]]
+file = "config/mca.json"
+hash = "20d11b5d18d089a073e352bd8ab0d323d56883e14fbfcf946f6d2468d4224a80"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -701,6 +745,10 @@ hash = "8cf6192eda81b3a27737440cfdedc05c40a8c1b552583114c1aa6fb2673ca907"
 preserve = true
 
 [[files]]
+file = "config/psycho_villagers-common.toml"
+hash = "2d1c2b3a0b98405d39415122b3df329961554b7d5b715e503775bb153a618125"
+
+[[files]]
 file = "config/puffish_skills/config.json"
 hash = "548156b84adda7e833d8f8d0cc5dd82dff1ba23a93011c4770ad548f1b9c82b0"
 
@@ -797,6 +845,22 @@ file = "config/rpg_series/loot_scrolls_v2.json"
 hash = "97635814eddfe6c691c13cc25c01345b9da87a7588e3b5af11d1903d6e52cf9e"
 
 [[files]]
+file = "config/serilum/collective.json"
+hash = "f41ad25ed0e7d6959ca361b5b837140f8ab178c39b65e6d32cd9359c1d663c5f"
+
+[[files]]
+file = "config/serilum/collective/entity_names.json"
+hash = "bddeff5a95a00aaed5c3d2a37bc73d81a1a69a31377f251330aca1265be6945a"
+
+[[files]]
+file = "config/serilum/villagernames.json"
+hash = "4584c82a48d51ee7d20523768e44b1a28be056d10fdb76cbc90fe0fa8bb68c2e"
+
+[[files]]
+file = "config/serilum/villagernames/customnames.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
 file = "config/servercore/config.yml"
 hash = "d9d37a9c19cd389e74fe0d14227b84671fd4136861c7b8dbff31dcf98ceeb77d"
 
@@ -857,6 +921,10 @@ file = "config/smoothchunk.json"
 hash = "e30108e6fc65c613926f9b6c28dd5595ec153845a01538e6e14ab7fd8f2a6b68"
 
 [[files]]
+file = "config/smop-client.toml"
+hash = "d84899f63461b133b1751018639480bda46b76b21e1d709cd6d066b1ea576b3f"
+
+[[files]]
 file = "config/soul_fire_d-common.toml"
 hash = "2a59c7eec10a06bd35c9cfbc1d615a7319bd46d1ed3d9f2de1696f07770066eb"
 
@@ -912,6 +980,102 @@ hash = "e9be824f9a870abc43b91392273980278dac502054256f9eaf6f5da877192eeb"
 [[files]]
 file = "config/stardew_fishing-client.toml"
 hash = "77c7abb6da5274ebb9503001729b4c43c074e937e333a355b4f5b06308de3280"
+
+[[files]]
+file = "config/streamsreflowing-client.properties"
+hash = "2dd8f247eb461ab94683e87e466c1bea3d2c12ebb318eb9a26252a44a874d77f"
+
+[[files]]
+file = "config/streamsreflowing.properties"
+hash = "5c24d6f9de2fe392cc43942bc5d43c7a78bbff54319a74f758d9b1bb64c8f9c1"
+
+[[files]]
+file = "config/streamsreflowing/bank_features/.guide_version"
+hash = "50e7e6b3a76a8e32ef16b9e521d81fc69543c22c262d56f43e2e08a5ccdc30a2"
+
+[[files]]
+file = "config/streamsreflowing/bank_features/.withdrew_2_13_2"
+hash = "f3b140ccdb1cebbd5c3375656e6976e0d16a25f87f97c290458e7d4ce4f1eb45"
+
+[[files]]
+file = "config/streamsreflowing/bank_features/GUIDE.md"
+hash = "09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007"
+
+[[files]]
+file = "config/streamsreflowing/bank_features/README.md"
+hash = "a83954d7f7b42ec5d3e856c493dfedc51fd9554ed3838533b2a49f28d27ec3b8"
+
+[[files]]
+file = "config/streamsreflowing/bank_features/examples/definition_example.json"
+hash = "913d0599539b99ddc90601fb2cfe3c3583f36176d2543ca45d318f04f11acd16"
+
+[[files]]
+file = "config/streamsreflowing/bank_features/examples/example.json"
+hash = "e9afd621ecc1dd51c5c233446a605bbfa37b69661d3524f0032c3c039d5f19e2"
+
+[[files]]
+file = "config/streamsreflowing/bank_features/examples/riverside_lilies.json"
+hash = "cc31a26072b4cf2266775f1d86ddbca1dcf05d588134ea243faa6c923a4b6350"
+
+[[files]]
+file = "config/streamsreflowing/bank_features/examples/riverside_logs.json"
+hash = "038f07ef49f9b0d452c6e66f856df491493fd920d63a381c4dcf833cbb805096"
+
+[[files]]
+file = "config/streamsreflowing/bank_features/examples/riverside_seagrass.json"
+hash = "bc4f2c2e2894ea2b38d5a3abbf6664a07d87a318adebbc59ddbe6d6e53d3fe38"
+
+[[files]]
+file = "config/streamsreflowing/bank_features/examples/riverside_stumps.json"
+hash = "3fefd4ede5d87fe46e74c19e642fb8ffc90dffee1b8ee255f1ae823a6bcb7178"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/.guide_version"
+hash = "50e7e6b3a76a8e32ef16b9e521d81fc69543c22c262d56f43e2e08a5ccdc30a2"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/GUIDE.md"
+hash = "09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/README.md"
+hash = "cdd74c271d3d3683bc47c64a862165fdc423a2c8a73f85cbae29c511c3b94884"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/examples/01_smallest.json"
+hash = "c897b39830d5e11540769bc27f2cd360a33626b6d4102dc5e303ff9e71012002"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/examples/02_rings_and_sizes.json"
+hash = "bc3e90a8be18e0ddfb197e6599e7effdf63e994ecad72323b95484cd9f3c25b9"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/examples/03_patterns_and_mixes.json"
+hash = "77c4fb388586ed3107ec5489c2b9227fbad8134ba7b020de4913cb55b5493b47"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/examples/04_overrides.json"
+hash = "5576b295ce8c12fd637dbf756e7bc557696d13a6c95a3761df1c449a8aff0e2f"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/examples/05_scenery_on_rings.json"
+hash = "f5f480b631fc4eb4a868f6344a26c4a76ffb40fd8d3516d03f43f6242fa63150"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/examples/06_matching_and_priority.json"
+hash = "9886be881d730d3f5bdab3bbbe0aa77f1dac86e5cfe52b6b70eef7aa5cfca2db"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/examples/07_leave_raw.json"
+hash = "85cdaf4246eb04e356baa25cdb61f0aaad28edbfbf91eecc49cb54b9233cf4c4"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/examples/08_everything.json"
+hash = "1bf10753537e70fc120783705ae0ffe0c7b2145c48ec66f7373aa43d7b09b4df"
+
+[[files]]
+file = "config/streamsreflowing/bank_styles/examples/09_old_2_13_format.json"
+hash = "0d26bd8200a585ac1556d2f91909ee4a9bdb0677aa7457e50dde697b92859e48"
 
 [[files]]
 file = "config/structure_layout_optimizer.jsonc"
@@ -1190,11 +1354,6 @@ metafile = true
 [[files]]
 file = "mods/collective.pw.toml"
 hash = "2d8fc7a447ece2f9e9ae2d7bb96908737edaeaf463a771dd275f338aa5169ea8"
-metafile = true
-
-[[files]]
-file = "mods/colorwheel.pw.toml"
-hash = "c56e4ce70531594143c36b3226ebce8ad2208fef4ce9f764f23c3694a7a10faa"
 metafile = true
 
 [[files]]
@@ -1795,11 +1954,6 @@ metafile = true
 [[files]]
 file = "mods/oceans-delight.pw.toml"
 hash = "7f5a7cc6134e81f6f9411e353d5f92bee50fba2edfbc738b1fb3732a54cf51ba"
-metafile = true
-
-[[files]]
-file = "mods/oculus.pw.toml"
-hash = "f83b253ca6a8e6f2f847952704da0e1fb00e65cbb10b7c9cb15d1a1780618da0"
 metafile = true
 
 [[files]]

@@ -79,7 +79,7 @@ Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.2
 
 ---
 
-## 4. Gráficos, Shaders (`Oculus` ON/OFF), Cámara y Audio
+## 4. Gráficos, Shaders, Cámara y Audio
 
 - [ ] **Create 6.0.8 + Colorwheel + MTR 4.0.5 + ImmediatelyFast:** probar con shaders **ON y OFF** (vigilar parpadeo del HUD de Create y el render de trenes).
   - [ ] Con el filtro nuevo: bloques y objetos normales (tablones, herramientas de hierro) en el suelo **no** muestran haz ni recuadro al mirarlos; un arma de *Simply Swords* y un objeto encantado sí tienen haz (sin etiqueta encima). Al mirar una armadura o espada en el suelo, Jade solo muestra el nombre, sin stats ni descripción. Haces de colores distintos (hierro gris, oro, diamante cian, netherite rojizo, rúnica azul, únicas moradas) y visibles a más de 7 bloques, también con el objeto tapado por una colina.
@@ -125,6 +125,6 @@ Cuando termines una ronda de pruebas (o un cambio de config, datapack o mod), ha
 - [ ] Immersive Aircraft: volar biplano y zeppelin; aterrizar y revisar colisiones.
 - [ ] Ad Astra: crear cohete, viajar a la Luna y volver; comprobar oxigeno/trajes y rendimiento.
 - [ ] Streams Reflowing: generar chunks nuevos y verificar rios con corriente y sin lag.
-- [ ] Luxium: iluminacion dinamica con Embeddium (Oculus ON y OFF) sin crash.
+- [ ] Luxium: iluminacion dinamica con Embeddium (sin shaders) sin crash.
 - [ ] Ixeris: vuelo largo/carga de chunks sin stutter ni crash.
 - [ ] Villager Names: nombres visibles y `/villagernames rename`; editar `customnames.txt` y recargar.

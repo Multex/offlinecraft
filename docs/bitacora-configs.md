@@ -5,7 +5,7 @@ Registro cronológico de cambios aplicados sobre [`config/`](../config) para con
 > **Referencias:** [Catálogo de mods (mods.md)](./mods.md) · [Checklist pendiente (TODO.md)](./TODO.md) · [Cambios Kannodi (cambios-kannodi.md)](./cambios-kannodi.md)
 >
 > **Estado al momento del handoff:** **192 `.jar`** instalados (`121 Ambos · 34 Solo Cliente · 37 Solo Server`), **Lote 6 completo (13 jars)**, icono y 20 keybinds de Kannodi aplicados, y arranque en mundo nuevo validado **sin crashes** (48.5 s) en `logs/latest.log` — `kannodi-gliders` y `kannodi-skills` se cargan automáticamente vía `moonlight-global-datapacks/` (0 conflictos `@Overwrite` entre `Radium` y `ModernFix`).
-> **Estado actual (2026-12-07):** **238 `.jar`** (`155 Ambos · 41 Solo Cliente · 42 Solo Server`; 197 Modrinth + 41 CurseForge), 0 dependencias obligatorias faltantes, **6 datapacks globales** (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `offlinecraft-endrem`), menú principal con FancyMenu y `index.toml` con 527 archivos. Lote 7, cambio de Loot Beams y balance de raids y jefes en [cambios-kannodi.md](./cambios-kannodi.md); vida de cada mob en [vida-mobs.md](./vida-mobs.md).
+> **Estado actual (2026-12-07):** **236 `.jar`** (`155 Ambos · 39 Solo Cliente · 42 Solo Server`; 195 Modrinth + 41 CurseForge), 0 dependencias obligatorias faltantes, **6 datapacks globales** (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `offlinecraft-endrem`), menú principal con FancyMenu y `index.toml` con 566 archivos. Lote 7, cambio de Loot Beams y balance de raids y jefes en [cambios-kannodi.md](./cambios-kannodi.md); vida de cada mob en [vida-mobs.md](./vida-mobs.md).
 >
 > **Rutas:** todos los enlaces son relativos a la raíz del repo (= la carpeta `minecraft/` de la instancia de Prism). `instance.cfg` y `options.txt` son archivos locales de cada instancia y no forman parte del repo ni del pack.
 >
@@ -77,6 +77,8 @@ Registro cronológico de cambios aplicados sobre [`config/`](../config) para con
 | `2026-12-07` | [mods/collective.pw.toml](../mods/collective.pw.toml) *(nuevo)* | mod completo | 235 → **236** mods | Ambos | *Collective* `8.88` (CurseForge). Libreria compartida de Serilum. Dep: `forge` |
 | `2026-12-07` | [mods/ixeris.pw.toml](../mods/ixeris.pw.toml) *(nuevo)* | mod completo | 236 → **237** mods | Solo Cliente | *Ixeris* `4.6.11+1.20.1-forge` (Modrinth). Optimizacion de renderizado multihilo (cliente obligatorio; server no soportado). Sin deps |
 | `2026-12-07` | [mods/streams-reflowing.pw.toml](../mods/streams-reflowing.pw.toml) *(nuevo)* | mod completo | 237 → **238** mods | Ambos | *Streams Reflowing* `2.17.5` (CurseForge). Rios y arroyos con corriente en cualquier terreno (worldgen). Sin deps |
+| `2026-12-07` | `mods/oculus.pw.toml` | archivo completo | eliminado | Solo Cliente | Oculus 1.8.0 (Modrinth `GchcoXML`) retirado del pack a peticion de Kannodi para arrancar sin Oculus; el jar tambien se borro de `mods/` |
+| `2026-12-07` | `mods/colorwheel.pw.toml` | archivo completo | eliminado | Solo Cliente | Colorwheel 1.3.3 (Modrinth `BzHgFoGz`) retirado por depender obligatoriamente de Oculus; el jar tambien se borro de `mods/` |
 
 ---
 

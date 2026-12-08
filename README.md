@@ -2,8 +2,8 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **238 mods**: 197 desde Modrinth y 41 desde CurseForge.
-- **41 solo cliente** (`side = "client"`) y **197 para ambos lados** (`side = "both"`): 155 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
+- **236 mods**: 195 desde Modrinth y 41 desde CurseForge.
+- **39 solo cliente** (`side = "client"`) y **197 para ambos lados** (`side = "both"`): 155 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
 - Los **42 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing` y `offlinecraft-endrem`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
@@ -28,7 +28,7 @@ Funciona igual en **Windows** y **Linux**.
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 238 mods, **237 se descargan solos** (197 Modrinth + 40 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 236 mods, **235 se descargan solos** (195 Modrinth + 40 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercon
 - `-g` desactiva la GUI (modo consola); instala en la carpeta actual.
 - `-s server` aplica la variante de servidor.
 
-Los **41 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Oculus`, `Embeddium`, `Ok Zoomer`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
+Los **39 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Embeddium`, `Ok Zoomer`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
 
 ### Cliente ligero solo-multiplayer (opcional)
 

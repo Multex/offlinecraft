@@ -106,7 +106,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
   - [ ] Configurar backups automáticos del server antes de dejar `fastasyncworldsave` activo.
   - [ ] Revisar `config/smoothchunk.json` (`chunkSaveDelay: 300`, `chunkUnloadLimit: 20`, `disableProtoSave: true`).
 - [ ] **Evitar culling duplicado (`EntityCulling` vs `Embeddium`):** `config/embeddium-options.json` tiene `performance.use_entity_culling: true` junto a `entityculling.json`; elegir cuál dejar activo para clientes sin Oculus.
-- [ ] **Decidir si dejar Oculus (`oculus-mc1.20.1-1.8.0.jar`) como opcional en el cliente:** incluso sin shaderpack desactiva mixins de Embeddium y marca la instancia como `tainted`.
+- [x] **Oculus eliminado (2026-12-07) junto con su puente `Colorwheel` (dependencia obligatoria):** incluso sin shaderpack desactiva mixins de Embeddium y marca la instancia como `tainted`.
 - [ ] **Enhanced Block Entities (`config/enhanced_bes.properties`):** bajar `experimental_chests`, `experimental_beds` o `experimental_signs` a `false` si aparecen bugs visuales.
 - [ ] **Dynamic FPS (`dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar`):** loguea un warning menor de `accessTransformers` por ser build `+1.20.0` — verificar si hay build 1.20.1 o dejarlo si es estable.
 - [ ] **Revisar configs de `Quark` / `Supplementaries` / `Amendments`:** `Quark` activa por defecto varios tweaks de jugabilidad/worldgen que conviene validar; además `Amendments` logueó warnings menores de carteles de `deeperdarker` (sin crash, solo revisar visualmente esos carteles).
