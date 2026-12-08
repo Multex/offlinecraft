@@ -2,8 +2,8 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **226 mods**: 193 desde Modrinth y 33 desde CurseForge.
-- **38 solo cliente** (`side = "client"`) y **188 para ambos lados** (`side = "both"`): 146 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
+- **238 mods**: 197 desde Modrinth y 41 desde CurseForge.
+- **41 solo cliente** (`side = "client"`) y **197 para ambos lados** (`side = "both"`): 155 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
 - Los **42 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing` y `offlinecraft-endrem`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
@@ -28,7 +28,7 @@ Funciona igual en **Windows** y **Linux**.
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 226 mods, **225 se descargan solos** (193 Modrinth + 32 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 238 mods, **237 se descargan solos** (197 Modrinth + 40 CurseForge). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 226 mo
 
 Guárdalo con ese nombre exacto dentro de `minecraft/mods/` (cliente) o `mods/` (servidor) y vuelve a lanzar. Hasta que el archivo esté, el instalador **cancela toda la actualización** (no baja ningún otro mod) e imprime el enlace y el nombre del `.jar`; con GUI abre una ventana con lo mismo.
 
-Los 23 de CurseForge: `farsight`, `connectivity`, `fastasyncworldsave`, `smoothchunk`, `chunksending`, `weatherglass`, `Custom Nether Portals`, `studious-keybinds`, `backpacked`, `fairylights`, `Orcz`, `kung-fu-kitty`, `tallertrees`, `cupboard`, `framework`, `born-in-configuration`, `vanilla-tools`, `pk-craft`, `croptopia`, `epherolib`, `croptopia-delight`, `dynamiclantern`, `stardew-fishing`.
+Los 41 de CurseForge: `backpacked`, `better-blood-overlay`, `born-in-configuration`, `chunk-sending-forge-fabric`, `collective`, `connectivity`, `cosmetic-armor-reworked`, `croptopia`, `croptopia-delight`, `cult-of-azazel`, `cupboard`, `custom-nether-portals`, `deluxe-lib`, `devourer-of-gods`, `dynamiclantern`, `entropy-lib`, `epherolib`, `fairy-lights`, `farsight`, `fast-async-world-save-forge-fabric`, `framework`, `ghost-villager`, `hadean-breathe`, `hedges-bestiary`, `immersive-aircraft`, `immersive-pillagers`, `kung-fu-kitty`, `luxium`, `orcz`, `pk-craft`, `psycho-villagers`, `smooth-chunk-save`, `spectacular-mobs-of-peligro`, `stardew-fishing`, `streams-reflowing`, `studious-keybinds`, `taller-trees`, `vanilla-tools`, `villager-names`, `weather-glass`, `wrath-of-paimon`.
 
 ---
 
@@ -51,7 +51,7 @@ java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercon
 - `-g` desactiva la GUI (modo consola); instala en la carpeta actual.
 - `-s server` aplica la variante de servidor.
 
-Los **38 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Oculus`, `Embeddium`, `Ok Zoomer`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
+Los **41 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Oculus`, `Embeddium`, `Ok Zoomer`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
 
 ### Cliente ligero solo-multiplayer (opcional)
 

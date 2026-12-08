@@ -1,6 +1,6 @@
 # Checklist de pruebas en juego — Offlinecraft 2026
 
-Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.20.1` · Forge `47.4.28` · **226 mods**.
+Pruebas prácticas para Kannodi y amigos en **Prism Launcher** · Minecraft `1.20.1` · Forge `47.4.28` · **238 mods**.
 
 > **Cómo usar:** copia esta lista a un mundo creativo nuevo y a una copia del mundo de supervivencia. Marca `- [x]` lo que ya probaste y anota cualquier decisión en [cambios-kannodi.md](./cambios-kannodi.md) o [bitacora-configs.md](./bitacora-configs.md).
 
@@ -117,3 +117,14 @@ Cuando termines una ronda de pruebas (o un cambio de config, datapack o mod), ha
 
 3. Si tocaste `config/`, `mods/` o `moonlight-global-datapacks/`, corre `python3 scripts/refresh-index.py` antes de commitear.
 4. `git add` + `git commit` + `git push`.
+
+## 7. Lote 14 - Aldeanos, aeronaves y optimizacion
+
+- [ ] Immersive Pillagers: encontrar un asedio/estructura y comprobar spawns y botin.
+- [ ] Psycho Villagers + MCA: aldea con MCA y aldeanos hostiles; verificar que no se rompen interacciones/familias.
+- [ ] Immersive Aircraft: volar biplano y zeppelin; aterrizar y revisar colisiones.
+- [ ] Ad Astra: crear cohete, viajar a la Luna y volver; comprobar oxigeno/trajes y rendimiento.
+- [ ] Streams Reflowing: generar chunks nuevos y verificar rios con corriente y sin lag.
+- [ ] Luxium: iluminacion dinamica con Embeddium (Oculus ON y OFF) sin crash.
+- [ ] Ixeris: vuelo largo/carga de chunks sin stutter ni crash.
+- [ ] Villager Names: nombres visibles y `/villagernames rename`; editar `customnames.txt` y recargar.

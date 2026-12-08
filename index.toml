@@ -1023,6 +1023,11 @@ hash = "f986d94797b462c1997d27969bfacb25cb56b28ab0740077a9dfece019d281cf"
 metafile = true
 
 [[files]]
+file = "mods/ad-astra.pw.toml"
+hash = "d94f5fd662671e6f6f4bda5d89234aded7461a8a90d9f9fe3d5b8a7f17c25b54"
+metafile = true
+
+[[files]]
 file = "mods/advanced-netherite.pw.toml"
 hash = "23d1f02609141455a96cbe51a39992598616606aa10a82b199c77b0b99699fbe"
 metafile = true
@@ -1093,6 +1098,11 @@ hash = "23fdf44b148ca550c78d1125d24ed0a6c04b0d47a3c391d0b9a1567a50ffd58a"
 metafile = true
 
 [[files]]
+file = "mods/better-blood-overlay.pw.toml"
+hash = "46ea00b16194a78fbddd43e0e82bfcf75cda82cbeaeb8336115f4bf078f48ea4"
+metafile = true
+
+[[files]]
 file = "mods/better-combat.pw.toml"
 hash = "52b4f29eb4a4392ef085617292842dc9fc84d86c318da5ce470b24eab77f6bdc"
 metafile = true
@@ -1110,6 +1120,11 @@ metafile = true
 [[files]]
 file = "mods/borninchaos.pw.toml"
 hash = "f908d8ee3c83f1c9ec7a5f7170b750fa2834203beaf5226bf4116458e14b9f44"
+metafile = true
+
+[[files]]
+file = "mods/botarium.pw.toml"
+hash = "440a806e54d48cd4c5ef447ff8f1a6cd9a99d53d02ab90d50204be9b31c2f30d"
 metafile = true
 
 [[files]]
@@ -1170,6 +1185,11 @@ metafile = true
 [[files]]
 file = "mods/cobweb.pw.toml"
 hash = "c6266e6abc3eb46a62db3d106a915c78d8bd40502e45c23c729bad7e21de1141"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "2d8fc7a447ece2f9e9ae2d7bb96908737edaeaf463a771dd275f338aa5169ea8"
 metafile = true
 
 [[files]]
@@ -1528,6 +1548,11 @@ hash = "1a9564ded8e9cd1f843f9de7fc87ffbf73033aab51494205458b0e58cc0ab194"
 metafile = true
 
 [[files]]
+file = "mods/immersive-aircraft.pw.toml"
+hash = "2d3dcc4b8dd1cb0954ecd062171f864c8b66f6ba7c95c14175d8b42b3eb8d52a"
+metafile = true
+
+[[files]]
 file = "mods/immersive-melodies.pw.toml"
 hash = "40b14e7ecf430e5f5d2dc4098c19ffaec57f738b5262f149c3e44615a608a9c0"
 metafile = true
@@ -1535,6 +1560,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-paintings.pw.toml"
 hash = "24545661045627a8badd9ce705979a85cb1d0d32ff95f4de4ebbbf5e5d503cc7"
+metafile = true
+
+[[files]]
+file = "mods/immersive-pillagers.pw.toml"
+hash = "24994880c2e8d035423673a9bbef3b517048150208f5998c0599908daaedfb22"
 metafile = true
 
 [[files]]
@@ -1588,6 +1618,11 @@ hash = "71dd1dbd85af13408355fa4f8f5d62e20590817c7153582dbb9fc7d604bd0e9b"
 metafile = true
 
 [[files]]
+file = "mods/ixeris.pw.toml"
+hash = "cdfef6957ae1488822deeed66fa266c773394cb079024512ddff913cb62743b0"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "5d03d20b037a8b7a4765ded0e25146fc970964be46401dff5f9b1059875084e8"
 metafile = true
@@ -1633,6 +1668,11 @@ hash = "66bcfe786e6bbdee6f7ea0805ec3d2561b41285a5c77f1e465e80f4c2fd9200c"
 metafile = true
 
 [[files]]
+file = "mods/luxium.pw.toml"
+hash = "5901dfea1685cbbf26c14190fd721e60e04a7d07772727dd5e6447940c4fc809"
+metafile = true
+
+[[files]]
 file = "mods/majrusz-library.pw.toml"
 hash = "bc6a2458b8337e76c0636142242ef36f75ff13e65f977fdd81bb5cc823e5b360"
 metafile = true
@@ -1665,6 +1705,11 @@ metafile = true
 [[files]]
 file = "mods/midnightlib.pw.toml"
 hash = "467f78b797190cf249eeeed1814d6a6dbb5515d6f46f5fdb89139020095b3e44"
+metafile = true
+
+[[files]]
+file = "mods/minecraft-comes-alive.pw.toml"
+hash = "25d0c315326daba1a2ffc61884f17adeaf5ed4eecca83b10f3fedcc8e9cb9c97"
 metafile = true
 
 [[files]]
@@ -1790,6 +1835,11 @@ metafile = true
 [[files]]
 file = "mods/presence-footsteps-forge.pw.toml"
 hash = "54936963c5dd1d34a4b6539fedd9200e4520ebb1a78d55fd55448b6a99955630"
+metafile = true
+
+[[files]]
+file = "mods/psycho-villagers.pw.toml"
+hash = "eaa7a714542345a61118c816171e1b489548296341520ad32a8acf9beb119de2"
 metafile = true
 
 [[files]]
@@ -1973,6 +2023,11 @@ hash = "9df02917bf37ccdd643c7cb2ea098874c019b5b5cf6d5f3521413cca4354f519"
 metafile = true
 
 [[files]]
+file = "mods/streams-reflowing.pw.toml"
+hash = "8ce2f5a1896d67977dc433888dfa8fdf71ed50899adbc69cfa2f0acf62aea304"
+metafile = true
+
+[[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
 hash = "c883fbd7c5269b232737d5b20061651138c60eddcb4cead64bfd56e750f470e8"
 metafile = true
@@ -2020,6 +2075,11 @@ metafile = true
 [[files]]
 file = "mods/vanilla-tools.pw.toml"
 hash = "476146f2c1cbf360a7e3385cfc10eea85afcd0fc1a79bd61cdc226e3b133ba2b"
+metafile = true
+
+[[files]]
+file = "mods/villager-names.pw.toml"
+hash = "be4c6c6a4601b55bc8cf49efa06dd397c29c35bdfdfd40de482a0d7568c76f47"
 metafile = true
 
 [[files]]

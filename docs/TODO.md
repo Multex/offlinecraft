@@ -1,6 +1,6 @@
 # TODO de Configuración — Offlinecraft 2026
 
-Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **226 `.jar` instalados**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md) y balance/contenido en [cambios-kannodi.md](./cambios-kannodi.md)).
+Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **238 `.jar` instalados**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md) y balance/contenido en [cambios-kannodi.md](./cambios-kannodi.md)).
 
 > **Handoff para configuración (división de trabajo):** comparte [mods.md](./mods.md), [TODO.md](./TODO.md), [bitacora-configs.md](./bitacora-configs.md) y tu carpeta `config/` (o el export de la instancia en Prism) para partir sobre los ajustes ya aplicados. Los puntos marcados con **(Amigo)** son de balance/contenido, y conviene anotar cualquier cambio nuevo de config en [bitacora-configs.md](./bitacora-configs.md).
 
@@ -162,3 +162,12 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
   - [ ] Añadir **`Chunky` (`1.3.146`, Solo Server, 0 deps)** en el dedicado para pregenerar un radio de 3.000–5.000 bloques alrededor del spawn antes de abrirlo.
   - [ ] Configurar `server.properties` (`online-mode`, `view-distance`, `simulation-distance`, `motd`), RAM/JVM flags (con `Create` + `MTR` + `RPG Series` + `YUNG's` + `IDA` + `Terralith/Regions Unexplored/Tectonic` considerar **8–12 GB** y G1GC/Aikar) y empaquetar configs finales (`config/`, `serverconfig/`, `defaultconfigs/`).
   - [ ] *(Al descartarse `Simple Voice Chat`, no hace falta abrir el puerto UDP 24454.)*
+
+## 6. Lote 14 - Aldeanos, aeronaves y optimizacion (2026-12-07)
+
+- [ ] **Immersive Pillagers + Psycho Villagers + MCA:** generar aldea y comprobar que los aldeanos de MCA conviven con los hostiles; revisar asedios/estructuras y que no haya crash por mixins de aldeanos.
+- [ ] **Immersive Aircraft + Ad Astra:** fabricar biplano/zeppelin; lanzar cohete y visitar Luna/Marte; vigilar RAM y tiempos de carga (contenido grande).
+- [ ] **Streams Reflowing:** explorar chunks nuevos y comprobar rios/arroyos con corriente, sin cortes ni lag al generar terreno.
+- [ ] **Luxium + Embeddium:** confirmar iluminacion dinamica sin shaders y FPS estables; probar con Oculus ON/OFF.
+- [ ] **Ixeris:** medir stutter en vuelo/carga de chunks; si hay conflicto con Embeddium/Oculus, revisar `logs/latest.log`.
+- [ ] **Villager Names:** probar `/villagernames name` y editar `config/serilum/villagernames/customnames.txt` (nombres separados por comas).

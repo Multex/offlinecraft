@@ -1,0 +1,13 @@
+name = "Immersive Pillagers"
+filename = "immersive_pillagers-forge-0.1.6-1.20.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "6e7345840ac909e74280ef18e52464d12e265eb3"
+
+[update]
+[update.curseforge]
+file-id = 9866639
+project-id = 1645962

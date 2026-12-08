@@ -103,6 +103,18 @@ Los cambios que necesitan datapack viven en [`moonlight-global-datapacks/`](../m
 | `2026-12-06` | Dungeons and Taverns (`mods/dungeons-and-taverns.pw.toml`) | `3.0.3.f` | Modrinth | Solo Server *(en `scripts/server-only-mods.txt`)* | Mazmorras, tabernas y otras estructuras (datapack empaquetado como mod, Kannodi). Sin dependencias |
 | `2026-12-06` | Integrated Stronghold (`mods/integrated-stronghold.pw.toml`) | `1.1.1+1.20.1` | Modrinth | Solo Server *(en `scripts/server-only-mods.txt`)* | Fortaleza del End rediseñada (Kannodi), sustituye a YUNG's Better Strongholds. Deps: `Integrated API`, `Create`, `Supplementaries`, `Quark`, `Zeta` ✅ (todas ya instaladas) |
 | `2026-12-06` | Ragdollified (`mods/ragdollified.pw.toml`) | `1.1.1-hotfix-RELEASE` | Modrinth | Ambos | Los mobs y jugadores caen como muñecos de trapo (física) al morir (Kannodi). Revisado en el jar: sin dependencias obligatorias (pide Forge ≥ 47.4.0 ✅; `Curios` opcional ✅). En Modrinth es obligatorio en cliente y opcional en server; va en ambos |
+| `2026-12-07` | Immersive Pillagers (`mods/immersive-pillagers.pw.toml`) | `0.1.6` | CurseForge | Ambos | Saqueadores con asedios y estructuras. Deps: `immersive_aircraft [1.4.1,)`, `immersive_melodies [0,)` |
+| `2026-12-07` | Better Blood Overlay (`mods/better-blood-overlay.pw.toml`) | `3.0.1` | CurseForge | Solo Cliente | Overlay de sangre. Solo cliente; sin deps |
+| `2026-12-07` | Psycho Villagers (`mods/psycho-villagers.pw.toml`) | `0.8.4` | CurseForge | Ambos | Aldeanos hostiles. Dep: `mca [7.0,)` |
+| `2026-12-07` | Villager Names (`mods/villager-names.pw.toml`) | `9.0` | CurseForge | Ambos | Nombres de aldeanos; lista en `config/serilum/villagernames/customnames.txt`. Dep: `collective [8.84,)` |
+| `2026-12-07` | Luxium (`mods/luxium.pw.toml`) | `2.8.6-pre-alpha` | CurseForge | Solo Cliente | Iluminacion dinamica sin shaders. Deps: `embeddium [0.3.31,0.4)` (0.3.31), `forge [47.1.3,)` |
+| `2026-12-07` | Immersive Aircraft (`mods/immersive-aircraft.pw.toml`) | `1.5.0` | CurseForge | Ambos | Biplanos, zeppelines y aeronaves. Dep: `ad_astra [1.15.6,)` |
+| `2026-12-07` | MCA Reborn (`mods/minecraft-comes-alive.pw.toml`) | `7.7.3+1.20.1` | Modrinth | Ambos | Rehace aldeanos (relaciones, familias, misiones). Dep. obligatoria de Psycho Villagers; contenido grande |
+| `2026-12-07` | Ad Astra (`mods/ad-astra.pw.toml`) | `1.15.21` | Modrinth | Ambos | Dimensiones espaciales (Luna, Marte...). Deps: `resourcefullib`, `resourcefulconfig`, `botarium` |
+| `2026-12-07` | Botarium (`mods/botarium.pw.toml`) | `2.3.4` | Modrinth | Ambos | Libreria de Ad Astra (energia, fluidos, multibloques). Deps: `resourcefullib`, `resourcefulconfig` |
+| `2026-12-07` | Collective (`mods/collective.pw.toml`) | `8.88` | CurseForge | Ambos | Libreria compartida de Serilum. Dep: `forge` |
+| `2026-12-07` | Ixeris (`mods/ixeris.pw.toml`) | `4.6.11+1.20.1-forge` | Modrinth | Solo Cliente | Optimizacion de renderizado multihilo (cliente obligatorio; server no soportado). Sin deps |
+| `2026-12-07` | Streams Reflowing (`mods/streams-reflowing.pw.toml`) | `2.17.5` | CurseForge | Ambos | Rios y arroyos con corriente en cualquier terreno (worldgen). Sin deps |
 
 ### Mods eliminados
 

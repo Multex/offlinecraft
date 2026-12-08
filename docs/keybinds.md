@@ -1,6 +1,6 @@
 # Teclas (keybinds) de Offlinecraft
 
-Lista de todas las teclas del pack, sacada del `options.txt` de la instancia DEV de Kannodi (2026-12-07, 226 mods). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
+Lista de todas las teclas del pack, sacada del `options.txt` de la instancia DEV de Kannodi (2026-12-07, 238 mods). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
 
 - **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
