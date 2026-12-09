@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **240 jars** (**160 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 201 Modrinth + 38 CurseForge + 1 jar propio en el repo)
+- **Instalados actualmente (`✅`):** **242 jars** (**162 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 201 Modrinth + 40 CurseForge + 1 jar propio en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -110,7 +110,7 @@
 
 ---
 
-## 5. Tech / Construcción / Decoración (11)
+## 5. Tech / Construcción / Decoración (13)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -125,6 +125,8 @@
 | Amendments | `2.2.6` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA` |
 | Diagonal Fences | `v8.1.5-1.20.1-Forge` | Ambos | ✅ | Dep: `Puzzles Lib` ✅ — embebe `Diagonal Blocks`; añade bloques nuevos |
 | Wicked Paintings | `2.0.0+1.20.1` | Ambos | ✅ | Fork propio en el repo (`mods/WickedPaintings-forge-2.0.0+1.20.1.jar`); dep: `Architectury >= 9.2.14` ✅ |
+| MineVegas Casino | `1.1.4` | Ambos | ✅ | CurseForge (byMehd, MIT con atribución). Blackjack, póker, ruleta, tragaperras y más; apuestas con lingotes/diamantes/esmeraldas. `modId = roulettecasino`. Sin deps (solo Forge `>= 47.1.60`) |
+| Pool Table | `1.8.1` | Ambos | ✅ | CurseForge (FunkyMonkey95, MIT). Mesa de billar 3x5 para dos jugadores con física de bolas y reglas de 8-ball. Sin deps |
 
 ---
 

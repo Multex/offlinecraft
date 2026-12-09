@@ -1,0 +1,13 @@
+name = "MineVegas Casino"
+filename = "minevegas-casino-neoforge-1.20.1-1.1.4.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "a18e6924a02797981304528a589b2b9b236da84d"
+
+[update]
+[update.curseforge]
+file-id = 10122568
+project-id = 1732776

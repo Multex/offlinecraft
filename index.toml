@@ -1902,6 +1902,11 @@ hash = "c35c1305bd85eed300a922fabb6e438cd83d32bc009ee6d0c0062fa9e5c5acd5"
 metafile = true
 
 [[files]]
+file = "mods/minevegas-casino.pw.toml"
+hash = "85d0e82d5b499403d927a4c2585484ddf60d7ce4003a1c2b0b1aaf134934231d"
+metafile = true
+
+[[files]]
 file = "mods/mmmmmmmmmmmm.pw.toml"
 hash = "9a6966a29c97847b774ea2c5e859a0f037d07dc62da6ba46e05de443cfbd7e79"
 metafile = true
@@ -2009,6 +2014,11 @@ metafile = true
 [[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "765987a78e5d8c782d0da2de99998b43b5907d6c41347d3804045ad109e4a586"
+metafile = true
+
+[[files]]
+file = "mods/pool-table.pw.toml"
+hash = "0cc2bc4989d9f17fd64540abbd98edfb0acd4e728cc2cc3906a6f24c8fad3f2d"
 metafile = true
 
 [[files]]

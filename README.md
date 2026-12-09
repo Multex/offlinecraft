@@ -2,8 +2,8 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **240 mods**: 201 desde Modrinth, 38 desde CurseForge y 1 jar propio en el repo (Wicked Paintings).
-- **38 solo cliente** (`side = "client"`) y **202 para ambos lados** (201 con `side = "both"` más el jar propio, que no tiene `.pw.toml`): 160 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
+- **242 mods**: 201 desde Modrinth, 40 desde CurseForge y 1 jar propio en el repo (Wicked Paintings).
+- **38 solo cliente** (`side = "client"`) y **204 para ambos lados** (203 con `side = "both"` más el jar propio, que no tiene `.pw.toml`): 162 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
 - Los **42 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing` y `offlinecraft-endrem`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
@@ -28,7 +28,7 @@ Funciona igual en **Windows** y **Linux**.
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 240 mods, **239 se descargan solos** (201 Modrinth + 37 CurseForge + 1 jar propio del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 242 mods, **241 se descargan solos** (201 Modrinth + 39 CurseForge + 1 jar propio del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 240 mo
 
 Guárdalo con ese nombre exacto dentro de `minecraft/mods/` (cliente) o `mods/` (servidor) y vuelve a lanzar. Hasta que el archivo esté, el instalador **cancela toda la actualización** (no baja ningún otro mod) e imprime el enlace y el nombre del `.jar`; con GUI abre una ventana con lo mismo.
 
-Los 38 de CurseForge: `goblin-traders`, `simple-online-radio`, `backpacked`, `better-blood-overlay`, `born-in-configuration`, `chunk-sending-forge-fabric`, `collective`, `connectivity`, `cosmetic-armor-reworked`, `croptopia`, `croptopia-delight`, `cult-of-azazel`, `cupboard`, `custom-nether-portals`, `devourer-of-gods`, `dynamiclantern`, `entropy-lib`, `epherolib`, `fairy-lights`, `farsight`, `fast-async-world-save-forge-fabric`, `framework`, `ghost-villager`, `hadean-breathe`, `immersive-aircraft`, `immersive-pillagers`, `kung-fu-kitty`, `orcz`, `pk-craft`, `smooth-chunk-save`, `stardew-fishing`, `streams-reflowing`, `studious-keybinds`, `taller-trees`, `vanilla-tools`, `villager-names`, `weather-glass`, `wrath-of-paimon`.
+Los 40 de CurseForge: `goblin-traders`, `simple-online-radio`, `minevegas-casino`, `pool-table`, `backpacked`, `better-blood-overlay`, `born-in-configuration`, `chunk-sending-forge-fabric`, `collective`, `connectivity`, `cosmetic-armor-reworked`, `croptopia`, `croptopia-delight`, `cult-of-azazel`, `cupboard`, `custom-nether-portals`, `devourer-of-gods`, `dynamiclantern`, `entropy-lib`, `epherolib`, `fairy-lights`, `farsight`, `fast-async-world-save-forge-fabric`, `framework`, `ghost-villager`, `hadean-breathe`, `immersive-aircraft`, `immersive-pillagers`, `kung-fu-kitty`, `orcz`, `pk-craft`, `smooth-chunk-save`, `stardew-fishing`, `streams-reflowing`, `studious-keybinds`, `taller-trees`, `vanilla-tools`, `villager-names`, `weather-glass`, `wrath-of-paimon`.
 
 ---
 

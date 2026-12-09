@@ -1,6 +1,6 @@
 # TODO de Configuración — Offlinecraft 2026
 
-Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **240 `.jar` en `mods/`**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
+Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **242 `.jar` en `mods/`**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
 
 > **Handoff para configuración (división de trabajo):** comparte [mods.md](./mods.md), [TODO.md](./TODO.md), [bitacora-configs.md](./bitacora-configs.md) y tu carpeta `config/` (o el export de la instancia en Prism) para partir sobre los ajustes ya aplicados. Los puntos marcados con **(Amigo)** son de balance/contenido, y conviene anotar cualquier cambio nuevo de config en [bitacora-configs.md](./bitacora-configs.md).
 
@@ -66,7 +66,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 - [x] **Buscar reemplazo de `Loot Beams`** *(Kannodi)*: un mod de haces/brillo de botín para Forge 1.20.1 que **no** tenga integración con `Simply Swords` (o que funcione con la `1.70.2`). Antes de añadirlo, revisar en su jar si trae módulos de compat que llamen a clases de Simply Swords, y probar a tirar al suelo un arma de Simply Swords. ✅ Se probó `Loot Beams: Relooted! 1.2.6` y **se quitó el 2026-12-06** (no gustó el haz; el pack queda sin mod de haces) (CurseForge, Solo Cliente): revisado en el jar: sin dependencias (solo Forge), **ninguna referencia a Simply Swords**; su única compat es con Apotheosis (no instalado) y solo se activa con `ModList.isLoaded("apotheosis")`.
   - [x] **Jade (2026-12-06):** `item_tooltip = false` (sin stats al mirar objetos en el suelo).
 - [ ] **`Crawl on Demand` (2026-12-06):** gatear manteniendo `Alt izq.` (Toggle sin asignar). *Create* (menú de herramienta y cinturón) pasó a `Y` y el colgante de *Nullnite's Echo* a `X`. *Relics* (`ability_list`, HUD de habilidades activas) pasó a `P`. Pendiente: `Y` choca con el modificador de barra de hechizos de *Iron's Spells*.
-- [ ] **Pruebas pendientes con los 240 mods actuales** *(las de la ronda del 2026-12-08 están en la sección 7)*:
+- [ ] **Pruebas pendientes con los 242 mods actuales** *(las de la ronda del 2026-12-08 están en la sección 7)*:
   - [ ] **Lote 7 (2026-12-06):**
     - [ ] `Integrated Villages 1.4.0`: comprobar con `/locate structure #minecraft:village` y `/locate structure integrated_villages:…` que sus aldeas conviven con las de `CTOV 3.3.3` (son estructuras propias, no reemplazan las de CTOV) sin saturar el Overworld.
     - [ ] `Born in Chaos 1.7.5` + `Born In Configuration 4.0`: densidad de spawns y eventos junto a `Majrusz`, `Orcz` y `From The Fog`; ajustar en la config de Born In Configuration si satura.
@@ -198,6 +198,8 @@ Cambios de esta ronda: 11 mods nuevos (Marium's Soulslike Weaponry + AttributeFi
   - [ ] `Fireproof Boats` y `Aquamirae` (beta, con `Fragmentum` como dependencia): que la barca no arde en lava y que Aquamirae carga en worldgen.
   - [ ] `Storage Drawers`: colocar y abrir un cajón (no verificado si choca con `Lootr` o `Carry On`).
   - [ ] `Goblin Traders` (dep. `Framework 0.8.0`): que aparecen goblins comerciantes y que `Enchantment`/reparación/comercio de aldeanos no se rompen.
+  - [ ] `MineVegas Casino`: colocar una mesa/máquina, apostar con lingotes y revisar que no pierde ítems al cerrar la GUI ni al desconectar; probar blackjack/ruleta en multijugador y que no choca con `Create` (movimiento de bloques).
+  - [ ] `Pool Table`: colocar la mesa, jugar una partida de 8-ball entre dos jugadores (cámara de bola, tiro, bolsillos) y guardar tacos en el soporte.
   - [ ] `Simple Online Radio`: abrir la radio y revisar el tráfico a `nmsrb95.com` (lo usa el autor para actualizaciones, emisoras y votos). Decidir si pasa a solo cliente.
 - [x] **Descarga de CurseForge:** verificado en vivo con `packwiz-installer` que `goblin-traders` y `simple-online-radio` descargan sin bloqueo; solo `Custom Nether Portals` bloquea (ver [README.md](../README.md)).
 - [ ] **Mensajes de muerte (KubeJS):** `kubejs/server_scripts/death_messages.js`. Morir en público muestra una de las 7 frases con el nombre, sin coordenadas; las coordenadas solo las ve el jugador que murió. En mundos nuevos, ejecutar `/gamerule showDeathMessages false` para que no salga además el mensaje vanilla.

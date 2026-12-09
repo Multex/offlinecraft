@@ -5,7 +5,7 @@ Registro cronológico de cambios aplicados sobre [`config/`](../config) para con
 > **Referencias:** [Catálogo de mods (mods.md)](./mods.md) · [Checklist pendiente (TODO.md)](./TODO.md) · [Vida de mobs (vida-mobs.md)](./vida-mobs.md)
 >
 > **Estado al momento del handoff:** **192 `.jar`** instalados (`121 Ambos · 34 Solo Cliente · 37 Solo Server`), **Lote 6 completo (13 jars)**, icono y 20 keybinds de Kannodi aplicados, y arranque en mundo nuevo validado **sin crashes** (48.5 s) en `logs/latest.log` — `kannodi-gliders` y `kannodi-skills` se cargan automáticamente vía `moonlight-global-datapacks/` (0 conflictos `@Overwrite` entre `Radium` y `ModernFix`).
-> **Estado actual (2026-12-08):** **240 `.jar`** (`160 Ambos · 38 Solo Cliente · 42 Solo Server`; 201 Modrinth + 38 CurseForge + 1 jar propio en el repo), 0 dependencias obligatorias faltantes, **6 datapacks globales** (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `offlinecraft-endrem`), menú principal con FancyMenu y `index.toml` resincronizado tras la auditoría del Lote 10-14 y la limpieza de mods retirados. Vida de cada mob en [vida-mobs.md](./vida-mobs.md).
+> **Estado actual (2026-12-08):** **242 `.jar`** (`162 Ambos · 38 Solo Cliente · 42 Solo Server`; 201 Modrinth + 40 CurseForge + 1 jar propio en el repo), 0 dependencias obligatorias faltantes, **6 datapacks globales** (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `offlinecraft-endrem`), menú principal con FancyMenu y `index.toml` resincronizado tras la auditoría del Lote 10-14 y la limpieza de mods retirados. Vida de cada mob en [vida-mobs.md](./vida-mobs.md).
 >
 > **Rutas:** todos los enlaces son relativos a la raíz del repo (= la carpeta `minecraft/` de la instancia de Prism). `instance.cfg` y `options.txt` son archivos locales de cada instancia y no forman parte del repo ni del pack.
 >
@@ -126,6 +126,8 @@ Registro cronológico de cambios aplicados sobre [`config/`](../config) para con
 | `2026-12-09` | [streamsreflowing-client.properties](../config/streamsreflowing-client.properties) | `loadingNotice` | `true` → `false` | Solo Cliente | Quitar el aviso de *Streams Reflowing* al entrar al mundo. Archivo en `PRESERVE`: los clientes que ya lo tienen deben cambiarlo a mano |
 | `2026-12-09` | [simpleonlineradio-client.json](../config/simpleonlineradio-client.json) *(nuevo)* | `showWelcomeMessage` | `true` → `false` (resto de claves = valores por defecto de `ClientConfig` 9.1) | Solo Cliente | Silenciar el mensaje de bienvenida de *Simple Online Radio* en el chat |
 | `2026-12-09` | **Datapack** [kubejs/data/terralith/functions/toast.mcfunction](../kubejs/data/terralith/functions/toast.mcfunction) *(nuevo)* | `toast.mcfunction` | `tellraw` de bienvenida → comentario vacío | Ambos | Silenciar el mensaje de bienvenida de *Terralith* sobrescribiendo su función `terralith:toast` desde `kubejs/data/` |
+| `2026-12-09` | `mods/minevegas-casino.pw.toml` *(nuevo)* | mod completo | 240 → **241** mods | Ambos | *MineVegas Casino* 1.1.4 (CF 10122568, `modId = roulettecasino`, sin deps; el jar se llama `neoforge` pero su `mods.toml` es `javafml` `[47,)`). Casino con apuestas en lingotes/diamantes/esmeraldas |
+| `2026-12-09` | `mods/pool-table.pw.toml` *(nuevo)* | mod completo | 241 → **242** mods | Ambos | *Pool Table* 1.8.1 (CF 10067684, `modId = pooltable`, sin deps). Mesa de billar 3x5 con física de bolas y 8-ball |
 
 ---
 
