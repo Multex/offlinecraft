@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **242 jars** (**162 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 201 Modrinth + 40 CurseForge + 1 jar propio en el repo)
+- **Instalados actualmente (`✅`):** **241 jars** (**161 Ambos** · **37 Solo Cliente** · **42 Solo Server**; 200 Modrinth + 40 CurseForge + 1 jar propio en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -71,7 +71,7 @@
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (32)
+## 4. UI / QoL / Utilidad / Transporte (31)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -83,7 +83,6 @@
 | AppleSkin | `2.5.1+mc1.20.1` | Ambos | ✅ | Opcional en server (sincroniza saturación exacta al cliente) |
 | Better Advancements | `0.6.0.73` | Solo Cliente | ✅ | Interfaz de logros mejorada |
 | Chat Heads | `0.15.7` | Solo Cliente | ✅ | Cabeza del jugador en el chat |
-| YUNG's Menu Tweaks | `1.20.1-Forge-1.0.2` | Solo Cliente | ✅ | Dep: `YUNG's API`. Hace los menús más cómodos: clic derecho invierte los botones que cambian de valor, y la rueda del ratón mueve los sliders al pasar sobre ellos. Fondo de tierra personalizado **apagado** (`Enable Custom Background Texture = false`) |
 | No Chat Reports | `1.20.1-v2.2.6` | Ambos | ✅ | Opcional por lado (`demandOnClient = false` para server privado) |
 | Carry On | `2.1.2.7` | Ambos | ✅ | Configurado `pickupPlayers = false` y blacklist `minecraft:spawner` / `lootr:*` ✅ |
 | Easy Magic | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` |
@@ -311,7 +310,7 @@
 | Puzzles Lib | `8.1.36` | Ambos | ✅ | `Easy Magic`, `Visual Workbench`, `Illager Invasion`, `Climate Rivers`, `Death Finder`, `Cut Through` (`puzzlesaccessapi` embebida) |
 | Resourceful Lib | `2.1.29` | Ambos | ✅ | `Friends & Foes`, `Enderman Overhaul` |
 | TerraBlender | `3.0.1.11` | Ambos | ✅ | `YUNG's Cave Biomes`, `Climate Rivers`, `Regions Unexplored` |
-| YUNG's API | `1.20-Forge-4.0.6` | Ambos | ✅ | 14 mods de YUNG + `Ribbits` (en cliente por `Cave Biomes`, `Menu Tweaks` y `Ribbits`) |
+| YUNG's API | `1.20-Forge-4.0.6` | Ambos | ✅ | 14 mods de YUNG + `Ribbits` (en cliente por `Cave Biomes` y `Ribbits`) |
 | Curios API | `5.14.1+1.20.1` | Ambos | ✅ | `Artifacts`, `Relics`, `Reliquified Artifacts`, `Elytra Slot`, `Charm of Undying`, `Iron's Spells`, `Dynamic Lantern` |
 | Cloth Config | `11.1.136` | Ambos | ✅ | `Combat Roll`, `Artifacts`, `Spell Engine` |
 | playerAnimator | `1.0.2-rc1+1.20` | Ambos | ✅ | `Iron's Spells`, `Spell Engine`, `Combat Roll` |
