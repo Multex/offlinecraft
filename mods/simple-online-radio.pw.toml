@@ -1,0 +1,13 @@
+name = "Simple Online Radio"
+filename = "simpleonlineradio-9.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "89834a2beac6efb315647350f9cf272f51ed19be"
+
+[update]
+[update.curseforge]
+file-id = 9513199
+project-id = 1474814

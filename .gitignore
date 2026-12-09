@@ -26,3 +26,10 @@ config/sound_physics_remastered/sound_rates.properties
 
 # Volcados de la JVM (crash nativo) en la raiz de la instancia
 hs_err_pid*.log
+
+# Generados por KubeJS / Rhino / Mezz al arrancar
+rhino.local.properties
+kubejs/README.txt
+kubejs/client_scripts/
+kubejs/config/
+config/mezz_config_gui/client/mezz_config_gui.ini

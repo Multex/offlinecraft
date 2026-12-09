@@ -3,7 +3,7 @@
 [render]
 	#Distance in blocks beyond which ragdolls do not render.
 	#Range: 4.0 ~ 512.0
-	renderDistance = 128.0
+	renderDistance = 150.0
 	#When you die, follow your own ragdoll with the camera.
 	enableDeathCamera = true
 	#Distance in blocks within which GeckoLib animated armor renders on ragdolls.
