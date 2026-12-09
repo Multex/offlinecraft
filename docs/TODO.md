@@ -189,6 +189,8 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 
 Cambios de esta ronda: 11 mods nuevos (Marium's Soulslike Weaponry + AttributeFix, Too Many Bows, Fireproof Boats, Illager Warship, Shield Expansion, Aquamirae + Fragmentum, Storage Drawers, Goblin Traders y Simple Online Radio), retirado `Immersive Paintings`, y ajustes de KubeJS, gliders, Carry On, Majrusz, Jewelry, Death Finder, Ragdollified y Better Blood Overlay. Registro completo en [bitacora-configs.md](./bitacora-configs.md).
 
+> **Pendiente:** el artifact de pruebas compartido (`https://claude.ai/artifact/6fz6U4Ybxa2EV65Ju6Bcnq`) **no está actualizado**. Pertenece a otra organización, su lista no cargó y no se puede modificar desde esta sesión. Las pruebas de esta sección son la fuente oficial hasta que alguien lo actualice a mano.
+
 - [ ] **Arranque limpio:** `packwiz-installer` con `-s client` y `-s server` (exit 0) y revisar `logs/latest.log` por `ERROR`, `FATAL` o mixins rotos. Incluye `Wicked Paintings` solo en local.
 - [ ] **Mods nuevos:** que cargan sin crash y aparecen en su sección de creativo o de config:
   - [ ] `Marium's Soulslike Weaponry` + `AttributeFix`: armas nuevas y atributos sin errores en el log.
