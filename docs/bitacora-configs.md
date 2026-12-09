@@ -128,6 +128,7 @@ Registro cronológico de cambios aplicados sobre [`config/`](../config) para con
 | `2026-12-09` | **Datapack** [kubejs/data/terralith/functions/toast.mcfunction](../kubejs/data/terralith/functions/toast.mcfunction) *(nuevo)* | `toast.mcfunction` | `tellraw` de bienvenida → comentario vacío | Ambos | Silenciar el mensaje de bienvenida de *Terralith* sobrescribiendo su función `terralith:toast` desde `kubejs/data/` |
 | `2026-12-09` | `mods/minevegas-casino.pw.toml` *(nuevo)* | mod completo | 240 → **241** mods | Ambos | *MineVegas Casino* 1.1.4 (CF 10122568, `modId = roulettecasino`, sin deps; el jar se llama `neoforge` pero su `mods.toml` es `javafml` `[47,)`). Casino con apuestas en lingotes/diamantes/esmeraldas |
 | `2026-12-09` | `mods/pool-table.pw.toml` *(nuevo)* | mod completo | 241 → **242** mods | Ambos | *Pool Table* 1.8.1 (CF 10067684, `modId = pooltable`, sin deps). Mesa de billar 3x5 con física de bolas y 8-ball |
+| `2026-12-09` | `mods/WickedPaintings-forge-2.0.0+1.20.1.jar` | jar actualizado | `57,773` → `71,845` bytes (sha256 `7c47500d…`) | Ambos | Nueva build del fork propio con soporte para GIFs animados (`AnimatedPaintingTexture`, `GifDecoder`, `FrameStepper`); probado en juego |
 
 ---
 
