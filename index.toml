@@ -494,6 +494,10 @@ file = "config/immersive_aircraft.json"
 hash = "bbf39a21c80cd1a3713cc9d59468c8ac78e92fd30681b9ff147ac3f8a3ba0176"
 
 [[files]]
+file = "config/immersive_melodies.json"
+hash = "02c8a4986aeca22956f1845322a96924045b77991bc6396b5196fd48fb2b44ad"
+
+[[files]]
 file = "config/immersive_pillagers.json"
 hash = "845bd89998d299149792394daf32aaeec9356b1397bd20a08492d1c6de13d5e4"
 
