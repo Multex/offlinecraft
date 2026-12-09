@@ -1,0 +1,26 @@
+{
+  "showHud": true,
+  "showWelcomeMessage": false,
+  "showClientFavorites": false,
+  "clientFavoriteNames": [
+    "Client Favorite 1",
+    "Client Favorite 2",
+    "Client Favorite 3",
+    "Client Favorite 4",
+    "Client Favorite 5"
+  ],
+  "clientFavoriteUrls": [
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "clientFavoriteIds": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

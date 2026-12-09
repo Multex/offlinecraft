@@ -177,7 +177,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 - [x] ~~**MCA en servidor dedicado:**~~ *Cerrado/mitigado: MCA se retiró (2026-12-07), con lo que desaparece el `AsyncLocator` → `RejectedExecutionException` al apagar el server.*
 - [x] ~~**Sospecha Ixeris ↔ Oculus**~~ — Oculus retirado (2026-12-07), ya no aplica.
 - [ ] **Bugs menores de mods nuevos:**
-  - [ ] `wrathofpaimon`: tag de pico con coma mal puesta. *(Los bloques `impaled_player_1/2/3` ya tienen su textura corregida por `resourcepacks/wrathofpaimon-fix/`; los diálogos de MCA ya no aplican, MCA retirado.)*
+  - [ ] `wrathofpaimon`: tag de pico con coma mal puesta. *(Los bloques `impaled_player_1/2/3` ya tienen su textura corregida por `kubejs/assets/wrathofpaimon/`; los diálogos de MCA ya no aplican, MCA retirado.)*
   - [ ] `devourer-of-gods`: warning de invisibilidad con `view-distance=10`.
 
 - [x] **Jewelry `unique_lightning_necklace/ring` y `unique_soul_necklace/ring`:** confirmado que no existen en el registro; quitados de `jewelry.json`.

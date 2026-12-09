@@ -837,6 +837,10 @@ file = "config/servercore/optimizations.yml"
 hash = "299965ce464b4c0bb4a79dfd2dba2cdfd63f3360628b0d5b0d3b3988003f4f0d"
 
 [[files]]
+file = "config/simpleonlineradio-client.json"
+hash = "2ea23a0554ea97cc89df3ea39b243153ffd0a711ef47ea1e3272fe82531312f6"
+
+[[files]]
 file = "config/simplyswords/compatibility.toml"
 hash = "e7a5c5756ccadd5d968049a8820c83dce700d7d478a843385688d38d135a9217"
 
@@ -963,7 +967,7 @@ hash = "77c7abb6da5274ebb9503001729b4c43c074e937e333a355b4f5b06308de3280"
 
 [[files]]
 file = "config/streamsreflowing-client.properties"
-hash = "2dd8f247eb461ab94683e87e466c1bea3d2c12ebb318eb9a26252a44a874d77f"
+hash = "8b3d62eb289e2b7ee7ea0445599cc51a1f2df8f0e8d20686e3a7839c30bd1c35"
 preserve = true
 
 [[files]]
@@ -1161,6 +1165,34 @@ hash = "68c9266286a43da177f1c3f8038722aaae74fb5b2ffa56fa65f13b714bda4848"
 [[files]]
 file = "config/zeta-common.toml"
 hash = "b5ae0f1685b3136c29758855f06e1eb4fa9878ef78d25b7adcbcd88391074c86"
+
+[[files]]
+file = "kubejs/assets/wrathofpaimon/lang/en_us.json"
+hash = "4da4f1e2a6f6d61773adb74d1ea6fdab82a12b786fd038836c187f01982dc2ac"
+
+[[files]]
+file = "kubejs/assets/wrathofpaimon/lang/es_es.json"
+hash = "fef28eb0a41e560a965c8ae555aa9ce7309118c72387c478552585b0dd0e99d2"
+
+[[files]]
+file = "kubejs/assets/wrathofpaimon/models/block/empty.json"
+hash = "07f9d0a36ec4df13e66e9b2b43390246fb790aa3fffdc19c2668f29c14335088"
+
+[[files]]
+file = "kubejs/assets/wrathofpaimon/models/item/impaled_player_1.json"
+hash = "87744f0bc3a7f8de37c85655053ffda915ff7fb8bab92c9f920f1628a99a3151"
+
+[[files]]
+file = "kubejs/assets/wrathofpaimon/models/item/impaled_player_2.json"
+hash = "87744f0bc3a7f8de37c85655053ffda915ff7fb8bab92c9f920f1628a99a3151"
+
+[[files]]
+file = "kubejs/assets/wrathofpaimon/models/item/impaled_player_3.json"
+hash = "87744f0bc3a7f8de37c85655053ffda915ff7fb8bab92c9f920f1628a99a3151"
+
+[[files]]
+file = "kubejs/data/terralith/functions/toast.mcfunction"
+hash = "2491d0f988b6618370cdc99e384a3786b5bbe411f7e7c4d7d79ac366460efa86"
 
 [[files]]
 file = "kubejs/server_scripts/death_messages.js"
@@ -2520,11 +2552,3 @@ hash = "3e6080fc45c31d4e232e8f444421fa614af361a5ae0a9f477825ec6b685f48ab"
 [[files]]
 file = "moonlight-global-datapacks/offlinecraft-endrem/pack.mcmeta"
 hash = "49f173a4ffdb76b7559ba84513051cafa290d8d0596cb375d5494229a3ec70b6"
-
-[[files]]
-file = "resourcepacks/wrathofpaimon-fix/assets/wrathofpaimon/models/block/empty.json"
-hash = "3fbfb6eef374b28423331e53a170b84e1a7fa94c7eebbc3204096c9beae2d95d"
-
-[[files]]
-file = "resourcepacks/wrathofpaimon-fix/pack.mcmeta"
-hash = "4ba1e0594767f2edb8e5f6bb2aa9e365f13171dc2a0dc4c4d0275b03f05f6c9b"
