@@ -1,11 +1,11 @@
 # Teclas (keybinds) de Offlinecraft
 
-Lista de todas las teclas del pack, sacada del `options.txt` de la instancia DEV de Kannodi (2026-12-08, 240 mods). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
+Lista de todas las teclas del pack, sacada del `options.txt` de la instancia DEV de Kannodi (2026-12-09, 242 mods). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
 
-- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **210 líneas `key_*`**, 213 contando comentarios) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
+- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **220 líneas `key_*`**, 223 contando comentarios) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
 
-Resumen de la lista completa: **82 asignadas** y **128 sin asignar** (210 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
+Resumen de la lista completa: **90 asignadas** y **130 sin asignar** (220 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
 
 ---
 
@@ -176,6 +176,19 @@ Resumen de la lista completa: **82 asignadas** y **128 sin asignar** (210 en tot
 | `F` | Entrar al cañón | `key.smallships.cannon_barrel_enter` |
 | `Z` | Desplegar vela | `key.smallships.ship_sail` |
 
+### Marium's Soulslike Weaponry
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `Alt der.` | Freyr Sword quieta o en guardia | `key.soulsweapons.freyr_sword_stationary` |
+| `Alt izq.` | Usar la habilidad especial del ítem | `key.soulsweapons.keybind_ability` |
+| `J` | Recoger las invocaciones en el ítem | `key.soulsweapons.collect_summons_soul_reaper` |
+| `K` | Parar el golpe con el escudo (parry) | `key.soulsweapons.parry` |
+| `M` | Lunar Herald: disparar luz de luna | `key.soulsweapons.effect_shoot_moonlight` |
+| `N` | Llamar de vuelta el arma arrojada "Soulbound" | `key.soulsweapons.return_thrown_weapon` |
+| `Y` | Transformar el arma Truco | `key.soulsweapons.switch_weapon` |
+| `Z` | Devolver la Freyr Sword a su dueño | `key.soulsweapons.return_freyr_sword` |
+
 ### Just Enough Items *(dentro de inventarios y recetas)*
 
 | Tecla | Qué hace | ID |
@@ -211,6 +224,7 @@ La misma tecla hace varias cosas. Casi siempre es intencionado porque se usan en
 
 | Tecla | Acciones |
 | :--- | :--- |
+| `Alt izq.` | Gatear (mantener) (Crawl on Demand)<br>Usar la habilidad especial del ítem (Marium's Soulslike Weaponry) |
 | `Bloq Mayús` | Impulso del Soul Elytra (Deeper and Darker)<br>Impulso de la aeronave (Immersive Aircraft) |
 | `F` | Cambiar objeto de mano (Minecraft)<br>Entrar al cañón (Small Ships) |
 | `Num 8` | Alas de supporter (Placebo) (Placebo)<br>Depurar Campo 2 (Añadir) (Minecraft Transit Railway) |
@@ -326,6 +340,11 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 - Página siguiente — `key.jei.nextPage`
 - Receta anterior — `key.jei.recipeBack`
 - Share Item to Chat — `key.jei.shareToChat`
+
+### Marium's Soulslike Weaponry (2)
+
+- Mostrar descripción del ítem — `key.soulsweapons.show_tooltip`
+- Mostrar historia del ítem — `key.soulsweapons.show_lore`
 
 ### ModernFix (1)
 

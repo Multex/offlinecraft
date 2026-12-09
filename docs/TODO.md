@@ -193,7 +193,7 @@ Cambios de esta ronda: 11 mods nuevos (Marium's Soulslike Weaponry + AttributeFi
 
 - [ ] **Arranque limpio:** `packwiz-installer` con `-s client` y `-s server` (exit 0) y revisar `logs/latest.log` por `ERROR`, `FATAL` o mixins rotos. Incluye `Wicked Paintings`, que ya va en el repo; falta probar en juego colocar un cuadro con una URL.
 - [ ] **Mods nuevos:** que cargan sin crash y aparecen en su sección de creativo o de config:
-  - [ ] `Marium's Soulslike Weaponry` + `AttributeFix`: armas nuevas y atributos sin errores en el log.
+  - [ ] `Marium's Soulslike Weaponry` + `AttributeFix`: armas nuevas y atributos sin errores en el log; probar también sus 8 teclas nuevas (Z, Alt der., J, Y, Alt izq., K, M, N) y confirmar que `Alt izq.` (habilidad) no estorba al gatear de `Crawl on Demand`.
   - [ ] `Too Many Bows`, `Shield Expansion` e `Illager Warship`: crafteo y uso básico.
   - [ ] `Fireproof Boats` y `Aquamirae` (beta, con `Fragmentum` como dependencia): que la barca no arde en lava y que Aquamirae carga en worldgen.
   - [ ] `Storage Drawers`: colocar y abrir un cajón (no verificado si choca con `Lootr` o `Carry On`).

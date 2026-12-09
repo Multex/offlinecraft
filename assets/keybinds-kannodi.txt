@@ -1,4 +1,4 @@
-# Teclas de Kannodi: todas las líneas key_* de su options.txt (sincronizado 2026-12-08).
+# Teclas de Kannodi: todas las líneas key_* de su options.txt (sincronizado 2026-12-09).
 # options.txt no se versiona; para aplicarlas, copiar estas líneas al options.txt de la instancia
 # con el juego cerrado (reemplazando las líneas con la misma clave).
 key_key.attack:key.mouse.left
@@ -211,3 +211,13 @@ key_key.irons_spellbooks.spell_quick_cast_14:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_15:key.keyboard.unknown
 key_key.presencefootsteps.settings:key.keyboard.f10
 key_key.presencefootsteps.toggle:key.keyboard.unknown
+key_key.soulsweapons.return_freyr_sword:key.keyboard.z
+key_key.soulsweapons.freyr_sword_stationary:key.keyboard.right.alt
+key_key.soulsweapons.collect_summons_soul_reaper:key.keyboard.j
+key_key.soulsweapons.switch_weapon:key.keyboard.y
+key_key.soulsweapons.keybind_ability:key.keyboard.left.alt
+key_key.soulsweapons.parry:key.keyboard.k
+key_key.soulsweapons.effect_shoot_moonlight:key.keyboard.m
+key_key.soulsweapons.return_thrown_weapon:key.keyboard.n
+key_key.soulsweapons.show_tooltip:key.keyboard.unknown
+key_key.soulsweapons.show_lore:key.keyboard.unknown
