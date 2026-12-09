@@ -1,4 +1,5 @@
 *.jar
+!mods/WickedPaintings-forge-2.0.0+1.20.1.jar
 saves/
 logs/
 crash-reports/

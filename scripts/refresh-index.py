@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SIDES = {"client", "server", "both"}
+ALLOWED_JARS = {"mods/WickedPaintings-forge-2.0.0+1.20.1.jar"}
 ALWAYS_IGNORED = [".git/", "pack.toml", "index.toml"]
 PRESERVE = {
     "config/embeddium-options.json",
@@ -124,7 +125,7 @@ def die(msg):
 
 
 def validate():
-    jars = [rel for rel in candidate_files() if rel.endswith(".jar")]
+    jars = [rel for rel in candidate_files() if rel.endswith(".jar") and rel not in ALLOWED_JARS]
     if jars:
         die(f"hay .jar en el repo: {jars[:5]}")
     for f in sorted((ROOT / "mods").glob("*.pw.toml")):

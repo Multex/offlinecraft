@@ -266,26 +266,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "jewelry:unique_lightning_necklace",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "jewelry:unique_lightning_ring",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "jewelry:unique_soul_necklace",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "jewelry:unique_soul_ring",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
           "name": "jewelry:unique_spell_necklace",
           "weight": 1
         },

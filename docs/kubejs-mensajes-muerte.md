@@ -23,5 +23,6 @@ El mensaje se elige al azar en cada muerte. Todos ven la frase con el nombre; so
 4. Las mascotas siguen usando el mensaje de Death Finder; prueba matando un lobo/gato tuyo.
 
 ## Limitaciones
-- El script no se ha ejecutado en juego todavía. Revisa `event.server.tell` y `jugador.name.string` en los logs.
+- Carga verificada en Forge 47.4.28 (0 errores); el script usa `broadcastSystemMessage` y `getName().getString()`. Falta probar una muerte en juego.
+- En mundos nuevos, ejecuta `/gamerule showDeathMessages false`; si no, sale además el mensaje de muerte vanilla.
 - Los mensajes se envían a todo el servidor en el chat del sistema; no van en el chat de muerte de vanilla.

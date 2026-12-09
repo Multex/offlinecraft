@@ -1,6 +1,6 @@
 # TODO de Configuración — Offlinecraft 2026
 
-Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **240 `.jar` en `mods/`** (+1 local: Wicked Paintings, fuera del repo), **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
+Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **240 `.jar` en `mods/`**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
 
 > **Handoff para configuración (división de trabajo):** comparte [mods.md](./mods.md), [TODO.md](./TODO.md), [bitacora-configs.md](./bitacora-configs.md) y tu carpeta `config/` (o el export de la instancia en Prism) para partir sobre los ajustes ya aplicados. Los puntos marcados con **(Amigo)** son de balance/contenido, y conviene anotar cualquier cambio nuevo de config en [bitacora-configs.md](./bitacora-configs.md).
 
@@ -173,25 +173,25 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 - [x] ~~**Luxium + Embeddium:**~~ *Luxium retirado (2026-12-07) por bugs visuales en pre-alpha.*
 - [ ] **Buscar alternativa ligera a Luxium para PC potata:** iluminación dinámica sin shaders con buen rendimiento (`Sodium Dynamic Lights 1.0.10` sigue instalado como base).
 - [ ] **Ixeris:** medir stutter en vuelo/carga de chunks; si hay conflicto con Embeddium, revisar `logs/latest.log`.
-- [ ] **Villager Names:** probar `/villagernames name` y editar `config/serilum/villagernames/customnames.txt` (nombres separados por comas).
+- [ ] **Villager Names:** probar `/villagernames name` y editar `config/serilum/villagernames/customnames.txt` (un nombre por línea; 308 nombres).
 - [x] ~~**MCA en servidor dedicado:**~~ *Cerrado/mitigado: MCA se retiró (2026-12-07), con lo que desaparece el `AsyncLocator` → `RejectedExecutionException` al apagar el server.*
 - [x] ~~**Sospecha Ixeris ↔ Oculus**~~ — Oculus retirado (2026-12-07), ya no aplica.
 - [ ] **Bugs menores de mods nuevos:**
   - [ ] `wrathofpaimon`: tag de pico con coma mal puesta. *(Los bloques `impaled_player_1/2/3` ya tienen su textura corregida por `resourcepacks/wrathofpaimon-fix/`; los diálogos de MCA ya no aplican, MCA retirado.)*
   - [ ] `devourer-of-gods`: warning de invisibilidad con `view-distance=10`.
 
-- [ ] **Jewelry `unique_lightning_necklace/ring` y `unique_soul_necklace/ring`:** sin modelo de item en el jar y sin atributos en `config/jewelry/items_v8.json`. Revisar en juego que aparecen con textura y que tienen efecto; si no, decidir si se quitan de la pesca.
+- [x] **Jewelry `unique_lightning_necklace/ring` y `unique_soul_necklace/ring`:** confirmado que no existen en el registro; quitados de `jewelry.json`.
 - [ ] **Raids con pillagers voladores (gyrodyne):** hoy solo salen en las hordas de Immersive Pillagers (`ticksBetweenWaves = 240000`), no en las raids de aldea. Decidir si se acortan las hordas o se meten en las raids por datapack.
 
 ---
 
 ## 7. Lote 15 — Pruebas de la ronda 2026-12-08
 
-Cambios de esta ronda: 11 mods nuevos (Marium's Soulslike Weaponry + AttributeFix, Too Many Bows, Fireproof Boats, Illager Warship, Shield Expansion, Aquamirae + Fragmentum, Storage Drawers, Goblin Traders y Simple Online Radio), retirado `Immersive Paintings`, y ajustes de KubeJS, gliders, Carry On, Majrusz, Jewelry, Death Finder, Ragdollified y Better Blood Overlay. Registro completo en [bitacora-configs.md](./bitacora-configs.md).
+Cambios de esta ronda: 11 mods nuevos (Marium's Soulslike Weaponry + AttributeFix, Too Many Bows, Fireproof Boats, Illager Warship, Shield Expansion, Aquamirae + Fragmentum, Storage Drawers, Goblin Traders y Simple Online Radio), `Wicked Paintings` (fork propio, ya incluido en el repo), retirados `Immersive Paintings` y `Responsive Shields`, y ajustes de KubeJS, gliders, Carry On, Majrusz, Jewelry, Death Finder, Ragdollified y Better Blood Overlay. Registro completo en [bitacora-configs.md](./bitacora-configs.md).
 
 > **Pendiente:** el artifact de pruebas compartido (`https://claude.ai/artifact/6fz6U4Ybxa2EV65Ju6Bcnq`) **no está actualizado**. Pertenece a otra organización, su lista no cargó y no se puede modificar desde esta sesión. Las pruebas de esta sección son la fuente oficial hasta que alguien lo actualice a mano.
 
-- [ ] **Arranque limpio:** `packwiz-installer` con `-s client` y `-s server` (exit 0) y revisar `logs/latest.log` por `ERROR`, `FATAL` o mixins rotos. Incluye `Wicked Paintings` solo en local.
+- [ ] **Arranque limpio:** `packwiz-installer` con `-s client` y `-s server` (exit 0) y revisar `logs/latest.log` por `ERROR`, `FATAL` o mixins rotos. Incluye `Wicked Paintings`, que ya va en el repo; falta probar en juego colocar un cuadro con una URL.
 - [ ] **Mods nuevos:** que cargan sin crash y aparecen en su sección de creativo o de config:
   - [ ] `Marium's Soulslike Weaponry` + `AttributeFix`: armas nuevas y atributos sin errores en el log.
   - [ ] `Too Many Bows`, `Shield Expansion` e `Illager Warship`: crafteo y uso básico.
@@ -199,13 +199,13 @@ Cambios de esta ronda: 11 mods nuevos (Marium's Soulslike Weaponry + AttributeFi
   - [ ] `Storage Drawers`: colocar y abrir un cajón (no verificado si choca con `Lootr` o `Carry On`).
   - [ ] `Goblin Traders` (dep. `Framework 0.8.0`): que aparecen goblins comerciantes y que `Enchantment`/reparación/comercio de aldeanos no se rompen.
   - [ ] `Simple Online Radio`: abrir la radio y revisar el tráfico a `nmsrb95.com` (lo usa el autor para actualizaciones, emisoras y votos). Decidir si pasa a solo cliente.
-- [ ] **Descarga de CurseForge:** comprobar con `packwiz-installer` si `goblin-traders` o `simple-online-radio` bloquean descargas de terceros. Si lo hacen, hay que bajarlos a mano (ver [README.md](../README.md)).
-- [ ] **Mensajes de muerte (KubeJS):** `kubejs/server_scripts/death_messages.js`. Morir en público muestra una de las 7 frases con el nombre, sin coordenadas; las coordenadas solo las ve el jugador que murió.
+- [x] **Descarga de CurseForge:** verificado en vivo con `packwiz-installer` que `goblin-traders` y `simple-online-radio` descargan sin bloqueo; solo `Custom Nether Portals` bloquea (ver [README.md](../README.md)).
+- [ ] **Mensajes de muerte (KubeJS):** `kubejs/server_scripts/death_messages.js`. Morir en público muestra una de las 7 frases con el nombre, sin coordenadas; las coordenadas solo las ve el jugador que murió. En mundos nuevos, ejecutar `/gamerule showDeathMessages false` para que no salga además el mensaje vanilla.
 - [ ] **Death Finder:** con `pet_deaths = true` solo avisa de mascotas; las muertes de jugadores, aldeanos y entidades con nombre están apagadas en `config/deathfinder-server.toml`.
 - [ ] **Gliders (`kubejs/startup_scripts/gliders_fire_resistant.js`):** el paraglider de netherite y el de diamante no se queman en lava o fuego, y su durabilidad no baja (`setMaxDamage(0)`). Confirmar también que el resto de gliders sigue con durabilidad normal.
 - [ ] **Carry On (`config/carryon-common.toml`):** no se pueden recoger barcos de `Small Ships` ni vehículos de `Vehicle`; `quark:totem` también está bloqueado. Confirmar que los spawners no se pueden cargar (`minecraft:spawner` en `forbiddenTiles`).
 - [ ] **Majrusz + Friends & Foes:** `block_illusioner_from_joining_raids = false` en `config/majruszsdifficulty.json`. Comprobar que los Illusioners de Friends & Foes aparecen en raids.
-- [ ] **Jewelry (+5 % en `config/jewelry/items_v8.json`):** revisar en juego que los atributos suben levemente y que no se rompe el balance de los 50 ítems. Los `unique_lightning_*` y `unique_soul_*` siguen sin config (ver arriba).
+- [ ] **Jewelry (+5 % en `config/jewelry/items_v8.json`):** revisar en juego que los atributos suben levemente y que no se rompe el balance de los 50 ítems. Los `unique_lightning_*` y `unique_soul_*` no existen (ver arriba).
 - [ ] **Ragdollified (`config/ragdollified-*.toml`):** `renderDistance = 150`, `explosionLaunchSpeed = 28`, `verticalLift = 0.45`, `ragdollLifetime = 800`. Probar una muerte con explosión y comprobar que las partes no desaparecen antes de tiempo.
-- [ ] **Better Blood Overlay (`config/betterbloodoverlay_1_20_1-client.toml`):** sin viñeta ni efectos de choque; `bloodOnSkinOverlay = false` y `bloodAmount = 1.0`.
+- [ ] **Better Blood Overlay (`config/betterbloodoverlay_1_20_1-client.toml`):** sin viñeta ni efectos de choque; `bloodOnSkinOverlay = false` y `bloodAmount = 1.1953125`.
 - [ ] **Immersive Melodies:** `mobInstrumentDropFactor = 0.1` en `config/immersive_melodies.json`.

@@ -560,7 +560,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "0432fd977d9a255b9fe9b79af2991602fd90280930b2bc8c2e829ea6b20c54e5"
+hash = "f3355f6262f2456886c15f532efa6961b2236df8e9ca679f1b04fb084f693c8c"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -769,10 +769,6 @@ file = "config/relics/items_v2.json"
 hash = "ec8f32890d3bb3f6aee8121d27136aa41adb500099fec6c9a2b3d26e7016f7bd"
 
 [[files]]
-file = "config/responsive-shields.toml"
-hash = "1c8e2bdc2f74aea86681ca17d2a8e8d362e61ec1b2989b48820ef0c4966745b0"
-
-[[files]]
 file = "config/ribbits-forge-1_20_1.toml"
 hash = "fb650d06ef5cd1bbf28beabac22203ad62d39eb712a84f2c2fcca6856ea09cf8"
 
@@ -826,7 +822,7 @@ hash = "4584c82a48d51ee7d20523768e44b1a28be056d10fdb76cbc90fe0fa8bb68c2e"
 
 [[files]]
 file = "config/serilum/villagernames/customnames.txt"
-hash = "4d44a4abebd77c732e08aabf8bd33246ea11bf56dd11e0a71ccef47865067993"
+hash = "909971c3e9f057f8bbb5bafc6bb3d13a14b363743ecac3dc8ce412a2cab2a0e1"
 
 [[files]]
 file = "config/servercore/config.yml"
@@ -1174,6 +1170,10 @@ hash = "a77c071159ecb93c97d8e5ccc54583d47da50632ae7e14fdf294f9682ceba3a1"
 file = "mods/3dskinlayers.pw.toml"
 hash = "f986d94797b462c1997d27969bfacb25cb56b28ab0740077a9dfece019d281cf"
 metafile = true
+
+[[files]]
+file = "mods/WickedPaintings-forge-2.0.0+1.20.1.jar"
+hash = "36126a503b0bfa1fc1ca00926b04c12af782bedfb0de2e4355fe015604b80794"
 
 [[files]]
 file = "mods/advanced-netherite.pw.toml"
@@ -2051,11 +2051,6 @@ hash = "5c07edd0c8fe82e85efd6c027476ba54cf98291526803b74614c3436292e4ab6"
 metafile = true
 
 [[files]]
-file = "mods/responsiveshields.pw.toml"
-hash = "c9e81f40ede609cf4180f1aca4cc0f053a41ee6df276f93dcafb628e12158cfe"
-metafile = true
-
-[[files]]
 file = "mods/rhino.pw.toml"
 hash = "5b92406160d9ea8a61ddf111caaecb7f6283678e2c40b08b72dce3eeaf20dc96"
 metafile = true
@@ -2388,7 +2383,7 @@ hash = "dff482c77ceca908244da62e51a3645866743418b0eb54d34b66a591124508a2"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-fishing/data/kannodi_fishing/loot_tables/fishing/jewelry.json"
-hash = "5d5f075ad21ec167b6663ef9329d3f4e1d5d42d16532ad3eed1a070606b2b514"
+hash = "b308f70759e8e1a880954f63578897f5de6f948179dce2238db184a5790a742f"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-fishing/data/minecraft/loot_tables/gameplay/fishing.json"

@@ -1,8 +1,8 @@
 # Catálogo de Mods — Offlinecraft 2026
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
-- **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar)
-- **Instalados actualmente (`✅`):** **240 jars** (**160 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 202 Modrinth + 38 CurseForge)
+- **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
+- **Instalados actualmente (`✅`):** **240 jars** (**160 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 201 Modrinth + 38 CurseForge + 1 jar propio en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -110,7 +110,7 @@
 
 ---
 
-## 5. Tech / Construcción / Decoración (10)
+## 5. Tech / Construcción / Decoración (11)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -124,6 +124,7 @@
 | Supplementaries | `3.1.45` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA`/`ISS` |
 | Amendments | `2.2.6` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA` |
 | Diagonal Fences | `v8.1.5-1.20.1-Forge` | Ambos | ✅ | Dep: `Puzzles Lib` ✅ — embebe `Diagonal Blocks`; añade bloques nuevos |
+| Wicked Paintings | `2.0.0+1.20.1` | Ambos | ✅ | Fork propio en el repo (`mods/WickedPaintings-forge-2.0.0+1.20.1.jar`); dep: `Architectury >= 9.2.14` ✅ |
 
 ---
 
@@ -143,12 +144,11 @@
 
 ---
 
-## 7. Combate / Equipamiento / Accesorios (26)
+## 7. Combate / Equipamiento / Accesorios (25)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
 | Dynamic Lantern | `2.0.0-mc1.20.1` | Ambos | ✅ | Lote 10 — CurseForge — Deps: `Curios API` ✅, `Architectury` ✅ — farol vanilla en la cintura con físicas y soporte de shaders/luz dinámica |
-| Responsive Shields | `2.3` | Solo Server | ✅ | Lote 10 — sin deps — elimina el delay de 5 ticks al levantar escudo; en `scripts/server-only-mods.txt` |
 | Cut Through | `8.0.2` | Solo Cliente | ✅ | Lote 10 — Dep: `Puzzles Lib` ✅ — permite golpear mobs a través de bloques sin colisión (ej. pasto alto) |
 | Vanilla+ Tools | `1.20-1.0.4` | Ambos | ✅ | Lote 8 — CurseForge, sin deps — martillos/excavadoras 3×3 estilo vanilla |
 | Simply Swords | `1.70.2-1.20.1` | Ambos | ✅ | Deps: `Architectury`, `Fzzy Config`, `Kotlin for Forge`, `Simply Tooltips` |
@@ -222,7 +222,7 @@
 | Born In Configuration | `4.0` | Ambos | ✅ | Lote 7 — CurseForge (`modId: borninconfiguration`); config ampliada de `Born in Chaos` (pide `≥1.7.5`) |
 | Raids: Enhanced | `1.0.2` | Ambos | ✅ | Lote 7 — Dep: `FDLib` ✅ — minijefes en raids (6.º mod que toca raids — revisar dificultad) |
 | Ghost Villager | `1.0.0` | Ambos | ✅ | CurseForge (`modId` `ghost_villager`) — aldeano fantasma; requiere `architectury [9.2.14,)` ✓. Sin más deps |
-| Illager Warship | `1.0.1` | Ambos | ✅ | Barco de ilagers (mobs). Sin deps |
+| Illager Warship | `1.0.1` | Solo Server | ✅ | Barco de ilagers (mobs). Sin deps; en `scripts/server-only-mods.txt` |
 | Goblin Traders | `1.11.5` | Ambos | ✅ | CurseForge (MrCrayfish, MIT). Goblins comerciantes. Deps: `Framework` ✅ (`[0.6.13,)`); opcionales `Catalogue` y `Configured` no instalados |
 
 ---

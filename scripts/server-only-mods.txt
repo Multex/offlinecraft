@@ -43,4 +43,4 @@ mods/towns-and-towers.pw.toml
 mods/cristel-lib.pw.toml
 mods/dungeons-and-taverns.pw.toml
 mods/integrated-stronghold.pw.toml
-mods/responsiveshields.pw.toml
+mods/illager-warship.pw.toml
