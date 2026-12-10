@@ -72,7 +72,7 @@ Ambos comandos regeneran `index.toml` y el hash de `pack.toml`. Revisa el result
 
 ## Guías y documentación
 
-- [Catálogo de mods](docs/mods.md) · [Vida de los mobs y escalado](docs/vida-mobs.md) · [TODO de configuración](docs/TODO.md) · [Bitácora técnica](docs/bitacora-configs.md) · [Keybinds](docs/keybinds.md)
+- [Catálogo de mods](docs/mods.md) · [Vida de los mobs y escalado](docs/vida-mobs.md) · [TODO de configuración](docs/TODO.md) · [Bitácora técnica](docs/bitacora-configs.md) · [Keybinds](docs/keybinds.md) · [Balanceo](docs/balanceo.md)
 
 > **Regla de documentación (Kannodi y cualquier asistente IA que lea este repo):**
 > cada cambio de configs, datapacks o mods se documenta en los **documentos principales** (`bitacora-configs.md`, `TODO.md`, `mods.md`).
@@ -97,6 +97,7 @@ Cuando Kannodi (o su asistente) cambia una config, un datapack o un mod, actuali
 | [`docs/bitacora-configs.md`](docs/bitacora-configs.md) | cada cambio de `config/` o de un datapack |
 | [`docs/TODO.md`](docs/TODO.md) | cerrar lo resuelto o abrir nuevos pendientes |
 | [`docs/mods.md`](docs/mods.md) | si se añade, quita o actualiza un mod, manteniendo el `side` coherente con su `.pw.toml` |
+| [`docs/balanceo.md`](docs/balanceo.md) | si cambia un balance (cooldowns, costos, generación, restricciones), con sus valores y motivo |
 
 `scripts/refresh-index.py` reescribe `index.toml` y el hash de `pack.toml`; es idempotente cuando no hay cambios reales.
 
