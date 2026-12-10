@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **247 jars** (**167 Ambos** · **37 Solo Cliente** · **42 Solo Server**; 204 Modrinth + 42 CurseForge + 1 jar propio en el repo)
+- **Instalados actualmente (`✅`):** **247 jars** (**168 Ambos** · **37 Solo Cliente** · **42 Solo Server**; 204 Modrinth + 42 CurseForge + 1 jar propio en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
