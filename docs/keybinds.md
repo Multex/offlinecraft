@@ -248,21 +248,66 @@ Resumen: **107 asignadas** y **128 sin asignar** (235 en total, igual que las `k
 
 ---
 
-## 2. Teclas compartidas (fuera de JEI)
+## 2. Teclas compartidas y choques
 
-La misma tecla hace varias cosas. Casi siempre es intencionado porque se usan en contextos distintos, pero conviene revisarlas.
+Una tecla puede tener varias acciones porque cada una depende de **dónde estás o qué llevas**. Esta sección dice cuándo responde cada una para que el uso del pack no se pise.
 
-| Tecla | Acciones |
-| :--- | :--- |
-| `4` | Ranura 4 (Minecraft)<br>Hacer una pose (flex) (Saint's Dragons) |
-| `Alt izq.` | Gatear (mantener) (Crawl on Demand)<br>Descender montado (Saint's Dragons) |
-| `Bloq Mayús` | Impulso del Soul Elytra (Deeper and Darker)<br>Parar el golpe con el escudo (parry) (Marium's Soulslike Weaponry) |
-| `Clic izq.` | Atacar/Destruir (Minecraft)<br>Entrada del minijuego de pesca (solo dentro del minijuego) (Stardew Fishing) |
-| `Espacio` | Impulso de la aeronave (Immersive Aircraft)<br>Saltar (Minecraft)<br>Desplegar vela (Small Ships) |
-| `G` | Abrir Círculo de Hechizos (Iron's Spells 'n Spellbooks)<br>Habilidad terciaria del dragón (Saint's Dragons) |
-| `R` | Dar la vuelta (Combat Roll)<br>Habilidad primaria del dragón (Saint's Dragons) |
-| `Shift izq.` | Agarrar (Carry On)<br>Desmontar aeronave (Immersive Aircraft)<br>Agacharse (Minecraft) |
-| `W` | Ponder: mantener sobre un ítem para ver su tutorial animado (Create)<br>Caminar hacia delante (Minecraft)<br>Investigar la reliquia bajo el cursor (Relics)<br>Dash de las botas Semi-Living (Skarrier Mobs) |
+**Cómo leer las tablas**
+
+- **Contexto:** la condición que hace que la acción responda (a pie, montado, con una pieza de armadura, con un arma, dentro de una pantalla).
+- **Riesgo:** ✅ no hay choque conocido por diseño. ⚠️ hay choque posible (o es probable) que hay que probar en juego. No se ha probado en juego todavía.
+- Las combinaciones con `Shift`, `Ctrl` o `Alt` son teclas distintas en las opciones, pero Minecraft puede disparar también la tecla base al pulsar el modificador. Eso no está verificado y por eso se marca ⚠️ en la tabla B.
+
+### A. Teclas base compartidas
+
+| Tecla | Acción | Contexto | Riesgo |
+| :--- | :--- | :--- | :--- |
+| `4` | Ranura 4 (Minecraft) | Siempre, fuera de pantallas | ⚠️ montado en dragón, pulsar 4 cambia de ranura y además hace la pose (flex) |
+| `4` | Hacer una pose (flex) (Saint's Dragons) | Montado en dragón | ⚠️ ver arriba |
+| `Alt izq.` | Gatear, mantener (Crawl on Demand) | A pie | ✅ |
+| `Alt izq.` | Descender montado (Saint's Dragons) | Montado en dragón | ✅ |
+| `Bloq Mayús` | Impulso del Soul Elytra (Deeper and Darker) | Volando con Soul Elytra | ⚠️ con escudo y parry: volando con Soul Elytra y bloqueando, ambas acciones se activan |
+| `Bloq Mayús` | Parar el golpe con el escudo, parry (Marium's Soulslike Weaponry) | Con escudo equipado | ⚠️ ver arriba |
+| `Clic izq.` | Atacar o destruir (Minecraft) | Siempre | ✅ |
+| `Clic izq.` | Entrada del minijuego de pesca (Stardew Fishing) | Solo dentro del minijuego de pesca | ✅ |
+| `Espacio` | Saltar (Minecraft) | A pie | ⚠️ en vehículo, saltar puede activar la acción del vehículo también |
+| `Espacio` | Impulso de la aeronave (Immersive Aircraft) | Montado en aeronave | ⚠️ ver arriba |
+| `Espacio` | Desplegar vela (Small Ships) | En barco de Small Ships | ✅ (solo en barco) |
+| `G` | Abrir Círculo de Hechizos (Iron's Spells 'n Spellbooks) | Siempre | ⚠️ montado en dragón, G abre el círculo y activa la habilidad terciaria a la vez |
+| `G` | Habilidad terciaria del dragón (Saint's Dragons) | Montado en dragón | ⚠️ ver arriba |
+| `R` | Dar la vuelta (Combat Roll) | A pie | ⚠️ montado en dragón, R activa la habilidad primaria y también puede dar la vuelta |
+| `R` | Habilidad primaria del dragón (Saint's Dragons) | Montado en dragón | ⚠️ ver arriba |
+| `Shift izq.` | Agacharse (Minecraft) | Siempre | ⚠️ ver Agarrar y Desmontar |
+| `Shift izq.` | Agarrar (Carry On) | Mirando un bloque o entidad que se puede agarrar | ⚠️ puede agacharte a la vez |
+| `Shift izq.` | Desmontar aeronave (Immersive Aircraft) | Montado en aeronave | ⚠️ puede agacharte a la vez |
+| `W` | Caminar hacia delante (Minecraft) | Siempre | ⚠️ ver las acciones de abajo |
+| `W` | Investigar la reliquia bajo el cursor (Relics) | Mirando una reliquia en el mundo | ⚠️ al caminar hacia delante puede investigar la reliquia a la vez |
+| `W` | Ponder: mantener sobre un ítem para ver su tutorial (Create) | Mirando un ítem o bloque de Create | ⚠️ al caminar puede abrir el tutorial a la vez |
+| `W` | Dash de las botas Semi-Living (Skarrier Mobs) | Con botas Semi-Living equipadas | ⚠️ caminar puede disparar el dash |
+
+### B. Combinaciones con modificador que comparten tecla base
+
+Estas combinaciones usan una tecla que ya existe sola. Son las que más se pisan con armadura y armas, porque el jugador las pulsa con el mismo equipo.
+
+| Combinación | Acción | Tecla base que puede chocar | Contexto | Riesgo |
+| :--- | :--- | :--- | :--- | :--- |
+| `Shift + R` | Transformar el arma Truco (Soulslike) | `R` Dar la vuelta (Combat Roll) | Con el arma Truco en mano | ⚠️ puede dar la vuelta a la vez |
+| `Shift + Z` | Devolver la Freyr Sword a su dueño (Soulslike) | `Z` Alternar ataque cuerpo a cuerpo (dragón) | Freyr invocada y montado | ⚠️ en dragón, ambas |
+| `Ctrl + Z` | Freyr Sword quieta o en guardia (Soulslike) | `Ctrl izq.` Correr (Minecraft) | Freyr invocada | ⚠️ Ctrl también corre |
+| `Shift + F` | Habilidad del equipo de Cataclysm | `F` Cambiar objeto de mano (Minecraft) | Con equipo de Cataclysm | ⚠️ puede cambiar de mano a la vez |
+| `Shift + X` | Habilidad del casco de Cataclysm | `X` Usar habilidad (Hadean Breathe) | Con casco de Cataclysm | ⚠️ puede usar la habilidad de Hadean a la vez |
+| `Shift + C` | Habilidad de la pechera de Cataclysm | `C` Zoom (Ok Zoomer) | Con pechera de Cataclysm | ⚠️ puede hacer zoom a la vez |
+| `Shift + V` | Habilidad de las botas de Cataclysm | `V` Lanzar hechizo seleccionado (Iron's Spells) | Con botas de Cataclysm | ⚠️ puede lanzar el hechizo a la vez |
+| `Shift + E` | Llamar de vuelta el arma arrojada (Soulslike) | `E` Abrir inventario (Minecraft) | Con arma arrojada | ⚠️ puede abrir el inventario |
+| `Shift + Q` | Recoger las invocaciones en el ítem (Soulslike) | `Q` Soltar objeto (Minecraft) | Con Soul Reaper en mano | ⚠️ puede soltar un objeto |
+| `Shift + T` | Disparar luz de luna, Lunar Herald (Soulslike) | `T` Usar habilidad especial del ítem (Soulslike) | Con Lunar Herald | ⚠️ puede activar las dos habilidades |
+
+### C. Teclas que solo funcionan dentro de pantallas
+
+- **JEI** (`Clic izq.`, `Clic der.`, `Clic central`, `Shift + Clic izq.`, `Ctrl + Clic izq.`, `Ctrl + Clic der.`, `Alt + Clic`, `R`, `U`, `Retroceso`, `Esc`): solo funcionan dentro de la ventana de JEI o de inventarios. No chocan con las acciones del juego en el mundo.
+- **Stardew Fishing** (`Clic izq.`): solo dentro del minijuego de pesca.
+
+**Regla para mantener la lógica:** una tecla base nueva solo se asigna si no tiene acción en el mundo o si la acción depende de un equipo o montura distinto. Las combinaciones `Shift`, `Ctrl` y `Alt` de armadura y armas se documentan en la tabla B. Si una prueba confirma que un choque es real, se mueve la acción a una tecla libre y se actualiza esta sección.
 
 ---
 
