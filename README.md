@@ -1,5 +1,9 @@
 # Offlinecraft 2026
 
+<p align="center">
+  <img src="assets/offlinecraft-icon.webp" alt="Logo de Offlinecraft" width="256">
+</p>
+
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
 - **242 mods**: 201 desde Modrinth, 40 desde CurseForge y 1 jar propio en el repo (Wicked Paintings).

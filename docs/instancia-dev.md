@@ -35,3 +35,8 @@ Documento para no volver a perder los `mods/` ni las configs al lanzar la instan
 ## Croptopia y EpheroLib
 
 Sus `.pw.toml` usaban una URL directa de `edge.forgecdn.net` con hash distinto al del pack. Se dejaron como están en el commit. Si quieres la URL nueva, primero hay que verificar el hash del jar.
+
+## Icono
+
+- El ícono oficial es `assets/offlinecraft-icon.webp`. Es el mismo que usa la instancia en Prism (`3df2240e-7c7c-4f43-b58d-515f9b6ee812.webp` fuera de `minecraft/`) y aparece al inicio del `README.md`.
+- Si cambias el logo, actualiza ese archivo y el ícono de la instancia en Prism para que sigan iguales.
