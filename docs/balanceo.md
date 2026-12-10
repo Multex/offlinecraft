@@ -1,6 +1,17 @@
 # Balanceo del pack
 
-Decisiones de balance del pack: qué valor tiene cada ajuste, por qué, y cómo verificarlo en el juego. Los cambios de archivo se registran también en la [bitácora](bitacora-configs.md).
+Vista general de las decisiones de balance del pack, por tema. Cada tema resume el estado actual y enlaza el detalle.
+
+- **Registro de cambios:** cada cambio de archivo, con valor anterior, nuevo y motivo, está en [bitacora-configs.md](bitacora-configs.md).
+- **Vida de mobs y escalado:** la tabla de vida por dificultad está en [vida-mobs.md](vida-mobs.md).
+- **Pendientes:** lo que falta por balancear está en la sección 4 de [TODO.md](TODO.md).
+
+Temas:
+
+1. [Viajes y teletransporte (Waystones)](#waystones)
+2. [Dificultad, mobs y raids](#dificultad-mobs-y-raids)
+3. [Progresión (skills, árboles y sangrado)](#progresion)
+4. [Nerfs de herramientas y armas](#nerfs-de-herramientas-y-armas)
 
 ## Waystones
 
@@ -87,3 +98,34 @@ El costo base de un viaje sale de la distancia: `distancia ÷ blocksPerXpLevel`,
 - Que `allowWaystoneToWaystoneTeleport` = true funcione con clic derecho, sin usar objetos.
 - Cómo redondea el mod el costo en niveles cuando no es un número entero.
 - La fórmula exacta de `inverseXpCost`, si alguna vez se vuelve a usar.
+
+## Dificultad, mobs y raids
+
+Detalle: [vida-mobs.md](vida-mobs.md) y [bitacora-configs.md](bitacora-configs.md) (fechas 2026-12-06 y 2026-12-08).
+
+- **Escalado por tiempo y por jugador:** `Majrusz's Progressive Difficulty`, con dificultad por jugador activada. Solo en el servidor.
+- **Luna de Sangre:** activada al 1 %.
+- **Sangrado:** dura 4 s, con chances reducidas. Las mascotas y aldeanos son inmunes.
+- **Raids:** las oleadas de `Raided` se redistribuyeron. El Invoker de Illager Invasion entra en las raids, y el Ilusionista de Friends & Foes también.
+- **Undead Army:** seis oleadas con Decaying Zombies, Bonescallers, Fallen Chaos Knight y Supreme Bonescaller.
+- **Minijefes:** Fallen Chaos Knight con 90 de vida, Supreme Bonescaller con 120 y su fase 2 con 100.
+- **Jefes:** Big Orc Boss con 200 de vida. Ender Dragon con 450. El criterio de Kannodi es que los jefes tengan 450 o más.
+- **Kung Fu Kitty:** los gatos domesticados atacan como lobos a quien ataque a su dueño.
+
+Pendiente, según [TODO.md](TODO.md) sección 4: revisar `raidDrill` en Raids: Enhanced, probar una raid en Difícil con Undead Army completa, y revisar los spawns de Born in Chaos, Orcz y Raided.
+
+## Progresión
+
+Detalle: [bitacora-configs.md](bitacora-configs.md), fecha 2026-12-06.
+
+- **Skill trees:** el datapack `kannodi-skills` sube 10 % el XP por nivel de todos los árboles. Los árboles nuevos son Magic II y School I.
+- **Árboles:** `treeHeight` pasa de 2 a 4 bloques más altos, en chunks nuevos. Aplica a todos los árboles que usan ese tronco, vanilla y de mods.
+- **Combate:** Combat Roll da 12 ticks de invulnerabilidad (0.6 s).
+- **Carne podrida:** ya no da el efecto *Rotten Stink* de Born in Chaos.
+
+## Nerfs de herramientas y armas
+
+Estado de cada nerf según [mods.md](mods.md).
+
+- **Vanilla+ Tools:** nerf de picado de −25 %. **Pendiente de aplicar.** Plan: script de KubeJS que escuche `PlayerEvent.BreakSpeed`.
+- **Artifacts:** nerf de las botas de velocidad. **Pendiente.** Ver la nota del mod en [mods.md](mods.md).
