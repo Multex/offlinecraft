@@ -792,17 +792,6 @@
         "value": 2048
       }
     },
-    "saintsdragons:blast_resistance": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 100,
-        "value": 100
-      }
-    },
     "too_many_bows:bow_damage": {
       "enabled": false,
       "min": {
@@ -812,6 +801,17 @@
       "max": {
         "default": 10,
         "value": 10
+      }
+    },
+    "saintsdragons:blast_resistance": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 100,
+        "value": 100
       }
     },
     "irons_spellbooks:cooldown_reduction": {
@@ -1221,17 +1221,6 @@
         "value": 10
       }
     },
-    "saintsdragons:double_jump": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 1,
-        "value": 1
-      }
-    },
     "soulsweapons:bleed_buildup_resistance": {
       "enabled": false,
       "min": {
@@ -1241,6 +1230,17 @@
       "max": {
         "default": 10000,
         "value": 10000
+      }
+    },
+    "saintsdragons:double_jump": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1,
+        "value": 1
       }
     },
     "irons_lib:crit_damage": {

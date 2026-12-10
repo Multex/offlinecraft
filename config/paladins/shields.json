@@ -48,6 +48,21 @@
           "operation": "ADDITION"
         }
       ]
+    },
+    "paladins:aether_kite_shield": {
+      "durability": 2688,
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 1.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "generic.max_health",
+          "value": 6.0,
+          "operation": "ADDITION"
+        }
+      ]
     }
   }
 }
