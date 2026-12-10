@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **246 jars** (**166 Ambos** · **37 Solo Cliente** · **42 Solo Server**; 203 Modrinth + 42 CurseForge + 1 jar propio en el repo)
+- **Instalados actualmente (`✅`):** **247 jars** (**167 Ambos** · **37 Solo Cliente** · **42 Solo Server**; 204 Modrinth + 42 CurseForge + 1 jar propio en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -232,7 +232,7 @@
 
 ---
 
-## 10. Dimensión / Biomas / Progresión del End (8)
+## 10. Dimensión / Biomas / Progresión del End (9)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -244,6 +244,7 @@
 | End's Phantasm | `1.4-forge` | Ambos | ✅ | Sin deps — `general.dragon_fight.obsidian_tower.beautify = true` (valor por defecto, 2026-12-07; estaba en `false` solo por `YUNG's Better End Island`, ya quitado) |
 | Ender Trigon | `1.20.1-1.1` | Ambos | ✅ | Lote 7 — Modrinth — dragón de 3 cabezas con ataques nuevos (carga con fuego, atrapar, embestida que rompe bloques, huevos de dragones bebé domesticables); revisado en el jar: trae `CrackersLib 0.3.2.1` embebida (JarJar), sin otras deps. Mixins sobre el dragón sin choque: ModernFix inyecta en `render`/`aiStep` y Trigon solo reemplaza la geometría del modelo y empuje/montura; Phantasm y Amendments tocan `DragonFireball` sin `@Overwrite`. Sin `YUNG's Better End Island` en el pack: la isla principal es la vanilla, con las torres de `End's Phantasm`. Vida del dragón en 450 por el datapack `kannodi-mobs` |
 | Nullnite's Echo | `1.1-forge` | Ambos | ✅ | Deps: `End's Phantasm` ✅, `playerAnimator` ✅ — addon pequeño de `End's Phantasm` |
+| The Aether | `1.20.1-1.5.2` | Ambos | ✅ | Modrinth `YhmgMVyu` — dimensión de islas flotantes. Forge (`META-INF/mods.toml`, `loaderVersion [47,)`) aunque el nombre del jar diga `neoforge`. Deps: `Curios` ✅ (`[5.3.1+1.20.1,)`); embebidos `MixinExtras`, `Nitrogen`, `Cumulus` y `Curios 5.6.1` (Forge usa la versión más alta de Curios) |
 
 ---
 

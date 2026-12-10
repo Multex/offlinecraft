@@ -229,3 +229,10 @@ Añadidos **6 mods** (`241 → 247`): `L_Ender's Cataclysm 3.31`, `Lionfish API 
 - [x] **Saint's Dragons retirado (2026-12-10):** se quitan su `.pw.toml`, su jar y `config/saintsdragons/`. GeckoLib se queda: lo usan Mowzie's, Skarrier y Cataclysm. Sus teclas salen de `docs/keybinds.md` y de `assets/keybinds-kannodi.txt`; el `options.txt` local aún las conserva, sin efecto.
 - [x] **FNF:** no estaba en el pack (sin jar, `.pw.toml`, config ni entrada en `index.toml`). No hay nada que quitar.
 - [x] **Aether:** no está instalado (sin jar ni `.pw.toml`). El `aethers_call` de Too Many Bows es solo el nombre de un arco.
+
+## 9. Lote 17 — The Aether (2026-12-10)
+
+- [x] **The Aether 1.5.2 añadido** (Modrinth `YhmgMVyu`, versión `2411kUqF`, `side = "both"`): el jar trae `META-INF/mods.toml` de Forge; el SHA-512 coincide con la API de Modrinth.
+- [ ] **Arranque limpio:** `packwiz-installer` con `-s client` y `-s server` (exit 0) y revisar `logs/latest.log` por `ERROR` o `FATAL`. Vigilar Curios: Aether trae embebido `curios-forge 5.6.1` y el pack tiene 5.14.1.
+- [ ] **Dimensión Aether en juego:** portal de Glowstone, aterrizar y comprobar que no choca con Terralith, Regions Unexplored, Tectonic ni YUNG's (solo en mundos nuevos).
+- [ ] **Keybinds:** comprobar si Aether añade teclas; si las hay, actualizar `docs/keybinds.md` y `assets/keybinds-kannodi.txt`.

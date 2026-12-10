@@ -2263,6 +2263,11 @@ hash = "3b61fcf1c80cfdd79282be71ddfa9cce02fc13f8d87a760db455e2a97b801f40"
 metafile = true
 
 [[files]]
+file = "mods/the-aether.pw.toml"
+hash = "1aaba088a650cc1499e1871cfa92f97e3d10a9d8c612fbd784b36c12382196de"
+metafile = true
+
+[[files]]
 file = "mods/too-many-bows.pw.toml"
 hash = "ee6cbe3a9d8d5431dc02faf66c4f2b5c7d615dafd663503d319057a0789d5cbb"
 metafile = true
