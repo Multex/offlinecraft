@@ -105,7 +105,9 @@ Detalle: [vida-mobs.md](vida-mobs.md) y [bitacora-configs.md](bitacora-configs.m
 
 - **Escalado por tiempo y por jugador:** `Majrusz's Progressive Difficulty`, con dificultad por jugador activada. Solo en el servidor.
 - **Luna de Sangre:** activada al 1 %.
-- **Sangrado:** dura 4 s, con chances reducidas. Las mascotas y aldeanos son inmunes.
+- **Sangrado:** desactivado desde el 2026-12-10 (`bleeding.is_enabled = false` en Majrusz). Antes duraba 4 s, con chances reducidas.
+- **Explosiones:** Majrusz (`deadlier_explosions`) agranda las explosiones de creepers ×1.26 ; desde el 2026-12-10 `fire_chance` = 0, así que ya no dejan fuego (antes 75 %).
+- **Skarrier Mobs:** solo queda el Tunnel Gore y sus túneles; el resto de mobs y el círculo de golems están anulados con el datapack `kannodi-mobs`.
 - **Raids:** las oleadas de `Raided` se redistribuyeron. El Invoker de Illager Invasion entra en las raids, y el Ilusionista de Friends & Foes también.
 - **Undead Army:** seis oleadas con Decaying Zombies, Bonescallers, Fallen Chaos Knight y Supreme Bonescaller.
 - **Minijefes:** Fallen Chaos Knight con 90 de vida, Supreme Bonescaller con 120 y su fase 2 con 100.
@@ -125,8 +127,14 @@ Detalle: [bitacora-configs.md](bitacora-configs.md), fecha 2026-12-06.
 - **Class Skills (Skill Tree RPGs, 2026-12-10):** los nodos de poder de clase dan +2 % (antes +1 %): Arcano, Fuego y Escarcha (Spell Power), Guerrero (daño de ataque), Pícaro (velocidad de ataque) y Arquero (daño del arco). Paladín +0.4 de Healing Power (antes +0.2). Sacerdote +2.5 % de Healing Power (antes +1 %). Archivos en `kannodi-skills/data/skill_tree_rpgs/.../class_skills` y `weapon_skills`.
 - **Parapentes (2026-12-10):** clic derecho los equipa en el slot `glider` de Curios, en vez de reemplazar la pechera. Lo hacen `kubejs/server_scripts/gliders_curios.js` y su copia de cliente (local, por el `.gitignore`).
 - **Ventana de atributos de Apothic (2026-12-10):** `config/attributeslib.cfg` oculta 133 atributos. Solo quedan visibles los que se suben con nodos o equipo general: básicos de vanilla, los de los árboles de Puffish, la magia de Iron's (sin Max Mana, que ya se ve en el HUD) y los poderes de clase de Spell Power y Ranged Weapon.
+- **Wizards, netherite (2026-12-10):** bastones de netherite +9 de poder (antes 7) y túnicas de netherite +40 % por pieza (antes +30 %). Busca equilibrar el juego tardío con Iron's Spells, que escala mucho más.
+- **Armaduras de clase RPG (2026-12-10):** Crusader y Berserker ganan dureza (1 por pieza, 2 en netherite); las túnicas y el Assassin ganan +1 de armadura en pechera y pantalón; los sets básicos, +1 en pechera. El Arquero no cambia.
 - **Combate:** Combat Roll da 12 ticks de invulnerabilidad (0.6 s).
 - **Carne podrida:** ya no da el efecto *Rotten Stink* de Born in Chaos.
+
+## Magia y clases
+
+Análisis completo de Iron's Spells frente a Spell Engine (fórmulas, equipo, daño, grindeo) y de las clases RPG: [magia-y-clases.md](magia-y-clases.md).
 
 ## Nerfs de herramientas y armas
 

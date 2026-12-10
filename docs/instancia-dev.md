@@ -30,7 +30,7 @@ Documento para no volver a perder los `mods/` ni las configs al lanzar la instan
 
 - `main` tiene el pack completo.
 - `respaldo-2026-12-10` es una copia de `main` del 10/12/2026.
-- `configs-locales-2026-12-10` tiene las configs con cambios reales, los 5 mods nuevos (cataclysm, lionfish, mowzies, skarrier, cataclysmic combat) y `kubejs/server_scripts/ftf_pack_config.js`.
+- `configs-locales-2026-12-10` tiene las configs con cambios reales, los mods nuevos (cataclysm, lionfish, mowzies, skarrier; cataclysmic combat se retiró el 2026-12-10) y `kubejs/server_scripts/ftf_pack_config.js`.
 
 ## Croptopia y EpheroLib
 

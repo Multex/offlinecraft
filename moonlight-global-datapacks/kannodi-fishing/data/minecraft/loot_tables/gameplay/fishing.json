@@ -64,6 +64,10 @@
                   "in_open_water": true
                 }
               }
+            },
+            {
+              "condition": "minecraft:random_chance",
+              "chance": 0.5
             }
           ],
           "name": "kannodi_fishing:fishing/jewelry",

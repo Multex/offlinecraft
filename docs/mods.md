@@ -49,11 +49,10 @@
 
 ---
 
-## 3. Visual / Gráficos / Audio (15)
+## 3. Visual / Gráficos / Audio (14)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
-| Better Blood Overlay | `3.0.1` | Solo Cliente | ✅ | Superposicion de sangre (overlay). Solo cliente, sin deps |
 | Ragdollified | `1.1.1-hotfix-RELEASE` | Ambos | ✅ | Sin deps (Curios opcional). Ragdolls **solo de jugadores** (`enableMobRagdolls = false`). Tuning 2026-12-08: explosiones 28 bloques/s, golpe final en extremidades ×7, `verticalLift` 0.45, `renderDistance` 150. Detalle en [bitacora-configs.md](./bitacora-configs.md) |
 | Immersive Melodies | `0.8.6+1.20.1` | Ambos | ✅ | Sin deps — instrumentos para tocar melodías (y MIDI). **No** depende de `Melody`; la dependencia de `Melody` es solo de `FancyMenu`. `mobInstrumentDropFactor` 0.1 |
 | Sodium Dynamic Lights | `1.0.10` | Solo Cliente | ✅ | Lote 8 — Dep: `Sodium Options API` ✅; funciona sobre `Embeddium` — luz dinámica |
@@ -145,7 +144,7 @@
 
 ---
 
-## 7. Combate / Equipamiento / Accesorios (26)
+## 7. Combate / Equipamiento / Accesorios (25)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -162,7 +161,7 @@
 | Elytra Slot | `6.4.4+1.20.1` | Ambos | ✅ | Deps: `Curios API`, `Caelus API` |
 | Charm of Undying | `6.5.0+1.20.1` | Ambos | ✅ | Dep: `Curios API` |
 | Gliders | `1.2.0` | Ambos | ✅ | Embebe `PalladiumCore` + `playerAnimator` (arrancó sin conflictos) Netherite y diamante indestructibles (KubeJS `gliders_fire_resistant.js`). |
-| Jewelry (RPG Series) | `2.4.0+1.20.1` | Ambos | ✅ | Deps: `Spell Power Attributes`, `Structure Pool API` |
+| Jewelry (RPG Series) | `2.4.0+1.20.1` | Ambos | ✅ | Deps: `Spell Power Attributes`, `Structure Pool API` Pesca a 0.47 % desde el 2026-12-10. |
 | Cult of Azazel | `1.1.4.12` | Ambos | ✅ | Lote 12 — CurseForge (`modId` `netherman`) — estructura tipo mansión en el Nether; dep. obligatoria de `Wrath of Paimon`. Sin deps propias |
 | Entropy Lib / Cosmic Entropy | `0.0.2` | Ambos | ✅ | Lote 12 — CurseForge (`modId` `cosmicentropy`) — framework de shaders/luces/partículas; dep. obligatoria de `Wrath of Paimon` (`[0.0.1,)`). Exige Forge `[47.4.10,48)` |
 | VzlingLib | `0.98.8` | Ambos | ✅ | Lote 12 — Modrinth (`modId` `vzling`) — librería de Vzling; dep. obligatoria de `Hadean Breathe` (`[0.98.8,)`). Sin deps propias |
@@ -174,7 +173,6 @@
 | Too Many Bows | `4.2.3` | Ambos | ✅ | Arcos y ballestas nuevas. Deps: `Curios` ✅ (`[5.7.0+1.20.1,)`), `Architectury` ✅ |
 | Shield Expansion | `1.3.7` | Ambos | ✅ | Escudos nuevos. Deps **opcionales**: `Cloth Config`, `Better Combat`, `Savage & Ravage`, `Mining Master` |
 | Aquamirae | `7.1.14` (beta) | Ambos | ✅ | Armas/aventura. Deps: `Fragmentum` ✅ (`[5.0.0,)`), `Geckolib` ✅ (`[4.8.0,)`) |
-| Cataclysmic Combat | `1.4.1-1.20.1` | Ambos | ✅ | CurseForge (`880483`, file `6735044`) — datapack de atributos de las armas de Cataclysm para Better Combat; solo JSON, sin clases ni deps extra |
 
 ---
 
@@ -184,19 +182,19 @@
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
-| Iron's Spells 'n Spellbooks | `3.16.4` | Ambos | ✅ | Deps: `GeckoLib`, `playerAnimator`, `Curios API`, `Iron's Lib` (Forge ≥47.4.0 ✅) |
+| Iron's Spells 'n Spellbooks | `3.16.4` | Ambos | ✅ | Deps: `GeckoLib`, `playerAnimator`, `Curios API`, `Iron's Lib` (Forge ≥47.4.0 ✅) Análisis y equipo en [magia-y-clases.md](magia-y-clases.md). Pyrium solo en la Citadel. |
 | Spell Engine | `1.10.10+1.20.1` | Ambos | ✅ | Deps: `Cloth Config`, `playerAnimator`, `Spell Power Attributes` (Curios opcional) |
 | Spell Power Attributes | `1.6.1+1.20.1` | Ambos | ✅ | Sin deps — base de daño/atributos mágicos de la serie RPG |
 | Runes | `1.3.2+1.20.1` | Ambos | ✅ | Sin deps — munición/crafteo de hechizos |
 | Archers (RPG Series) | `3.1.4+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Ranged Weapon API`, `Structure Pool API` |
-| Rogues & Warriors (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Structure Pool API` |
-| Wizards (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Structure Pool API` (`Runes` opcional) |
-| Paladins & Priests (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Shield API`, `Structure Pool API` (`Runes` opcional) |
+| Rogues & Warriors (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Structure Pool API` **Buff 2026-12-10:** Berserker con dureza, Assassin +1 de armadura. |
+| Wizards (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Structure Pool API` (`Runes` opcional) **Buff 2026-12-10:** bastones de netherite 9, túnicas de netherite +40 %, túnicas +1 de armadura. Ver [magia-y-clases.md](magia-y-clases.md). |
+| Paladins & Priests (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Shield API`, `Structure Pool API` (`Runes` opcional) **Buff 2026-12-10:** Crusader con dureza, túnicas +1 de armadura. |
 | Relics (RPG Series) | `1.4.0+1.20.1` | Ambos | ✅ | Dep: `Spell Engine` (distinto al `Relics` de SSKirillSS) |
 | Pufferfish's Skills | `0.19.2` *(beta)* | Ambos | ✅ | Motor base de Skill Trees (tecla `K`, sin árboles propios) |
 | Default Skill Trees | `1.1` | Solo Server | ✅ | Deps: `Pufferfish's Skills`, `Pufferfish's Attributes` — ⚠️ verificar formato con Skills `0.19.2` |
 | Iron's Spells Dynamic Skill Trees | `1.1.0` | Ambos | ✅ | Deps: `Iron's Spells`, `Pufferfish's Skills`, `Pufferfish's Attributes`, `Pufferfish's Unofficial Additions` |
-| Skill Tree (RPG Series) | `1.6.2+1.20.1` | Ambos | ✅ | Deps: `Pufferfish's Skills`, `Spell Engine` (+ `Pufferfish's Attributes` / las 4 clases RPG) |
+| Skill Tree (RPG Series) | `1.6.2+1.20.1` | Ambos | ✅ | Deps: `Pufferfish's Skills`, `Spell Engine` (+ `Pufferfish's Attributes` / las 4 clases RPG) Nodos de clase reajustados el 2026-12-10. ⚠️ 6 nodos de arma piden `critical_strike`, que no está instalado. |
 
 ---
 
@@ -216,7 +214,7 @@
 | Enderman Overhaul | `1.0.4` | Ambos | ✅ | Deps: `Resourceful Config`, `GeckoLib`, `Resourceful Lib` |
 | From The Fog | `1.9.2` | Ambos | ✅ | Mod jar Forge-Fabric instalado (funciona con funciones de datapack, namespace `watching`) — ⚠️ desactivar eventos destructivos. |
 | Gateways to Eternity | `4.2.6` | Ambos | ✅ | Deps: `Placebo`, `Apothic Attributes` — portales de oleadas |
-| Majrusz's Progressive Difficulty | `1.9.10` | Ambos | ✅ | Dep: `Majrusz Library` — escalado por tiempo/progreso elegido |
+| Majrusz's Progressive Difficulty | `1.9.10` | Ambos | ✅ | Dep: `Majrusz Library` — escalado por tiempo/progreso elegido **Sangrado desactivado (2026-12-10).** Su `deadlier_explosions` ya no deja fuego (`fire_chance` 0). |
 | Wither: Reincarnated | `1.0.5` | Ambos | ✅ | Overhaul completo del Wither — balancear con `Majrusz` y `Gateways` |
 | Soul Fire'd | `4.0.11` | Ambos | ✅ | Dep: `Cobweb 1.0.1` ✅ — obligatorio en ambos lados |
 | Kung Fu Kitty | `1.0.0` | Ambos | ✅ | CurseForge (`modId: punchingcats`, 0 deps extra; `wolfLikeCats: true` en `punchingcats-server.json` desde 2026-12-06: los gatos atacan como lobos) |
@@ -228,7 +226,7 @@
 | Goblin Traders | `1.11.5` | Ambos | ✅ | CurseForge (MrCrayfish, MIT). Goblins comerciantes. Deps: `Framework` ✅ (`[0.6.13,)`); opcionales `Catalogue` y `Configured` no instalados |
 | L_Ender's Cataclysm | `3.31` | Ambos | ✅ | Modrinth/CurseForge (`551586`) — jefes, mazmorras y armas; `mods.toml` exige `lionfishapi [3.0,)` y Forge `[36.0.42,)`; sin Citadel. Curios API ya instalado (la página CF lo lista) |
 | Mowzie's Mobs | `1.8.2` | Ambos | ✅ | Modrinth — jefes clásicos; Dep: `GeckoLib` ✅ (`[4.4.2,)`). Sin Citadel en esta versión |
-| Skarrier Mobs | `1.1.3-forge-1.20.1` | Ambos | ✅ | CurseForge (`1566041`, file `9543936`) — mobs hostiles estilo MCreator; `GeckoLib` declarado opcional pero presente (`4.8.6`). No está en Modrinth |
+| Skarrier Mobs | `1.1.3-forge-1.20.1` | Ambos | ✅ | CurseForge (`1566041`, file `9543936`) — mobs hostiles estilo MCreator; `GeckoLib` declarado opcional pero presente (`4.8.6`). No está en Modrinth **Desde 2026-12-10 solo genera el Tunnel Gore:** el datapack `kannodi-mobs` anula sus 30 `biome_modifier` y el círculo de golems; quedan las guaridas y túneles del Tunnel Gore. |
 
 ---
 

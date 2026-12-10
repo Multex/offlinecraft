@@ -131,7 +131,7 @@
         ]
       },
       "chest": {
-        "armor": 3,
+        "armor": 4,
         "attributes": [
           {
             "attribute": "spell_engine:evasion_chance",
@@ -220,7 +220,7 @@
         }
       },
       "chest": {
-        "armor": 4,
+        "armor": 5,
         "attributes": [
           {
             "attribute": "spell_engine:evasion_chance",
@@ -260,7 +260,7 @@
         }
       },
       "legs": {
-        "armor": 4,
+        "armor": 5,
         "attributes": [
           {
             "attribute": "spell_engine:evasion_chance",
@@ -384,7 +384,7 @@
         }
       },
       "chest": {
-        "armor": 4,
+        "armor": 5,
         "attributes": [
           {
             "attribute": "spell_engine:evasion_chance",
@@ -424,7 +424,7 @@
         }
       },
       "legs": {
-        "armor": 4,
+        "armor": 5,
         "attributes": [
           {
             "attribute": "spell_engine:evasion_chance",
@@ -518,7 +518,7 @@
         ]
       },
       "chest": {
-        "armor": 5,
+        "armor": 6,
         "attributes": [
           {
             "attribute": "minecraft:generic.attack_damage",
@@ -549,7 +549,7 @@
       }
     },
     "berserker_armor": {
-      "armor_toughness": 0.0,
+      "armor_toughness": 1.0,
       "knockback_resistance": 0.0,
       "head": {
         "armor": 3,
@@ -685,7 +685,7 @@
           },
           {
             "attribute": "minecraft:generic.armor_toughness",
-            "value": 1.0,
+            "value": 2.0,
             "operation": "ADDITION"
           },
           {
@@ -725,7 +725,7 @@
           },
           {
             "attribute": "minecraft:generic.armor_toughness",
-            "value": 1.0,
+            "value": 2.0,
             "operation": "ADDITION"
           },
           {
@@ -765,7 +765,7 @@
           },
           {
             "attribute": "minecraft:generic.armor_toughness",
-            "value": 1.0,
+            "value": 2.0,
             "operation": "ADDITION"
           },
           {
@@ -805,7 +805,7 @@
           },
           {
             "attribute": "minecraft:generic.armor_toughness",
-            "value": 1.0,
+            "value": 2.0,
             "operation": "ADDITION"
           }
         ],

@@ -209,7 +209,7 @@ Cambios de esta ronda: 11 mods nuevos (Marium's Soulslike Weaponry + AttributeFi
 - [ ] **Majrusz + Friends & Foes:** `block_illusioner_from_joining_raids = false` en `config/majruszsdifficulty.json`. Comprobar que los Illusioners de Friends & Foes aparecen en raids.
 - [ ] **Jewelry (+5 % en `config/jewelry/items_v8.json`):** revisar en juego que los atributos suben levemente y que no se rompe el balance de los 50 ítems. Los `unique_lightning_*` y `unique_soul_*` no existen (ver arriba).
 - [ ] **Ragdollified (`config/ragdollified-*.toml`):** `renderDistance = 150`, `explosionLaunchSpeed = 28`, `verticalLift = 0.45`, `ragdollLifetime = 800`. Probar una muerte con explosión y comprobar que las partes no desaparecen antes de tiempo.
-- [ ] **Better Blood Overlay (`config/betterbloodoverlay_1_20_1-client.toml`):** sin viñeta ni efectos de choque; `bloodOnSkinOverlay = false` y `bloodAmount = 1.1953125`.
+- [x] ~~**Better Blood Overlay**~~ retirado el 2026-12-10. (`config/betterbloodoverlay_1_20_1-client.toml`):** sin viñeta ni efectos de choque; `bloodOnSkinOverlay = false` y `bloodAmount = 1.1953125`.
 - [ ] **Immersive Melodies:** `mobInstrumentDropFactor = 0.1` en `config/immersive_melodies.json`.
 
 ---
@@ -222,8 +222,8 @@ Añadidos **6 mods** (`241 → 247`): `L_Ender's Cataclysm 3.31`, `Lionfish API 
 - [x] **Compatibilidad Lionfish/Cataclysm:** `Cursed_Bow_Model` de Cataclysm 3.31 implementa `root()`, que es lo que espera Lionfish 3.0; el crash documentado era Cataclysm 3.16 + Lionfish 3.0.
 - [x] **Skarrier:** no existe en Modrinth (404); se usa CurseForge `1566041` / file `9543936`. `packwiz curseforge add` había sobrescrito `mods/geckolib.pw.toml`; restaurado a Modrinth.
 - [x] **Arranque limpio:** verificado el 2026-12-09 (menú principal, sin `FATAL` ni `AbstractMethodError`); persistieron solo avisos preexistentes de `born_in_chaos`, `Moonlight` y `Amendments`.
-- [ ] **Cataclysm en juego:** generar/entrar a una estructura, comprobar jefes, armas y que `Cataclysmic Combat` aplica atributos con Better Combat.
-- [ ] **Mowzie's / Skarrier:** verificar spawns, modelos y animaciones; viejos mundos pueden necesitar chunks nuevos.
+- [ ] **Cataclysm en juego:** generar/entrar a una estructura, comprobar jefes, armas (Cataclysmic Combat se retiró el 2026-12-10).
+- [ ] **Mowzie's / Skarrier:** (Skarrier reducido al Tunnel Gore el 2026-12-10) verificar spawns, modelos y animaciones; viejos mundos pueden necesitar chunks nuevos.
 - [ ] **EntityCulling:** decidir si añadir los IDs de jefes a `entityWhitelist` en `config/entityculling.json` para evitar que desaparezcan al mirar fuera de cámara.
 - [ ] **Docs:** conteos actualizados a `246` jars (`166 Ambos`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
 - [x] **Saint's Dragons retirado (2026-12-10):** se quitan su `.pw.toml`, su jar y `config/saintsdragons/`. GeckoLib se queda: lo usan Mowzie's, Skarrier y Cataclysm. Sus teclas salen de `docs/keybinds.md` y de `assets/keybinds-kannodi.txt`; el `options.txt` local aún las conserva, sin efecto.
@@ -237,3 +237,12 @@ Añadidos **6 mods** (`241 → 247`): `L_Ender's Cataclysm 3.31`, `Lionfish API 
 - [ ] **Dimensión Aether en juego:** portal de Glowstone, aterrizar y comprobar que no choca con Terralith, Regions Unexplored, Tectonic ni YUNG's (solo en mundos nuevos).
 - [ ] **Keybinds:** comprobar si Aether añade teclas; si las hay, actualizar `docs/keybinds.md` y `assets/keybinds-kannodi.txt`.
 - [ ] **Nerf al picar −40 % en Vanilla+ Tools:** script `kubejs/{server,client}_scripts/vanillaplustools-nerf.js` aplicado. Falta probar en juego picando con martillo y pala. Ver [balanceo.md](./balanceo.md).
+
+## Magia y clases (2026-12-10)
+
+- [ ] Arreglar los 6 nodos de arma de Skill Tree RPGs que piden `critical_strike` (instalar Critical Strike o cambiarlos por +5 % de daño o velocidad). Ver [magia-y-clases.md](magia-y-clases.md).
+- [ ] Probar en el juego contra un dummy: Iron's Firebolt/Fireball y Wizards Fireball tras el buff de netherite.
+- [ ] Confirmar en el juego el nerf de Vanilla+ Tools (−40 %).
+- [ ] Valorar buff a los anillos de oro (no da nada) y cobre (+0.5 de armadura) de Jewelry.
+- [x] Fuego de las explosiones de Majrusz quitado (`deadlier_explosions.fire_chance` = 0, 2026-12-10).
+- [ ] Probar en un mundo nuevo que de Skarrier solo aparezca el Tunnel Gore.

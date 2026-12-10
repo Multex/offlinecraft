@@ -1288,11 +1288,6 @@ hash = "23fdf44b148ca550c78d1125d24ed0a6c04b0d47a3c391d0b9a1567a50ffd58a"
 metafile = true
 
 [[files]]
-file = "mods/better-blood-overlay.pw.toml"
-hash = "46ea00b16194a78fbddd43e0e82bfcf75cda82cbeaeb8336115f4bf078f48ea4"
-metafile = true
-
-[[files]]
 file = "mods/better-combat.pw.toml"
 hash = "52b4f29eb4a4392ef085617292842dc9fc84d86c318da5ce470b24eab77f6bdc"
 metafile = true
@@ -1325,11 +1320,6 @@ metafile = true
 [[files]]
 file = "mods/carry-on.pw.toml"
 hash = "a613f5d2df911fea606968bbdb56eebfd05ac02ada846cf0d2e56e72345d9338"
-metafile = true
-
-[[files]]
-file = "mods/cataclysmic-combat.pw.toml"
-hash = "943f33a944a128004f72cfe7436c3aa75f5dec524ce29d46e6fbf43a56c86ae2"
 metafile = true
 
 [[files]]
