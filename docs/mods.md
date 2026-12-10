@@ -151,7 +151,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Dynamic Lantern | `2.0.0-mc1.20.1` | Ambos | ✅ | Lote 10 — CurseForge — Deps: `Curios API` ✅, `Architectury` ✅ — farol vanilla en la cintura con físicas y soporte de shaders/luz dinámica |
 | Cut Through | `8.0.2` | Solo Cliente | ✅ | Lote 10 — Dep: `Puzzles Lib` ✅ — permite golpear mobs a través de bloques sin colisión (ej. pasto alto) |
-| Vanilla+ Tools | `1.20-1.0.4` | Ambos | ✅ | Lote 8 — CurseForge, sin deps — martillos/excavadoras 3×3 estilo vanilla |
+| Vanilla+ Tools | `1.20-1.0.4` | Ambos | ✅ | Lote 8 — CurseForge, sin deps — martillos/excavadoras 3×3 estilo vanilla — ⚠️ **nerfear velocidad de picado −25 %** (pendiente de aplicar) |
 | Simply Swords | `1.70.2-1.20.1` | Ambos | ✅ | Deps: `Architectury`, `Fzzy Config`, `Kotlin for Forge`, `Simply Tooltips` |
 | Better Combat | `1.9.0+1.20.1` | Ambos | ✅ | Combate/animaciones elegido junto a `Simply Swords` |
 | Combat Roll | `1.3.3+1.20.1` | Ambos | ✅ | Deps: `playerAnimator`, `Cloth Config` |
