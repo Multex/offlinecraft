@@ -173,6 +173,10 @@ Registro cronológico de cambios aplicados sobre [`config/`](../config) para con
 - **End's Phantasm ([phantasm.json](../config/phantasm.json))** (`End's Phantasm`): `general.dragon_fight.obsidian_tower.beautify = false` (antes `true`), con `no_crystal_cages: false` y `extra_height: 0` ya por defecto — evita torres de obsidiana duplicadas con `YUNG's Better End Island`. *Revertido a `true` el 2026-12-07 al no estar ya ese mod.*
 - **Arranque validado (`saves/New World`, 12:16):** boot limpio de 48.5 s, 0 crashes. Los 266 datapacks habilitados incluyen `file/kannodi-gliders` y `file/kannodi-skills` desde `moonlight-global-datapacks/`; `Pufferfish's Skills` carga `irons_skills`, `puffish_skills` y `skill_tree_rpgs`; `Radium`/`ModernFix` sin conflictos y `Ribbits` + `GeckoLib`, `Ok Zoomer`, `Immersive Paintings`, `Kung Fu Kitty` y `Default Skill Trees` sin errores propios.
 
+### 6. Lote 16: convivencia de mods
+
+- **Carry On ([carryon-common.toml](../config/carryon-common.toml))** (`Kannodi`, 2026-12-09): añadido `immersive_aircraft:*` a `blacklist.forbiddenEntities`, así no se pueden levantar las aeronaves de Immersive Aircraft (airship, bamboo_hopper, biplane, cargo_airship, gyrodyne, quadrocopter, warship); antes chocaba con `Carry`/`Sneak` y el `Dismount` en Left Shift.
+
 ---
 
 ## Cómo revertir
