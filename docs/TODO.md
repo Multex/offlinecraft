@@ -236,4 +236,4 @@ Añadidos **6 mods** (`241 → 247`): `L_Ender's Cataclysm 3.31`, `Lionfish API 
 - [ ] **Arranque limpio:** `packwiz-installer` con `-s client` y `-s server` (exit 0) y revisar `logs/latest.log` por `ERROR` o `FATAL`. Vigilar Curios: Aether trae embebido `curios-forge 5.6.1` y el pack tiene 5.14.1.
 - [ ] **Dimensión Aether en juego:** portal de Glowstone, aterrizar y comprobar que no choca con Terralith, Regions Unexplored, Tectonic ni YUNG's (solo en mundos nuevos).
 - [ ] **Keybinds:** comprobar si Aether añade teclas; si las hay, actualizar `docs/keybinds.md` y `assets/keybinds-kannodi.txt`.
-- [ ] **Nerf al picar −25 % en Vanilla+ Tools (pendiente):** las herramientas del mod deben picar un 25 % más lento. No hay config ni script que lo aplique todavía. Ver [mods.md](./mods.md).
+- [ ] **Nerf al picar −40 % en Vanilla+ Tools:** script `kubejs/{server,client}_scripts/vanillaplustools-nerf.js` aplicado. Falta probar en juego picando con martillo y pala. Ver [balanceo.md](./balanceo.md).

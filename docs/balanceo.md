@@ -127,5 +127,5 @@ Detalle: [bitacora-configs.md](bitacora-configs.md), fecha 2026-12-06.
 
 Estado de cada nerf según [mods.md](mods.md).
 
-- **Vanilla+ Tools:** nerf de picado de −25 %. **Pendiente de aplicar.** Plan: script de KubeJS que escuche `PlayerEvent.BreakSpeed`.
+- **Vanilla+ Tools:** velocidad de picado y excavado −40 % (×0.6). Aplicado con `kubejs/server_scripts/vanillaplustools-nerf.js`, sobre `PlayerEvent.BreakSpeed`. La copia en `client_scripts` queda local, porque `.gitignore` excluye esa carpeta; sin ella, la barra de picado del cliente puede verse más rápida y corregirse al terminar. **Pendiente de probar en el juego** (la prueba anterior fue antes de aplicar el script).
 - **Artifacts:** nerf de las botas de velocidad. **Pendiente.** Ver la nota del mod en [mods.md](mods.md).
