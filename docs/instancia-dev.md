@@ -40,3 +40,19 @@ Sus `.pw.toml` usaban una URL directa de `edge.forgecdn.net` con hash distinto a
 
 - El ícono oficial es `assets/offlinecraft-icon.webp`. Es el mismo que usa la instancia en Prism (`3df2240e-7c7c-4f43-b58d-515f9b6ee812.webp` fuera de `minecraft/`) y aparece al inicio del `README.md`.
 - Si cambias el logo, actualiza ese archivo y el ícono de la instancia en Prism para que sigan iguales.
+
+## Jugar con un amigo (LAN o e4mc)
+
+Prueba del 2026-12-10: un amigo intentó entrar a una partida abierta con e4mc desde una instancia que solo tenía los mods marcados `side = "both"`. Falló dos veces:
+
+1. **Mezz Config GUI:** `The server is likely to require channel [[mezz_config_gui:remote_config]] to be present, yet we don't have it`. Estaba marcado como solo cliente, pero abre un canal de red que el host exige. **Corregido:** `mods/mezzconfiggui.pw.toml` pasa a `side = "both"`.
+2. **Just Enough Items 15.75.0.244:** `Failed to synchronize registry data from server`. JEI ya es `both` y la instancia del amigo lo tenía cargado. Lo más probable es que venga del mismo problema: JEI depende de Mezz Config GUI, que faltaba. No está confirmado; falta el `latest.log` de ese intento.
+
+Reglas para no repetirlo:
+
+- **Lo más seguro es que el amigo use una copia exacta de la instancia del host**, con todos los mods (también los de solo cliente). Los mods de solo cliente no estorban a nadie. Copia la instancia sin `saves/`, `logs/` ni `screenshots/`.
+- Si armas una instancia reducida, filtra por `side` del `.pw.toml`, pero **arráncala y conéctate al host antes de pasarla**. Un mod "de cliente" puede registrar canales de red o entradas de registro.
+- Misma versión de Forge en `mmc-pack.json` en las dos instancias.
+- `e4all` (e4mc) solo hace falta en quien abre la partida; no es parte del pack.
+- La dirección de e4mc cambia en cada sesión: pásala de nuevo cada vez.
+- Si falla, pide el `latest.log` del amigo y busca `NETREGISTRY`, `Failed to synchronize registry` y la pantalla de "mods que te faltan".

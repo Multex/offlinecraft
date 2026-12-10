@@ -299,7 +299,7 @@
 | MatLib | `1.0.2` | Solo Cliente | ✅ | `Enhanced Block Entities Reloaded` |
 | MidnightLib | `1.9.2` | Solo Cliente | ✅ | `Cull Leaves` |
 | YetAnotherConfigLib (YACL) | `3.6.6+1.20.1` | Solo Cliente | ✅ | `Audio Improvements` (opcional en `Friends & Foes`) |
-| MezzConfigGUI | `0.7.2` | Solo Cliente | ✅ | `JEI 15.75.0.244` |
+| MezzConfigGUI | `0.7.2` | Ambos | ✅ | `JEI 15.75.0.244` — abre un canal de red; desde el 2026-12-10 `side = "both"` (sin él un amigo no puede entrar) |
 | Simply Tooltips | `0.1.5-1.20.1` | Solo Cliente | ✅ | `Simply Swords 1.70.2` (la pide solo en cliente; server dedicado arranca sin ella, 2026-12-07) |
 | Integrated Patches | `1.3.0` | Solo Server | ✅ | Fixes worldgen de `Integrated API` (`IDA` / `ISS`) |
 | Lithostitched | `1.4.12` | Solo Server | ✅ | `CTOV ≥3.4.4` *(inofensivo con `CTOV 3.3.3`)* |

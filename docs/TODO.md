@@ -246,3 +246,4 @@ Añadidos **6 mods** (`241 → 247`): `L_Ender's Cataclysm 3.31`, `Lionfish API 
 - [ ] Valorar buff a los anillos de oro (no da nada) y cobre (+0.5 de armadura) de Jewelry.
 - [x] Fuego de las explosiones de Majrusz quitado (`deadlier_explosions.fire_chance` = 0, 2026-12-10).
 - [ ] Probar en un mundo nuevo que de Skarrier solo aparezca el Tunnel Gore.
+- [ ] Multijugador: conseguir el `latest.log` del error de registro con JEI (2026-12-10) y confirmar la causa. Ver [instancia-dev.md](instancia-dev.md#jugar-con-un-amigo-lan-o-e4mc).
