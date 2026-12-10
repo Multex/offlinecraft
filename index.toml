@@ -1328,6 +1328,11 @@ hash = "a613f5d2df911fea606968bbdb56eebfd05ac02ada846cf0d2e56e72345d9338"
 metafile = true
 
 [[files]]
+file = "mods/cataclysmic-combat.pw.toml"
+hash = "943f33a944a128004f72cfe7436c3aa75f5dec524ce29d46e6fbf43a56c86ae2"
+metafile = true
+
+[[files]]
 file = "mods/cave-dust.pw.toml"
 hash = "8cecef107bc478f399553ef1b20882dcf89ad3dc0aadfef6c4a554ed5b015b9d"
 metafile = true
@@ -1848,6 +1853,16 @@ hash = "ce136e433a07b393d9696aaa8322e373d113caba6031248af021c5eaae014b8b"
 metafile = true
 
 [[files]]
+file = "mods/l-enders-cataclysm.pw.toml"
+hash = "dfdd246954f9bcfbff66668558b17ba5b3e75a12ba6031c441750a472670fbd8"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "35f7f0cdfa4627fc781d7f85e9021ed6c64cb9e47908a21696c8fd2f13435999"
+metafile = true
+
+[[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "9d5803fdca0759e3b94133ae7cfb6cd5f766aa5780935a6607a7a4d165041245"
 metafile = true
@@ -1925,6 +1940,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "0b3e34715f20c9f0d6d19aa043c3a53c5d3bc70a977da2fdf1651bf5c9b72fb3"
+metafile = true
+
+[[files]]
+file = "mods/mowzies-mobs.pw.toml"
+hash = "0e6b04ea03c95a193b564aee5c67b8912c52c1de61cd2bd43222c494e26bbbe9"
 metafile = true
 
 [[files]]
@@ -2145,6 +2165,11 @@ metafile = true
 [[files]]
 file = "mods/simply-tooltips.pw.toml"
 hash = "58b6c58f8c7b8886048fd2028079d4a58162b4ca9bdc997882d2f8ae1be6aabb"
+metafile = true
+
+[[files]]
+file = "mods/skarrier-mobs.pw.toml"
+hash = "3a7ec7a9b3a7d48c4506b9540567246a0e9c89bd3f1acf007370f38384eb9bff"
 metafile = true
 
 [[files]]
