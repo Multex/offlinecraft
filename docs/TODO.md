@@ -223,6 +223,9 @@ Añadidos **6 mods** (`241 → 247`): `L_Ender's Cataclysm 3.31`, `Lionfish API 
 - [x] **Skarrier:** no existe en Modrinth (404); se usa CurseForge `1566041` / file `9543936`. `packwiz curseforge add` había sobrescrito `mods/geckolib.pw.toml`; restaurado a Modrinth.
 - [x] **Arranque limpio:** verificado el 2026-12-09 (menú principal, sin `FATAL` ni `AbstractMethodError`); persistieron solo avisos preexistentes de `born_in_chaos`, `Moonlight` y `Amendments`.
 - [ ] **Cataclysm en juego:** generar/entrar a una estructura, comprobar jefes, armas y que `Cataclysmic Combat` aplica atributos con Better Combat.
-- [ ] **Mowzie's / Saint's / Skarrier:** verificar spawns, modelos y animaciones; viejos mundos pueden necesitar chunks nuevos.
+- [ ] **Mowzie's / Skarrier:** verificar spawns, modelos y animaciones; viejos mundos pueden necesitar chunks nuevos.
 - [ ] **EntityCulling:** decidir si añadir los IDs de jefes a `entityWhitelist` en `config/entityculling.json` para evitar que desaparezcan al mirar fuera de cámara.
-- [ ] **Docs:** conteos actualizados a `247` jars (`167 Ambos`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
+- [ ] **Docs:** conteos actualizados a `246` jars (`166 Ambos`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
+- [x] **Saint's Dragons retirado (2026-12-10):** se quitan su `.pw.toml`, su jar y `config/saintsdragons/`. GeckoLib se queda: lo usan Mowzie's, Skarrier y Cataclysm. Sus teclas salen de `docs/keybinds.md` y de `assets/keybinds-kannodi.txt`; el `options.txt` local aún las conserva, sin efecto.
+- [x] **FNF:** no estaba en el pack (sin jar, `.pw.toml`, config ni entrada en `index.toml`). No hay nada que quitar.
+- [x] **Aether:** no está instalado (sin jar ni `.pw.toml`). El `aethers_call` de Too Many Bows es solo el nombre de un arco.

@@ -1,14 +1,14 @@
 # Teclas (keybinds) de Offlinecraft
 
-Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-10). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
+Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-10; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
 
-- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **235 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
+- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **225 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
 - **No se cambiarán:** estas keybinds son las definitivas de Kannodi. No se reasignan ni se remapean para evitar choques; los choques de §2 se dejan como están. Si un mod nuevo añade sus propios defaults, se documentan tal cual y se respetan estas teclas.
 
 Teclas recuperadas de la config antigua de Kannodi (snapshot `b369b87`, 18): `Enter` chat · `F8` árbol de habilidades · `G` círculo de hechizos · `I` transmisor de Sculk · `Bloq Mayús` impulso de Soul Elytra y de la aeronave · `Shift izq.` desmontar aeronave · `Z` desplegar vela (Small Ships) · `H` ascensor MTR · `P` lista de habilidades (Relics) · `T` usar habilidad (Hadean) · `Retroceso` saltar cinemática (FDLib) · `,` menú de herramienta (Create) · `X` colgante Nullnite · soulslike: `J` recoger invocaciones, `Y` transformar arma, `K` parry y `M` luz de luna.
 
-Resumen: **107 asignadas** y **128 sin asignar** (235 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
+Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
 
 ---
 
@@ -190,16 +190,6 @@ Resumen: **107 asignadas** y **128 sin asignar** (235 en total, igual que las `k
 | :--- | :--- | :--- |
 | `W` | Investigar la reliquia bajo el cursor | `key.relics.research_relic` |
 
-### Saint's Dragons
-
-| Tecla | Qué hace | ID |
-| :--- | :--- | :--- |
-| `4` | Hacer una pose (flex) | `key.saintsdragons.flex` |
-| `Alt izq.` | Descender montado | `key.saintsdragons.descend` |
-| `G` | Habilidad terciaria del dragón | `key.saintsdragons.ability_tertiary` |
-| `H` | Habilidad secundaria del dragón | `key.saintsdragons.ability_secondary` |
-| `R` | Habilidad primaria del dragón | `key.saintsdragons.ability_primary` |
-| `Z` | Alternar ataque cuerpo a cuerpo | `key.saintsdragons.toggle_melee` |
 
 ### Skarrier Mobs
 
@@ -262,10 +252,8 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 
 | Tecla | Acción | Contexto | Riesgo |
 | :--- | :--- | :--- | :--- |
-| `4` | Ranura 4 (Minecraft) | Siempre, fuera de pantallas | ⚠️ montado en dragón, pulsar 4 cambia de ranura y además hace la pose (flex) |
-| `4` | Hacer una pose (flex) (Saint's Dragons) | Montado en dragón | ⚠️ ver arriba |
+| `4` | Ranura 4 (Minecraft) | Siempre, fuera de pantallas | ✅ |
 | `Alt izq.` | Gatear, mantener (Crawl on Demand) | A pie | ✅ |
-| `Alt izq.` | Descender montado (Saint's Dragons) | Montado en dragón | ✅ |
 | `Bloq Mayús` | Impulso del Soul Elytra (Deeper and Darker) | Volando con Soul Elytra | ⚠️ con escudo y parry: volando con Soul Elytra y bloqueando, ambas acciones se activan |
 | `Bloq Mayús` | Parar el golpe con el escudo, parry (Marium's Soulslike Weaponry) | Con escudo equipado | ⚠️ ver arriba |
 | `Clic izq.` | Atacar o destruir (Minecraft) | Siempre | ✅ |
@@ -273,10 +261,8 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 | `Espacio` | Saltar (Minecraft) | A pie | ⚠️ en vehículo, saltar puede activar la acción del vehículo también |
 | `Espacio` | Impulso de la aeronave (Immersive Aircraft) | Montado en aeronave | ⚠️ ver arriba |
 | `Espacio` | Desplegar vela (Small Ships) | En barco de Small Ships | ✅ (solo en barco) |
-| `G` | Abrir Círculo de Hechizos (Iron's Spells 'n Spellbooks) | Siempre | ⚠️ montado en dragón, G abre el círculo y activa la habilidad terciaria a la vez |
-| `G` | Habilidad terciaria del dragón (Saint's Dragons) | Montado en dragón | ⚠️ ver arriba |
-| `R` | Dar la vuelta (Combat Roll) | A pie | ⚠️ montado en dragón, R activa la habilidad primaria y también puede dar la vuelta |
-| `R` | Habilidad primaria del dragón (Saint's Dragons) | Montado en dragón | ⚠️ ver arriba |
+| `G` | Abrir Círculo de Hechizos (Iron's Spells 'n Spellbooks) | Siempre | ✅ |
+| `R` | Dar la vuelta (Combat Roll) | A pie | ✅ |
 | `Shift izq.` | Agacharse (Minecraft) | Siempre | ⚠️ ver Agarrar y Desmontar |
 | `Shift izq.` | Agarrar (Carry On) | Mirando un bloque o entidad que se puede agarrar | ⚠️ puede agacharte a la vez |
 | `Shift izq.` | Desmontar aeronave (Immersive Aircraft) | Montado en aeronave | ⚠️ puede agacharte a la vez |
@@ -292,7 +278,7 @@ Estas combinaciones usan una tecla que ya existe sola. Son las que más se pisan
 | Combinación | Acción | Tecla base que puede chocar | Contexto | Riesgo |
 | :--- | :--- | :--- | :--- | :--- |
 | `Shift + R` | Transformar el arma Truco (Soulslike) | `R` Dar la vuelta (Combat Roll) | Con el arma Truco en mano | ⚠️ puede dar la vuelta a la vez |
-| `Shift + Z` | Devolver la Freyr Sword a su dueño (Soulslike) | `Z` Alternar ataque cuerpo a cuerpo (dragón) | Freyr invocada y montado | ⚠️ en dragón, ambas |
+| `Shift + Z` | Devolver la Freyr Sword a su dueño (Soulslike) | `Z` (sin acción asignada) | Freyr invocada | ✅ |
 | `Ctrl + Z` | Freyr Sword quieta o en guardia (Soulslike) | `Ctrl izq.` Correr (Minecraft) | Freyr invocada | ⚠️ Ctrl también corre |
 | `Shift + F` | Habilidad del equipo de Cataclysm | `F` Cambiar objeto de mano (Minecraft) | Con equipo de Cataclysm | ⚠️ puede cambiar de mano a la vez |
 | `Shift + X` | Habilidad del casco de Cataclysm | `X` Usar habilidad (Hadean Breathe) | Con casco de Cataclysm | ⚠️ puede usar la habilidad de Hadean a la vez |
@@ -467,12 +453,6 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 
 - Mostrar el HUD de habilidades activas — `key.relics.ability_list`
 
-### Saint's Dragons (4)
-
-- Acelerar montado — `key.saintsdragons.accelerate`
-- Ascender montado — `key.saintsdragons.ascend`
-- Depuración de habilidades (debug) — `key.saintsdragons.toggle_ability_debug`
-- Mostrar/ocultar la interfaz del dragón — `key.saintsdragons.toggle_dragon_ui`
 
 ### Simply Swords (2)
 

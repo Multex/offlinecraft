@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **247 jars** (**167 Ambos** · **37 Solo Cliente** · **42 Solo Server**; 204 Modrinth + 42 CurseForge + 1 jar propio en el repo)
+- **Instalados actualmente (`✅`):** **246 jars** (**166 Ambos** · **37 Solo Cliente** · **42 Solo Server**; 203 Modrinth + 42 CurseForge + 1 jar propio en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -200,7 +200,7 @@
 
 ---
 
-## 9. Mobs / Raids / Dificultad / Eventos (26)
+## 9. Mobs / Raids / Dificultad / Eventos (25)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -228,7 +228,6 @@
 | Goblin Traders | `1.11.5` | Ambos | ✅ | CurseForge (MrCrayfish, MIT). Goblins comerciantes. Deps: `Framework` ✅ (`[0.6.13,)`); opcionales `Catalogue` y `Configured` no instalados |
 | L_Ender's Cataclysm | `3.31` | Ambos | ✅ | Modrinth/CurseForge (`551586`) — jefes, mazmorras y armas; `mods.toml` exige `lionfishapi [3.0,)` y Forge `[36.0.42,)`; sin Citadel. Curios API ya instalado (la página CF lo lista) |
 | Mowzie's Mobs | `1.8.2` | Ambos | ✅ | Modrinth — jefes clásicos; Dep: `GeckoLib` ✅ (`[4.4.2,)`). Sin Citadel en esta versión |
-| Saint's Dragons | `0.9.88+forge-1.20.1` | Ambos | ✅ | Modrinth — dragones nuevos; Deps: `GeckoLib` ✅ (`[4.8.1,)`); `EMI` opcional (`[1.1.22,)`, cliente) |
 | Skarrier Mobs | `1.1.3-forge-1.20.1` | Ambos | ✅ | CurseForge (`1566041`, file `9543936`) — mobs hostiles estilo MCreator; `GeckoLib` declarado opcional pero presente (`4.8.6`). No está en Modrinth |
 
 ---

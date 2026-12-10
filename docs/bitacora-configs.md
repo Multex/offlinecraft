@@ -140,6 +140,7 @@ Registro cronológico de cambios aplicados sobre [`config/`](../config) para con
 | `2026-12-09` | `config/fancymenu/customization/offlinecraft_title_screen.txt` | `offlinecraft_logo` `y`<br>`width`<br>`height` | `44` → `32`<br>`360` → `330`<br>`152` → `170` | Solo Cliente | Logo más grande con el aspect real del nuevo arte (`1.94`) sin tapar el botón *Singleplayer* |
 | `2026-12-09` | `config/fancymenu/customization/offlinecraft_title_screen.txt` | `offlinecraft_splash` `y` | `44+100*…` → `32+112*…` | Solo Cliente | Mantiene el splash escalado y pegado al logo al moverlo/redimensionarlo |
 | `2026-12-09` | `index.toml` | hash de logo y title screen | actualizado | — | `packwiz refresh` final; SHA-256 de `offlinecraft_logo.png` y `offlinecraft_title_screen.txt` verificados contra `index.toml` |
+| `2026-12-10` | `mods/saints-dragons.pw.toml`, `config/saintsdragons/`, jar local `saintsdragons-0.9.88+forge-1.20.1.jar` | mod completo | retirado | Ambos | Saint's Dragons 0.9.88 quitado. GeckoLib se queda (lo usan Mowzie's, Skarrier y Cataclysm). Teclas retiradas de `docs/keybinds.md`. FNF no estaba en el pack; Aether no está instalado. 247 → **246** mods |
 
 ---
 

@@ -1,4 +1,4 @@
-# Teclas de Kannodi: todas las líneas key_* de su options.txt (sincronizado 2026-12-10).
+# Teclas de Kannodi: todas las líneas key_* de su options.txt (sincronizado 2026-12-10; sin Saint's Dragons, mod retirado).
 # options.txt no se versiona; para aplicarlas, copiar estas líneas al options.txt de la instancia
 # con el juego cerrado (reemplazando las líneas con la misma clave).
 key_key.attack:key.mouse.left
@@ -125,16 +125,6 @@ key_key.cataclysm.helmet_ability:key.keyboard.x:SHIFT
 key_key.cataclysm.chestplate_ability:key.keyboard.c:SHIFT
 key_key.cataclysm.boots_ability:key.keyboard.v:SHIFT
 key_key.skarrier_mobs.semi_living_boots_dash_keybind:key.keyboard.w
-key_key.saintsdragons.toggle_dragon_ui:key.keyboard.unknown
-key_key.saintsdragons.ascend:key.keyboard.unknown
-key_key.saintsdragons.descend:key.keyboard.left.alt
-key_key.saintsdragons.accelerate:key.keyboard.unknown
-key_key.saintsdragons.ability_tertiary:key.keyboard.g
-key_key.saintsdragons.ability_primary:key.keyboard.r
-key_key.saintsdragons.ability_secondary:key.keyboard.h
-key_key.saintsdragons.toggle_melee:key.keyboard.z
-key_key.saintsdragons.flex:key.keyboard.4
-key_key.saintsdragons.toggle_ability_debug:key.keyboard.unknown
 key_key.deeperdarker.boost:key.keyboard.caps.lock
 key_key.deeperdarker.transmit:key.keyboard.unknown
 key_artifacts.key.helium_flamingo.activate:key.keyboard.unknown

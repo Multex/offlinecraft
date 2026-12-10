@@ -407,7 +407,7 @@ hash = "0096abbbce63bc6ee6c7aa8befcdebc10bfff639b9e4d7e7b7ef7a7cabc871d4"
 
 [[files]]
 file = "config/fancymenu/assets/offlinecraft_logo.png"
-hash = "08713f1ed33efb8c05a15eb648e0671445fdd1e4ae0ae2c10da43c44d79749c8"
+hash = "ce1fadc787ad494db3cd33780d328bea7ab042075bb76a26c5cc4668ae8b1eb9"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
@@ -415,7 +415,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/offlinecraft_title_screen.txt"
-hash = "e76fe2ca5b45cf5314e4a5bb3f82465f2418c1e23a36ee1eab9b6d94425e8187"
+hash = "f4a49eaeeb5ebaf723aaab61d281540a5ccc5740a88c0d1a73d21add2e547eda"
 
 [[files]]
 file = "config/fancymenu/options.txt"
