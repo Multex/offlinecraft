@@ -1,14 +1,17 @@
 // Nerf de picado y excavado para Vanilla+ Tools: velocidad -40 % (x0.6).
-// Se aplica al evento de Forge PlayerEvent.BreakSpeed solo cuando la
-// herramienta en la mano pertenece a vanillaplustools.
-// Lado servidor: el servidor valida la velocidad real de picado.
-// El mismo cálculo va en client_scripts para que la animación coincida.
+// Usa el bus de eventos de Forge directamente, porque el global ForgeEvents
+// no existe en KubeJS 2001.6.5 (error en el log).
+// Evento: PlayerEvent.BreakSpeed, solo con herramientas de vanillaplustools.
 
 const VPT_SPEED_MULTIPLIER = 0.6
+const MinecraftForge = Java.loadClass('net.minecraftforge.common.MinecraftForge')
+const BreakSpeed = Java.loadClass('net.minecraftforge.event.entity.player.PlayerEvent$BreakSpeed')
+const EventPriority = Java.loadClass('net.minecraftforge.eventbus.api.EventPriority')
+const ForgeRegistries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
 
-ForgeEvents.onEvent('net.minecraftforge.event.entity.player.PlayerEvent$BreakSpeed', event => {
-    const held = event.entity.mainHandItem
-    if (!held.isEmpty() && held.id.startsWith('vanillaplustools:')) {
+MinecraftForge.EVENT_BUS.addListener(EventPriority.NORMAL, false, BreakSpeed, event => {
+    const held = event.getEntity().getMainHandItem()
+    if (!held.isEmpty() && String(ForgeRegistries.ITEMS.getKey(held.getItem())).startsWith('vanillaplustools:')) {
         event.setNewSpeed(event.getNewSpeed() * VPT_SPEED_MULTIPLIER)
     }
 })

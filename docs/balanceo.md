@@ -120,6 +120,11 @@ Detalle: [bitacora-configs.md](bitacora-configs.md), fecha 2026-12-06.
 
 - **Skill trees:** el datapack `kannodi-skills` sube 10 % el XP por nivel de todos los árboles. Los árboles nuevos son Magic II y School I.
 - **Árboles:** `treeHeight` pasa de 2 a 4 bloques más altos, en chunks nuevos. Aplica a todos los árboles que usan ese tronco, vanilla y de mods.
+- **Árbol Mining (2026-12-10):** cada nodo de Mining Speed da +5 % (antes +1 %); son 69 nodos, +345 % con el árbol completo. XP por nivel: 400 en el nivel 1 y +50 por nivel, hasta 1400 en el 21 (18 900 XP en total). Solo da XP picar piedra (1), deepslate (2) y menas vanilla (10, o 12 si son de deepslate), sin Silk Touch.
+- **Árbol Combat (2026-12-10):** Luck +0.5 por nodo (antes +0.25) y Healing +2 % por nodo (antes +2.5 %).
+- **Class Skills (Skill Tree RPGs, 2026-12-10):** los nodos de poder de clase dan +2 % (antes +1 %): Arcano, Fuego y Escarcha (Spell Power), Guerrero (daño de ataque), Pícaro (velocidad de ataque) y Arquero (daño del arco). Paladín +0.4 de Healing Power (antes +0.2). Sacerdote +2.5 % de Healing Power (antes +1 %). Archivos en `kannodi-skills/data/skill_tree_rpgs/.../class_skills` y `weapon_skills`.
+- **Parapentes (2026-12-10):** clic derecho los equipa en el slot `glider` de Curios, en vez de reemplazar la pechera. Lo hacen `kubejs/server_scripts/gliders_curios.js` y su copia de cliente (local, por el `.gitignore`).
+- **Ventana de atributos de Apothic (2026-12-10):** `config/attributeslib.cfg` oculta 133 atributos. Solo quedan visibles los que se suben con nodos o equipo general: básicos de vanilla, los de los árboles de Puffish, la magia de Iron's (sin Max Mana, que ya se ve en el HUD) y los poderes de clase de Spell Power y Ranged Weapon.
 - **Combate:** Combat Roll da 12 ticks de invulnerabilidad (0.6 s).
 - **Carne podrida:** ya no da el efecto *Rotten Stink* de Born in Chaos.
 
@@ -127,5 +132,5 @@ Detalle: [bitacora-configs.md](bitacora-configs.md), fecha 2026-12-06.
 
 Estado de cada nerf según [mods.md](mods.md).
 
-- **Vanilla+ Tools:** velocidad de picado y excavado −40 % (×0.6). Aplicado con `kubejs/server_scripts/vanillaplustools-nerf.js`, sobre `PlayerEvent.BreakSpeed`. La copia en `client_scripts` queda local, porque `.gitignore` excluye esa carpeta; sin ella, la barra de picado del cliente puede verse más rápida y corregirse al terminar. **Pendiente de probar en el juego** (la prueba anterior fue antes de aplicar el script).
+- **Vanilla+ Tools:** velocidad de picado y excavado −40 % (×0.6). Aplicado con `kubejs/server_scripts/vanillaplustools-nerf.js`, sobre `PlayerEvent.BreakSpeed`. La copia en `client_scripts` queda local, porque `.gitignore` excluye esa carpeta; sin ella, la barra de picado del cliente puede verse más rápida y corregirse al terminar. El script se reescribió el 2026-12-10 con `MinecraftForge.EVENT_BUS`, porque `ForgeEvents` no existe en esta versión de KubeJS. **Pendiente de confirmar en el juego.**
 - **Artifacts:** nerf de las botas de velocidad. **Pendiente.** Ver la nota del mod en [mods.md](mods.md).
