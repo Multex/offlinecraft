@@ -1,4 +1,4 @@
-# TODO de Configuración — Offlinecraft 2026
+﻿# TODO de Configuración — Offlinecraft 2026
 
 Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **241 `.jar` en `mods/`**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
 
@@ -211,3 +211,18 @@ Cambios de esta ronda: 11 mods nuevos (Marium's Soulslike Weaponry + AttributeFi
 - [ ] **Ragdollified (`config/ragdollified-*.toml`):** `renderDistance = 150`, `explosionLaunchSpeed = 28`, `verticalLift = 0.45`, `ragdollLifetime = 800`. Probar una muerte con explosión y comprobar que las partes no desaparecen antes de tiempo.
 - [ ] **Better Blood Overlay (`config/betterbloodoverlay_1_20_1-client.toml`):** sin viñeta ni efectos de choque; `bloodOnSkinOverlay = false` y `bloodAmount = 1.1953125`.
 - [ ] **Immersive Melodies:** `mobInstrumentDropFactor = 0.1` en `config/immersive_melodies.json`.
+
+---
+
+## 8. Lote 16 — Cataclysm y mobs (2026-12-09)
+
+Añadidos **6 mods** (`241 → 247`): `L_Ender's Cataclysm 3.31`, `Lionfish API 3.0`, `Mowzie's Mobs 1.8.2`, `Saint's Dragons 0.9.88`, `Skarrier Mobs 1.1.3` y `Cataclysmic Combat 1.4.1`. Los 6 jars están en `mods/`, los 6 `.pw.toml` creados y `packwiz refresh` completado (`packwiz list` los reconoce). Registro en [bitacora-configs.md](./bitacora-configs.md).
+
+- [x] **Dependencias resueltas:** GeckoLib `4.8.6` cubre Mowzie's (`[4.4.2,)`), Saint's (`[4.8.1,)`) y Skarrier; Curios `5.14.1` presente. **No añadir Citadel**: Cataclysm 3.31 no lo declara y Mowzie's 1.8.2 tampoco.
+- [x] **Compatibilidad Lionfish/Cataclysm:** `Cursed_Bow_Model` de Cataclysm 3.31 implementa `root()`, que es lo que espera Lionfish 3.0; el crash documentado era Cataclysm 3.16 + Lionfish 3.0.
+- [x] **Skarrier:** no existe en Modrinth (404); se usa CurseForge `1566041` / file `9543936`. `packwiz curseforge add` había sobrescrito `mods/geckolib.pw.toml`; restaurado a Modrinth.
+- [x] **Arranque limpio:** verificado el 2026-12-09 (menú principal, sin `FATAL` ni `AbstractMethodError`); persistieron solo avisos preexistentes de `born_in_chaos`, `Moonlight` y `Amendments`.
+- [ ] **Cataclysm en juego:** generar/entrar a una estructura, comprobar jefes, armas y que `Cataclysmic Combat` aplica atributos con Better Combat.
+- [ ] **Mowzie's / Saint's / Skarrier:** verificar spawns, modelos y animaciones; viejos mundos pueden necesitar chunks nuevos.
+- [ ] **EntityCulling:** decidir si añadir los IDs de jefes a `entityWhitelist` en `config/entityculling.json` para evitar que desaparezcan al mirar fuera de cámara.
+- [ ] **Docs:** conteos actualizados a `247` jars (`167 Ambos`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
