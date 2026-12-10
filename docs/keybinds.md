@@ -4,8 +4,11 @@ Lista completa de las teclas del pack, generada desde el `options.txt` de la ins
 
 - **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **235 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
+- **No se cambiarán:** estas keybinds son las definitivas de Kannodi. No se reasignan ni se remapean para evitar choques; los choques de §2 se dejan como están. Si un mod nuevo añade sus propios defaults, se documentan tal cual y se respetan estas teclas.
 
-Resumen: **141 asignadas** y **94 sin asignar** (235 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
+Teclas recuperadas de la config antigua de Kannodi (snapshot `b369b87`, 18): `Enter` chat · `F8` árbol de habilidades · `G` círculo de hechizos · `I` transmisor de Sculk · `Bloq Mayús` impulso de Soul Elytra y de la aeronave · `Shift izq.` desmontar aeronave · `Z` desplegar vela (Small Ships) · `H` ascensor MTR · `P` lista de habilidades (Relics) · `T` usar habilidad (Hadean) · `Retroceso` saltar cinemática (FDLib) · `,` menú de herramienta (Create) · `X` colgante Nullnite · soulslike: `J` recoger invocaciones, `Y` transformar arma, `K` parry y `M` luz de luna.
+
+Resumen: **140 asignadas** y **95 sin asignar** (235 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
 
 ---
 
@@ -33,6 +36,7 @@ Resumen: **141 asignadas** y **94 sin asignar** (235 en total, igual que las `ke
 | `Ctrl izq.` | Correr | `key.sprint` |
 | `D` | Caminar hacia la derecha | `key.right` |
 | `E` | Abrir/Cerrar inventario | `key.inventory` |
+| `Enter` | Abrir chat | `key.chat` |
 | `Espacio` | Saltar | `key.jump` |
 | `F` | Cambiar objeto de mano | `key.swapOffhand` |
 | `F11` | Pantalla completa | `key.fullscreen` |
@@ -43,7 +47,6 @@ Resumen: **141 asignadas** y **94 sin asignar** (235 en total, igual que las `ke
 | `Q` | Soltar objeto seleccionado | `key.drop` |
 | `S` | Caminar hacia atrás | `key.back` |
 | `Shift izq.` | Agacharse | `key.sneak` |
-| `T` | Abrir chat | `key.chat` |
 | `Tab` | Lista de jugadores | `key.playerlist` |
 | `W` | Caminar hacia delante | `key.forward` |
 | `X` | Cargar barra de objetos | `key.loadToolbarActivator` |
@@ -71,15 +74,14 @@ Resumen: **141 asignadas** y **94 sin asignar** (235 en total, igual que las `ke
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `Alt izq.` | Alternar gateo (mantener) | `key.crawlondemand.toggle_crawl` |
-| `Z` | Gatear (mantener) | `key.crawlondemand.crawl` |
+| `Alt izq.` | Gatear (mantener) | `key.crawlondemand.crawl` |
 
 ### Create
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
+| `,` | Menú de la Herramienta de Enfoque | `create.keyinfo.toolmenu` |
 | `Alt izq.` | Acceder a las cajas de herramientas cercanas | `create.keyinfo.toolbelt` |
-| `Alt izq.` | Menú de la Herramienta de Enfoque | `create.keyinfo.toolmenu` |
 | `W` | Ponder: mantener sobre un ítem para ver su tutorial animado | `key.ponder.ponder` |
 
 ### Curios API
@@ -92,40 +94,40 @@ Resumen: **141 asignadas** y **94 sin asignar** (235 en total, igual que las `ke
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `B` | Impulso del Soul Elytra | `key.deeperdarker.boost` |
-| `V` | Usar el transmisor de Sculk | `key.deeperdarker.transmit` |
+| `Bloq Mayús` | Impulso del Soul Elytra | `key.deeperdarker.boost` |
+| `I` | Usar el transmisor de Sculk | `key.deeperdarker.transmit` |
 
 ### EP: Nullnite's Echo
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `Alt izq.` | Habilidad del colgante Nullnite | `key.nullnite_echo.pendant_ability` |
+| `X` | Habilidad del colgante Nullnite | `key.nullnite_echo.pendant_ability` |
 
 ### FDLib
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `J` | Saltar la cinemática actual (si está permitido) | `fdlib.key.end_cutscene` |
+| `Retroceso` | Saltar la cinemática actual (si está permitido) | `fdlib.key.end_cutscene` |
 
 ### Hadean Breathe
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `R` | Usar habilidad | `key.hadean_breathe.use_skill` |
+| `T` | Usar habilidad | `key.hadean_breathe.use_skill` |
 
 ### Immersive Aircraft
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `B` | Impulso de la aeronave | `key.immersive_aircraft.boost` |
-| `R` | Desmontar aeronave | `key.immersive_aircraft.dismount` |
+| `Bloq Mayús` | Impulso de la aeronave | `key.immersive_aircraft.boost` |
+| `Shift izq.` | Desmontar aeronave | `key.immersive_aircraft.dismount` |
 
 ### Iron's Spells 'n Spellbooks
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `Alt izq.` | Modificador de desplazamiento de la barra de Hechizos | `key.irons_spellbooks.spell_bar_modifier` |
-| `R` | Abrir Círculo de Hechizos | `key.irons_spellbooks.spell_wheel` |
+| `G` | Abrir Círculo de Hechizos | `key.irons_spellbooks.spell_wheel` |
 | `V` | Lanzar hechizo seleccionado | `key.irons_spellbooks.spellbook_cast` |
 
 ### Jade
@@ -155,17 +157,18 @@ Resumen: **141 asignadas** y **94 sin asignar** (235 en total, igual que las `ke
 | :--- | :--- | :--- |
 | `Alt der.` | Freyr Sword quieta o en guardia | `key.soulsweapons.freyr_sword_stationary` |
 | `Alt izq.` | Usar la habilidad especial del ítem | `key.soulsweapons.keybind_ability` |
-| `B` | Transformar el arma Truco | `key.soulsweapons.switch_weapon` |
-| `H` | Lunar Herald: disparar luz de luna | `key.soulsweapons.effect_shoot_moonlight` |
+| `J` | Recoger las invocaciones en el ítem | `key.soulsweapons.collect_summons_soul_reaper` |
+| `K` | Parar el golpe con el escudo (parry) | `key.soulsweapons.parry` |
+| `M` | Lunar Herald: disparar luz de luna | `key.soulsweapons.effect_shoot_moonlight` |
 | `N` | Llamar de vuelta el arma arrojada "Soulbound" | `key.soulsweapons.return_thrown_weapon` |
-| `R` | Parar el golpe con el escudo (parry) | `key.soulsweapons.parry` |
-| `V` | Recoger las invocaciones en el ítem | `key.soulsweapons.collect_summons_soul_reaper` |
+| `Y` | Transformar el arma Truco | `key.soulsweapons.switch_weapon` |
 | `Z` | Devolver la Freyr Sword a su dueño | `key.soulsweapons.return_freyr_sword` |
 
 ### Minecraft Transit Railway
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
+| `H` | Abrir Ascensor / Selección de Piso de Elevador | `key.mtr.lift_menu` |
 | `Num +` | Categoría de ciclo de depuración (Adelante) | `key.mtr.debug_cycle_positive` |
 | `Num -` | Categoría de ciclo de depuración (Atrás) | `key.mtr.debug_cycle_negative` |
 | `Num 4` | Depurar Campo 1 (Restar) | `key.mtr.debug_1_negative` |
@@ -174,7 +177,6 @@ Resumen: **141 asignadas** y **94 sin asignar** (235 en total, igual que las `ke
 | `Num 7` | Depurar Campo 1 (Añadir) | `key.mtr.debug_1_positive` |
 | `Num 8` | Depurar Campo 2 (Añadir) | `key.mtr.debug_2_positive` |
 | `Num 9` | Depurar Campo 3 (Añadir) | `key.mtr.debug_3_positive` |
-| `Z` | Abrir Ascensor / Selección de Piso de Elevador | `key.mtr.lift_menu` |
 | `←` | Alternar puertas | `key.mtr.train_toggle_doors` |
 | `↑` | Acelerar vehículo | `key.mtr.train_accelerate` |
 | `↓` | Frenar vehículo | `key.mtr.train_brake` |
@@ -202,7 +204,7 @@ Resumen: **141 asignadas** y **94 sin asignar** (235 en total, igual que las `ke
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `K` | Abrir Árbol de Habilidades | `key.puffish_skills.open` |
+| `F8` | Abrir Árbol de Habilidades | `key.puffish_skills.open` |
 
 ### Quark
 
@@ -218,7 +220,7 @@ Resumen: **141 asignadas** y **94 sin asignar** (235 en total, igual que las `ke
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `Alt izq.` | Mostrar el HUD de habilidades activas | `key.relics.ability_list` |
+| `P` | Mostrar el HUD de habilidades activas | `key.relics.ability_list` |
 | `Shift izq.` | Investigar la reliquia bajo el cursor | `key.relics.research_relic` |
 
 ### Saint's Dragons
@@ -252,7 +254,7 @@ Resumen: **141 asignadas** y **94 sin asignar** (235 en total, igual que las `ke
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `F` | Entrar al cañón | `key.smallships.cannon_barrel_enter` |
-| `R` | Desplegar vela | `key.smallships.ship_sail` |
+| `Z` | Desplegar vela | `key.smallships.ship_sail` |
 
 ### Spell Engine
 
@@ -316,24 +318,26 @@ La misma tecla hace varias cosas. Casi siempre es intencionado porque se usan en
 | Tecla | Acciones |
 | :--- | :--- |
 | `4` | Hacer una pose (flex) (Saint's Dragons)<br>Ranura 4 (Minecraft) |
-| `Alt izq.` | Acceder a las cajas de herramientas cercanas (Create)<br>Descender montado (Saint's Dragons)<br>Habilidad del colgante Nullnite (EP: Nullnite's Echo)<br>Ignorar Barra de Acceso Rápido de Hechizos (Spell Engine)<br>Menú de la Herramienta de Enfoque (Create)<br>Modificador de desplazamiento de la barra de Hechizos (Iron's Spells 'n Spellbooks)<br>Mostrar el HUD de habilidades activas (Relics)<br>Alternar gateo (mantener) (Crawl on Demand)<br>Usar la habilidad especial del ítem (Marium's Soulslike Weaponry) |
-| `B` | Abrir la mochila equipada (Backpacked)<br>Impulso de la aeronave (Immersive Aircraft)<br>Impulso del Soul Elytra (Deeper and Darker)<br>Transformar el arma Truco (Marium's Soulslike Weaponry) |
+| `Alt izq.` | Acceder a las cajas de herramientas cercanas (Create)<br>Descender montado (Saint's Dragons)<br>Gatear (mantener) (Crawl on Demand)<br>Ignorar Barra de Acceso Rápido de Hechizos (Spell Engine)<br>Modificador de desplazamiento de la barra de Hechizos (Iron's Spells 'n Spellbooks)<br>Usar la habilidad especial del ítem (Marium's Soulslike Weaponry) |
+| `Bloq Mayús` | Impulso de la aeronave (Immersive Aircraft)<br>Impulso del Soul Elytra (Deeper and Darker) |
 | `C` | Guardar barra de objetos (Minecraft)<br>Habilidad del casco (L_Ender's Cataclysm)<br>Zoom (Ok Zoomer) |
 | `Clic izq.` | Atacar/Destruir (Minecraft)<br>Entrada del minijuego de pesca (solo dentro del minijuego) (Stardew Fishing) |
 | `F` | Cambiar objeto de mano (Minecraft)<br>Entrar al cañón (Small Ships) |
-| `G` | Abrir/cerrar inventario de Curios (Curios API)<br>Cambiar pestaña de tooltip (Simply Tooltips)<br>Habilidad terciaria del dragón (Saint's Dragons) |
-| `H` | Capturar tooltip como GIF (Simply Tooltips)<br>Habilidad secundaria del dragón (Saint's Dragons)<br>Lunar Herald: disparar luz de luna (Marium's Soulslike Weaponry) |
-| `K` | Abrir Árbol de Habilidades (Pufferfish's Skills)<br>Bloqueo de rotación (Quark) |
+| `G` | Abrir Círculo de Hechizos (Iron's Spells 'n Spellbooks)<br>Abrir/cerrar inventario de Curios (Curios API)<br>Cambiar pestaña de tooltip (Simply Tooltips)<br>Habilidad terciaria del dragón (Saint's Dragons) |
+| `H` | Abrir Ascensor / Selección de Piso de Elevador (Minecraft Transit Railway)<br>Capturar tooltip como GIF (Simply Tooltips)<br>Habilidad secundaria del dragón (Saint's Dragons) |
+| `K` | Bloqueo de rotación (Quark)<br>Parar el golpe con el escudo (parry) (Marium's Soulslike Weaponry) |
 | `Num 4` | Depurar Campo 1 (Restar) (Minecraft Transit Railway)<br>Mostrar usos (Jade) |
-| `Num 5` | Depurar Campo 2 (Restar) (Minecraft Transit Railway)<br>Narrate (Jade) |
-| `Num 8` | Alas de supporter (Placebo)<br>Depurar Campo 2 (Añadir) (Minecraft Transit Railway) |
-| `Num 9` | Depurar Campo 3 (Añadir) (Minecraft Transit Railway)<br>Estelas de supporter (Placebo) |
-| `R` | Abrir Círculo de Hechizos (Iron's Spells 'n Spellbooks)<br>Dar la vuelta (Combat Roll)<br>Desmontar aeronave (Immersive Aircraft)<br>Desplegar vela (Small Ships)<br>Habilidad primaria del dragón (Saint's Dragons)<br>Parar el golpe con el escudo (parry) (Marium's Soulslike Weaponry)<br>Usar habilidad (Hadean Breathe)<br>Selector de variante (Quark) |
-| `Shift izq.` | Agacharse (Minecraft)<br>Agarrar (Carry On)<br>Investigar la reliquia bajo el cursor (Relics)<br>Mostrar detalles (Jade) |
-| `V` | Carcaj - Menú de selección de flechas (Supplementaries)<br>Habilidad de las botas (L_Ender's Cataclysm)<br>Lanzar hechizo seleccionado (Iron's Spells 'n Spellbooks)<br>Gestionar contenido de la mochila (Backpacked)<br>Recoger las invocaciones en el ítem (Marium's Soulslike Weaponry)<br>Usar el transmisor de Sculk (Deeper and Darker) |
+| `Num 5` | Depurar Campo 2 (Restar) (Minecraft Transit Railway)<br>Narrar (Jade) |
+| `Num 8` | Alas de supporter (Placebo) (Placebo)<br>Depurar Campo 2 (Añadir) (Minecraft Transit Railway) |
+| `Num 9` | Depurar Campo 3 (Añadir) (Minecraft Transit Railway)<br>Estelas de supporter (Placebo) (Placebo) |
+| `P` | Mostrar el HUD de habilidades activas (Relics)<br>Pantalla de interacciones sociales (Minecraft) |
+| `R` | Dar la vuelta (Combat Roll)<br>Habilidad primaria del dragón (Saint's Dragons)<br>Selector de variante (Quark) |
+| `Shift izq.` | Agacharse (Minecraft)<br>Agarrar (Carry On)<br>Desmontar aeronave (Immersive Aircraft)<br>Investigar la reliquia bajo el cursor (Relics)<br>Mostrar detalles (Jade) |
+| `V` | Carcaj - Menú de selección de flechas (Supplementaries)<br>Gestionar contenido de la mochila (Backpacked)<br>Habilidad de las botas (L_Ender's Cataclysm)<br>Lanzar hechizo seleccionado (Iron's Spells 'n Spellbooks) |
 | `W` | Caminar hacia delante (Minecraft)<br>Dash de las botas Semi-Living (Skarrier Mobs)<br>Ponder: mantener sobre un ítem para ver su tutorial animado (Create) |
-| `X` | Alternar ataque cuerpo a cuerpo (Saint's Dragons)<br>Cargar barra de objetos (Minecraft)<br>Habilidad del equipo de Cataclysm (L_Ender's Cataclysm) |
-| `Z` | Abrir Ascensor / Selección de Piso de Elevador (Minecraft Transit Railway)<br>Devolver la Freyr Sword a su dueño (Marium's Soulslike Weaponry)<br>Gatear (mantener) (Crawl on Demand)<br>Intercambiar barra de ítems (Quark) |
+| `X` | Alternar ataque cuerpo a cuerpo (Saint's Dragons)<br>Cargar barra de objetos (Minecraft)<br>Habilidad del colgante Nullnite (EP: Nullnite's Echo)<br>Habilidad del equipo de Cataclysm (L_Ender's Cataclysm) |
+| `Y` | Habilidad de la pechera (L_Ender's Cataclysm)<br>Transformar el arma Truco (Marium's Soulslike Weaponry) |
+| `Z` | Desplegar vela (Small Ships)<br>Devolver la Freyr Sword a su dueño (Marium's Soulslike Weaponry)<br>Intercambiar barra de ítems (Quark) |
 
 ---
 
@@ -360,6 +364,10 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 ### Cosmetic Armor Reworked (1)
 
 - Abrir inventario de armadura cosmética — `cos.key.opencosarmorinventory`
+
+### Crawl on Demand (1)
+
+- Alternar gateo (mantener) — `key.crawlondemand.toggle_crawl`
 
 ### Create (1)
 
