@@ -2,30 +2,43 @@
 # Hoy van con side = "both" (fase de pruebas: singleplayer con worldgen, estructuras y skills).
 # Para un cliente liviano solo-multiplayer, cambiarlos a side = "server":
 #   python3 scripts/refresh-index.py --apply-server-only   (revertir: --restore-both)
+mods/better-nether-map.pw.toml
 mods/chunk-sending-forge-fabric.pw.toml
 mods/climate-rivers.pw.toml
+mods/create-liquid-fuel.pw.toml
+mods/cristel-lib.pw.toml
 mods/ct-overhaul-village.pw.toml
 mods/ctov-chefs-delight-compat.pw.toml
 mods/ctov-friends-and-foes-compat.pw.toml
 mods/default-skill-trees.pw.toml
+mods/dungeons-and-taverns.pw.toml
 mods/fast-async-world-save-forge-fabric.pw.toml
+mods/formations-nether.pw.toml
+mods/formations.pw.toml
 mods/friends-and-foes-beekeeper-hut-forge.pw.toml
 mods/icterine.pw.toml
+mods/illager-warship.pw.toml
+mods/incendium.pw.toml
 mods/integrated-dungeons-arise.pw.toml
 mods/integrated-patches.pw.toml
 mods/integrated-seven-seas.pw.toml
+mods/integrated-stronghold.pw.toml
 mods/integrated-villages.pw.toml
 mods/lithostitched.pw.toml
+mods/moogs-nether-structures.pw.toml
 mods/moogs-structure-lib.pw.toml
 mods/moogs-voyager-structures.pw.toml
+mods/netherportalfix.pw.toml
 mods/noisiumed.pw.toml
 mods/radium.pw.toml
 mods/servercore.pw.toml
+mods/skinrestorer.pw.toml
 mods/smooth-chunk-save.pw.toml
 mods/structure-layout-optimizer.pw.toml
 mods/taller-trees.pw.toml
 mods/tectonic.pw.toml
 mods/terralith.pw.toml
+mods/towns-and-towers.pw.toml
 mods/villages-and-pillages.pw.toml
 mods/when-dungeons-arise-seven-seas.pw.toml
 mods/yungs-better-caves.pw.toml
@@ -38,9 +51,3 @@ mods/yungs-better-ocean-monuments.pw.toml
 mods/yungs-better-witch-huts.pw.toml
 mods/yungs-bridges.pw.toml
 mods/yungs-extras.pw.toml
-mods/skinrestorer.pw.toml
-mods/towns-and-towers.pw.toml
-mods/cristel-lib.pw.toml
-mods/dungeons-and-taverns.pw.toml
-mods/integrated-stronghold.pw.toml
-mods/illager-warship.pw.toml

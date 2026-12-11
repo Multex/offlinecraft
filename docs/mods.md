@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **245 jars** (**168 Ambos** · **35 Solo Cliente** · **42 Solo Server**; 204 Modrinth + 40 CurseForge + 1 jar propio en el repo)
+- **Instalados actualmente (`✅`):** **258 jars** (**174 Ambos** · **35 Solo Cliente** · **49 Solo Server**; 217 Modrinth + 40 CurseForge + 1 jar propio en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -70,7 +70,7 @@
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (31)
+## 4. UI / QoL / Utilidad / Transporte (33)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -105,10 +105,12 @@
 | Fireproof Boats | `1.20.1-1.0.3` | Ambos | ✅ | Barcos que no se queman en lava/fuego. Sin deps |
 | Storage Drawers | `1.20.1-12.15.1` | Ambos | ✅ | Cajones de almacenamiento. Sin deps |
 | Simple Online Radio | `9.1` | Ambos | ✅ | CurseForge (NMSRB95). Radio en bloque/ítem portátil. Sin deps. **Se conecta a `nmsrb95.com`** (comprobación de actualizaciones, lista de emisoras, favoritos y votos) |
+| NetherPortalFix | `13.0.1` | Solo Server | ✅ | Lote Nether — Modrinth — arregla los destinos de retorno al usar portales del Nether; usa `Balm` ✅ ya instalado; en `scripts/server-only-mods.txt` |
+| Better Nether Map | `1.2-1.20.1` | Solo Server | ✅ | Lote Nether — Modrinth — mapas legibles en el Nether y dimensiones tipo cueva; en `scripts/server-only-mods.txt` |
 
 ---
 
-## 5. Tech / Construcción / Decoración (13)
+## 5. Tech / Construcción / Decoración (14)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -125,10 +127,11 @@
 | Wicked Paintings | `2.0.0+1.20.1` | Ambos | ✅ | Fork propio en el repo (`mods/WickedPaintings-forge-2.0.0+1.20.1.jar`, con soporte para GIFs animados); dep: `Architectury >= 9.2.14` ✅ |
 | MineVegas Casino | `1.1.4` | Ambos | ✅ | CurseForge (byMehd, MIT con atribución). Blackjack, póker, ruleta, tragaperras y más; apuestas con lingotes/diamantes/esmeraldas. `modId = roulettecasino`. Sin deps (solo Forge `>= 47.1.60`) |
 | Pool Table | `1.8.1` | Ambos | ✅ | CurseForge (FunkyMonkey95, MIT). Mesa de billar 3x5 para dos jugadores con física de bolas y reglas de 8-ball. Sin deps |
+| Create: Liquid Fuel | `2.2.0-1.20.1` | Solo Server | ✅ | Lote Nether — Modrinth — combustible líquido (lava, etc.) para los Blaze Burners de `Create`; en `scripts/server-only-mods.txt` |
 
 ---
 
-## 6. Comida / Agricultura / Pesca (9)
+## 6. Comida / Agricultura / Pesca (10)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -141,10 +144,11 @@
 | Display Delight | `1.7.0` | Ambos | ✅ | Dep: `Farmer's Delight` — variante normal instalada |
 | Brewin' and Chewin' | `1.20.1-3.2.1` | Ambos | ✅ | Dep: `Farmer's Delight` ✅ — barriles, bebidas y quesos |
 | Stardew Fishing | `3.9` | Ambos | ✅ | Lote 11 — CurseForge, sin deps — minijuego de pesca estilo *Stardew Valley* (integración opcional con *Aquaculture*, *Tide*, *Quality Food* y *Nether Depths Upgrade* si están) |
+| Nether Depths Upgrade | `3.1.5` | Ambos | ✅ | Lote Nether — Modrinth — peces/fauna de lava, pesca en lava, encantamientos y pociones para mares de lava |
 
 ---
 
-## 7. Combate / Equipamiento / Accesorios (25)
+## 7. Combate / Equipamiento / Accesorios (26)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -173,6 +177,7 @@
 | Too Many Bows | `4.2.3` | Ambos | ✅ | Arcos y ballestas nuevas. Deps: `Curios` ✅ (`[5.7.0+1.20.1,)`), `Architectury` ✅ |
 | Shield Expansion | `1.3.7` | Ambos | ✅ | Escudos nuevos. Deps **opcionales**: `Cloth Config`, `Better Combat`, `Savage & Ravage`, `Mining Master` |
 | Aquamirae | `7.1.14` (beta) | Ambos | ✅ | Armas/aventura. Deps: `Fragmentum` ✅ (`[5.0.0,)`), `Geckolib` ✅ (`[4.8.0,)`) |
+| Distracting Trims | `2.0.5` | Ambos | ✅ | Lote Nether — Modrinth — las armaduras con trim de oro calman a los piglins. Sin deps |
 
 ---
 
@@ -198,7 +203,7 @@
 
 ---
 
-## 9. Mobs / Raids / Dificultad / Eventos (25)
+## 9. Mobs / Raids / Dificultad / Eventos (27)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -226,11 +231,13 @@
 | Goblin Traders | `1.11.5` | Ambos | ✅ | CurseForge (MrCrayfish, MIT). Goblins comerciantes. Deps: `Framework` ✅ (`[0.6.13,)`); opcionales `Catalogue` y `Configured` no instalados |
 | L_Ender's Cataclysm | `3.31` | Ambos | ✅ | Modrinth/CurseForge (`551586`) — jefes, mazmorras y armas; `mods.toml` exige `lionfishapi [3.0,)` y Forge `[36.0.42,)`; sin Citadel. Curios API ya instalado (la página CF lo lista) |
 | Mowzie's Mobs | `1.8.2` | Ambos | ✅ | Modrinth — jefes clásicos; Dep: `GeckoLib` ✅ (`[4.4.2,)`). Sin Citadel en esta versión |
+| Bosses of Mass Destruction | `1.1.2` | Ambos | ✅ | Lote Nether — Modrinth (build Forge) — Nether Gauntlet + Night Lich, Obsidilith y Void Blossom; dep: `CERBON's API 1.1.0` ✅ |
 | Skarrier Mobs | `1.1.3-forge-1.20.1` | Ambos | ✅ | CurseForge (`1566041`, file `9543936`) — mobs hostiles estilo MCreator; `GeckoLib` declarado opcional pero presente (`4.8.6`). No está en Modrinth **Desde 2026-12-10 solo genera el Tunnel Gore:** el datapack `kannodi-mobs` anula sus 30 `biome_modifier` y el círculo de golems; quedan las guaridas y túneles del Tunnel Gore. |
+| Piglin Proliferation | `1.20.1-1.2.8` | Ambos | ✅ | Lote Nether — Modrinth — variantes de piglins (Alchemist, Traveler) y mejoras a los piglins zombificados. Sin deps |
 
 ---
 
-## 10. Dimensión / Biomas / Progresión del End (9)
+## 10. Dimensión / Biomas / Progresión del End (10)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -239,6 +246,7 @@
 | End Remastered | `5.3.3-R-1.20.1` | Ambos | ✅ | 12 ojos para el End — probar interacción con `Lootr` e `Integrated Stronghold` (marcos antiguos vía datapack `offlinecraft-endrem`) |
 | Regions Unexplored | `F-0.5.6+1.20.1` | Ambos | ✅ | Dep: `TerraBlender` ✅ — +70 biomas con bloques propios; balanceado con `Terralith` y `Tectonic` en `terrablender.toml` ✅ |
 | Jaden's Nether Expansion | `2.3.5` | Ambos | ✅ | Dep: `Elysium API` ✅ — revisar peso del Nether junto a `Regions Unexplored` |
+| Incendium | `5.3.5` | Solo Server | ✅ | Lote Nether — Modrinth — overhaul de biomas, terreno (altura 192) y estructuras del Nether; en `scripts/server-only-mods.txt` |
 | End's Phantasm | `1.4-forge` | Ambos | ✅ | Sin deps — `general.dragon_fight.obsidian_tower.beautify = true` (valor por defecto, 2026-12-07; estaba en `false` solo por `YUNG's Better End Island`, ya quitado) |
 | Ender Trigon | `1.20.1-1.1` | Ambos | ✅ | Lote 7 — Modrinth — dragón de 3 cabezas con ataques nuevos (carga con fuego, atrapar, embestida que rompe bloques, huevos de dragones bebé domesticables); revisado en el jar: trae `CrackersLib 0.3.2.1` embebida (JarJar), sin otras deps. Mixins sobre el dragón sin choque: ModernFix inyecta en `render`/`aiStep` y Trigon solo reemplaza la geometría del modelo y empuje/montura; Phantasm y Amendments tocan `DragonFireball` sin `@Overwrite`. Sin `YUNG's Better End Island` en el pack: la isla principal es la vanilla, con las torres de `End's Phantasm`. Vida del dragón en 450 por el datapack `kannodi-mobs` |
 | Nullnite's Echo | `1.1-forge` | Ambos | ✅ | Deps: `End's Phantasm` ✅, `playerAnimator` ✅ — addon pequeño de `End's Phantasm` |
@@ -246,7 +254,7 @@
 
 ---
 
-## 11. Worldgen / Estructuras (30)
+## 11. Worldgen / Estructuras (33)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -278,14 +286,17 @@
 | CTOV – Chef's Delight Compat | `2.0` | Solo Server | ✅ | Compat aldeas CTOV + `Chef's Delight` |
 | CTOV – Friends & Foes Compat | `2.0` | Solo Server | ✅ | Compat aldeas CTOV + `Friends & Foes` |
 | MVS - Moog's Voyager Structures | `5.2.0` | Solo Server | ✅ | Dep: `Moog's Structure Lib` ✅ — si `/locate` muestra exceso, bajar aparte su Config Pack (datapack) |
+| MNS - Moog's Nether Structures | `3.1.0` | Solo Server | ✅ | Lote Nether — Modrinth — estructuras vanilla-plus del Nether; dep: `Moog's Structure Lib` ✅; en `scripts/server-only-mods.txt` |
+| Bygone Nether | `1.3.2` | Ambos | ✅ | Lote Nether — Modrinth — estructuras únicas por bioma del Nether y mobs temáticos |
 | Dungeon Now Loading | `2.2` | Ambos | ✅ | Sin deps — espaciado 64–80 chunks, compat `Lootr`; vigilar jefes con `Majrusz` y `toggle_destructive_blocks` |
 | Integrated Villages | `1.4.0+1.20.1-forge` | Solo Server | ✅ | Lote 7 — Deps: `Integrated API` ✅, `Create` ✅, `Supplementaries` ✅ — aldeas nuevas propias (no reemplaza las de `CTOV`, se suman al tag `#minecraft:village`); medir densidad con `/locate` |
+| Formations Nether | `1.0.5` | Solo Server | ✅ | Lote Nether — Modrinth — estructuras y ruinas adicionales para el Nether; dep: `Formations 1.0.4` ✅; en `scripts/server-only-mods.txt` |
 
 ---
 
 ## 12. Librerías / APIs y dependencias
 
-### Instaladas actualmente (55)
+### Instaladas actualmente (57)
 | Mod | Versión 1.20.1 | Lado | Estado | Usado por |
 | :--- | :--- | :--- | :--- | :--- |
 | Collective | `8.88` | Ambos | ✅ | `Villager Names` |
@@ -343,6 +354,8 @@
 | FDLib | `1.0.9-1.20.1` | Ambos | ✅ | `Raids: Enhanced` (Lote 7) |
 | Fragmentum | `5.6.0` | Ambos | ✅ | Dep de `Aquamirae` (`[5.0.0,)`) |
 | Lionfish API | `3.0` | Ambos | ✅ | Dep de `L_Ender's Cataclysm 3.31`; API de animación/modelos. Verificado que `Cursed_Bow_Model` implementa `root()` (sin el `AbstractMethodError` de Cataclysm 3.16 + Lionfish 3.0) |
+| CERBON's API | `1.1.0` | Ambos | ✅ | Lote Nether — dep de `Bosses of Mass Destruction 1.1.2` |
+| Formations (Structure Library) | `1.0.4` | Solo Server | ✅ | Lote Nether — Modrinth — librería de estructuras, requerida por `Formations Nether 1.0.5`; en `scripts/server-only-mods.txt` |
 
 *(No hay dependencias obligatorias faltantes.)*
 

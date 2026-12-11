@@ -1,0 +1,13 @@
+name = "Distracting Trims"
+filename = "DistractingTrims-Forge-1.20.1-2.0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xQU6E1ee/versions/K6YvoEmD/DistractingTrims-Forge-1.20.1-2.0.5.jar"
+hash-format = "sha512"
+hash = "fc51b52f2b37610ba10a4d81d20de6f930fbd9c3134c1a3b75bb86c84113059c33ba28450458b70efb236cb4d3b6cc90c92af7764adead3de52269c9ec863e9e"
+
+[update]
+[update.modrinth]
+mod-id = "xQU6E1ee"
+version = "K6YvoEmD"

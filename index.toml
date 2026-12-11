@@ -807,7 +807,7 @@ hash = "a3123e6e2ccc24ec194d012d8705caf550c6c1fd8aa4177b9ca8f9fcaa822d33"
 
 [[files]]
 file = "config/regions_unexplored/ru-common.toml"
-hash = "88600dde2d44a3368c7601e7a7722a726151ccd46cff22791557f7cc85c81770"
+hash = "8a65df919254c9bf07d173a15d77aa6f348fed9a2336ee9894aab7d14d8a3939"
 
 [[files]]
 file = "config/regions_unexplored/ru-primary-region.toml"
@@ -1522,6 +1522,11 @@ hash = "52b4f29eb4a4392ef085617292842dc9fc84d86c318da5ce470b24eab77f6bdc"
 metafile = true
 
 [[files]]
+file = "mods/better-nether-map.pw.toml"
+hash = "eab3bde12ebbd1f0f30cc613057a5530d0619e7bf4f83d03c0799d8ac2181706"
+metafile = true
+
+[[files]]
 file = "mods/better-third-person.pw.toml"
 hash = "58396d4cd2dee0f75cf56def0ab301021b6e09a83bd2564212152f0a73433568"
 metafile = true
@@ -1537,8 +1542,18 @@ hash = "f908d8ee3c83f1c9ec7a5f7170b750fa2834203beaf5226bf4116458e14b9f44"
 metafile = true
 
 [[files]]
+file = "mods/bosses-of-mass-destruction.pw.toml"
+hash = "a748351943c09e8cb6e90e56b7419c9420d76072c822a2c8c7b0f7f6f636648c"
+metafile = true
+
+[[files]]
 file = "mods/brewin-and-chewin.pw.toml"
 hash = "d47b75b30e711de67e9de2ce05fd5979a89e5aacb5c0fd036c6f9466b1da2665"
+metafile = true
+
+[[files]]
+file = "mods/bygone-nether.pw.toml"
+hash = "d706f608a7387e3f3d47d71995f543cd32a52894cdbd5f65d0a0295050ca61a5"
 metafile = true
 
 [[files]]
@@ -1554,6 +1569,11 @@ metafile = true
 [[files]]
 file = "mods/cave-dust.pw.toml"
 hash = "8cecef107bc478f399553ef1b20882dcf89ad3dc0aadfef6c4a554ed5b015b9d"
+metafile = true
+
+[[files]]
+file = "mods/cerbons-api.pw.toml"
+hash = "b04f3690005952fb2f0d93b742a00d4b25547cbb4e2975aaca89fb0af58a9539"
 metafile = true
 
 [[files]]
@@ -1629,6 +1649,11 @@ metafile = true
 [[files]]
 file = "mods/crawl-on-demand.pw.toml"
 hash = "ebf76818ec22cdd76490b36ae803f01af2d8bfc7db4fa993b40e2b49a4a350b3"
+metafile = true
+
+[[files]]
+file = "mods/create-liquid-fuel.pw.toml"
+hash = "2d40b50d23ed5159c55c3cb046f751eb5d53a1cd5031a2148a09e2721ccced00"
 metafile = true
 
 [[files]]
@@ -1724,6 +1749,11 @@ metafile = true
 [[files]]
 file = "mods/display-delight.pw.toml"
 hash = "08cca16ea52017b3ad47ac0e9e8e35dedc2e873107ab36f0cb130199609ad5ff"
+metafile = true
+
+[[files]]
+file = "mods/distracting-trims.pw.toml"
+hash = "a784ec5e42d0641f0ff00557b28781ab682f279876ff1a114be501532587cbcc"
 metafile = true
 
 [[files]]
@@ -1872,6 +1902,16 @@ hash = "9b76695752efbca983f1ae2becf02dc3fca11d5e01dfc6d460606bfcfee07a08"
 metafile = true
 
 [[files]]
+file = "mods/formations-nether.pw.toml"
+hash = "795f530b4ccfefeb9d3235314d7ddf8bef48aa39f757f542dd66685fea53ad96"
+metafile = true
+
+[[files]]
+file = "mods/formations.pw.toml"
+hash = "35e7c47aac032be7537416d21cad6ff9504ec39db300a8a687a7ec2a59c2dd68"
+metafile = true
+
+[[files]]
 file = "mods/fragmentum.pw.toml"
 hash = "30fdfebd69586a1ccad63720bf885341977de93b75624088175e3006dcf0950b"
 metafile = true
@@ -1974,6 +2014,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-pillagers.pw.toml"
 hash = "24994880c2e8d035423673a9bbef3b517048150208f5998c0599908daaedfb22"
+metafile = true
+
+[[files]]
+file = "mods/incendium.pw.toml"
+hash = "0f83be0761e0014686517c20f2850242152dd7a26e87088d869028bc40a8a125"
 metafile = true
 
 [[files]]
@@ -2147,6 +2192,11 @@ hash = "e67b43824f485b624ab18d922f87678b31cd09039bb35846f265c9a139033565"
 metafile = true
 
 [[files]]
+file = "mods/moogs-nether-structures.pw.toml"
+hash = "78c2742da9600fca2b6051310267415caf37b368329a66d908391e9c4daac514"
+metafile = true
+
+[[files]]
 file = "mods/moogs-structure-lib.pw.toml"
 hash = "4982b26bb0dd0863d9480f1b8f39b8b4fd196c625c2abee0f856aee83d5cbeb2"
 metafile = true
@@ -2177,8 +2227,18 @@ hash = "d8bade3bf5ab82d9b3f185bff6c5630cfa4319f331c12d0b6ee226d65eb8b345"
 metafile = true
 
 [[files]]
+file = "mods/nether-depths-upgrade.pw.toml"
+hash = "a94d2977cef31fe7eaa03e835d93a0e32786018bd0d4581bf44eb5b440ee8ada"
+metafile = true
+
+[[files]]
 file = "mods/netherite_tweaks.pw.toml"
 hash = "5ac80e7670977aa838b57ad8cc77e38317349410219d2f1b39f70c78c3fcddb2"
+metafile = true
+
+[[files]]
+file = "mods/netherportalfix.pw.toml"
+hash = "e9e7e6a1b2f05f2451e9d4072135147bcd1814a180dc15137ea4c15f65241093"
 metafile = true
 
 [[files]]
@@ -2234,6 +2294,11 @@ metafile = true
 [[files]]
 file = "mods/paladins-and-priests.pw.toml"
 hash = "e8ff1d3393434e3dea17b8cc8ef5f155365f89dd67ac653e09ec27445734f426"
+metafile = true
+
+[[files]]
+file = "mods/piglin-proliferation.pw.toml"
+hash = "57f32183698c58fb9ad06b68d0486c305dc71fa3b2782678bb05d9f4892b4516"
 metafile = true
 
 [[files]]
