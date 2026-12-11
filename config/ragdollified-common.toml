@@ -2,7 +2,7 @@
 ["Ragdoll Settings"]
 	#How long ragdolls last before despawning, in ticks.
 	#Range: 20 ~ 12000
-	ragdollLifetime = 800
+	ragdollLifetime = 500
 	#Maximum ragdolls that can exist at once; the oldest is removed past this.
 	#Raise it if your hardware can handle more (watch physics= in the perf log).
 	#Range: 1 ~ 1000
@@ -265,7 +265,7 @@
 	#How quickly ragdolls lose spin. 0 = never, 1 = stop almost instantly.
 	#Higher means bodies stop tumbling sooner; too high makes hits barely turn them.
 	#Range: 0.0 ~ 1.0
-	angularDamping = 0.15
+	angularDamping = 0.10
 	#Air drag split between body parts by shape, so light limbs trail behind the torso while
 	#falling. 0 = same drag for every part, 1 = realistic, 2 = exaggerated. Fall speed is
 	#unchanged. Above ~2.5 bodies start to look like they're coming apart.
