@@ -51,11 +51,6 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "saintsdragons": {
-    "egg_timer": true,
-    "draconic_crucible_timer": true,
-    "dragon_info": true
-  },
   "supplementaries": {
     "hat_stand": true
   },

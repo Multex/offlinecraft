@@ -25,6 +25,22 @@ file = "config/advancednetherite-common.toml"
 hash = "a1a025996c8e64ac5e98fbde4540e88f60688be0e48176a1e3988d0eebb29313"
 
 [[files]]
+file = "config/aether-client.toml"
+hash = "aac882ba031f5627300230933352c862b12f3fd5e8bd5f5a02f0372e8b1ea2b3"
+
+[[files]]
+file = "config/aether-common.toml"
+hash = "bcdf908d816c47f1ab7efa4420833146841dbeca69350ceaee3e8b03670d5640"
+
+[[files]]
+file = "config/aether/aether_customizations.txt"
+hash = "113f7dfc56b7b2efdc782e45356c87c47174bb76dc34dcef24ca2ec32c7908e1"
+
+[[files]]
+file = "config/aether/sun_altar_whitelist.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
 file = "config/amendments-client.toml"
 hash = "5c15a095035ddcf18432043d3881197eb97063632bbc8593dafd96a654e6fd5c"
 
@@ -42,7 +58,7 @@ hash = "4b5fdae043b341c394860bba3292fb804f8773629e9c4bd0c5924eedb050edb9"
 
 [[files]]
 file = "config/archers/equipment.json"
-hash = "8acbc6fa1a5c9275289030835ebcd91b843ad08a3674357fd2337aecb5500e71"
+hash = "5d19f982bfce64f7164aabea969f0cfffe789cf229b4945fbad17fe17c773642"
 
 [[files]]
 file = "config/archers/summoned_entities.json"
@@ -66,11 +82,11 @@ hash = "736bec8c910558091bb749ac7adb013822a253a02f1f70637eb193952768d2b1"
 
 [[files]]
 file = "config/attributefix.json"
-hash = "434a6ba6b5f8d02defad07d53c3f5920d86149cd4ae61177f138fa6a080b8270"
+hash = "8232bc3efa393bc895256e02bc4896513f2e4ed84443efd9ab18e08a8bca8e2f"
 
 [[files]]
 file = "config/attributeslib.cfg"
-hash = "8dd08fcb8e7add1e2d089b1218654fb5c2881215fa164a6c212654d14badaa5e"
+hash = "86386dc992cf815e009d51dd1db0dd79efae59fcf631880ea3be6ef86f8d3253"
 
 [[files]]
 file = "config/audioImprovementsConfig.json"
@@ -96,10 +112,6 @@ hash = "30ee5d915f3346661e5773db1db286045bdf018d28854e0c3c4fc88232be0722"
 [[files]]
 file = "config/betteradvancements-client.toml"
 hash = "7a5947afb4d1d12074e93baa1a0a66e56c04062f91ae3609887c8683d6be3071"
-
-[[files]]
-file = "config/betterbloodoverlay_1_20_1-client.toml"
-hash = "bf43124cd9225e85d1729b7e342dca7d6ded49cf05f3a8a15b548deeec00abb1"
 
 [[files]]
 file = "config/bettercaves/README.txt"
@@ -203,7 +215,15 @@ hash = "099145bca17d3a362f8c5078438c29a14db444ee354757d42aff232094e8a10c"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "cde1235cef52d174b98aa6a44389e641ff931565ae857c80efa865b9703e5bcf"
+hash = "278b8ffeb5e7fc6debea1db4db34c0b8957a6d9caa09826319c1d33814966042"
+
+[[files]]
+file = "config/cataclysm-client.toml"
+hash = "a5c2b44bc7f39dc19c25b45a50e17bbec0e03ccc8ff79f39daef00cfac43f9a5"
+
+[[files]]
+file = "config/cataclysm-common.toml"
+hash = "a59a4c9fca43b7e46a3ad90878670f7e62c5a8e7f2a7213d674b26ef9653558d"
 
 [[files]]
 file = "config/cavedust.toml"
@@ -290,6 +310,10 @@ hash = "244186038e292563fcfc0c19c5d12d44189c108ea3c35d578281b5ecf27b445d"
 [[files]]
 file = "config/cullleaves.json"
 hash = "6596cbe9453cc9cf69b4addfb02fe9d1501ffc9254ac047d9cd7a23bc6ce7dcc"
+
+[[files]]
+file = "config/cumulus_menus-client.toml"
+hash = "8c8b694f865f17baa2b856b538da1c58b50432e300f0ac5d73eff62412eab5d3"
 
 [[files]]
 file = "config/cupboard.json"
@@ -446,6 +470,10 @@ file = "config/ferritecore-mixin.toml"
 hash = "e3ca99e0f233e3bcf8b6762a85b1139f716bf96644318fe9cb022c270461b287"
 
 [[files]]
+file = "config/fireproofboats-client.toml"
+hash = "ac1279f97340119735215a22187f9544e5d59bdbf8011f11ce93b537bc76218b"
+
+[[files]]
 file = "config/flywheel-client.toml"
 hash = "9dbbbbf8a27341be108f0fa8b557caa1d18a7c7bdc6584ba623bb8358cbfd407"
 
@@ -464,6 +492,10 @@ hash = "c9517fc0bbf4c4052db7689755ea94bef982dff968d59ab23f3b0c7212106b2d"
 [[files]]
 file = "config/fzzy_config/keybinds.toml"
 hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
+
+[[files]]
+file = "config/goblintraders-entities.toml"
+hash = "0e2f2658fed2aa986b36c766204e5f97d3f27a53ca81f31a09c7aeade7b45472"
 
 [[files]]
 file = "config/hadean_breathe-common.toml"
@@ -536,11 +568,11 @@ hash = "d6deb1c5b85c80369b539e022e75a91854594b4f6457b9697f3aa1251d43a5f4"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "f51aab1637d5d94bd79afed8ff9e55649801d1210feb6411381c6a432e5a2d60"
+hash = "2302ece3a2da3d30de4103f60ecc1bcf9e3a28dc336c7204d8914ca69a749279"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "038655ed2171b625eb7b01568259475ce9af6e423c33b700079fc7cb9b7dc06b"
+hash = "3d27a3a32d386d91ffb8c56e7e048393b7420d521334eb29171f48ef0e4eb985"
 
 [[files]]
 file = "config/jei/blacklist.json"
@@ -564,15 +596,20 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "f3355f6262f2456886c15f532efa6961b2236df8e9ca679f1b04fb084f693c8c"
+hash = "e699441ff57baedcb9a827c0e86666e4223048f45ac0d027480f11e86189d680"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
 hash = "8657537a27c2baa882c8074daa02dbf9821e56eb57156b0641277e91eecb6acd"
 
 [[files]]
+file = "config/jei/client/jei-client.ini"
+hash = "365db7e6a63c496b550a21be21bbe9d7e598ab232c0462d8ed4500c95b61320a"
+preserve = true
+
+[[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "4deae0bc0209a218cf7e213d53f5d2365c37431c0dfeca623e88aeebbcb9b14e"
+hash = "ddbf1bec95299880e70061c93e674d080c6b0590974c522b5603602a11a93390"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -608,7 +645,7 @@ hash = "cb33d48e8c3d60d977d6957a29baad2b219b447cdf2c7bcb3f9cb93961df4c50"
 
 [[files]]
 file = "config/majruszsdifficulty.json"
-hash = "2137e4d0f344237f2cbd26d4eeaa86ae27e5e36839e0da2d6bfaae8aac216477"
+hash = "51530b9b1443a9ea921fd6640f66ee0a4a3b2db01dba36e2c3542171c4428e01"
 
 [[files]]
 file = "config/matlib/matlib.properties"
@@ -632,7 +669,7 @@ hash = "d40a0510a5eaf56e3c48e881348d7d826c5a1f61aa29b69cf0fc33dd96d6fdcd"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "c8684e7ea8122fe0a24ba70eccecfd57947a7c426efff28f5fd66160f2fd6859"
+hash = "74368646007f826a2a77e862a2b4a984a7105d0533fca8e1aa7e99c67805831c"
 
 [[files]]
 file = "config/moogs_structures.json"
@@ -645,6 +682,14 @@ hash = "f85ad76e43a673255d83bb837a72389a5a593877a04ce037a6c0c1d6c52fc898"
 [[files]]
 file = "config/moonlight-common.toml"
 hash = "5908907a17f4cb15978ab4611ec13fc7c6841483f0c645c2774507c628aad1ab"
+
+[[files]]
+file = "config/mowziesmobs-client.toml"
+hash = "0d0fde65203e5b0a005a62d118623bab1ee2133b60cd4f4db20c20a2e8b9a0e7"
+
+[[files]]
+file = "config/mowziesmobs-common.toml"
+hash = "e42b0834c14fe11a09d0e330daed8c35090fdf9de864b4e06bb13ccd155b7d06"
 
 [[files]]
 file = "config/mtr.json"
@@ -675,6 +720,14 @@ file = "config/nyfsspiders.toml"
 hash = "d3677ed2cee0a1837f12ce661727a7b2eeda9eaad2ff6c5e398ae95b477165a4"
 
 [[files]]
+file = "config/obscuria/aquamirae-client.toml"
+hash = "a6e9bc504da8b39e79925ac9ca3906d2d1f4c0f19e5cfb0c134e99362e23818e"
+
+[[files]]
+file = "config/obscuria/aquamirae-common.toml"
+hash = "63f5922e7604af921cb7765600be3d089f7b6604772211528b778bc8d36edd63"
+
+[[files]]
 file = "config/ok_zoomer/config.json5"
 hash = "77ad8c63a215bfec82bb2402d808fa02086ce7b9a500a7fb2fe2792dc68d5e67"
 preserve = true
@@ -689,11 +742,11 @@ hash = "5a0edce0b4ada345fd38de01f61e677a1e70f522ba68690f7b46008ab73189b7"
 
 [[files]]
 file = "config/paladins/equipment_v2.json"
-hash = "3fe3d6200361a416923e76fc567efc0685c5282c957bb0604fff95f09da41031"
+hash = "436872897563ab767192fd5e2008ffa2c5e90395c9fa7880818782f810cf6173"
 
 [[files]]
 file = "config/paladins/shields.json"
-hash = "cadfa084adbe65323bb4eb7a25857ee3b5d1d4316d1fafd3e52f2dfaa33fe83f"
+hash = "1a17008dd096b4fa0555bccb638b10055885a7ad98a6a7beb70c71bfadd54f0f"
 
 [[files]]
 file = "config/paladins/summoned_entities.json"
@@ -716,6 +769,10 @@ file = "config/ponder-client.toml"
 hash = "7508f3f5ceed80c7c606d01ee2dc93e2c72a8afa199ccb691fc5225c894d5bbd"
 
 [[files]]
+file = "config/pooltable-client.toml"
+hash = "f73f959d4a61116a1b46a7784fdba4acb7cb856e5c38b6fb40eba0d7d73ce1e4"
+
+[[files]]
 file = "config/presencefootsteps/userconfig.json"
 hash = "8cf6192eda81b3a27737440cfdedc05c40a8c1b552583114c1aa6fb2673ca907"
 preserve = true
@@ -734,15 +791,15 @@ hash = "32c32a093968ce16463cccccb39e454ec99085ef8b4c61cabfca5d3911d8bed9"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "f2ddd3f0123871c223162ea6e7f4b6e4c8fd744977274bbeb815a0074fbc0254"
+hash = "761f72597b9e3a07d77598c3d655b4a1cea09edbf7cec57f52756673fce32e6a"
 
 [[files]]
 file = "config/ragdollified-client.toml"
-hash = "a4c8cefa982c2999f71592bf538d925a31f598301d8bf2345a2132538df9c7a7"
+hash = "e6fc1a9331fe77bd60135994707bb802e4395202c51ab1955eb4739f6ba43429"
 
 [[files]]
 file = "config/ragdollified-common.toml"
-hash = "4d7f434e6273fc6b39cf0561f31fb0f0edcb4af9238fcea3957275f58938491e"
+hash = "eed5c7fa17a36419135820242f4064d32d7582fdef6439d86d99790f6bfc59cc"
 
 [[files]]
 file = "config/raided-common.toml"
@@ -786,7 +843,7 @@ hash = "1fd6eef19ca8b0a97f15588f17f7f6b8b159114cc255cd4c7161f46f6d01ba39"
 
 [[files]]
 file = "config/rogues/equipment_v3.json"
-hash = "3b4a3a0e615dfa3e07baabb32afddf38526550c7d0bfbe1d3428b7d53f336b92"
+hash = "06a0f6c983ba4729bbe07bb491f7af0788995699a6b85082906ab8c581dbecf9"
 
 [[files]]
 file = "config/rogues/tweaks.json"
@@ -835,6 +892,10 @@ hash = "d9d37a9c19cd389e74fe0d14227b84671fd4136861c7b8dbff31dcf98ceeb77d"
 [[files]]
 file = "config/servercore/optimizations.yml"
 hash = "299965ce464b4c0bb4a79dfd2dba2cdfd63f3360628b0d5b0d3b3988003f4f0d"
+
+[[files]]
+file = "config/shieldexp-common.json"
+hash = "bd13a380afc950c545e8421fb81caae575645e85d354ec0368deedb4df72e2a5"
 
 [[files]]
 file = "config/simpleonlineradio-client.json"
@@ -927,7 +988,7 @@ preserve = true
 
 [[files]]
 file = "config/spell_engine/client.json5"
-hash = "cbbe02482b857f1d1c460649a935a6232ce6ad17680f52949330e4a3036eaf9d"
+hash = "d782b84754eeb64d6cfda6a660b312dab24df6ac6acd76b77a4de1e99e83a492"
 
 [[files]]
 file = "config/spell_engine/elemental_weaknesses.json"
@@ -964,6 +1025,14 @@ hash = "e9be824f9a870abc43b91392273980278dac502054256f9eaf6f5da877192eeb"
 [[files]]
 file = "config/stardew_fishing-client.toml"
 hash = "77c7abb6da5274ebb9503001729b4c43c074e937e333a355b4f5b06308de3280"
+
+[[files]]
+file = "config/storagedrawers-client.toml"
+hash = "5281de138529e2f84fb537c78dd5b12907cdb95b8e3b13d006d16284fa082005"
+
+[[files]]
+file = "config/storagedrawers-common.v2.toml"
+hash = "8117dc9f645bd483b27c0004800ab6927ebf3a663bc06da6bd280e3030bfe069"
 
 [[files]]
 file = "config/streamsreflowing-client.properties"
@@ -1091,6 +1160,150 @@ file = "config/terrablender.toml"
 hash = "3dbd4b56d55c8bdcac882974d99e25406e1500bd082b5881672fcf0783296a7f"
 
 [[files]]
+file = "config/too_many_bows.json"
+hash = "7e6d7045f6321a85a6ff8588ac966a7d4552a2717e369e0af49e8c897ab87fc4"
+
+[[files]]
+file = "config/too_many_bows/bows/aethers_call.json"
+hash = "78a72668a2416fbf5021f371f41ea51737677166ba3bcff6ccafb0865b034bd9"
+
+[[files]]
+file = "config/too_many_bows/bows/all_accessories.json"
+hash = "b9f06920700ee50d351a5dcef386bd0eb2fb34504db3d7339040a5edb4234084"
+
+[[files]]
+file = "config/too_many_bows/bows/ancient_sage_bow.json"
+hash = "1ab6ec73c5bc3e6ef47ef4e9fffe7b8b7fe3458058a7e70d775b9ed50c2d3af1"
+
+[[files]]
+file = "config/too_many_bows/bows/arc_heavens.json"
+hash = "b57d8fe143b9beb8a9b145e2fc06d6814a02077e9f0753a6c34cc86bbc930262"
+
+[[files]]
+file = "config/too_many_bows/bows/arcane_bow.json"
+hash = "3ce7727c25bd7b495f54a33ab615fc34a3b9b948ee55d348e36a17eb5be10756"
+
+[[files]]
+file = "config/too_many_bows/bows/astral_bound.json"
+hash = "ce5782ec5973dd3e8fafb89f23027287dbc2765648abf42c22b1ccdfb3988587"
+
+[[files]]
+file = "config/too_many_bows/bows/auroras_grace.json"
+hash = "970a84d7368c4e531e892a8ca52afe4b87cc8762c24f7fe55a6eb6b5665100a0"
+
+[[files]]
+file = "config/too_many_bows/bows/burnt_relic.json"
+hash = "c8919ececa9347cc352cc50822a0f461e0fc3114d5a02913f11e1dbd30d152b5"
+
+[[files]]
+file = "config/too_many_bows/bows/crimson_nexus.json"
+hash = "5f15cbca8d47b25b90845dfe3c90f9ad9af3bd890836881a746c467d00cbd1d1"
+
+[[files]]
+file = "config/too_many_bows/bows/cyroheart_bow.json"
+hash = "3e02f4acf2398f0b2843f2729d4670bae1d231bd4502da27263f7987fdfc2414"
+
+[[files]]
+file = "config/too_many_bows/bows/dark_bow.json"
+hash = "28ea1042e5bf9295ac5000044e3066bdde16655118e4943a4a99c9c3018c4f5c"
+
+[[files]]
+file = "config/too_many_bows/bows/demons_grasp.json"
+hash = "dd02e183c6fd6770a39f420e9f05d888f731d3f897d9981b3e72f69daf06148b"
+
+[[files]]
+file = "config/too_many_bows/bows/dragons_breath.json"
+hash = "abaa78f91b5c2b9752c48e0af8ea93c4ca30f1fd3db4e8d423fe13dde2a7093f"
+
+[[files]]
+file = "config/too_many_bows/bows/dusk_reaper.json"
+hash = "61051fac7e951e5a4b18adf094f1da8e32339d56da136ec9a9fbcf7b903861ee"
+
+[[files]]
+file = "config/too_many_bows/bows/emerald_sage_bow.json"
+hash = "12c788e7eefb871d31dc21fdb98c6c09192d203d3907ec5d6aa0d21c65ad93a5"
+
+[[files]]
+file = "config/too_many_bows/bows/ethereal_hunter.json"
+hash = "229a7a0c359097b0d9262f1745bd5044bcaae0cfe8234ac05bbe93fc2eb27651"
+
+[[files]]
+file = "config/too_many_bows/bows/flame_bow.json"
+hash = "11a61ad854d75cb617b3a714161a8c0dbf60ef43f224cc5a63e9f881668ba2bd"
+
+[[files]]
+file = "config/too_many_bows/bows/frostbite.json"
+hash = "4fbe68a3e71b193a271a35c667332d4eb28e5a2ada7dbc90eafcd28b51832329"
+
+[[files]]
+file = "config/too_many_bows/bows/hunter_bow.json"
+hash = "37c0f80f6deb0822c0cb47a7ac88803fdcbc9324962a16dac05f962b940e382f"
+
+[[files]]
+file = "config/too_many_bows/bows/ironclad.json"
+hash = "f064c3d27509547f57bfd3c37d1d445f6034cbedda7e2e1ed2b0ef59e4b46044"
+
+[[files]]
+file = "config/too_many_bows/bows/necro_flame.json"
+hash = "7e87e63576855024a04cb4ff3e77b860f0da89b85cba31a2f52e526372f23e5e"
+
+[[files]]
+file = "config/too_many_bows/bows/radiant.json"
+hash = "922e1124491ad1ba56861c090030fb5603cb33c86faa35d6e8790ee4ee51eaed"
+
+[[files]]
+file = "config/too_many_bows/bows/scatter_bow.json"
+hash = "ab5305a6fad5dae9ea57cc6bed6e7169e7773a7e5091170856f6e70b718311c3"
+
+[[files]]
+file = "config/too_many_bows/bows/sentinel_wrath.json"
+hash = "df76737d536cc2cd6f77e6c0647477880171f703f650f7dd9a6de656416e7a30"
+
+[[files]]
+file = "config/too_many_bows/bows/shulker_blast.json"
+hash = "a72e29c48cd5624764e2d2056c99f51aad2b8d30db1d8a90eb27b800f3640f32"
+
+[[files]]
+file = "config/too_many_bows/bows/solar_bow.json"
+hash = "30b5a403df2434395853853f1aca9337b93f60e6bd4e4144d760334f669da682"
+
+[[files]]
+file = "config/too_many_bows/bows/spectral_whisper.json"
+hash = "9cec4819d89b9ecaa9b864144bee870e785b5dd9533fb06425340739b105d31c"
+
+[[files]]
+file = "config/too_many_bows/bows/tidal_bow.json"
+hash = "a8b071d29878dbb3c5d999da550472b9cd7dece8badc12da5dd5fd68f54ca4f4"
+
+[[files]]
+file = "config/too_many_bows/bows/torchbearer.json"
+hash = "48f69753677c45166f60a07562d7212a69c7cfada0f955477a36d5a3000cec7e"
+
+[[files]]
+file = "config/too_many_bows/bows/twin_shadows.json"
+hash = "667ceaaaf8e21a13f2b65a859a9ebef0899eb81fad13661d1ec48e2c6a2de654"
+
+[[files]]
+file = "config/too_many_bows/bows/verdant_vigor.json"
+hash = "c72ad618e6eed6a9359c7f71946e4e1bed4acc602dc02f368f693930a554943b"
+
+[[files]]
+file = "config/too_many_bows/bows/verdant_viper.json"
+hash = "31660f5b43919f5ab0452269c12a1fd969e44af50053a1161f979053c1900069"
+
+[[files]]
+file = "config/too_many_bows/bows/vitality_weaver.json"
+hash = "a66f77f4226ab9f99aa17110fb93b3bcb4d8abed611b2461ebf05df724f1c47b"
+
+[[files]]
+file = "config/too_many_bows/bows/webstring.json"
+hash = "04363860ed6889e55e12722801275e346b9cb566e6e7835a9a5932a23072faea"
+
+[[files]]
+file = "config/too_many_bows/bows/wind_bow.json"
+hash = "14dd615b92ed3bd4846d2b904dbb326484ddaacd89da13579581f8cadc81ab09"
+
+[[files]]
 file = "config/towns_and_towers/structure_enable_or_disable_new.json5"
 hash = "3aaa6ac8835dbbce97928c4d0d03f9957749a7a57a3f1668597310e9227900da"
 
@@ -1120,11 +1333,11 @@ hash = "a954db925e538906010421830ca746afd126b50a4b06700319b1c92c0702ab24"
 
 [[files]]
 file = "config/waystones-common.toml"
-hash = "54383dd0f5b4dd7b5e9bfc765032d886cacb83dad1621c7863876170646d9a27"
+hash = "3331de48adc09492b5b472a6255a50208a87e0e179dc0c9d31bc0a55850cc5c2"
 
 [[files]]
 file = "config/weatherglass.properties"
-hash = "ec9885b620914397ed0721d439744a3cbdfe5b91ed1893ac4f3750f7b40ef3e4"
+hash = "2c4a5bf6e65606f8bfd4513cd0af65933057dee5b825970178d6a3fed42111cd"
 
 [[files]]
 file = "config/witherreincarnated/client.toml"
@@ -1140,7 +1353,7 @@ hash = "44947251f981edcb51684f348b65678d485d313cfc6c3d01bd7e82a6e1de0b4a"
 
 [[files]]
 file = "config/wizards/equipment_v2.json"
-hash = "5fa8e92ee969a3414a08b998ad58b13c91062fff155e62c7245daec0aaa2c7c1"
+hash = "7216928e52dd7d351405847c40206e24ab210dc418f827a24c1cd632e8807ad2"
 
 [[files]]
 file = "config/wizards/summoned_entities.json"
@@ -1187,6 +1400,10 @@ file = "kubejs/assets/wrathofpaimon/models/item/impaled_player_3.json"
 hash = "87744f0bc3a7f8de37c85655053ffda915ff7fb8bab92c9f920f1628a99a3151"
 
 [[files]]
+file = "kubejs/client_scripts/gliders_curios.js"
+hash = "bb83b3b87f715f891cf84e40e59d2bf4df94c356b3d771e00a10839ff0e8c6b6"
+
+[[files]]
 file = "kubejs/data/terralith/functions/toast.mcfunction"
 hash = "2491d0f988b6618370cdc99e384a3786b5bbe411f7e7c4d7d79ac366460efa86"
 
@@ -1195,8 +1412,20 @@ file = "kubejs/server_scripts/death_messages.js"
 hash = "2d1fa3e84cb0b4ff3c34a13fde969a098552d7940cc89226e3a5ed1c1be46ce0"
 
 [[files]]
+file = "kubejs/server_scripts/ftf_pack_config.js"
+hash = "b937bf21022dff4ce91ddf8dc83ebb3924aa70c85a1370e5005464ced698bb64"
+
+[[files]]
+file = "kubejs/server_scripts/gliders_curios.js"
+hash = "04b5ad034135c3245385d0452fd4257bce5c98d394fd87dd8035718430aaa672"
+
+[[files]]
 file = "kubejs/startup_scripts/gliders_fire_resistant.js"
 hash = "a77c071159ecb93c97d8e5ccc54583d47da50632ae7e14fdf294f9682ceba3a1"
+
+[[files]]
+file = "kubejs/startup_scripts/vanillaplustools-nerf.js"
+hash = "794e127250c57728dbaececb12957e6ac3c8ce0b3ae6be77f91978f50417ece7"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -2444,7 +2673,7 @@ hash = "b308f70759e8e1a880954f63578897f5de6f948179dce2238db184a5790a742f"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-fishing/data/minecraft/loot_tables/gameplay/fishing.json"
-hash = "74508fc74fe4219da166e736316243ce8b08b69eff12301e6831f60017f3c8bf"
+hash = "017ca03fffdc2cdf71768dbe73a55d16311c782bcc034a874ceb19decaffeb2c"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-fishing/pack.mcmeta"
@@ -2515,6 +2744,130 @@ file = "moonlight-global-datapacks/kannodi-mobs/data/minecraft/tags/functions/lo
 hash = "14b10af87084f0c62babb6060a2a3bb7f5f8bce555a6de24e5d1abd3dff38b20"
 
 [[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/blare_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/bowlder_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/breacher_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/carniflore_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/colossadon_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/crimlin_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/dangle_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/dragger_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/eater_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/freeze_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/frost_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/gadlisk_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/glowin_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/gorger_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/hellamander_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/krill_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/quake_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/roe_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/serene_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/slither_matriarch_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/slither_spawner_dummy_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/snap_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/trawler_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/vicemaw_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/viruleon_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/voidrake_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/wisper_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/wretch_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/wrought_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/zombiflore_biome_modifier.json"
+hash = "a75d5d611e58e3c80bbf0244f82a8a8351c4e8c4aa0f3a1c56da5343aa6d5ae5"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/worldgen/structure/stone_golem_circle.json"
+hash = "d37266cb6a8b7f5ef3c8742e9fd5452a0412eb5db9510b7f70177df905287d02"
+
+[[files]]
 file = "moonlight-global-datapacks/kannodi-mobs/pack.mcmeta"
 hash = "9ea7fa6940ba8a1b7d4f94878d74b092f2c81e6ed76be51821ef3734dbc4560b"
 
@@ -2536,7 +2889,7 @@ hash = "6341931f9f784fa3510f6049bce79b2924385e24276fe2c1ad05770708684380"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-skills/data/puffish_skills/puffish_skills/categories/combat/definitions.json"
-hash = "5259240ca284d8c52a13dfd3f8c92c47f4d09815514167ca7aa40d59787889cd"
+hash = "247c1a9e5797a20e1992885268c8c560f60981401646f031455649445c0d7cf3"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-skills/data/puffish_skills/puffish_skills/categories/combat/experience.json"
@@ -2548,11 +2901,15 @@ hash = "ee999a9a8cad86cb8edb67d9726e981c9f6e9945fd59ef14c65a2c4f4cb80302"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-skills/data/puffish_skills/puffish_skills/categories/mining/definitions.json"
-hash = "b768a403d9bb373dabe858ee7f984fa3f868b2ef8be58c46d51b8e496d858538"
+hash = "71c017dd938dcccb9a44be82e682e4f9abb5a5cd232d6208fee505c147fbe964"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-skills/data/puffish_skills/puffish_skills/categories/mining/experience.json"
-hash = "ba4ed5b7fdc22a36c16c098be753b9c58684c6f81c5bca7fd63c97eec5e27c6a"
+hash = "4facf81e80d98b7c347da8bfee6394899be20b894e2530989e77e1684404bf41"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-skills/data/skill_tree_rpgs/puffish_skills/categories/class_skills/definitions.json"
+hash = "ae202a14193603a0dfaf06ea462cb786ed498ab635728e9f97e5633c3f495154"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-skills/data/skill_tree_rpgs/puffish_skills/categories/class_skills/experience.json"

@@ -1,6 +1,6 @@
-﻿# TODO de Configuración — Offlinecraft 2026
+# TODO de Configuración — Offlinecraft 2026
 
-Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **241 `.jar` en `mods/`**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
+Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **245 `.jar` en `mods/`** (244 `.pw.toml` + 1 jar propio), **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
 
 > **Handoff para configuración (división de trabajo):** comparte [mods.md](./mods.md), [TODO.md](./TODO.md), [bitacora-configs.md](./bitacora-configs.md) y tu carpeta `config/` (o el export de la instancia en Prism) para partir sobre los ajustes ya aplicados. Los puntos marcados con **(Amigo)** son de balance/contenido, y conviene anotar cualquier cambio nuevo de config en [bitacora-configs.md](./bitacora-configs.md).
 
@@ -66,7 +66,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 - [x] **Buscar reemplazo de `Loot Beams`** *(Kannodi)*: un mod de haces/brillo de botín para Forge 1.20.1 que **no** tenga integración con `Simply Swords` (o que funcione con la `1.70.2`). Antes de añadirlo, revisar en su jar si trae módulos de compat que llamen a clases de Simply Swords, y probar a tirar al suelo un arma de Simply Swords. ✅ Se probó `Loot Beams: Relooted! 1.2.6` y **se quitó el 2026-12-06** (no gustó el haz; el pack queda sin mod de haces) (CurseForge, Solo Cliente): revisado en el jar: sin dependencias (solo Forge), **ninguna referencia a Simply Swords**; su única compat es con Apotheosis (no instalado) y solo se activa con `ModList.isLoaded("apotheosis")`.
   - [x] **Jade (2026-12-06):** `item_tooltip = false` (sin stats al mirar objetos en el suelo).
 - [ ] **`Crawl on Demand` (2026-12-06):** gatear manteniendo `Alt izq.` (Toggle sin asignar). *Create* (menú de herramienta y cinturón) pasó a `Y` y el colgante de *Nullnite's Echo* a `X`. *Relics* (`ability_list`, HUD de habilidades activas) pasó a `P`. Pendiente: `Y` choca con el modificador de barra de hechizos de *Iron's Spells*.
-- [ ] **Pruebas pendientes con los 241 mods actuales** *(las de la ronda del 2026-12-08 están en la sección 7)*:
+- [ ] **Pruebas pendientes con los 245 mods actuales** *(las de la ronda del 2026-12-08 están en la sección 7)*:
   - [ ] **Lote 7 (2026-12-06):**
     - [ ] `Integrated Villages 1.4.0`: comprobar con `/locate structure #minecraft:village` y `/locate structure integrated_villages:…` que sus aldeas conviven con las de `CTOV 3.3.3` (son estructuras propias, no reemplazan las de CTOV) sin saturar el Overworld.
     - [ ] `Born in Chaos 1.7.5` + `Born In Configuration 4.0`: densidad de spawns y eventos junto a `Majrusz`, `Orcz` y `From The Fog`; ajustar en la config de Born In Configuration si satura.
@@ -153,7 +153,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 ## 5. Armado final de los Modpacks (Server vs Client)
 
 - [ ] **Modpack de Server (100% Forge puro):**
-  - [x] Excluir los **38 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `MezzConfigGUI`, `Ok Zoomer`, `Simply Tooltips` y `FancyMenu` + `Konkrete` + `Melody`). ✅ Automático: los 38 tienen `side = "client"` en su `.pw.toml` y packwiz no los instala con `-s server`.
+  - [x] Excluir los **35 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `Ok Zoomer`, `Simply Tooltips` y `FancyMenu` + `Konkrete` + `Melody`). ✅ Automático: los 35 tienen `side = "client"` en su `.pw.toml` y packwiz no los instala con `-s server`.
   - [x] **NO** meter `Continuity`, `Sinytra Connector` ni `Forgified Fabric API` en el server. ✅ Automático: los 3 son `side = "client"`.
 - [ ] **Modpack de Client:**
   - [ ] Decidir si excluir los **42 mods Solo Server** (incluye `ServerCore`, `Chunk Sending`, `Structure Layout Optimizer`, `Tectonic`, `Terralith`, `CTOV` + 2 compat packs, `Lithostitched`, `MVS` y `Moog's Structure Lib`; más `Chunky` al armar el dedicado) para ahorrar RAM o dejarlos para singleplayer.
@@ -216,7 +216,7 @@ Cambios de esta ronda: 11 mods nuevos (Marium's Soulslike Weaponry + AttributeFi
 
 ## 8. Lote 16 — Cataclysm y mobs (2026-12-09)
 
-Añadidos **6 mods** (`241 → 247`): `L_Ender's Cataclysm 3.31`, `Lionfish API 3.0`, `Mowzie's Mobs 1.8.2`, `Saint's Dragons 0.9.88`, `Skarrier Mobs 1.1.3` y `Cataclysmic Combat 1.4.1`. Los 6 jars están en `mods/`, los 6 `.pw.toml` creados y `packwiz refresh` completado (`packwiz list` los reconoce). Registro en [bitacora-configs.md](./bitacora-configs.md).
+Añadidos **6 mods** (`241 → 247` en su momento; el pack cerró en **245** tras los retiros del 2026-12-10): `L_Ender's Cataclysm 3.31`, `Lionfish API 3.0`, `Mowzie's Mobs 1.8.2`, `Saint's Dragons 0.9.88`, `Skarrier Mobs 1.1.3` y `Cataclysmic Combat 1.4.1`. Los 6 jars están en `mods/`, los 6 `.pw.toml` creados y `packwiz refresh` completado (`packwiz list` los reconoce). Registro en [bitacora-configs.md](./bitacora-configs.md).
 
 - [x] **Dependencias resueltas:** GeckoLib `4.8.6` cubre Mowzie's (`[4.4.2,)`), Saint's (`[4.8.1,)`) y Skarrier; Curios `5.14.1` presente. **No añadir Citadel**: Cataclysm 3.31 no lo declara y Mowzie's 1.8.2 tampoco.
 - [x] **Compatibilidad Lionfish/Cataclysm:** `Cursed_Bow_Model` de Cataclysm 3.31 implementa `root()`, que es lo que espera Lionfish 3.0; el crash documentado era Cataclysm 3.16 + Lionfish 3.0.
@@ -225,10 +225,10 @@ Añadidos **6 mods** (`241 → 247`): `L_Ender's Cataclysm 3.31`, `Lionfish API 
 - [ ] **Cataclysm en juego:** generar/entrar a una estructura, comprobar jefes, armas (Cataclysmic Combat se retiró el 2026-12-10).
 - [ ] **Mowzie's / Skarrier:** (Skarrier reducido al Tunnel Gore el 2026-12-10) verificar spawns, modelos y animaciones; viejos mundos pueden necesitar chunks nuevos.
 - [ ] **EntityCulling:** decidir si añadir los IDs de jefes a `entityWhitelist` en `config/entityculling.json` para evitar que desaparezcan al mirar fuera de cámara.
-- [ ] **Docs:** conteos actualizados a `246` jars (`166 Ambos`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
+- [ ] **Docs:** conteos actualizados a `245` jars (`168 Ambos · 35 Solo Cliente · 42 Solo Server`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
 - [x] **Saint's Dragons retirado (2026-12-10):** se quitan su `.pw.toml`, su jar y `config/saintsdragons/`. GeckoLib se queda: lo usan Mowzie's, Skarrier y Cataclysm. Sus teclas salen de `docs/keybinds.md` y de `assets/keybinds-kannodi.txt`; el `options.txt` local aún las conserva, sin efecto.
 - [x] **FNF:** no estaba en el pack (sin jar, `.pw.toml`, config ni entrada en `index.toml`). No hay nada que quitar.
-- [x] **Aether:** no está instalado (sin jar ni `.pw.toml`). El `aethers_call` de Too Many Bows es solo el nombre de un arco.
+- [x] **Aether:** en ese momento no estaba instalado (sin jar ni `.pw.toml`); el `aethers_call` de Too Many Bows era solo el nombre de un arco. Se añadió después (The Aether 1.5.2, Lote 17).
 
 ## 9. Lote 17 — The Aether (2026-12-10)
 
@@ -236,7 +236,7 @@ Añadidos **6 mods** (`241 → 247`): `L_Ender's Cataclysm 3.31`, `Lionfish API 
 - [ ] **Arranque limpio:** `packwiz-installer` con `-s client` y `-s server` (exit 0) y revisar `logs/latest.log` por `ERROR` o `FATAL`. Vigilar Curios: Aether trae embebido `curios-forge 5.6.1` y el pack tiene 5.14.1.
 - [ ] **Dimensión Aether en juego:** portal de Glowstone, aterrizar y comprobar que no choca con Terralith, Regions Unexplored, Tectonic ni YUNG's (solo en mundos nuevos).
 - [ ] **Keybinds:** comprobar si Aether añade teclas; si las hay, actualizar `docs/keybinds.md` y `assets/keybinds-kannodi.txt`.
-- [ ] **Nerf al picar −40 % en Vanilla+ Tools:** script `kubejs/{server,client}_scripts/vanillaplustools-nerf.js` aplicado. Falta probar en juego picando con martillo y pala. Ver [balanceo.md](./balanceo.md).
+- [ ] **Nerf al picar −40 % en Vanilla+ Tools:** script único `kubejs/startup_scripts/vanillaplustools-nerf.js` (`ForgeEvents.onEvent`). Falta probar en juego picando con martillo y pala. Ver [balanceo.md](./balanceo.md).
 
 ## Magia y clases (2026-12-10)
 
@@ -247,3 +247,15 @@ Añadidos **6 mods** (`241 → 247`): `L_Ender's Cataclysm 3.31`, `Lionfish API 
 - [x] Fuego de las explosiones de Majrusz quitado (`deadlier_explosions.fire_chance` = 0, 2026-12-10).
 - [ ] Probar en un mundo nuevo que de Skarrier solo aparezca el Tunnel Gore.
 - [ ] Multijugador: conseguir el `latest.log` del error de registro con JEI (2026-12-10) y confirmar la causa. Ver [instancia-dev.md](instancia-dev.md#jugar-con-un-amigo-lan-o-e4mc).
+
+## 10. Auditoría PR #5 (2026-12-11)
+
+- [x] **Índice resincronizado** con `scripts/refresh-index.py` tras los retiros y limpiezas del 2026-12-10.
+- [x] **Nerf de Vanilla+ Tools:** los dos scripts duplicados (`server_scripts/` y `client_scripts/`) se unificaron en `kubejs/startup_scripts/vanillaplustools-nerf.js` con `ForgeEvents.onEvent`.
+- [x] **From The Fog:** `kubejs/server_scripts/ftf_pack_config.js` crea el objetivo `ftf.configOptions` antes de fijar valores, así `ServerEvents.loaded` funciona en mundos nuevos.
+- [x] **Aether y Cataclysm:** sin mensajes de login ni botones extra en el menú (`Show Patreon message`, `showLoginNotice` y botones de Aether en `false`).
+- [x] **Skill Tree RPGs:** eliminado el override no-op `weapon_skills/definitions.json` (9306 líneas).
+- [x] **Saint's Dragons:** limpiadas sus entradas huérfanas en 5 configs.
+- [x] **`config/jei/client/jei-client.ini`** añadido a `PRESERVE` (11 archivos).
+- [x] **`scripts/descargar-mods.sh`** endurecido: `exit 1` ante errores, limpia `.part`, verifica el hash de jars existentes y soporta sha256.
+- [x] **Docs:** conteos, CurseForge (40, `skarrier-mobs` en lugar de `better-blood-overlay`), keybinds y bitácora alineados con el estado real.

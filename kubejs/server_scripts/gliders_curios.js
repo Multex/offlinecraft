@@ -32,7 +32,6 @@ ItemEvents.rightClicked(event => {
     if (!id.startsWith('vc_gliders:paraglider')) {
         return
     }
-    console.info('[gliders_curios] v4 clic derecho con ' + id)
     // OJO: en KubeJS, event.cancel() termina el handler al instante,
     // así que se llama al final de cada camino, nunca antes.
 
@@ -62,12 +61,12 @@ ItemEvents.rightClicked(event => {
         var one = held.copy()
         one.setCount(1)
         stacks.setStackInSlot(freeSlot, one)
-        held.shrink(1)
-        console.info('[gliders_curios] equipado en slot glider ' + freeSlot)
+        if (!player.isCreative()) {
+            held.shrink(1)
+        }
         event.cancel()
     }
 
-    console.info('[gliders_curios] slots glider: ' + stacks.getSlots() + ', todos ocupados')
     player.tell('Tu slot de parapente de Curios está ocupado.')
     event.cancel()
 })

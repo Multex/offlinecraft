@@ -1,5 +1,6 @@
 *.jar
 !mods/WickedPaintings-forge-2.0.0+1.20.1.jar
+mods/*.jar.part
 saves/
 logs/
 crash-reports/
@@ -33,6 +34,5 @@ rhino.local.properties
 kubejs/README.txt
 kubejs/client_scripts/*
 !kubejs/client_scripts/gliders_curios.js
-!kubejs/client_scripts/vanillaplustools-nerf.js
 kubejs/config/
 config/mezz_config_gui/client/mezz_config_gui.ini

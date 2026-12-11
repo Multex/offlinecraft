@@ -18,6 +18,7 @@ PRESERVE = {
     "config/ok_zoomer/config.json5",
     "config/ixeris.toml",
     "config/streamsreflowing-client.properties",
+    "config/jei/client/jei-client.ini",
 }
 q = json.dumps  # JSON string escaping is valid TOML basic-string escaping
 

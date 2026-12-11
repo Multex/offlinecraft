@@ -7,7 +7,7 @@
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
 - **245 mods**: 204 desde Modrinth, 40 desde CurseForge y 1 jar propio en el repo (Wicked Paintings).
-- **37 solo cliente** (`side = "client"`) y **204 para ambos lados** (`side = "both"`), incluidos los 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. El jar propio de Wicked Paintings no tiene `.pw.toml`.
+- **35 solo cliente** (`side = "client"`) y **209 para ambos lados** (`side = "both"`), incluidos los 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con el jar propio de Wicked Paintings (sin `.pw.toml`, también en el servidor) son **210 jars en el servidor** y **245 en total**.
 - Los **42 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing` y `offlinecraft-endrem`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
@@ -28,7 +28,7 @@ Funciona igual en **Windows** y **Linux**.
    ```
 
    El instalador descarga y actualiza el pack en cada arranque.
-4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 210 líneas `key_*` de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave). Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
+4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 225 líneas `key_*` de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave). Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
@@ -40,7 +40,7 @@ Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 245 mo
 
 Guárdalo con ese nombre exacto dentro de `minecraft/mods/` (cliente) o `mods/` (servidor) y vuelve a lanzar. Hasta que el archivo esté, el instalador **cancela toda la actualización** (no baja ningún otro mod) e imprime el enlace y el nombre del `.jar`; con GUI abre una ventana con lo mismo.
 
-Los 40 de CurseForge: `goblin-traders`, `simple-online-radio`, `minevegas-casino`, `pool-table`, `backpacked`, `better-blood-overlay`, `born-in-configuration`, `chunk-sending-forge-fabric`, `collective`, `connectivity`, `cosmetic-armor-reworked`, `croptopia`, `croptopia-delight`, `cult-of-azazel`, `cupboard`, `custom-nether-portals`, `devourer-of-gods`, `dynamiclantern`, `entropy-lib`, `epherolib`, `fairy-lights`, `farsight`, `fast-async-world-save-forge-fabric`, `framework`, `ghost-villager`, `hadean-breathe`, `immersive-aircraft`, `immersive-pillagers`, `kung-fu-kitty`, `orcz`, `pk-craft`, `smooth-chunk-save`, `stardew-fishing`, `streams-reflowing`, `studious-keybinds`, `taller-trees`, `vanilla-tools`, `villager-names`, `weather-glass`, `wrath-of-paimon`.
+Los 40 de CurseForge: `goblin-traders`, `simple-online-radio`, `minevegas-casino`, `pool-table`, `backpacked`, `born-in-configuration`, `chunk-sending-forge-fabric`, `collective`, `connectivity`, `cosmetic-armor-reworked`, `croptopia`, `croptopia-delight`, `cult-of-azazel`, `cupboard`, `custom-nether-portals`, `devourer-of-gods`, `dynamiclantern`, `entropy-lib`, `epherolib`, `fairy-lights`, `farsight`, `fast-async-world-save-forge-fabric`, `framework`, `ghost-villager`, `hadean-breathe`, `immersive-aircraft`, `immersive-pillagers`, `kung-fu-kitty`, `orcz`, `pk-craft`, `skarrier-mobs`, `smooth-chunk-save`, `stardew-fishing`, `streams-reflowing`, `studious-keybinds`, `taller-trees`, `vanilla-tools`, `villager-names`, `weather-glass`, `wrath-of-paimon`.
 
 ---
 
@@ -55,7 +55,7 @@ java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercon
 - `-g` desactiva la GUI (modo consola); instala en la carpeta actual.
 - `-s server` aplica la variante de servidor.
 
-Los **38 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Embeddium`, `Ok Zoomer`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
+Los **35 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Embeddium`, `Ok Zoomer`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
 
 ### Cliente ligero solo-multiplayer (opcional)
 
@@ -113,7 +113,7 @@ En ese modo, además:
 
 ### Archivos con `preserve = true`
 
-Estos 10 archivos solo se copian si **no existen** en la instancia. Nunca sobrescriben las preferencias locales del jugador:
+Estos 11 archivos solo se copian si **no existen** en la instancia. Nunca sobrescriben las preferencias locales del jugador:
 
 - `config/embeddium-options.json`
 - `config/fabric/indigo-renderer.properties`
@@ -125,5 +125,6 @@ Estos 10 archivos solo se copian si **no existen** en la instancia. Nunca sobres
 - `config/ok_zoomer/config.json5`
 - `config/ixeris.toml`
 - `config/streamsreflowing-client.properties`
+- `config/jei/client/jei-client.ini`
 
 Son ajustes gráficos, de HUD y de controles que dependen del equipo o del gusto de cada jugador.

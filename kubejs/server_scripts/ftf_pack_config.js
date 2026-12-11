@@ -49,6 +49,7 @@ const FTF_CONFIG = {
 };
 
 function aplicarConfigFTF(server) {
+    server.runCommandSilent("scoreboard objectives add ftf.configOptions dummy");
     Object.keys(FTF_CONFIG).forEach(function (clave) {
         server.runCommandSilent(
             "scoreboard players set " + clave + " ftf.configOptions " + FTF_CONFIG[clave]

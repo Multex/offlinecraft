@@ -286,17 +286,6 @@
         "value": 1
       }
     },
-    "saintsdragons:fire_resistance": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 100,
-        "value": 100
-      }
-    },
     "attributeslib:crit_chance": {
       "enabled": false,
       "min": {
@@ -803,17 +792,6 @@
         "value": 10
       }
     },
-    "saintsdragons:blast_resistance": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 100,
-        "value": 100
-      }
-    },
     "irons_spellbooks:cooldown_reduction": {
       "enabled": false,
       "min": {
@@ -1230,17 +1208,6 @@
       "max": {
         "default": 10000,
         "value": 10000
-      }
-    },
-    "saintsdragons:double_jump": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 1,
-        "value": 1
       }
     },
     "irons_lib:crit_damage": {
