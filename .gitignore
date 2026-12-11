@@ -31,6 +31,8 @@ hs_err_pid*.log
 # Generados por KubeJS / Rhino / Mezz al arrancar
 rhino.local.properties
 kubejs/README.txt
-kubejs/client_scripts/
+kubejs/client_scripts/*
+!kubejs/client_scripts/gliders_curios.js
+!kubejs/client_scripts/vanillaplustools-nerf.js
 kubejs/config/
 config/mezz_config_gui/client/mezz_config_gui.ini

@@ -12,7 +12,7 @@
 	"spell_hotbar_7_defer": "HOTBAR_KEY_7",
 	"spell_hotbar_8_defer": "HOTBAR_KEY_8",
 	"spell_hotbar_9_defer": "HOTBAR_KEY_9",
-	"sneakingByPassSpellHotbar": false,
+	"sneakingByPassSpellHotbar": true,
 	"useKeyHighPriority": false,
 	"renderBeamsHighLuminance": true,
 	"highlightTarget": true,

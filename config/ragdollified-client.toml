@@ -31,7 +31,7 @@
 #Debug Options
 [debug]
 	#Render debug boxes around ragdoll physics bodies.
-	debugRenderPhysics = true
+	debugRenderPhysics = false
 	#Periodically log ragdoll physics performance stats ([Ragdoll Perf]) to the client log.
 	#Useful for profiling; leave off for normal play.
 	logPhysicsPerf = false

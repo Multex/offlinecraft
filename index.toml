@@ -407,7 +407,7 @@ hash = "0096abbbce63bc6ee6c7aa8befcdebc10bfff639b9e4d7e7b7ef7a7cabc871d4"
 
 [[files]]
 file = "config/fancymenu/assets/offlinecraft_logo.png"
-hash = "08713f1ed33efb8c05a15eb648e0671445fdd1e4ae0ae2c10da43c44d79749c8"
+hash = "ce1fadc787ad494db3cd33780d328bea7ab042075bb76a26c5cc4668ae8b1eb9"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
@@ -415,7 +415,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/offlinecraft_title_screen.txt"
-hash = "e76fe2ca5b45cf5314e4a5bb3f82465f2418c1e23a36ee1eab9b6d94425e8187"
+hash = "f4a49eaeeb5ebaf723aaab61d281540a5ccc5740a88c0d1a73d21add2e547eda"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -1159,10 +1159,6 @@ file = "config/yacl.json5"
 hash = "d26a63d3cdf326412ba86dcc2781060bc53ed6c74ac7808e65325452e264e820"
 
 [[files]]
-file = "config/yungsmenutweaks-forge-1_20_1.toml"
-hash = "68c9266286a43da177f1c3f8038722aaae74fb5b2ffa56fa65f13b714bda4848"
-
-[[files]]
 file = "config/zeta-common.toml"
 hash = "b5ae0f1685b3136c29758855f06e1eb4fa9878ef78d25b7adcbcd88391074c86"
 
@@ -1289,11 +1285,6 @@ metafile = true
 [[files]]
 file = "mods/better-advancements.pw.toml"
 hash = "23fdf44b148ca550c78d1125d24ed0a6c04b0d47a3c391d0b9a1567a50ffd58a"
-metafile = true
-
-[[files]]
-file = "mods/better-blood-overlay.pw.toml"
-hash = "46ea00b16194a78fbddd43e0e82bfcf75cda82cbeaeb8336115f4bf078f48ea4"
 metafile = true
 
 [[files]]
@@ -1852,6 +1843,16 @@ hash = "ce136e433a07b393d9696aaa8322e373d113caba6031248af021c5eaae014b8b"
 metafile = true
 
 [[files]]
+file = "mods/l-enders-cataclysm.pw.toml"
+hash = "dfdd246954f9bcfbff66668558b17ba5b3e75a12ba6031c441750a472670fbd8"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "35f7f0cdfa4627fc781d7f85e9021ed6c64cb9e47908a21696c8fd2f13435999"
+metafile = true
+
+[[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "9d5803fdca0759e3b94133ae7cfb6cd5f766aa5780935a6607a7a4d165041245"
 metafile = true
@@ -1888,7 +1889,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfiggui.pw.toml"
-hash = "810c442a3932266e507d3e6a593aae7fe6a6ce215f00fffcf33a9d1630547b08"
+hash = "3247b3b438477a1c4f620c790507004360ac5444a8d4abd6335ecf3c3f595d7b"
 metafile = true
 
 [[files]]
@@ -1929,6 +1930,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "0b3e34715f20c9f0d6d19aa043c3a53c5d3bc70a977da2fdf1651bf5c9b72fb3"
+metafile = true
+
+[[files]]
+file = "mods/mowzies-mobs.pw.toml"
+hash = "0e6b04ea03c95a193b564aee5c67b8912c52c1de61cd2bd43222c494e26bbbe9"
 metafile = true
 
 [[files]]
@@ -2152,6 +2158,11 @@ hash = "58b6c58f8c7b8886048fd2028079d4a58162b4ca9bdc997882d2f8ae1be6aabb"
 metafile = true
 
 [[files]]
+file = "mods/skarrier-mobs.pw.toml"
+hash = "3a7ec7a9b3a7d48c4506b9540567246a0e9c89bd3f1acf007370f38384eb9bff"
+metafile = true
+
+[[files]]
 file = "mods/skill-tree.pw.toml"
 hash = "4b813610ce72b8cb8fb74537e1253d684c04cfb7d63e76c3ad77cef9aa0ec372"
 metafile = true
@@ -2264,6 +2275,11 @@ metafile = true
 [[files]]
 file = "mods/terralith.pw.toml"
 hash = "3b61fcf1c80cfdd79282be71ddfa9cce02fc13f8d87a760db455e2a97b801f40"
+metafile = true
+
+[[files]]
+file = "mods/the-aether.pw.toml"
+hash = "1aaba088a650cc1499e1871cfa92f97e3d10a9d8c612fbd784b36c12382196de"
 metafile = true
 
 [[files]]
@@ -2399,11 +2415,6 @@ metafile = true
 [[files]]
 file = "mods/yungs-extras.pw.toml"
 hash = "cbc4a42265c7235d95f596f4d03819d868e002c2b175f2f6bd30420416a7cef2"
-metafile = true
-
-[[files]]
-file = "mods/yungs-menu-tweaks.pw.toml"
-hash = "612f34b57df3396413db1ba79f99e057da377a8725887ca21b415acd85cb65b5"
 metafile = true
 
 [[files]]

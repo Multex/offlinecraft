@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **242 jars** (**162 Ambos** · **38 Solo Cliente** · **42 Solo Server**; 201 Modrinth + 40 CurseForge + 1 jar propio en el repo)
+- **Instalados actualmente (`✅`):** **247 jars** (**168 Ambos** · **37 Solo Cliente** · **42 Solo Server**; 204 Modrinth + 42 CurseForge + 1 jar propio en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -49,11 +49,10 @@
 
 ---
 
-## 3. Visual / Gráficos / Audio (15)
+## 3. Visual / Gráficos / Audio (14)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
-| Better Blood Overlay | `3.0.1` | Solo Cliente | ✅ | Superposicion de sangre (overlay). Solo cliente, sin deps |
 | Ragdollified | `1.1.1-hotfix-RELEASE` | Ambos | ✅ | Sin deps (Curios opcional). Ragdolls **solo de jugadores** (`enableMobRagdolls = false`). Tuning 2026-12-08: explosiones 28 bloques/s, golpe final en extremidades ×7, `verticalLift` 0.45, `renderDistance` 150. Detalle en [bitacora-configs.md](./bitacora-configs.md) |
 | Immersive Melodies | `0.8.6+1.20.1` | Ambos | ✅ | Sin deps — instrumentos para tocar melodías (y MIDI). **No** depende de `Melody`; la dependencia de `Melody` es solo de `FancyMenu`. `mobInstrumentDropFactor` 0.1 |
 | Sodium Dynamic Lights | `1.0.10` | Solo Cliente | ✅ | Lote 8 — Dep: `Sodium Options API` ✅; funciona sobre `Embeddium` — luz dinámica |
@@ -71,7 +70,7 @@
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (32)
+## 4. UI / QoL / Utilidad / Transporte (31)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -83,7 +82,6 @@
 | AppleSkin | `2.5.1+mc1.20.1` | Ambos | ✅ | Opcional en server (sincroniza saturación exacta al cliente) |
 | Better Advancements | `0.6.0.73` | Solo Cliente | ✅ | Interfaz de logros mejorada |
 | Chat Heads | `0.15.7` | Solo Cliente | ✅ | Cabeza del jugador en el chat |
-| YUNG's Menu Tweaks | `1.20.1-Forge-1.0.2` | Solo Cliente | ✅ | Dep: `YUNG's API`. Hace los menús más cómodos: clic derecho invierte los botones que cambian de valor, y la rueda del ratón mueve los sliders al pasar sobre ellos. Fondo de tierra personalizado **apagado** (`Enable Custom Background Texture = false`) |
 | No Chat Reports | `1.20.1-v2.2.6` | Ambos | ✅ | Opcional por lado (`demandOnClient = false` para server privado) |
 | Carry On | `2.1.2.7` | Ambos | ✅ | Configurado `pickupPlayers = false` y blacklist `minecraft:spawner` / `lootr:*` ✅ |
 | Easy Magic | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` |
@@ -152,7 +150,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Dynamic Lantern | `2.0.0-mc1.20.1` | Ambos | ✅ | Lote 10 — CurseForge — Deps: `Curios API` ✅, `Architectury` ✅ — farol vanilla en la cintura con físicas y soporte de shaders/luz dinámica |
 | Cut Through | `8.0.2` | Solo Cliente | ✅ | Lote 10 — Dep: `Puzzles Lib` ✅ — permite golpear mobs a través de bloques sin colisión (ej. pasto alto) |
-| Vanilla+ Tools | `1.20-1.0.4` | Ambos | ✅ | Lote 8 — CurseForge, sin deps — martillos/excavadoras 3×3 estilo vanilla |
+| Vanilla+ Tools | `1.20-1.0.4` | Ambos | ✅ | Lote 8 — CurseForge, sin deps — martillos/excavadoras 3×3 estilo vanilla — ⚠️ **nerf de velocidad de picado y excavado −40 %** (script KubeJS `vanillaplustools-nerf.js`, pendiente de probar) |
 | Simply Swords | `1.70.2-1.20.1` | Ambos | ✅ | Deps: `Architectury`, `Fzzy Config`, `Kotlin for Forge`, `Simply Tooltips` |
 | Better Combat | `1.9.0+1.20.1` | Ambos | ✅ | Combate/animaciones elegido junto a `Simply Swords` |
 | Combat Roll | `1.3.3+1.20.1` | Ambos | ✅ | Deps: `playerAnimator`, `Cloth Config` |
@@ -163,7 +161,7 @@
 | Elytra Slot | `6.4.4+1.20.1` | Ambos | ✅ | Deps: `Curios API`, `Caelus API` |
 | Charm of Undying | `6.5.0+1.20.1` | Ambos | ✅ | Dep: `Curios API` |
 | Gliders | `1.2.0` | Ambos | ✅ | Embebe `PalladiumCore` + `playerAnimator` (arrancó sin conflictos) Netherite y diamante indestructibles (KubeJS `gliders_fire_resistant.js`). |
-| Jewelry (RPG Series) | `2.4.0+1.20.1` | Ambos | ✅ | Deps: `Spell Power Attributes`, `Structure Pool API` |
+| Jewelry (RPG Series) | `2.4.0+1.20.1` | Ambos | ✅ | Deps: `Spell Power Attributes`, `Structure Pool API` Pesca a 0.47 % desde el 2026-12-10. |
 | Cult of Azazel | `1.1.4.12` | Ambos | ✅ | Lote 12 — CurseForge (`modId` `netherman`) — estructura tipo mansión en el Nether; dep. obligatoria de `Wrath of Paimon`. Sin deps propias |
 | Entropy Lib / Cosmic Entropy | `0.0.2` | Ambos | ✅ | Lote 12 — CurseForge (`modId` `cosmicentropy`) — framework de shaders/luces/partículas; dep. obligatoria de `Wrath of Paimon` (`[0.0.1,)`). Exige Forge `[47.4.10,48)` |
 | VzlingLib | `0.98.8` | Ambos | ✅ | Lote 12 — Modrinth (`modId` `vzling`) — librería de Vzling; dep. obligatoria de `Hadean Breathe` (`[0.98.8,)`). Sin deps propias |
@@ -184,23 +182,23 @@
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
-| Iron's Spells 'n Spellbooks | `3.16.4` | Ambos | ✅ | Deps: `GeckoLib`, `playerAnimator`, `Curios API`, `Iron's Lib` (Forge ≥47.4.0 ✅) |
+| Iron's Spells 'n Spellbooks | `3.16.4` | Ambos | ✅ | Deps: `GeckoLib`, `playerAnimator`, `Curios API`, `Iron's Lib` (Forge ≥47.4.0 ✅) Análisis y equipo en [magia-y-clases.md](magia-y-clases.md). Pyrium solo en la Citadel. |
 | Spell Engine | `1.10.10+1.20.1` | Ambos | ✅ | Deps: `Cloth Config`, `playerAnimator`, `Spell Power Attributes` (Curios opcional) |
 | Spell Power Attributes | `1.6.1+1.20.1` | Ambos | ✅ | Sin deps — base de daño/atributos mágicos de la serie RPG |
 | Runes | `1.3.2+1.20.1` | Ambos | ✅ | Sin deps — munición/crafteo de hechizos |
 | Archers (RPG Series) | `3.1.4+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Ranged Weapon API`, `Structure Pool API` |
-| Rogues & Warriors (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Structure Pool API` |
-| Wizards (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Structure Pool API` (`Runes` opcional) |
-| Paladins & Priests (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Shield API`, `Structure Pool API` (`Runes` opcional) |
+| Rogues & Warriors (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Structure Pool API` **Buff 2026-12-10:** Berserker con dureza, Assassin +1 de armadura. |
+| Wizards (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Structure Pool API` (`Runes` opcional) **Buff 2026-12-10:** bastones de netherite 9, túnicas de netherite +40 %, túnicas +1 de armadura. Ver [magia-y-clases.md](magia-y-clases.md). |
+| Paladins & Priests (RPG Series) | `3.1.3+1.20.1` | Ambos | ✅ | Deps: `Spell Engine`, `Armor Model API`, `Shield API`, `Structure Pool API` (`Runes` opcional) **Buff 2026-12-10:** Crusader con dureza, túnicas +1 de armadura. |
 | Relics (RPG Series) | `1.4.0+1.20.1` | Ambos | ✅ | Dep: `Spell Engine` (distinto al `Relics` de SSKirillSS) |
 | Pufferfish's Skills | `0.19.2` *(beta)* | Ambos | ✅ | Motor base de Skill Trees (tecla `K`, sin árboles propios) |
 | Default Skill Trees | `1.1` | Solo Server | ✅ | Deps: `Pufferfish's Skills`, `Pufferfish's Attributes` — ⚠️ verificar formato con Skills `0.19.2` |
 | Iron's Spells Dynamic Skill Trees | `1.1.0` | Ambos | ✅ | Deps: `Iron's Spells`, `Pufferfish's Skills`, `Pufferfish's Attributes`, `Pufferfish's Unofficial Additions` |
-| Skill Tree (RPG Series) | `1.6.2+1.20.1` | Ambos | ✅ | Deps: `Pufferfish's Skills`, `Spell Engine` (+ `Pufferfish's Attributes` / las 4 clases RPG) |
+| Skill Tree (RPG Series) | `1.6.2+1.20.1` | Ambos | ✅ | Deps: `Pufferfish's Skills`, `Spell Engine` (+ `Pufferfish's Attributes` / las 4 clases RPG) Nodos de clase reajustados el 2026-12-10. ⚠️ 6 nodos de arma piden `critical_strike`, que no está instalado. |
 
 ---
 
-## 9. Mobs / Raids / Dificultad / Eventos (22)
+## 9. Mobs / Raids / Dificultad / Eventos (25)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -216,7 +214,7 @@
 | Enderman Overhaul | `1.0.4` | Ambos | ✅ | Deps: `Resourceful Config`, `GeckoLib`, `Resourceful Lib` |
 | From The Fog | `1.9.2` | Ambos | ✅ | Mod jar Forge-Fabric instalado (funciona con funciones de datapack, namespace `watching`) — ⚠️ desactivar eventos destructivos. |
 | Gateways to Eternity | `4.2.6` | Ambos | ✅ | Deps: `Placebo`, `Apothic Attributes` — portales de oleadas |
-| Majrusz's Progressive Difficulty | `1.9.10` | Ambos | ✅ | Dep: `Majrusz Library` — escalado por tiempo/progreso elegido |
+| Majrusz's Progressive Difficulty | `1.9.10` | Ambos | ✅ | Dep: `Majrusz Library` — escalado por tiempo/progreso elegido **Sangrado desactivado (2026-12-10).** Su `deadlier_explosions` ya no deja fuego (`fire_chance` 0). |
 | Wither: Reincarnated | `1.0.5` | Ambos | ✅ | Overhaul completo del Wither — balancear con `Majrusz` y `Gateways` |
 | Soul Fire'd | `4.0.11` | Ambos | ✅ | Dep: `Cobweb 1.0.1` ✅ — obligatorio en ambos lados |
 | Kung Fu Kitty | `1.0.0` | Ambos | ✅ | CurseForge (`modId: punchingcats`, 0 deps extra; `wolfLikeCats: true` en `punchingcats-server.json` desde 2026-12-06: los gatos atacan como lobos) |
@@ -226,10 +224,13 @@
 | Ghost Villager | `1.0.0` | Ambos | ✅ | CurseForge (`modId` `ghost_villager`) — aldeano fantasma; requiere `architectury [9.2.14,)` ✓. Sin más deps |
 | Illager Warship | `1.0.1` | Solo Server | ✅ | Barco de ilagers (mobs). Sin deps; en `scripts/server-only-mods.txt` |
 | Goblin Traders | `1.11.5` | Ambos | ✅ | CurseForge (MrCrayfish, MIT). Goblins comerciantes. Deps: `Framework` ✅ (`[0.6.13,)`); opcionales `Catalogue` y `Configured` no instalados |
+| L_Ender's Cataclysm | `3.31` | Ambos | ✅ | Modrinth/CurseForge (`551586`) — jefes, mazmorras y armas; `mods.toml` exige `lionfishapi [3.0,)` y Forge `[36.0.42,)`; sin Citadel. Curios API ya instalado (la página CF lo lista) |
+| Mowzie's Mobs | `1.8.2` | Ambos | ✅ | Modrinth — jefes clásicos; Dep: `GeckoLib` ✅ (`[4.4.2,)`). Sin Citadel en esta versión |
+| Skarrier Mobs | `1.1.3-forge-1.20.1` | Ambos | ✅ | CurseForge (`1566041`, file `9543936`) — mobs hostiles estilo MCreator; `GeckoLib` declarado opcional pero presente (`4.8.6`). No está en Modrinth **Desde 2026-12-10 solo genera el Tunnel Gore:** el datapack `kannodi-mobs` anula sus 30 `biome_modifier` y el círculo de golems; quedan las guaridas y túneles del Tunnel Gore. |
 
 ---
 
-## 10. Dimensión / Biomas / Progresión del End (8)
+## 10. Dimensión / Biomas / Progresión del End (9)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -241,6 +242,7 @@
 | End's Phantasm | `1.4-forge` | Ambos | ✅ | Sin deps — `general.dragon_fight.obsidian_tower.beautify = true` (valor por defecto, 2026-12-07; estaba en `false` solo por `YUNG's Better End Island`, ya quitado) |
 | Ender Trigon | `1.20.1-1.1` | Ambos | ✅ | Lote 7 — Modrinth — dragón de 3 cabezas con ataques nuevos (carga con fuego, atrapar, embestida que rompe bloques, huevos de dragones bebé domesticables); revisado en el jar: trae `CrackersLib 0.3.2.1` embebida (JarJar), sin otras deps. Mixins sobre el dragón sin choque: ModernFix inyecta en `render`/`aiStep` y Trigon solo reemplaza la geometría del modelo y empuje/montura; Phantasm y Amendments tocan `DragonFireball` sin `@Overwrite`. Sin `YUNG's Better End Island` en el pack: la isla principal es la vanilla, con las torres de `End's Phantasm`. Vida del dragón en 450 por el datapack `kannodi-mobs` |
 | Nullnite's Echo | `1.1-forge` | Ambos | ✅ | Deps: `End's Phantasm` ✅, `playerAnimator` ✅ — addon pequeño de `End's Phantasm` |
+| The Aether | `1.20.1-1.5.2` | Ambos | ✅ | Modrinth `YhmgMVyu` — dimensión de islas flotantes. Forge (`META-INF/mods.toml`, `loaderVersion [47,)`) aunque el nombre del jar diga `neoforge`. Deps: `Curios` ✅ (`[5.3.1+1.20.1,)`); embebidos `MixinExtras`, `Nitrogen`, `Cumulus` y `Curios 5.6.1` (Forge usa la versión más alta de Curios) |
 
 ---
 
@@ -283,7 +285,7 @@
 
 ## 12. Librerías / APIs y dependencias
 
-### Instaladas actualmente (54)
+### Instaladas actualmente (55)
 | Mod | Versión 1.20.1 | Lado | Estado | Usado por |
 | :--- | :--- | :--- | :--- | :--- |
 | Collective | `8.88` | Ambos | ✅ | `Villager Names` |
@@ -297,7 +299,7 @@
 | MatLib | `1.0.2` | Solo Cliente | ✅ | `Enhanced Block Entities Reloaded` |
 | MidnightLib | `1.9.2` | Solo Cliente | ✅ | `Cull Leaves` |
 | YetAnotherConfigLib (YACL) | `3.6.6+1.20.1` | Solo Cliente | ✅ | `Audio Improvements` (opcional en `Friends & Foes`) |
-| MezzConfigGUI | `0.7.2` | Solo Cliente | ✅ | `JEI 15.75.0.244` |
+| MezzConfigGUI | `0.7.2` | Ambos | ✅ | `JEI 15.75.0.244` — abre un canal de red; desde el 2026-12-10 `side = "both"` (sin él un amigo no puede entrar) |
 | Simply Tooltips | `0.1.5-1.20.1` | Solo Cliente | ✅ | `Simply Swords 1.70.2` (la pide solo en cliente; server dedicado arranca sin ella, 2026-12-07) |
 | Integrated Patches | `1.3.0` | Solo Server | ✅ | Fixes worldgen de `Integrated API` (`IDA` / `ISS`) |
 | Lithostitched | `1.4.12` | Solo Server | ✅ | `CTOV ≥3.4.4` *(inofensivo con `CTOV 3.3.3`)* |
@@ -311,7 +313,7 @@
 | Puzzles Lib | `8.1.36` | Ambos | ✅ | `Easy Magic`, `Visual Workbench`, `Illager Invasion`, `Climate Rivers`, `Death Finder`, `Cut Through` (`puzzlesaccessapi` embebida) |
 | Resourceful Lib | `2.1.29` | Ambos | ✅ | `Friends & Foes`, `Enderman Overhaul` |
 | TerraBlender | `3.0.1.11` | Ambos | ✅ | `YUNG's Cave Biomes`, `Climate Rivers`, `Regions Unexplored` |
-| YUNG's API | `1.20-Forge-4.0.6` | Ambos | ✅ | 14 mods de YUNG + `Ribbits` (en cliente por `Cave Biomes`, `Menu Tweaks` y `Ribbits`) |
+| YUNG's API | `1.20-Forge-4.0.6` | Ambos | ✅ | 14 mods de YUNG + `Ribbits` (en cliente por `Cave Biomes` y `Ribbits`) |
 | Curios API | `5.14.1+1.20.1` | Ambos | ✅ | `Artifacts`, `Relics`, `Reliquified Artifacts`, `Elytra Slot`, `Charm of Undying`, `Iron's Spells`, `Dynamic Lantern` |
 | Cloth Config | `11.1.136` | Ambos | ✅ | `Combat Roll`, `Artifacts`, `Spell Engine` |
 | playerAnimator | `1.0.2-rc1+1.20` | Ambos | ✅ | `Iron's Spells`, `Spell Engine`, `Combat Roll` |
@@ -340,6 +342,7 @@
 | Elysium API | `1.20.1-1.1.3` | Ambos | ✅ | `Jaden's Nether Expansion` |
 | FDLib | `1.0.9-1.20.1` | Ambos | ✅ | `Raids: Enhanced` (Lote 7) |
 | Fragmentum | `5.6.0` | Ambos | ✅ | Dep de `Aquamirae` (`[5.0.0,)`) |
+| Lionfish API | `3.0` | Ambos | ✅ | Dep de `L_Ender's Cataclysm 3.31`; API de animación/modelos. Verificado que `Cursed_Bow_Model` implementa `root()` (sin el `AbstractMethodError` de Cataclysm 3.16 + Lionfish 3.0) |
 
 *(No hay dependencias obligatorias faltantes.)*
 

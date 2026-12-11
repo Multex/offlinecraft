@@ -1,6 +1,6 @@
-# TODO de Configuración — Offlinecraft 2026
+﻿# TODO de Configuración — Offlinecraft 2026
 
-Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **242 `.jar` en `mods/`**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
+Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **241 `.jar` en `mods/`**, **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
 
 > **Handoff para configuración (división de trabajo):** comparte [mods.md](./mods.md), [TODO.md](./TODO.md), [bitacora-configs.md](./bitacora-configs.md) y tu carpeta `config/` (o el export de la instancia en Prism) para partir sobre los ajustes ya aplicados. Los puntos marcados con **(Amigo)** son de balance/contenido, y conviene anotar cualquier cambio nuevo de config en [bitacora-configs.md](./bitacora-configs.md).
 
@@ -66,7 +66,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 - [x] **Buscar reemplazo de `Loot Beams`** *(Kannodi)*: un mod de haces/brillo de botín para Forge 1.20.1 que **no** tenga integración con `Simply Swords` (o que funcione con la `1.70.2`). Antes de añadirlo, revisar en su jar si trae módulos de compat que llamen a clases de Simply Swords, y probar a tirar al suelo un arma de Simply Swords. ✅ Se probó `Loot Beams: Relooted! 1.2.6` y **se quitó el 2026-12-06** (no gustó el haz; el pack queda sin mod de haces) (CurseForge, Solo Cliente): revisado en el jar: sin dependencias (solo Forge), **ninguna referencia a Simply Swords**; su única compat es con Apotheosis (no instalado) y solo se activa con `ModList.isLoaded("apotheosis")`.
   - [x] **Jade (2026-12-06):** `item_tooltip = false` (sin stats al mirar objetos en el suelo).
 - [ ] **`Crawl on Demand` (2026-12-06):** gatear manteniendo `Alt izq.` (Toggle sin asignar). *Create* (menú de herramienta y cinturón) pasó a `Y` y el colgante de *Nullnite's Echo* a `X`. *Relics* (`ability_list`, HUD de habilidades activas) pasó a `P`. Pendiente: `Y` choca con el modificador de barra de hechizos de *Iron's Spells*.
-- [ ] **Pruebas pendientes con los 242 mods actuales** *(las de la ronda del 2026-12-08 están en la sección 7)*:
+- [ ] **Pruebas pendientes con los 241 mods actuales** *(las de la ronda del 2026-12-08 están en la sección 7)*:
   - [ ] **Lote 7 (2026-12-06):**
     - [ ] `Integrated Villages 1.4.0`: comprobar con `/locate structure #minecraft:village` y `/locate structure integrated_villages:…` que sus aldeas conviven con las de `CTOV 3.3.3` (son estructuras propias, no reemplazan las de CTOV) sin saturar el Overworld.
     - [ ] `Born in Chaos 1.7.5` + `Born In Configuration 4.0`: densidad de spawns y eventos junto a `Majrusz`, `Orcz` y `From The Fog`; ajustar en la config de Born In Configuration si satura.
@@ -193,7 +193,7 @@ Cambios de esta ronda: 11 mods nuevos (Marium's Soulslike Weaponry + AttributeFi
 
 - [ ] **Arranque limpio:** `packwiz-installer` con `-s client` y `-s server` (exit 0) y revisar `logs/latest.log` por `ERROR`, `FATAL` o mixins rotos. Incluye `Wicked Paintings`, que ya va en el repo; falta probar en juego colocar un cuadro con una URL.
 - [ ] **Mods nuevos:** que cargan sin crash y aparecen en su sección de creativo o de config:
-  - [ ] `Marium's Soulslike Weaponry` + `AttributeFix`: armas nuevas y atributos sin errores en el log.
+  - [ ] `Marium's Soulslike Weaponry` + `AttributeFix`: armas nuevas y atributos sin errores en el log; probar también sus 8 teclas nuevas (Z, Alt der., J, Y, Alt izq., K, M, N) y confirmar que `Alt izq.` (habilidad) no estorba al gatear de `Crawl on Demand`.
   - [ ] `Too Many Bows`, `Shield Expansion` e `Illager Warship`: crafteo y uso básico.
   - [ ] `Fireproof Boats` y `Aquamirae` (beta, con `Fragmentum` como dependencia): que la barca no arde en lava y que Aquamirae carga en worldgen.
   - [ ] `Storage Drawers`: colocar y abrir un cajón (no verificado si choca con `Lootr` o `Carry On`).
@@ -209,5 +209,41 @@ Cambios de esta ronda: 11 mods nuevos (Marium's Soulslike Weaponry + AttributeFi
 - [ ] **Majrusz + Friends & Foes:** `block_illusioner_from_joining_raids = false` en `config/majruszsdifficulty.json`. Comprobar que los Illusioners de Friends & Foes aparecen en raids.
 - [ ] **Jewelry (+5 % en `config/jewelry/items_v8.json`):** revisar en juego que los atributos suben levemente y que no se rompe el balance de los 50 ítems. Los `unique_lightning_*` y `unique_soul_*` no existen (ver arriba).
 - [ ] **Ragdollified (`config/ragdollified-*.toml`):** `renderDistance = 150`, `explosionLaunchSpeed = 28`, `verticalLift = 0.45`, `ragdollLifetime = 800`. Probar una muerte con explosión y comprobar que las partes no desaparecen antes de tiempo.
-- [ ] **Better Blood Overlay (`config/betterbloodoverlay_1_20_1-client.toml`):** sin viñeta ni efectos de choque; `bloodOnSkinOverlay = false` y `bloodAmount = 1.1953125`.
+- [x] ~~**Better Blood Overlay**~~ retirado el 2026-12-10. (`config/betterbloodoverlay_1_20_1-client.toml`):** sin viñeta ni efectos de choque; `bloodOnSkinOverlay = false` y `bloodAmount = 1.1953125`.
 - [ ] **Immersive Melodies:** `mobInstrumentDropFactor = 0.1` en `config/immersive_melodies.json`.
+
+---
+
+## 8. Lote 16 — Cataclysm y mobs (2026-12-09)
+
+Añadidos **6 mods** (`241 → 247`): `L_Ender's Cataclysm 3.31`, `Lionfish API 3.0`, `Mowzie's Mobs 1.8.2`, `Saint's Dragons 0.9.88`, `Skarrier Mobs 1.1.3` y `Cataclysmic Combat 1.4.1`. Los 6 jars están en `mods/`, los 6 `.pw.toml` creados y `packwiz refresh` completado (`packwiz list` los reconoce). Registro en [bitacora-configs.md](./bitacora-configs.md).
+
+- [x] **Dependencias resueltas:** GeckoLib `4.8.6` cubre Mowzie's (`[4.4.2,)`), Saint's (`[4.8.1,)`) y Skarrier; Curios `5.14.1` presente. **No añadir Citadel**: Cataclysm 3.31 no lo declara y Mowzie's 1.8.2 tampoco.
+- [x] **Compatibilidad Lionfish/Cataclysm:** `Cursed_Bow_Model` de Cataclysm 3.31 implementa `root()`, que es lo que espera Lionfish 3.0; el crash documentado era Cataclysm 3.16 + Lionfish 3.0.
+- [x] **Skarrier:** no existe en Modrinth (404); se usa CurseForge `1566041` / file `9543936`. `packwiz curseforge add` había sobrescrito `mods/geckolib.pw.toml`; restaurado a Modrinth.
+- [x] **Arranque limpio:** verificado el 2026-12-09 (menú principal, sin `FATAL` ni `AbstractMethodError`); persistieron solo avisos preexistentes de `born_in_chaos`, `Moonlight` y `Amendments`.
+- [ ] **Cataclysm en juego:** generar/entrar a una estructura, comprobar jefes, armas (Cataclysmic Combat se retiró el 2026-12-10).
+- [ ] **Mowzie's / Skarrier:** (Skarrier reducido al Tunnel Gore el 2026-12-10) verificar spawns, modelos y animaciones; viejos mundos pueden necesitar chunks nuevos.
+- [ ] **EntityCulling:** decidir si añadir los IDs de jefes a `entityWhitelist` en `config/entityculling.json` para evitar que desaparezcan al mirar fuera de cámara.
+- [ ] **Docs:** conteos actualizados a `246` jars (`166 Ambos`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
+- [x] **Saint's Dragons retirado (2026-12-10):** se quitan su `.pw.toml`, su jar y `config/saintsdragons/`. GeckoLib se queda: lo usan Mowzie's, Skarrier y Cataclysm. Sus teclas salen de `docs/keybinds.md` y de `assets/keybinds-kannodi.txt`; el `options.txt` local aún las conserva, sin efecto.
+- [x] **FNF:** no estaba en el pack (sin jar, `.pw.toml`, config ni entrada en `index.toml`). No hay nada que quitar.
+- [x] **Aether:** no está instalado (sin jar ni `.pw.toml`). El `aethers_call` de Too Many Bows es solo el nombre de un arco.
+
+## 9. Lote 17 — The Aether (2026-12-10)
+
+- [x] **The Aether 1.5.2 añadido** (Modrinth `YhmgMVyu`, versión `2411kUqF`, `side = "both"`): el jar trae `META-INF/mods.toml` de Forge; el SHA-512 coincide con la API de Modrinth.
+- [ ] **Arranque limpio:** `packwiz-installer` con `-s client` y `-s server` (exit 0) y revisar `logs/latest.log` por `ERROR` o `FATAL`. Vigilar Curios: Aether trae embebido `curios-forge 5.6.1` y el pack tiene 5.14.1.
+- [ ] **Dimensión Aether en juego:** portal de Glowstone, aterrizar y comprobar que no choca con Terralith, Regions Unexplored, Tectonic ni YUNG's (solo en mundos nuevos).
+- [ ] **Keybinds:** comprobar si Aether añade teclas; si las hay, actualizar `docs/keybinds.md` y `assets/keybinds-kannodi.txt`.
+- [ ] **Nerf al picar −40 % en Vanilla+ Tools:** script `kubejs/{server,client}_scripts/vanillaplustools-nerf.js` aplicado. Falta probar en juego picando con martillo y pala. Ver [balanceo.md](./balanceo.md).
+
+## Magia y clases (2026-12-10)
+
+- [ ] Arreglar los 6 nodos de arma de Skill Tree RPGs que piden `critical_strike` (instalar Critical Strike o cambiarlos por +5 % de daño o velocidad). Ver [magia-y-clases.md](magia-y-clases.md).
+- [ ] Probar en el juego contra un dummy: Iron's Firebolt/Fireball y Wizards Fireball tras el buff de netherite.
+- [ ] Confirmar en el juego el nerf de Vanilla+ Tools (−40 %).
+- [ ] Valorar buff a los anillos de oro (no da nada) y cobre (+0.5 de armadura) de Jewelry.
+- [x] Fuego de las explosiones de Majrusz quitado (`deadlier_explosions.fire_chance` = 0, 2026-12-10).
+- [ ] Probar en un mundo nuevo que de Skarrier solo aparezca el Tunnel Gore.
+- [ ] Multijugador: conseguir el `latest.log` del error de registro con JEI (2026-12-10) y confirmar la causa. Ver [instancia-dev.md](instancia-dev.md#jugar-con-un-amigo-lan-o-e4mc).

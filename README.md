@@ -1,9 +1,13 @@
 # Offlinecraft 2026
 
+<p align="center">
+  <img src="assets/offlinecraft-icon.webp" alt="Logo de Offlinecraft" width="256">
+</p>
+
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **242 mods**: 201 desde Modrinth, 40 desde CurseForge y 1 jar propio en el repo (Wicked Paintings).
-- **38 solo cliente** (`side = "client"`) y **204 para ambos lados** (203 con `side = "both"` más el jar propio, que no tiene `.pw.toml`): 162 "Ambos" + 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos.
+- **245 mods**: 204 desde Modrinth, 40 desde CurseForge y 1 jar propio en el repo (Wicked Paintings).
+- **37 solo cliente** (`side = "client"`) y **204 para ambos lados** (`side = "both"`), incluidos los 42 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. El jar propio de Wicked Paintings no tiene `.pw.toml`.
 - Los **42 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing` y `offlinecraft-endrem`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
@@ -28,7 +32,7 @@ Funciona igual en **Windows** y **Linux**.
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 242 mods, **241 se descargan solos** (201 Modrinth + 39 CurseForge + 1 jar propio del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 245 mods, **244 se descargan solos** (204 Modrinth + 39 CurseForge + 1 jar propio del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |
@@ -68,7 +72,7 @@ Ambos comandos regeneran `index.toml` y el hash de `pack.toml`. Revisa el result
 
 ## Guías y documentación
 
-- [Catálogo de mods](docs/mods.md) · [Vida de los mobs y escalado](docs/vida-mobs.md) · [TODO de configuración](docs/TODO.md) · [Bitácora técnica](docs/bitacora-configs.md) · [Keybinds](docs/keybinds.md)
+- [Catálogo de mods](docs/mods.md) · [Vida de los mobs y escalado](docs/vida-mobs.md) · [TODO de configuración](docs/TODO.md) · [Bitácora técnica](docs/bitacora-configs.md) · [Keybinds](docs/keybinds.md) · [Balanceo](docs/balanceo.md) · [Magia y clases](docs/magia-y-clases.md)
 
 > **Regla de documentación (Kannodi y cualquier asistente IA que lea este repo):**
 > cada cambio de configs, datapacks o mods se documenta en los **documentos principales** (`bitacora-configs.md`, `TODO.md`, `mods.md`).
@@ -93,6 +97,7 @@ Cuando Kannodi (o su asistente) cambia una config, un datapack o un mod, actuali
 | [`docs/bitacora-configs.md`](docs/bitacora-configs.md) | cada cambio de `config/` o de un datapack |
 | [`docs/TODO.md`](docs/TODO.md) | cerrar lo resuelto o abrir nuevos pendientes |
 | [`docs/mods.md`](docs/mods.md) | si se añade, quita o actualiza un mod, manteniendo el `side` coherente con su `.pw.toml` |
+| [`docs/balanceo.md`](docs/balanceo.md) | si cambia un balance (cooldowns, costos, generación, restricciones), con sus valores y motivo |
 
 `scripts/refresh-index.py` reescribe `index.toml` y el hash de `pack.toml`; es idempotente cuando no hay cambios reales.
 

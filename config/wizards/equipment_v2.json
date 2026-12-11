@@ -137,7 +137,7 @@
       "attributes": [
         {
           "attribute": "spell_power:arcane",
-          "value": 7.0,
+          "value": 9.0,
           "operation": "ADDITION"
         }
       ]
@@ -148,7 +148,7 @@
       "attributes": [
         {
           "attribute": "spell_power:fire",
-          "value": 7.0,
+          "value": 9.0,
           "operation": "ADDITION"
         }
       ]
@@ -159,7 +159,28 @@
       "attributes": [
         {
           "attribute": "spell_power:frost",
-          "value": 7.0,
+          "value": 9.0,
+          "operation": "ADDITION"
+        }
+      ]
+    },
+    "aether_wizard_staff": {
+      "attack_damage": 4.0,
+      "attack_speed": -3.0,
+      "attributes": [
+        {
+          "attribute": "spell_power:arcane",
+          "value": 8.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "spell_power:fire",
+          "value": 8.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "spell_power:frost",
+          "value": 8.0,
           "operation": "ADDITION"
         }
       ]
@@ -190,7 +211,7 @@
         ]
       },
       "chest": {
-        "armor": 3,
+        "armor": 4,
         "attributes": [
           {
             "attribute": "spell_power:arcane",
@@ -210,7 +231,7 @@
         ]
       },
       "legs": {
-        "armor": 2,
+        "armor": 3,
         "attributes": [
           {
             "attribute": "spell_power:arcane",
@@ -269,7 +290,7 @@
         ]
       },
       "chest": {
-        "armor": 3,
+        "armor": 4,
         "attributes": [
           {
             "attribute": "spell_power:arcane",
@@ -284,7 +305,7 @@
         ]
       },
       "legs": {
-        "armor": 2,
+        "armor": 3,
         "attributes": [
           {
             "attribute": "spell_power:arcane",
@@ -333,7 +354,7 @@
         ]
       },
       "chest": {
-        "armor": 3,
+        "armor": 4,
         "attributes": [
           {
             "attribute": "spell_power:fire",
@@ -348,7 +369,7 @@
         ]
       },
       "legs": {
-        "armor": 2,
+        "armor": 3,
         "attributes": [
           {
             "attribute": "spell_power:fire",
@@ -397,7 +418,7 @@
         ]
       },
       "chest": {
-        "armor": 3,
+        "armor": 4,
         "attributes": [
           {
             "attribute": "spell_power:frost",
@@ -412,7 +433,7 @@
         ]
       },
       "legs": {
-        "armor": 2,
+        "armor": 3,
         "attributes": [
           {
             "attribute": "spell_power:frost",
@@ -450,7 +471,7 @@
         "attributes": [
           {
             "attribute": "spell_power:arcane",
-            "value": 0.3,
+            "value": 0.4,
             "operation": "MULTIPLY_BASE"
           },
           {
@@ -461,11 +482,11 @@
         ]
       },
       "chest": {
-        "armor": 3,
+        "armor": 4,
         "attributes": [
           {
             "attribute": "spell_power:arcane",
-            "value": 0.3,
+            "value": 0.4,
             "operation": "MULTIPLY_BASE"
           },
           {
@@ -476,11 +497,11 @@
         ]
       },
       "legs": {
-        "armor": 2,
+        "armor": 3,
         "attributes": [
           {
             "attribute": "spell_power:arcane",
-            "value": 0.3,
+            "value": 0.4,
             "operation": "MULTIPLY_BASE"
           },
           {
@@ -495,7 +516,7 @@
         "attributes": [
           {
             "attribute": "spell_power:arcane",
-            "value": 0.3,
+            "value": 0.4,
             "operation": "MULTIPLY_BASE"
           },
           {
@@ -514,7 +535,7 @@
         "attributes": [
           {
             "attribute": "spell_power:fire",
-            "value": 0.3,
+            "value": 0.4,
             "operation": "MULTIPLY_BASE"
           },
           {
@@ -525,11 +546,11 @@
         ]
       },
       "chest": {
-        "armor": 3,
+        "armor": 4,
         "attributes": [
           {
             "attribute": "spell_power:fire",
-            "value": 0.3,
+            "value": 0.4,
             "operation": "MULTIPLY_BASE"
           },
           {
@@ -540,11 +561,11 @@
         ]
       },
       "legs": {
-        "armor": 2,
+        "armor": 3,
         "attributes": [
           {
             "attribute": "spell_power:fire",
-            "value": 0.3,
+            "value": 0.4,
             "operation": "MULTIPLY_BASE"
           },
           {
@@ -559,7 +580,7 @@
         "attributes": [
           {
             "attribute": "spell_power:fire",
-            "value": 0.3,
+            "value": 0.4,
             "operation": "MULTIPLY_BASE"
           },
           {
@@ -578,7 +599,7 @@
         "attributes": [
           {
             "attribute": "spell_power:frost",
-            "value": 0.3,
+            "value": 0.4,
             "operation": "MULTIPLY_BASE"
           },
           {
@@ -589,11 +610,11 @@
         ]
       },
       "chest": {
-        "armor": 3,
+        "armor": 4,
         "attributes": [
           {
             "attribute": "spell_power:frost",
-            "value": 0.3,
+            "value": 0.4,
             "operation": "MULTIPLY_BASE"
           },
           {
@@ -604,11 +625,11 @@
         ]
       },
       "legs": {
-        "armor": 2,
+        "armor": 3,
         "attributes": [
           {
             "attribute": "spell_power:frost",
-            "value": 0.3,
+            "value": 0.4,
             "operation": "MULTIPLY_BASE"
           },
           {
@@ -623,7 +644,7 @@
         "attributes": [
           {
             "attribute": "spell_power:frost",
-            "value": 0.3,
+            "value": 0.4,
             "operation": "MULTIPLY_BASE"
           },
           {

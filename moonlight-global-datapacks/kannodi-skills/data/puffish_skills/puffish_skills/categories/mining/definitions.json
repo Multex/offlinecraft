@@ -19,7 +19,7 @@
     ]
   },
   "mining_speed+3%": {
-    "title": "+1% Mining Speed",
+    "title": "+5% Mining Speed",
     "icon": {
       "type": "effect",
       "data": {
@@ -31,7 +31,7 @@
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_skills:player.mining_speed",
-          "value": 0.01,
+          "value": 0.05,
           "operation": "multiply_base"
         }
       }

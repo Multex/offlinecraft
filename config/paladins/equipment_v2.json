@@ -151,6 +151,32 @@
           "operation": "ADDITION"
         }
       ]
+    },
+    "aether_holy_staff": {
+      "attack_damage": 4.0,
+      "attack_speed": -3.0,
+      "attributes": [
+        {
+          "attribute": "spell_power:healing",
+          "value": 8.0,
+          "operation": "ADDITION"
+        }
+      ]
+    },
+    "aether_claymore": {
+      "attack_damage": 13.0,
+      "attack_speed": -3.0,
+      "attributes": []
+    },
+    "aether_great_hammer": {
+      "attack_damage": 16.0,
+      "attack_speed": -3.2,
+      "attributes": []
+    },
+    "aether_mace": {
+      "attack_damage": 11.0,
+      "attack_speed": -2.8,
+      "attributes": []
     }
   },
   "armor_sets": {
@@ -168,7 +194,7 @@
         ]
       },
       "chest": {
-        "armor": 6,
+        "armor": 7,
         "attributes": [
           {
             "attribute": "spell_power:healing",
@@ -199,7 +225,7 @@
       }
     },
     "crusader_armor": {
-      "armor_toughness": 0.0,
+      "armor_toughness": 1.0,
       "knockback_resistance": 0.0,
       "head": {
         "armor": 3,
@@ -250,7 +276,7 @@
         "attributes": [
           {
             "attribute": "minecraft:generic.armor_toughness",
-            "value": 1.0,
+            "value": 2.0,
             "operation": "ADDITION"
           },
           {
@@ -265,7 +291,7 @@
         "attributes": [
           {
             "attribute": "minecraft:generic.armor_toughness",
-            "value": 1.0,
+            "value": 2.0,
             "operation": "ADDITION"
           },
           {
@@ -280,7 +306,7 @@
         "attributes": [
           {
             "attribute": "minecraft:generic.armor_toughness",
-            "value": 1.0,
+            "value": 2.0,
             "operation": "ADDITION"
           },
           {
@@ -295,7 +321,7 @@
         "attributes": [
           {
             "attribute": "minecraft:generic.armor_toughness",
-            "value": 1.0,
+            "value": 2.0,
             "operation": "ADDITION"
           },
           {
@@ -320,7 +346,7 @@
         ]
       },
       "chest": {
-        "armor": 3,
+        "armor": 4,
         "attributes": [
           {
             "attribute": "spell_power:healing",
@@ -330,7 +356,7 @@
         ]
       },
       "legs": {
-        "armor": 2,
+        "armor": 3,
         "attributes": [
           {
             "attribute": "spell_power:healing",
@@ -369,7 +395,7 @@
         ]
       },
       "chest": {
-        "armor": 3,
+        "armor": 4,
         "attributes": [
           {
             "attribute": "spell_power:healing",
@@ -384,7 +410,7 @@
         ]
       },
       "legs": {
-        "armor": 2,
+        "armor": 3,
         "attributes": [
           {
             "attribute": "spell_power:healing",
@@ -433,7 +459,7 @@
         ]
       },
       "chest": {
-        "armor": 3,
+        "armor": 4,
         "attributes": [
           {
             "attribute": "spell_power:healing",
@@ -448,7 +474,7 @@
         ]
       },
       "legs": {
-        "armor": 2,
+        "armor": 3,
         "attributes": [
           {
             "attribute": "spell_power:healing",

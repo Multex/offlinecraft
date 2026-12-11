@@ -51,6 +51,11 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "saintsdragons": {
+    "egg_timer": true,
+    "draconic_crucible_timer": true,
+    "dragon_info": true
+  },
   "supplementaries": {
     "hat_stand": true
   },
@@ -67,5 +72,11 @@
   },
   "balm": {
     "jade": true
+  },
+  "storagedrawers": {
+    "display.stacklimit": true,
+    "main": true,
+    "display.content": true,
+    "display.status": true
   }
 }
