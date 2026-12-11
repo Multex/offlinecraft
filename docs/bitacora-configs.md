@@ -158,6 +158,7 @@ Registro cronológico de cambios aplicados sobre [`config/`](../config) para con
 | `2026-12-10` | `moonlight-global-datapacks/kannodi-mobs/data/skarrier_mobs/forge/biome_modifier/*.json` (30) y `worldgen/structure/stone_golem_circle.json` | `type` → `forge:none`; `biomes` → `[]` | — | Ambos | Skarrier Mobs: no aparece ningún mob de forma natural ni el círculo de golems; se mantienen las estructuras del Tunnel Gore |
 | `2026-12-10` | [majruszsdifficulty.json](../config/majruszsdifficulty.json) | `features.deadlier_explosions.fire_chance` | 0.75 → **0** | Ambos | Las explosiones (creepers) ya no dejan fuego; siguen siendo ×1.26 más grandes |
 | `2026-12-10` | `mods/mezzconfiggui.pw.toml` (+ `index.toml`, `pack.toml`) | `side` | client → **both** | Ambos | Abre el canal `mezz_config_gui:remote_config` que el host exige; sin él un amigo no puede entrar. Ver [instancia-dev.md](instancia-dev.md#jugar-con-un-amigo-lan-o-e4mc) |
+| `2026-12-10` | `config/ragdollified-client.toml` | `debug.debugRenderPhysics` | true → **false** | Cliente | Dibujaba cajas de depuración en los ragdolls y gastaba rendimiento |
 
 ---
 
