@@ -6,8 +6,8 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **258 mods**: 217 desde Modrinth, 40 desde CurseForge y 1 jar propio en el repo (Wicked Paintings).
-- **35 solo cliente** (`side = "client"`) y **222 para ambos lados** (`side = "both"`), incluidos los 49 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con el jar propio de Wicked Paintings (sin `.pw.toml`, también en el servidor) son **223 jars en el servidor** y **258 en total**.
+- **259 mods**: 217 desde Modrinth, 40 desde CurseForge y 2 jars propios en el repo (Wicked Paintings y Pirate Token).
+- **35 solo cliente** (`side = "client"`) y **222 para ambos lados** (`side = "both"`), incluidos los 49 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 2 jars propios (Wicked Paintings y Pirate Token, sin `.pw.toml`, también en el servidor) son **224 jars en el servidor** y **259 en total**.
 - Los **49 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing` y `offlinecraft-endrem`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
@@ -32,7 +32,7 @@ Funciona igual en **Windows** y **Linux**.
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 258 mods, **257 se descargan solos** (217 Modrinth + 39 CurseForge + 1 jar propio del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 259 mods, **258 se descargan solos** (217 Modrinth + 39 CurseForge + 2 jars propios del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |
@@ -101,7 +101,7 @@ Cuando Kannodi (o su asistente) cambia una config, un datapack o un mod, actuali
 
 `scripts/refresh-index.py` reescribe `index.toml` y el hash de `pack.toml`; es idempotente cuando no hay cambios reales.
 
-Dentro de un clon de git indexa **solo los archivos que git conoce** (versionados o añadidos con `git add`), filtrados por `.packwizignore`. Así el repo puede vivir directamente en la carpeta `minecraft/` de una instancia de Prism: los `.jar`, `options.txt`, `saves/` y los configs que generan los mods al arrancar no entran al pack hasta que se añaden a git a propósito (el único `.jar` permitido está en `ALLOWED_JARS` del script). En esa configuración no uses `packwiz refresh`, que indexaría todo lo que haya en la carpeta.
+Dentro de un clon de git indexa **solo los archivos que git conoce** (versionados o añadidos con `git add`), filtrados por `.packwizignore`. Así el repo puede vivir directamente en la carpeta `minecraft/` de una instancia de Prism: los `.jar`, `options.txt`, `saves/` y los configs que generan los mods al arrancar no entran al pack hasta que se añaden a git a propósito (los únicos `.jar` permitidos están en `ALLOWED_JARS` del script). En esa configuración no uses `packwiz refresh`, que indexaría todo lo que haya en la carpeta.
 
 En ese modo, además:
 

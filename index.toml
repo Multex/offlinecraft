@@ -1434,7 +1434,7 @@ metafile = true
 
 [[files]]
 file = "mods/WickedPaintings-forge-2.0.0+1.20.1.jar"
-hash = "7c47500d3895c74f71b974d156d89353c5ddcbe720a3b81f607fa3936835cdcf"
+hash = "9ee2899b260fe9d1bb38fc48763d07b9aa041b27188f311b664ad63f3399f497"
 
 [[files]]
 file = "mods/advanced-netherite.pw.toml"
@@ -2300,6 +2300,10 @@ metafile = true
 file = "mods/piglin-proliferation.pw.toml"
 hash = "57f32183698c58fb9ad06b68d0486c305dc71fa3b2782678bb05d9f4892b4516"
 metafile = true
+
+[[files]]
+file = "mods/piratetoken-0.1.0.jar"
+hash = "cb2e7adb035180518915e8bfa77fc5d75149687feb4a0fc492db15d368090ab9"
 
 [[files]]
 file = "mods/pk-craft.pw.toml"
