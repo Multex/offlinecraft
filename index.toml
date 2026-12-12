@@ -1532,6 +1532,11 @@ hash = "58396d4cd2dee0f75cf56def0ab301021b6e09a83bd2564212152f0a73433568"
 metafile = true
 
 [[files]]
+file = "mods/blueprint.pw.toml"
+hash = "2fab4aa0fa311ac057de40a1c761a87e105552414566fcd14b4efe654f64867c"
+metafile = true
+
+[[files]]
 file = "mods/born-in-configuration.pw.toml"
 hash = "44c6b8fa6766a624eda9c5e4dbb62ec42fd16ba363f49b79f32e8fef497e581e"
 metafile = true
@@ -1659,6 +1664,11 @@ metafile = true
 [[files]]
 file = "mods/create.pw.toml"
 hash = "fb5c251cf4997fa65ca043bab7c9ecbd02e108031584a3e26276b77d212de23c"
+metafile = true
+
+[[files]]
+file = "mods/creatures-and-beasts-continued.pw.toml"
+hash = "c7f48aaa07142fa87c918810cd994631ca2d2540df4a9da3db8ac670044ae661"
 metafile = true
 
 [[files]]
@@ -1807,6 +1817,16 @@ hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
 metafile = true
 
 [[files]]
+file = "mods/end-villager-outpost.pw.toml"
+hash = "5f94843bf759835abf52e3da86c6e94bcee0057f2299a71b21254731601474eb"
+metafile = true
+
+[[files]]
+file = "mods/ender-beetles.pw.toml"
+hash = "3daa257433c52340749f61ef7cfe63b02fc708858129f389720575bb5f1e5291"
+metafile = true
+
+[[files]]
 file = "mods/ender-trigon.pw.toml"
 hash = "571205ec9ce64c02a23df9bee083a75f467326dd903e31a55ce9ab856a5767a1"
 metafile = true
@@ -1817,6 +1837,11 @@ hash = "3f63f54bf638954d1da79cacc7ab2d58e1886c98bdb2b267035abfa0ce8a5a72"
 metafile = true
 
 [[files]]
+file = "mods/enders-delight.pw.toml"
+hash = "de429f6a0092f10fe7fc8464eca8242b8ca6f6a46ea3ea0cc16ddda20386133a"
+metafile = true
+
+[[files]]
 file = "mods/endrem.pw.toml"
 hash = "cf8b399763d0fc62822c3b1e3a7f9aee6b033dcaddc3cef4bfc33b4f52f2ba7c"
 metafile = true
@@ -1824,6 +1849,11 @@ metafile = true
 [[files]]
 file = "mods/ends-phantasm.pw.toml"
 hash = "0848e5d3c0395ef1490202c1a3e71311399f81e15ae595bfa415e1362061e32a"
+metafile = true
+
+[[files]]
+file = "mods/enlightend.pw.toml"
+hash = "1d725211a640efb85942454666179e1c1a01978ed045a0a14ca4686c4b86dbac"
 metafile = true
 
 [[files]]
@@ -2588,6 +2618,11 @@ metafile = true
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
 hash = "7b7108d879e1e1c141b24d0d8fa268a6bbcd5c227875d156fcc62c3beec55f63"
+metafile = true
+
+[[files]]
+file = "mods/unusual-end.pw.toml"
+hash = "2f39757b7fefaaa16991561337b8e24d4b2a864194e3817c5794066e1e3cf7d1"
 metafile = true
 
 [[files]]

@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **259 jars** (**175 Ambos** · **35 Solo Cliente** · **49 Solo Server**; 217 Modrinth + 40 CurseForge + 2 jars propios en el repo)
+- **Instalados actualmente (`✅`):** **266 jars** (**182 Ambos** · **35 Solo Cliente** · **49 Solo Server**; 222 Modrinth + 42 CurseForge + 2 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -132,7 +132,7 @@
 
 ---
 
-## 6. Comida / Agricultura / Pesca (10)
+## 6. Comida / Agricultura / Pesca (11)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -146,6 +146,7 @@
 | Brewin' and Chewin' | `1.20.1-3.2.1` | Ambos | ✅ | Dep: `Farmer's Delight` ✅ — barriles, bebidas y quesos |
 | Stardew Fishing | `3.9` | Ambos | ✅ | Lote 11 — CurseForge, sin deps — minijuego de pesca estilo *Stardew Valley* (integración opcional con *Aquaculture*, *Tide*, *Quality Food* y *Nether Depths Upgrade* si están) |
 | Nether Depths Upgrade | `3.1.5` | Ambos | ✅ | Lote Nether — Modrinth — peces/fauna de lava, pesca en lava, encantamientos y pociones para mares de lava |
+| Ender's Delight | `1.1.4` | Ambos | ✅ | Lote End — Modrinth — Dep: `Farmer's Delight` ✅ — cultivos y comidas del End (chorusflame, voidpepper…) y estructura `end_house`; solo en biomas vanilla del End
 
 ---
 
@@ -204,7 +205,7 @@
 
 ---
 
-## 9. Mobs / Raids / Dificultad / Eventos (27)
+## 9. Mobs / Raids / Dificultad / Eventos (29)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -235,10 +236,12 @@
 | Bosses of Mass Destruction | `1.1.2` | Ambos | ✅ | Lote Nether — Modrinth (build Forge) — Nether Gauntlet + Night Lich, Obsidilith y Void Blossom; dep: `CERBON's API 1.1.0` ✅ |
 | Skarrier Mobs | `1.1.3-forge-1.20.1` | Ambos | ✅ | CurseForge (`1566041`, file `9543936`) — mobs hostiles estilo MCreator; `GeckoLib` declarado opcional pero presente (`4.8.6`). No está en Modrinth **Desde 2026-12-10 solo genera el Tunnel Gore:** el datapack `kannodi-mobs` anula sus 30 `biome_modifier` y el círculo de golems; quedan las guaridas y túneles del Tunnel Gore. |
 | Piglin Proliferation | `1.20.1-1.2.8` | Ambos | ✅ | Lote Nether — Modrinth — variantes de piglins (Alchemist, Traveler) y mejoras a los piglins zombificados. Sin deps |
+| Creatures and Beasts: Continued | `1.7.12` | Ambos | ✅ | Lote End — CurseForge (`1197295`) — Dep: `GeckoLib [4.0,4.9]` ✅ — mobs nuevos con spawns propios (no es del End)
+| Ender Beetles | `1.0.0` | Ambos | ✅ | Lote End — Modrinth — GeckoLib opcional ✅ — escarabajos y colmenas de endermites en `end_highlands`/`end_midlands`
 
 ---
 
-## 10. Dimensión / Biomas / Progresión del End (10)
+## 10. Dimensión / Biomas / Progresión del End (12)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -252,10 +255,12 @@
 | Ender Trigon | `1.20.1-1.1` | Ambos | ✅ | Lote 7 — Modrinth — dragón de 3 cabezas con ataques nuevos (carga con fuego, atrapar, embestida que rompe bloques, huevos de dragones bebé domesticables); revisado en el jar: trae `CrackersLib 0.3.2.1` embebida (JarJar), sin otras deps. Mixins sobre el dragón sin choque: ModernFix inyecta en `render`/`aiStep` y Trigon solo reemplaza la geometría del modelo y empuje/montura; Phantasm y Amendments tocan `DragonFireball` sin `@Overwrite`. Sin `YUNG's Better End Island` en el pack: la isla principal es la vanilla, con las torres de `End's Phantasm`. Vida del dragón en 450 por el datapack `kannodi-mobs` |
 | Nullnite's Echo | `1.1-forge` | Ambos | ✅ | Deps: `End's Phantasm` ✅, `playerAnimator` ✅ — addon pequeño de `End's Phantasm` |
 | The Aether | `1.20.1-1.5.2` | Ambos | ✅ | Modrinth `YhmgMVyu` — dimensión de islas flotantes. Forge (`META-INF/mods.toml`, `loaderVersion [47,)`) aunque el nombre del jar diga `neoforge`. Deps: `Curios` ✅ (`[5.3.1+1.20.1,)`); embebidos `MixinExtras`, `Nitrogen`, `Cumulus` y `Curios 5.6.1` (Forge usa la versión más alta de Curios) |
+| Enlightend | `5.0.14` | Ambos | ✅ | Lote End — Modrinth — sin deps; estructuras, mobs y features en biomas vanilla del End. ⚠️ Sin actualizar desde 2023: el log da tags/loot rotos propios (`cerulean_stalk_block`, `sacrifice_statue_gift`, encantamiento `frost_aspect`), no fatales
+| Unusual End | `2.3.1d` | Ambos | ✅ | Lote End — CurseForge (`617757`) — Dep: `Blueprint` ✅ — biomas `gloopstone_lands` y `warped_reef` vía *modded biome slices* de Blueprint; convive con `End's Phantasm` (verificado con `/locate biome` en dedicado). ⚠️ Tag `void_tracker_located` roto (falta `gloopy_citadel`)
 
 ---
 
-## 11. Worldgen / Estructuras (33)
+## 11. Worldgen / Estructuras (34)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -292,12 +297,13 @@
 | Dungeon Now Loading | `2.2` | Ambos | ✅ | Sin deps — espaciado 64–80 chunks, compat `Lootr`; vigilar jefes con `Majrusz` y `toggle_destructive_blocks` |
 | Integrated Villages | `1.4.0+1.20.1-forge` | Solo Server | ✅ | Lote 7 — Deps: `Integrated API` ✅, `Create` ✅, `Supplementaries` ✅ — aldeas nuevas propias (no reemplaza las de `CTOV`, se suman al tag `#minecraft:village`); medir densidad con `/locate` |
 | Formations Nether | `1.0.5` | Solo Server | ✅ | Lote Nether — Modrinth — estructuras y ruinas adicionales para el Nether; dep: `Formations 1.0.4` ✅; en `scripts/server-only-mods.txt` |
+| End Villager Outpost | `1.0.0` | Ambos | ✅ | Lote End — Modrinth — sin deps — puesto de aldeanos en el End (jigsaw, solo biomas vanilla del End); verificado con `/locate structure`
 
 ---
 
 ## 12. Librerías / APIs y dependencias
 
-### Instaladas actualmente (57)
+### Instaladas actualmente (58)
 | Mod | Versión 1.20.1 | Lado | Estado | Usado por |
 | :--- | :--- | :--- | :--- | :--- |
 | Collective | `8.88` | Ambos | ✅ | `Villager Names` |
@@ -357,6 +363,7 @@
 | Lionfish API | `3.0` | Ambos | ✅ | Dep de `L_Ender's Cataclysm 3.31`; API de animación/modelos. Verificado que `Cursed_Bow_Model` implementa `root()` (sin el `AbstractMethodError` de Cataclysm 3.16 + Lionfish 3.0) |
 | CERBON's API | `1.1.0` | Ambos | ✅ | Lote Nether — dep de `Bosses of Mass Destruction 1.1.2` |
 | Formations (Structure Library) | `1.0.4` | Solo Server | ✅ | Lote Nether — Modrinth — librería de estructuras, requerida por `Formations Nether 1.0.5`; en `scripts/server-only-mods.txt` |
+| Blueprint | `7.1.5` | Ambos | ✅ | `Unusual End` |
 
 *(No hay dependencias obligatorias faltantes.)*
 

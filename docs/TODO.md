@@ -1,6 +1,6 @@
 # TODO de Configuración — Offlinecraft 2026
 
-Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **259 `.jar` en `mods/`** (257 `.pw.toml` + 2 jars propios), **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
+Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **266 `.jar` en `mods/`** (264 `.pw.toml` + 2 jars propios), **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
 
 > **Handoff para configuración (división de trabajo):** comparte [mods.md](./mods.md), [TODO.md](./TODO.md), [bitacora-configs.md](./bitacora-configs.md) y tu carpeta `config/` (o el export de la instancia en Prism) para partir sobre los ajustes ya aplicados. Los puntos marcados con **(Amigo)** son de balance/contenido, y conviene anotar cualquier cambio nuevo de config en [bitacora-configs.md](./bitacora-configs.md).
 
@@ -67,7 +67,8 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
   - [x] **Jade (2026-12-06):** `item_tooltip = false` (sin stats al mirar objetos en el suelo).
 - [ ] **`Crawl on Demand` (2026-12-06):** gatear manteniendo `Alt izq.` (Toggle sin asignar). *Create* (menú de herramienta y cinturón) pasó a `Y` y el colgante de *Nullnite's Echo* a `X`. *Relics* (`ability_list`, HUD de habilidades activas) pasó a `P`. Pendiente: `Y` choca con el modificador de barra de hechizos de *Iron's Spells*.
 - [ ] **Probar Pirate Token `0.2.0` (mod propio, 2026-12-12; incluye `LootrCompat`):** que las fichas salgan en cofres de `Lootr` (por jugador, sin duplicarse), `Quark` y estructuras (`YUNG's`, `IDA`, `Dungeons and Taverns`); que no choque con otros global loot modifiers; abrir la tienda en cliente ↔ servidor dedicado. Probar también la build nueva de `Wicked Paintings` (sha256 `9ee2899b…`).
-- [ ] **Pruebas pendientes con los 259 mods actuales** *(las de la ronda del 2026-12-08 están en la sección 7)*:
+- [ ] **Probar Lote End (2026-12-12) en cliente:** *Unusual End* (+ *Blueprint*), *Enlightend*, *Ender's Delight*, *Ender Beetles*, *End Villager Outpost* y *Creatures and Beasts: Continued*. En dedicado ya conviven los biomas de *Unusual End* y *End's Phantasm* (`/locate biome`). Falta: recorrer el End exterior en un mundo nuevo, mirar densidad de estructuras junto a *Cataclysm* y *Phantasm*, y comprobar si el *Void Tracker* de Unusual End funciona (su tag `void_tracker_located` falla al cargar).
+- [ ] **Pruebas pendientes con los 266 mods actuales** *(las de la ronda del 2026-12-08 están en la sección 7)*:
   - [ ] **Lote 7 (2026-12-06):**
     - [ ] `Integrated Villages 1.4.0`: comprobar con `/locate structure #minecraft:village` y `/locate structure integrated_villages:…` que sus aldeas conviven con las de `CTOV 3.3.3` (son estructuras propias, no reemplazan las de CTOV) sin saturar el Overworld.
     - [ ] `Born in Chaos 1.7.5` + `Born In Configuration 4.0`: densidad de spawns y eventos junto a `Majrusz`, `Orcz` y `From The Fog`; ajustar en la config de Born In Configuration si satura.
