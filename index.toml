@@ -2302,8 +2302,8 @@ hash = "57f32183698c58fb9ad06b68d0486c305dc71fa3b2782678bb05d9f4892b4516"
 metafile = true
 
 [[files]]
-file = "mods/piratetoken-0.1.0.jar"
-hash = "cb2e7adb035180518915e8bfa77fc5d75149687feb4a0fc492db15d368090ab9"
+file = "mods/piratetoken-0.2.0.jar"
+hash = "4be36391aecab084c35ed6ce5e89c89a640bb9485e797b612f31597f836f107b"
 
 [[files]]
 file = "mods/pk-craft.pw.toml"
