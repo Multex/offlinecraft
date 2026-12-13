@@ -1,0 +1,13 @@
+name = "Subtle Effects"
+filename = "SubtleEffects-forge-1.20.1-1.15.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/4q8UOK1d/versions/XoK8RRXu/SubtleEffects-forge-1.20.1-1.15.3.jar"
+hash-format = "sha512"
+hash = "cc0b2bce1b97c049bbe3fe0bb9ef6dbaaa476504ebbc125757504a72b058b3f451e578b8e6a8574929e195092ce45ee4f5606e031d8956bb22bfd747f14b30f9"
+
+[update]
+[update.modrinth]
+mod-id = "4q8UOK1d"
+version = "XoK8RRXu"

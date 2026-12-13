@@ -1,0 +1,13 @@
+name = "AlfinoLib"
+filename = "alfinolib-1.2.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/I7x1hGed/versions/73Rd9ked/alfinolib-1.2.0-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "efdf6f4647ad4f692a81a536d419910aaa80da29f1a4dc705f0986c70a4a3aad2c8e28dd66488ca8e98383ef8725f6126a12f198994cf5098c062a9cb56dcf3f"
+
+[update]
+[update.modrinth]
+mod-id = "I7x1hGed"
+version = "73Rd9ked"

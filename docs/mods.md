@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **272 jars** (**188 Ambos** · **35 Solo Cliente** · **49 Solo Server**; 227 Modrinth + 43 CurseForge + 2 jars propios en el repo)
+- **Instalados actualmente (`✅`):** **287 jars** (**194 Ambos** · **44 Solo Cliente** · **49 Solo Server**; 242 Modrinth + 43 CurseForge + 2 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -49,7 +49,7 @@
 
 ---
 
-## 3. Visual / Gráficos / Audio (14)
+## 3. Visual / Gráficos / Audio (22)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -67,10 +67,18 @@
 | Cave Dust | `2.0.4` | Solo Cliente | ✅ | Dep: `Architectury` ✅ — nativo Forge |
 | Neko's Enchanted Books | `1.19.3-2.0.3` | Solo Cliente | ✅ | Rango `[1.19.3,1.20.5)` — texturas únicas por encantamiento |
 | Presence Footsteps [FORGE] | `1.0.0` | Solo Cliente | ✅ | Port Forge (`presence-footsteps-forge`) |
+| AmbientSounds | `6.3.12` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — Dep: `CreativeCore` ✅ — ambiente sonoro según bioma, hora y altura. ⚠️ Suma con `Sound Physics`, `Presence Footsteps` y `Audio Improvements`: revisar que el audio no quede saturado |
+| Subtle Effects | `1.15.3` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — Dep: `Fzzy Config` ✅ — partículas y sonidos pequeños (chispas, salpicaduras, polvo al pisar…); trae compat con `Lootr`. Posible solape con `Cave Dust` |
+| Particle Rain | `4.0.4` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — sin deps — lluvia y nieve con partículas y salpicaduras |
+| Swinging Lanterns | `1.20.1-2.1.3` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — sin deps — los faroles se balancean; trae compat con Embeddium y `Create` |
+| Elytra Physics | `2.6.2` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — sin deps — física de capa y élitros; elegido como complemento de `Do a Barrel Roll` |
+| Beautiful Campfires | `1.0.1` | Ambos | ✅ | Lote 2026-12-13 visual — Modrinth — sin deps — hogueras distintas según la madera |
+| Sooty Chimneys | `1.3.4` | Ambos | ✅ | Lote 2026-12-13 visual — Modrinth — sin deps — chimeneas con humo. Logro `just_dont_breathe_it_in` con icono no soportado (error de carga inofensivo) |
+| Chimes | `2.1.1` | Ambos | ✅ | Lote 2026-12-13 visual — Modrinth — sin deps — campanillas de viento |
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (33)
+## 4. UI / QoL / Utilidad / Transporte (37)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -107,6 +115,10 @@
 | Simple Online Radio | `9.1` | Ambos | ✅ | CurseForge (NMSRB95). Radio en bloque/ítem portátil. Sin deps. **Se conecta a `nmsrb95.com`** (comprobación de actualizaciones, lista de emisoras, favoritos y votos) |
 | NetherPortalFix | `13.0.1` | Solo Server | ✅ | Lote Nether — Modrinth — arregla los destinos de retorno al usar portales del Nether; usa `Balm` ✅ ya instalado; en `scripts/server-only-mods.txt` |
 | Better Nether Map | `1.2-1.20.1` | Solo Server | ✅ | Lote Nether — Modrinth — mapas legibles en el Nether y dimensiones tipo cueva; en `scripts/server-only-mods.txt` |
+| Mouse Tweaks | `2.25.1` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — sin deps — arrastrar para repartir y rueda para mover ítems |
+| ClickThrough Plus | `3.5.1+1.20.1` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — Dep: `Architectury` ✅ — clic a través de carteles y marcos para abrir el cofre de detrás |
+| Loot Journal | `7.1.0` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — Dep: `Fragmentum` ✅ — avisos animados al recoger ítems |
+| Do a Barrel Roll | `3.5.6+1.20.1` | Ambos | ✅ | Lote 2026-12-13 visual — Modrinth (`6FtRfnLg`, build Forge nativa de 2024; la Fabric va por 3.6.1) — sin deps (config con `YACL` ✅) — vuelo con élitros libre, con alabeo. Va en ambos lados para sincronizar el giro en multijugador. ⚠️ Probar con `Better Third Person`/`Ok Zoomer` (tocan `Camera.setup`) y con los planeadores |
 
 ---
 
@@ -185,7 +197,7 @@
 
 ---
 
-## 8. Magia / Clases RPG / Skill Trees (13)
+## 8. Magia / Clases RPG / Skill Trees (14)
 
 > Toda la serie **Spell Engine / RPG Series** usa builds nativas de **Forge 1.20.1** (sin `Sinytra Connector`).
 
@@ -204,6 +216,7 @@
 | Default Skill Trees | `1.1` | Solo Server | ✅ | Deps: `Pufferfish's Skills`, `Pufferfish's Attributes` — ⚠️ verificar formato con Skills `0.19.2` |
 | Iron's Spells Dynamic Skill Trees | `1.1.0` | Ambos | ✅ | Deps: `Iron's Spells`, `Pufferfish's Skills`, `Pufferfish's Attributes`, `Pufferfish's Unofficial Additions` |
 | Skill Tree (RPG Series) | `1.6.2+1.20.1` | Ambos | ✅ | Deps: `Pufferfish's Skills`, `Spell Engine` (+ `Pufferfish's Attributes` / las 4 clases RPG) Nodos de clase reajustados el 2026-12-10. ⚠️ 6 nodos de arma piden `critical_strike`, que no está instalado. |
+| Immersive Enchanting | `6.0.1` (beta) | Ambos | ✅ | Lote 2026-12-13 — Modrinth `DfWQAvS4` — Dep: `AlfinoLib` ✅ — rehace la mesa de encantar: cada encantamiento se desbloquea con *Ancient Books* (loot de estructuras) y se guarda en librerías cinceladas. Defaults (`serverconfig/immersiveenchanting-server.toml`): `enchantedBookLootMode = "REPLACE"` (los libros encantados del loot pasan a *Ancient Books*) y `disableEnchantedBookTrades = true` (los bibliotecarios dejan de vender libros encantados). 3 errores de carga inofensivos: costes para objetos de 1.21 (`breeze_rod`, `wind_charge`, `heavy_core`). ⚠️ Probar con `Easy Magic` (los dos tocan la mesa) |
 
 ---
 
@@ -307,7 +320,7 @@
 
 ## 12. Librerías / APIs y dependencias
 
-### Instaladas actualmente (60)
+### Instaladas actualmente (62)
 | Mod | Versión 1.20.1 | Lado | Estado | Usado por |
 | :--- | :--- | :--- | :--- | :--- |
 | Collective | `8.88` | Ambos | ✅ | `Villager Names` |
@@ -370,6 +383,8 @@
 | Blueprint | `7.1.5` | Ambos | ✅ | `Unusual End` |
 | Oh The Trees You'll Grow | `1.20.1-1.7.4` | Ambos | ✅ | `Nether Descent` |
 | Diegesis | `1.0.0-beta.26` | Ambos | ✅ | `Hands-On Delight` |
+| AlfinoLib | `1.2.0` | Ambos | ✅ | `Immersive Enchanting` |
+| CreativeCore | `2.12.42` | Solo Cliente | ✅ | `AmbientSounds` |
 
 *(No hay dependencias obligatorias faltantes.)*
 

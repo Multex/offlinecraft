@@ -1442,6 +1442,16 @@ hash = "23d1f02609141455a96cbe51a39992598616606aa10a82b199c77b0b99699fbe"
 metafile = true
 
 [[files]]
+file = "mods/alfinolib.pw.toml"
+hash = "f552153e845085b598250728094af6bd676aa83916d3ed62cfd70c027329e6e5"
+metafile = true
+
+[[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "a480d2c76afa8b80df4ac3cc318267d8bb652fbd851649645705ea32cc4c536b"
+metafile = true
+
+[[files]]
 file = "mods/amendments.pw.toml"
 hash = "5922845f6c9bb57548eca500857ebd2268bffe3799373b7306c2bdfb706d5f95"
 metafile = true
@@ -1509,6 +1519,11 @@ metafile = true
 [[files]]
 file = "mods/balm.pw.toml"
 hash = "92eef137f9ea740673053ec3604ddf3ed197f22fdf5e5da35c8364f88ad31650"
+metafile = true
+
+[[files]]
+file = "mods/beautiful-campfires.pw.toml"
+hash = "53339b24fd6082f0f7aa4e67b365ce0130099b9b95877f8c1ac4408114153496"
 metafile = true
 
 [[files]]
@@ -1597,8 +1612,18 @@ hash = "94c749ce596387b1616a7800baa3796d51de73bc29200f98dcd57bc3ee395e45"
 metafile = true
 
 [[files]]
+file = "mods/chimes.pw.toml"
+hash = "5858099ebe457e69e964e9a1c25b5267fdade0f7cc385ec3aea35092655b4c84"
+metafile = true
+
+[[files]]
 file = "mods/chunk-sending-forge-fabric.pw.toml"
 hash = "3affa87499a54ebfa8f5f8e51485f6631b9edd8992b364ceb63c8fff2ff20d0c"
+metafile = true
+
+[[files]]
+file = "mods/clickthrough-plus.pw.toml"
+hash = "95ef50aad0e69eb6f7863f7e10eca874a197f80f22d25e2010fa319984114e55"
 metafile = true
 
 [[files]]
@@ -1664,6 +1689,11 @@ metafile = true
 [[files]]
 file = "mods/create.pw.toml"
 hash = "fb5c251cf4997fa65ca043bab7c9ecbd02e108031584a3e26276b77d212de23c"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "8d4f8e56881be96836ddb47ed99a4530c088b170ff15f0ca8c518a9d0a36d2dc"
 metafile = true
 
 [[files]]
@@ -1772,6 +1802,11 @@ hash = "a784ec5e42d0641f0ff00557b28781ab682f279876ff1a114be501532587cbcc"
 metafile = true
 
 [[files]]
+file = "mods/do-a-barrel-roll.pw.toml"
+hash = "53fd334af7b7c6ada2b3d15a8d666011c5b54bcfc5515e6ca2d13eeb3c286b0d"
+metafile = true
+
+[[files]]
 file = "mods/dungeon-now-loading.pw.toml"
 hash = "306dea279b3cb393c9cd9aac3cd9aa82b093bc909600ebbb06234d5350eea7b8"
 metafile = true
@@ -1809,6 +1844,11 @@ metafile = true
 [[files]]
 file = "mods/elysium-api.pw.toml"
 hash = "4e77452de64a8038260a173a36702830e264bf23b47bc12f33ebbcdc52e8d519"
+metafile = true
+
+[[files]]
+file = "mods/elytra-physics.pw.toml"
+hash = "e748480fcec489b1d0ea5c5477e4796a027e7570832baa53ef3f9a7151d458d4"
 metafile = true
 
 [[files]]
@@ -2047,6 +2087,11 @@ hash = "2d3dcc4b8dd1cb0954ecd062171f864c8b66f6ba7c95c14175d8b42b3eb8d52a"
 metafile = true
 
 [[files]]
+file = "mods/immersive-enchanting.pw.toml"
+hash = "84436a8ab57f9313e136dc747530a1d54ceee899cdaf1fe157cb552320f8255d"
+metafile = true
+
+[[files]]
 file = "mods/immersive-melodies.pw.toml"
 hash = "40b14e7ecf430e5f5d2dc4098c19ffaec57f738b5262f149c3e44615a608a9c0"
 metafile = true
@@ -2172,6 +2217,11 @@ hash = "9d5803fdca0759e3b94133ae7cfb6cd5f766aa5780935a6607a7a4d165041245"
 metafile = true
 
 [[files]]
+file = "mods/loot-journal.pw.toml"
+hash = "28971f4fb401bec78e84f4e81badb742bf0501cc005fb684f868fc96c983a4ed"
+metafile = true
+
+[[files]]
 file = "mods/lootr.pw.toml"
 hash = "66bcfe786e6bbdee6f7ea0805ec3d2561b41285a5c77f1e465e80f4c2fd9200c"
 metafile = true
@@ -2249,6 +2299,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "0b3e34715f20c9f0d6d19aa043c3a53c5d3bc70a977da2fdf1651bf5c9b72fb3"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "679fa8f3b49b9ed3fbcb29d6ccdb99bce465faa01f9cec000464ac8d4fbe134f"
 metafile = true
 
 [[files]]
@@ -2349,6 +2404,11 @@ metafile = true
 [[files]]
 file = "mods/paladins-and-priests.pw.toml"
 hash = "e8ff1d3393434e3dea17b8cc8ef5f155365f89dd67ac653e09ec27445734f426"
+metafile = true
+
+[[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "4fb5b8c12c5b5fd652b46fabaa69c1005d10bea2353a58b2afd488e1a2d66eda"
 metafile = true
 
 [[files]]
@@ -2556,6 +2616,11 @@ hash = "75a60e6b443b351b7a4a78ffce7c71e44b3e20ca10c374aea1de516c785d6e2d"
 metafile = true
 
 [[files]]
+file = "mods/sooty-chimneys.pw.toml"
+hash = "419a279bcbd3dafc35071f121ea399c06e88a757749634985aa06755e9b5bf9c"
+metafile = true
+
+[[files]]
 file = "mods/soul-fire-d.pw.toml"
 hash = "3e2d7a46dc4d6a3eb0679c64588b31c217a4ed35b661de2a70e7cf979f2342e4"
 metafile = true
@@ -2611,8 +2676,18 @@ hash = "7bd948dabf14dc5a7eee97ca2c68aa7df5ca0063e5e7031a2b19aca9cc95d655"
 metafile = true
 
 [[files]]
+file = "mods/subtle-effects.pw.toml"
+hash = "48452624b8582a2e5376f4912fa514e67cc509014aec0e3b38814fe02a516a9b"
+metafile = true
+
+[[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "7a9a3d72c52eedc45610fd4fbb62ca4081ac8fb6c421347b33587b07faf4ff69"
+metafile = true
+
+[[files]]
+file = "mods/swinging-lanterns.pw.toml"
+hash = "418171326624bf74c0d4e5a77b6764e1ed81e4242513d852a8883e1e426d2bf1"
 metafile = true
 
 [[files]]

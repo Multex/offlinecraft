@@ -1,0 +1,13 @@
+name = "Swinging Lanterns"
+filename = "swinginglanterns-forge-1.20.1-2.1.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3IOcW74j/versions/HUFxZmic/swinginglanterns-forge-1.20.1-2.1.3.jar"
+hash-format = "sha512"
+hash = "ca262c9249003414a19950897a61df86e11df04cb0a3db6bf734b23de0f8a636e37d7e801c8b85ab16b7ad739d26e919e195d89c062ba9a2c5c9caa3f4be3581"
+
+[update]
+[update.modrinth]
+mod-id = "3IOcW74j"
+version = "HUFxZmic"
