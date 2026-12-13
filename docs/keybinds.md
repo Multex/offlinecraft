@@ -8,7 +8,7 @@ Lista completa de las teclas del pack, generada desde el `options.txt` de la ins
 
 Teclas recuperadas de la config antigua de Kannodi (snapshot `b369b87`, 18): `Enter` chat · `F8` árbol de habilidades · `G` círculo de hechizos · `I` transmisor de Sculk · `Bloq Mayús` impulso de Soul Elytra y de la aeronave · `Shift izq.` desmontar aeronave · `Z` desplegar vela (Small Ships) · `H` ascensor MTR · `P` lista de habilidades (Relics) · `T` usar habilidad (Hadean) · `Retroceso` saltar cinemática (FDLib) · `,` menú de herramienta (Create) · `X` colgante Nullnite · soulslike: `J` recoger invocaciones, `Y` transformar arma, `K` parry y `M` luz de luna.
 
-Cambios de Kannodi del 2026-12-13: Freyr Sword quieta `Ctrl + Z` → `Tab` y devolverla `Shift + Z` → `Ctrl + Tab`; recoger invocaciones `Shift + Q` → `Z`. Nuevas al instalar mods: The Aether (`Espacio` salto de gravedad, `Shift + G` invisibilidad) y Enlightend (habilidad de las grebas de dash: venía en `G` y se movió a `H` para no chocar con el Círculo de Hechizos).
+Cambios de Kannodi del 2026-12-13: impulso de Soul Elytra `Bloq Mayús` → `Alt izq.` (solo se usa volando, así que no debería chocar con gatear; por probar); Freyr Sword quieta `Ctrl + Z` → `Tab` y devolverla `Shift + Z` → `Ctrl + Tab`; recoger invocaciones `Shift + Q` → `Z`. Nuevas al instalar mods: The Aether (`Espacio` salto de gravedad, `Shift + G` invisibilidad) y Enlightend (habilidad de las grebas de dash: venía en `G` y se movió a `H` para no chocar con el Círculo de Hechizos).
 
 Resumen: **103 asignadas** y **126 sin asignar** (229 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
 
@@ -91,7 +91,7 @@ Resumen: **103 asignadas** y **126 sin asignar** (229 en total, igual que las `k
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `Bloq Mayús` | Impulso del Soul Elytra | `key.deeperdarker.boost` |
+| `Alt izq.` | Impulso del Soul Elytra | `key.deeperdarker.boost` |
 
 ### Enlightend
 
@@ -267,9 +267,9 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 | Tecla | Acción | Contexto | Riesgo |
 | :--- | :--- | :--- | :--- |
 | `4` | Ranura 4 (Minecraft) | Siempre, fuera de pantallas | ✅ |
-| `Alt izq.` | Gatear, mantener (Crawl on Demand) | A pie | ✅ |
-| `Bloq Mayús` | Impulso del Soul Elytra (Deeper and Darker) | Volando con Soul Elytra | ⚠️ con escudo y parry: volando con Soul Elytra y bloqueando, ambas acciones se activan |
-| `Bloq Mayús` | Parar el golpe con el escudo, parry (Marium's Soulslike Weaponry) | Con escudo equipado | ⚠️ ver arriba |
+| `Alt izq.` | Gatear, mantener (Crawl on Demand) | A pie | ⚠️ por probar: volando con Soul Elytra no debería gatear ni cortar el planeo |
+| `Alt izq.` | Impulso del Soul Elytra (Deeper and Darker) | Solo volando con Soul Elytra | ⚠️ ver arriba |
+| `Bloq Mayús` | Parar el golpe con el escudo, parry (Marium's Soulslike Weaponry) | Con escudo equipado | ✅ |
 | `Clic izq.` | Atacar o destruir (Minecraft) | Siempre | ✅ |
 | `Clic izq.` | Entrada del minijuego de pesca (Stardew Fishing) | Solo dentro del minijuego de pesca | ✅ |
 | `Espacio` | Saltar (Minecraft) | A pie | ⚠️ en vehículo, saltar puede activar la acción del vehículo también |

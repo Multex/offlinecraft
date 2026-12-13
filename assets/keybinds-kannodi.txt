@@ -128,7 +128,7 @@ key_key.cataclysm.helmet_ability:key.keyboard.x:SHIFT
 key_key.cataclysm.chestplate_ability:key.keyboard.c:SHIFT
 key_key.cataclysm.boots_ability:key.keyboard.v:SHIFT
 key_key.skarrier_mobs.semi_living_boots_dash_keybind:key.keyboard.w
-key_key.deeperdarker.boost:key.keyboard.caps.lock
+key_key.deeperdarker.boost:key.keyboard.left.alt
 key_key.deeperdarker.transmit:key.keyboard.unknown
 key_artifacts.key.helium_flamingo.activate:key.keyboard.unknown
 key_artifacts.key.night_vision_goggles.toggle:key.keyboard.unknown
