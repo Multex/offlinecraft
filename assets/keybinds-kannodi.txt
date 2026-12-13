@@ -178,7 +178,7 @@ key_key.jade.show_uses:key.keyboard.f4
 key_key.jade.narrate:key.keyboard.unknown
 key_key.jade.show_details:key.keyboard.unknown
 key_quark.keybind.autorun:key.keyboard.unknown
-key_quark.keybind.back:key.mouse.4
+key_quark.keybind.back:key.keyboard.unknown
 key_quark.keybind.camera_mode:key.keyboard.f12
 key_quark.keybind.transfer_insert:key.keyboard.unknown
 key_quark.keybind.transfer_extract:key.keyboard.unknown

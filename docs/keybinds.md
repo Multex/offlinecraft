@@ -10,7 +10,7 @@ Teclas recuperadas de la config antigua de Kannodi (snapshot `b369b87`, 18): `En
 
 Cambios de Kannodi del 2026-12-13: Freyr Sword quieta `Ctrl + Z` → `Tab` y devolverla `Shift + Z` → `Ctrl + Tab`; recoger invocaciones `Shift + Q` → `Z`. Nuevas al instalar mods: The Aether (`Espacio` salto de gravedad, `Shift + G` invisibilidad) y Enlightend (habilidad de las grebas de dash: venía en `G` y se movió a `H` para no chocar con el Círculo de Hechizos).
 
-Resumen: **104 asignadas** y **125 sin asignar** (229 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
+Resumen: **103 asignadas** y **126 sin asignar** (229 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
 
 ---
 
@@ -197,7 +197,6 @@ Resumen: **104 asignadas** y **125 sin asignar** (229 en total, igual que las `k
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `F12` | Modo cámara | `quark.keybind.camera_mode` |
-| `Ratón 4` | Atrás | `quark.keybind.back` |
 
 ### Relics
 
@@ -439,11 +438,12 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 - Abrir Configuración — `key.presencefootsteps.settings`
 - Alternar Modo — `key.presencefootsteps.toggle`
 
-### Quark (29)
+### Quark (30)
 
 - Animar — `quark.emote.cheer`
 - Aplauso — `quark.emote.clap`
 - Apuntar — `quark.emote.point`
+- Atrás — `quark.keybind.back` (era `Ratón 4`; Kannodi la quitó el 2026-12-13)
 - Baile (Patreon) — `quark.keybind.patreon_emote.dance`
 - Bloqueo de mayús — `quark.keybind.shift_lock`
 - Bloqueo de rotación — `quark.keybind.lock_rotation`
