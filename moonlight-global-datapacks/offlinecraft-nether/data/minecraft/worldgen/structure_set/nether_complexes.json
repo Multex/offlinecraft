@@ -1,0 +1,17 @@
+{
+  "structures": [
+    { "structure": "minecraft:fortress", "weight": 1 },
+    { "structure": "netherdescent:blue_fortress", "weight": 1 },
+    { "structure": "minecraft:bastion_remnant", "weight": 3 }
+  ],
+  "placement": {
+    "type": "yungsapi:enhanced_random_spread",
+    "salt": 30084232,
+    "spacing": 27,
+    "separation": 4,
+    "enhanced_exclusion_zone": {
+      "other_set": "#offlinecraft:nether_complexes_avoid",
+      "chunk_count": 12
+    }
+  }
+}

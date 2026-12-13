@@ -1,0 +1,13 @@
+name = "Nether Descent"
+filename = "Nether-Descent-Forge-1.0.14-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OMC5QQv5/versions/d599P5lS/Nether-Descent-Forge-1.0.14-mc1.20.1.jar"
+hash-format = "sha512"
+hash = "72206094710951c0be82a904a92918e9d1d5b506389acf367000096b01e3151ae62327d35b03abd3d9a4c38d132f825a85ef5c089ff5ac025698f83054b63961"
+
+[update]
+[update.modrinth]
+mod-id = "OMC5QQv5"
+version = "d599P5lS"

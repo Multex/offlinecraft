@@ -1,0 +1,13 @@
+name = "Offgrid"
+filename = "offgrid-forge-1.0.7+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vvgTqF0n/versions/QKCZ5UXZ/offgrid-forge-1.0.7%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "520f032dccfeed9f9c56ff039123b1816fbafe8812c3cf8d41a3073e5f23298d446899a50f3fb17139fe106b63e7c86c167d4846d1cdf190b40c02972a73dc00"
+
+[update]
+[update.modrinth]
+mod-id = "vvgTqF0n"
+version = "QKCZ5UXZ"

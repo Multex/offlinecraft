@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **266 jars** (**182 Ambos** · **35 Solo Cliente** · **49 Solo Server**; 222 Modrinth + 42 CurseForge + 2 jars propios en el repo)
+- **Instalados actualmente (`✅`):** **272 jars** (**188 Ambos** · **35 Solo Cliente** · **49 Solo Server**; 227 Modrinth + 43 CurseForge + 2 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -110,7 +110,7 @@
 
 ---
 
-## 5. Tech / Construcción / Decoración (14)
+## 5. Tech / Construcción / Decoración (15)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -129,10 +129,11 @@
 | MineVegas Casino | `1.1.4` | Ambos | ✅ | CurseForge (byMehd, MIT con atribución). Blackjack, póker, ruleta, tragaperras y más; apuestas con lingotes/diamantes/esmeraldas. `modId = roulettecasino`. Sin deps (solo Forge `>= 47.1.60`) |
 | Pool Table | `1.8.1` | Ambos | ✅ | CurseForge (FunkyMonkey95, MIT). Mesa de billar 3x5 para dos jugadores con física de bolas y reglas de 8-ball. Sin deps |
 | Create: Liquid Fuel | `2.2.0-1.20.1` | Solo Server | ✅ | Lote Nether — Modrinth — combustible líquido (lava, etc.) para los Blaze Burners de `Create`; en `scripts/server-only-mods.txt` |
+| Offgrid | `1.0.7+1.20.1` | Ambos | ✅ | Lote 2026-12-13 — Modrinth `vvgTqF0n`, sin deps (compat opcional con `Create`, `Quark`, `Embeddium`, `Jade`, `Resourceful Lib`, todas dentro de rango) — colocar bloques fuera de la rejilla: desplazados, losas mezcladas, bloques en ventanas, capas y cuadros en cualquier cara. Revisados sus mixins contra los 266 jars: sin `@Redirect`/`@Overwrite` y sin choques; probar en juego `Radium` (`Level.getBlockState`), pistones de `Quark` y `Wicked Paintings` |
 
 ---
 
-## 6. Comida / Agricultura / Pesca (11)
+## 6. Comida / Agricultura / Pesca (12)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -147,6 +148,7 @@
 | Stardew Fishing | `3.9` | Ambos | ✅ | Lote 11 — CurseForge, sin deps — minijuego de pesca estilo *Stardew Valley* (integración opcional con *Aquaculture*, *Tide*, *Quality Food* y *Nether Depths Upgrade* si están) |
 | Nether Depths Upgrade | `3.1.5` | Ambos | ✅ | Lote Nether — Modrinth — peces/fauna de lava, pesca en lava, encantamientos y pociones para mares de lava |
 | Ender's Delight | `1.1.4` | Ambos | ✅ | Lote End — Modrinth — Dep: `Farmer's Delight` ✅ — cultivos y comidas del End (chorusflame, voidpepper…) y estructura `end_house`; solo en biomas vanilla del End
+| Hands-On Delight | `1.9.0` | Ambos | ✅ | Lote 2026-12-13 — Modrinth — Deps: `Farmer's Delight` ✅, `Diegesis` ✅ — cocina interactiva en el mundo (sin menús) para las estaciones de `Farmer's Delight`; probar con los addons *Delight* |
 
 ---
 
@@ -205,7 +207,7 @@
 
 ---
 
-## 9. Mobs / Raids / Dificultad / Eventos (29)
+## 9. Mobs / Raids / Dificultad / Eventos (30)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -238,10 +240,11 @@
 | Piglin Proliferation | `1.20.1-1.2.8` | Ambos | ✅ | Lote Nether — Modrinth — variantes de piglins (Alchemist, Traveler) y mejoras a los piglins zombificados. Sin deps |
 | Creatures and Beasts: Continued | `1.7.12` | Ambos | ✅ | Lote End — CurseForge (`1197295`) — Dep: `GeckoLib [4.0,4.9]` ✅ — mobs nuevos con spawns propios (no es del End)
 | Ender Beetles | `1.0.0` | Ambos | ✅ | Lote End — Modrinth — GeckoLib opcional ✅ — escarabajos y colmenas de endermites en `end_highlands`/`end_midlands`
+| PlayfulCats | `1.20.1-1.0.2` | Ambos | ✅ | Lote 2026-12-13 — CurseForge (`1810038`), sin deps ni mixins — los gatos juegan, se acicalan, se abrazan y persiguen lana tirada; modelo/animaciones propios del gato |
 
 ---
 
-## 10. Dimensión / Biomas / Progresión del End (12)
+## 10. Dimensión / Biomas / Progresión del End (13)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -257,6 +260,7 @@
 | The Aether | `1.20.1-1.5.2` | Ambos | ✅ | Modrinth `YhmgMVyu` — dimensión de islas flotantes. Forge (`META-INF/mods.toml`, `loaderVersion [47,)`) aunque el nombre del jar diga `neoforge`. Deps: `Curios` ✅ (`[5.3.1+1.20.1,)`); embebidos `MixinExtras`, `Nitrogen`, `Cumulus` y `Curios 5.6.1` (Forge usa la versión más alta de Curios) |
 | Enlightend | `5.0.14` | Ambos | ✅ | Lote End — Modrinth — sin deps; estructuras, mobs y features en biomas vanilla del End. ⚠️ Sin actualizar desde 2023: el log da tags/loot rotos propios (`cerulean_stalk_block`, `sacrifice_statue_gift`, encantamiento `frost_aspect`), no fatales
 | Unusual End | `2.3.1d` | Ambos | ✅ | Lote End — CurseForge (`617757`) — Dep: `Blueprint` ✅ — biomas `gloopstone_lands` y `warped_reef` vía *modded biome slices* de Blueprint; convive con `End's Phantasm` (verificado con `/locate biome` en dedicado). ⚠️ Tag `void_tracker_located` roto (falta `gloopy_citadel`)
+| Nether Descent | `1.0.14` | Ambos | ✅ | Lote 2026-12-13 — Modrinth — Dep: `Oh The Trees You'll Grow` ✅ (opc. `TerraBlender` ✅) — 5 biomas del Nether vía región de `TerraBlender`, mobs, bloques y la estructura `blue_fortress`. Sobrescribe `structure_set/nether_complexes.json`, igual que `Incendium` y `Jaden's`; lo unifica el datapack global `offlinecraft-nether` (las 3 estructuras + zonas de exclusión de ambos) |
 
 ---
 
@@ -303,7 +307,7 @@
 
 ## 12. Librerías / APIs y dependencias
 
-### Instaladas actualmente (58)
+### Instaladas actualmente (60)
 | Mod | Versión 1.20.1 | Lado | Estado | Usado por |
 | :--- | :--- | :--- | :--- | :--- |
 | Collective | `8.88` | Ambos | ✅ | `Villager Names` |
@@ -364,6 +368,8 @@
 | CERBON's API | `1.1.0` | Ambos | ✅ | Lote Nether — dep de `Bosses of Mass Destruction 1.1.2` |
 | Formations (Structure Library) | `1.0.4` | Solo Server | ✅ | Lote Nether — Modrinth — librería de estructuras, requerida por `Formations Nether 1.0.5`; en `scripts/server-only-mods.txt` |
 | Blueprint | `7.1.5` | Ambos | ✅ | `Unusual End` |
+| Oh The Trees You'll Grow | `1.20.1-1.7.4` | Ambos | ✅ | `Nether Descent` |
+| Diegesis | `1.0.0-beta.26` | Ambos | ✅ | `Hands-On Delight` |
 
 *(No hay dependencias obligatorias faltantes.)*
 

@@ -1,0 +1,13 @@
+name = "PlayfulCats"
+filename = "PlayfulCats-Forge-1.20.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "7dcea417ae110c25abcadfb43748392e0748e4f6"
+
+[update]
+[update.curseforge]
+file-id = 9826526
+project-id = 1810038

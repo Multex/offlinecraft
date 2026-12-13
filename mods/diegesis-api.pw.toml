@@ -1,0 +1,13 @@
+name = "Diegesis"
+filename = "diegesis-forge-1.20.1-1.0.0-beta.26.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pyljrXOa/versions/DhHyvcD8/diegesis-forge-1.20.1-1.0.0-beta.26.jar"
+hash-format = "sha512"
+hash = "747bfef765c73b272bb54ceb4cf9a4b775406afbc8ba1dca55a5add1c69a2f5a21b260125cef5d8476f3b6d0561e4f4b7a1dcb34091f8c60e75d32b596e19ba9"
+
+[update]
+[update.modrinth]
+mod-id = "pyljrXOa"
+version = "DhHyvcD8"

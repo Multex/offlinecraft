@@ -1757,6 +1757,11 @@ hash = "31bec9d75cc9e7e00e3b564c7ad5ff161840a7f5d2a6e39e6ba4672b15ed2040"
 metafile = true
 
 [[files]]
+file = "mods/diegesis-api.pw.toml"
+hash = "4539ebcd78384b27844ecf112fbbfac430c998611e2252a903d30579299c1762"
+metafile = true
+
+[[files]]
 file = "mods/display-delight.pw.toml"
 hash = "08cca16ea52017b3ad47ac0e9e8e35dedc2e873107ab36f0cb130199609ad5ff"
 metafile = true
@@ -2004,6 +2009,11 @@ metafile = true
 [[files]]
 file = "mods/hadean-breathe.pw.toml"
 hash = "c9aa8cbcae16785222d5be2109ccb7960d00f97ce987f75329f53ea2c488d413"
+metafile = true
+
+[[files]]
+file = "mods/handson-delight.pw.toml"
+hash = "e527938b55313f3b63fb706a92c4bc7daa42254a5f9b3f070719a2c2d36bd927"
 metafile = true
 
 [[files]]
@@ -2262,6 +2272,11 @@ hash = "a94d2977cef31fe7eaa03e835d93a0e32786018bd0d4581bf44eb5b440ee8ada"
 metafile = true
 
 [[files]]
+file = "mods/nether-descent.pw.toml"
+hash = "806531a934b3be4449d8a88909744354d6ce41cf31cda4a6a51b2ecb432af089"
+metafile = true
+
+[[files]]
 file = "mods/netherite_tweaks.pw.toml"
 hash = "5ac80e7670977aa838b57ad8cc77e38317349410219d2f1b39f70c78c3fcddb2"
 metafile = true
@@ -2312,6 +2327,16 @@ hash = "7f5a7cc6134e81f6f9411e353d5f92bee50fba2edfbc738b1fb3732a54cf51ba"
 metafile = true
 
 [[files]]
+file = "mods/offgrid.pw.toml"
+hash = "9f03b858f683703e55f92e4afcf89c5f6c7965919074dd20e1e8ce3eff9c3183"
+metafile = true
+
+[[files]]
+file = "mods/oh-the-trees-youll-grow.pw.toml"
+hash = "006309665b080a7ca09a5ecb275e85597a93b24649a7af753aecc81874812d81"
+metafile = true
+
+[[files]]
 file = "mods/ok-zoomer.pw.toml"
 hash = "4fc281c614af8706d0a57bb6b4f093ec6c55ad7a3361ba7bc894297dcf460f72"
 metafile = true
@@ -2348,6 +2373,11 @@ metafile = true
 [[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "765987a78e5d8c782d0da2de99998b43b5907d6c41347d3804045ad109e4a586"
+metafile = true
+
+[[files]]
+file = "mods/playfulcats.pw.toml"
+hash = "c5bfc489c91ecc0ac2bc220fff63da874c048e83add0eb027853db57f2a37068"
 metafile = true
 
 [[files]]
@@ -3034,3 +3064,15 @@ hash = "3e6080fc45c31d4e232e8f444421fa614af361a5ae0a9f477825ec6b685f48ab"
 [[files]]
 file = "moonlight-global-datapacks/offlinecraft-endrem/pack.mcmeta"
 hash = "49f173a4ffdb76b7559ba84513051cafa290d8d0596cb375d5494229a3ec70b6"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-nether/data/minecraft/worldgen/structure_set/nether_complexes.json"
+hash = "99dc6b4d796db732064484de7f7105aa63ca6157cf454f46f6fd57a01c7a474f"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-nether/data/offlinecraft/tags/worldgen/structure_set/nether_complexes_avoid.json"
+hash = "709a84c16291abe64a4b7b1584a88deaba822461b7a28638396a1adab99dc408"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-nether/pack.mcmeta"
+hash = "34225c22ec287332d4939a19b6711f810251cb0b8dfd151bc422e4a3e14126e0"
