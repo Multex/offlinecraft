@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **287 jars** (**194 Ambos** · **44 Solo Cliente** · **49 Solo Server**; 242 Modrinth + 43 CurseForge + 2 jars propios en el repo)
+- **Instalados actualmente (`✅`):** **288 jars** (**195 Ambos** · **44 Solo Cliente** · **49 Solo Server**; 243 Modrinth + 43 CurseForge + 2 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -220,7 +220,7 @@
 
 ---
 
-## 9. Mobs / Raids / Dificultad / Eventos (30)
+## 9. Mobs / Raids / Dificultad / Eventos (31)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -254,6 +254,7 @@
 | Creatures and Beasts: Continued | `1.7.12` | Ambos | ✅ | Lote End — CurseForge (`1197295`) — Dep: `GeckoLib [4.0,4.9]` ✅ — mobs nuevos con spawns propios (no es del End)
 | Ender Beetles | `1.0.0` | Ambos | ✅ | Lote End — Modrinth — GeckoLib opcional ✅ — escarabajos y colmenas de endermites en `end_highlands`/`end_midlands`
 | PlayfulCats | `1.20.1-1.0.2` | Ambos | ✅ | Lote 2026-12-13 — CurseForge (`1810038`), sin deps ni mixins — los gatos juegan, se acicalan, se abrazan y persiguen lana tirada; modelo/animaciones propios del gato |
+| Touhou Little Maid | `1.5.3` | Ambos | ✅ | Lote 2026-12-13 — Modrinth `R0bDWFAW` (= CF `355044`), sin deps (GeckoLib propio embebido; compat opcional con `Curios`, `Cloth Config`, `JEI`, `Jade`, `Farmer's Delight`, `KubeJS`) — doncellas que trabajan (granja, combate, cocina…), altar, hadas y minijuegos. Mixins sin `@Redirect`/`@Overwrite`; comparte `PersistentEntitySectionManager.tick` con el `@Redirect` de `Smooth Chunk Save`, probado en dedicado (carga y descarga de chunks y guardado sin errores). Config en el repo (`config/touhou_little_maid-common.toml`): `MaidFairySpawnProbability = 20` (default 70; zombi = 100; no salen en Nether, End ni Twilight Forest), `ReplaceAllayPercent = 0.2` (default) y 20 loot modifiers sin condiciones en cofres de estructuras vanilla. Error inofensivo: `grant_book_on_first_join` (libro de Patchouli, no instalado) |
 
 ---
 
