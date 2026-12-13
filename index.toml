@@ -1304,6 +1304,10 @@ file = "config/too_many_bows/bows/wind_bow.json"
 hash = "14dd615b92ed3bd4846d2b904dbb326484ddaacd89da13579581f8cadc81ab09"
 
 [[files]]
+file = "config/touhou_little_maid-common.toml"
+hash = "107fc53dfe9c9a79f434f438bbae17de1f12c3a721a0ca80cb33944e7f441803"
+
+[[files]]
 file = "config/towns_and_towers/structure_enable_or_disable_new.json5"
 hash = "3aaa6ac8835dbbce97928c4d0d03f9957749a7a57a3f1668597310e9227900da"
 
@@ -2718,6 +2722,11 @@ metafile = true
 [[files]]
 file = "mods/too-many-bows.pw.toml"
 hash = "ee6cbe3a9d8d5431dc02faf66c4f2b5c7d615dafd663503d319057a0789d5cbb"
+metafile = true
+
+[[files]]
+file = "mods/touhou-little-maid.pw.toml"
+hash = "b8045b5cd3b12a300913a6fc066fb4d7a0c9c9ece468dcf604a5648d4c283d59"
 metafile = true
 
 [[files]]
