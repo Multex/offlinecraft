@@ -1,14 +1,16 @@
 # Teclas (keybinds) de Offlinecraft
 
-Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-10; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
+Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-13; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
 
-- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **225 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
+- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **229 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
 - **No se cambiarán:** estas keybinds son las definitivas de Kannodi. No se reasignan ni se remapean para evitar choques; los choques de §2 se dejan como están. Si un mod nuevo añade sus propios defaults, se documentan tal cual y se respetan estas teclas.
 
 Teclas recuperadas de la config antigua de Kannodi (snapshot `b369b87`, 18): `Enter` chat · `F8` árbol de habilidades · `G` círculo de hechizos · `I` transmisor de Sculk · `Bloq Mayús` impulso de Soul Elytra y de la aeronave · `Shift izq.` desmontar aeronave · `Z` desplegar vela (Small Ships) · `H` ascensor MTR · `P` lista de habilidades (Relics) · `T` usar habilidad (Hadean) · `Retroceso` saltar cinemática (FDLib) · `,` menú de herramienta (Create) · `X` colgante Nullnite · soulslike: `J` recoger invocaciones, `Y` transformar arma, `K` parry y `M` luz de luna.
 
-Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
+Cambios de Kannodi del 2026-12-13: Freyr Sword quieta `Ctrl + Z` → `Tab` y devolverla `Shift + Z` → `Ctrl + Tab`; recoger invocaciones `Shift + Q` → `Z`. Nuevas al instalar mods: The Aether (`Espacio` salto de gravedad, `Shift + G` invisibilidad) y Enlightend (`G` habilidad de las grebas de dash).
+
+Resumen: **104 asignadas** y **125 sin asignar** (229 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
 
 ---
 
@@ -47,6 +49,13 @@ Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `k
 | `Tab` | Lista de jugadores | `key.playerlist` |
 | `W` | Caminar hacia delante | `key.forward` |
 
+### The Aether
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `Espacio` | Activar salto de gravedad (armadura de Gravitita) | `key.aether.gravitite_jump_ability.desc` |
+| `Shift + G` | Alternar invisibilidad (Capa de invisibilidad) | `key.aether.invisibility_toggle.desc` |
+
 ### Backpacked
 
 | Tecla | Qué hace | ID |
@@ -83,6 +92,12 @@ Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `k
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `Bloq Mayús` | Impulso del Soul Elytra | `key.deeperdarker.boost` |
+
+### Enlightend
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `G` | Habilidad de las grebas de dash (Dashing Leggings) | `key.enlightened_end.dashing_leggings_ability` |
 
 ### EP: Nullnite's Echo
 
@@ -140,13 +155,13 @@ Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `k
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `Bloq Mayús` | Parar el golpe con el escudo (parry) | `key.soulsweapons.parry` |
-| `Ctrl + Z` | Freyr Sword quieta o en guardia | `key.soulsweapons.freyr_sword_stationary` |
+| `Ctrl + Tab` | Devolver la Freyr Sword a su dueño | `key.soulsweapons.return_freyr_sword` |
 | `Shift + E` | Llamar de vuelta el arma arrojada "Soulbound" | `key.soulsweapons.return_thrown_weapon` |
-| `Shift + Q` | Recoger las invocaciones en el ítem | `key.soulsweapons.collect_summons_soul_reaper` |
 | `Shift + R` | Transformar el arma Truco | `key.soulsweapons.switch_weapon` |
 | `Shift + T` | Lunar Herald: disparar luz de luna | `key.soulsweapons.effect_shoot_moonlight` |
-| `Shift + Z` | Devolver la Freyr Sword a su dueño | `key.soulsweapons.return_freyr_sword` |
 | `T` | Usar la habilidad especial del ítem | `key.soulsweapons.keybind_ability` |
+| `Tab` | Freyr Sword quieta o en guardia | `key.soulsweapons.freyr_sword_stationary` |
+| `Z` | Recoger las invocaciones en el ítem | `key.soulsweapons.collect_summons_soul_reaper` |
 
 ### Minecraft Transit Railway
 
@@ -261,8 +276,12 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 | `Espacio` | Saltar (Minecraft) | A pie | ⚠️ en vehículo, saltar puede activar la acción del vehículo también |
 | `Espacio` | Impulso de la aeronave (Immersive Aircraft) | Montado en aeronave | ⚠️ ver arriba |
 | `Espacio` | Desplegar vela (Small Ships) | En barco de Small Ships | ✅ (solo en barco) |
-| `G` | Abrir Círculo de Hechizos (Iron's Spells 'n Spellbooks) | Siempre | ✅ |
+| `Espacio` | Salto de gravedad (The Aether) | Con armadura de Gravitita | ✅ es un salto, va con el de Minecraft |
+| `G` | Abrir Círculo de Hechizos (Iron's Spells 'n Spellbooks) | Siempre | ⚠️ con las grebas de dash puestas, `G` abre el círculo y hace el dash a la vez |
+| `G` | Habilidad de las grebas de dash (Enlightend) | Con Dashing Leggings equipadas | ⚠️ ver arriba |
 | `R` | Dar la vuelta (Combat Roll) | A pie | ✅ |
+| `Tab` | Lista de jugadores (Minecraft) | Mantener | ⚠️ con la Freyr Sword invocada, `Tab` también la deja quieta |
+| `Tab` | Freyr Sword quieta o en guardia (Soulslike) | Freyr invocada | ⚠️ ver arriba |
 | `Shift izq.` | Agacharse (Minecraft) | Siempre | ⚠️ ver Agarrar y Desmontar |
 | `Shift izq.` | Agarrar (Carry On) | Mirando un bloque o entidad que se puede agarrar | ⚠️ puede agacharte a la vez |
 | `Shift izq.` | Desmontar aeronave (Immersive Aircraft) | Montado en aeronave | ⚠️ puede agacharte a la vez |
@@ -270,6 +289,7 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 | `W` | Investigar la reliquia bajo el cursor (Relics) | Mirando una reliquia en el mundo | ⚠️ al caminar hacia delante puede investigar la reliquia a la vez |
 | `W` | Ponder: mantener sobre un ítem para ver su tutorial (Create) | Mirando un ítem o bloque de Create | ⚠️ al caminar puede abrir el tutorial a la vez |
 | `W` | Dash de las botas Semi-Living (Skarrier Mobs) | Con botas Semi-Living equipadas | ⚠️ caminar puede disparar el dash |
+| `Z` | Recoger las invocaciones en el ítem (Soulslike) | Con Soul Reaper en mano | ✅ `Z` no tiene otra acción |
 
 ### B. Combinaciones con modificador que comparten tecla base
 
@@ -278,14 +298,13 @@ Estas combinaciones usan una tecla que ya existe sola. Son las que más se pisan
 | Combinación | Acción | Tecla base que puede chocar | Contexto | Riesgo |
 | :--- | :--- | :--- | :--- | :--- |
 | `Shift + R` | Transformar el arma Truco (Soulslike) | `R` Dar la vuelta (Combat Roll) | Con el arma Truco en mano | ⚠️ puede dar la vuelta a la vez |
-| `Shift + Z` | Devolver la Freyr Sword a su dueño (Soulslike) | `Z` (sin acción asignada) | Freyr invocada | ✅ |
-| `Ctrl + Z` | Freyr Sword quieta o en guardia (Soulslike) | `Ctrl izq.` Correr (Minecraft) | Freyr invocada | ⚠️ Ctrl también corre |
+| `Ctrl + Tab` | Devolver la Freyr Sword a su dueño (Soulslike) | `Tab` Freyr quieta (Soulslike) y lista de jugadores | Freyr invocada | ⚠️ puede dejarla quieta antes de devolverla; `Ctrl` también corre |
+| `Shift + G` | Alternar invisibilidad (The Aether) | `G` Círculo de Hechizos y grebas de dash | Con Capa de invisibilidad | ⚠️ puede abrir el círculo a la vez |
 | `Shift + F` | Habilidad del equipo de Cataclysm | `F` Cambiar objeto de mano (Minecraft) | Con equipo de Cataclysm | ⚠️ puede cambiar de mano a la vez |
 | `Shift + X` | Habilidad del casco de Cataclysm | `X` Usar habilidad (Hadean Breathe) | Con casco de Cataclysm | ⚠️ puede usar la habilidad de Hadean a la vez |
 | `Shift + C` | Habilidad de la pechera de Cataclysm | `C` Zoom (Ok Zoomer) | Con pechera de Cataclysm | ⚠️ puede hacer zoom a la vez |
 | `Shift + V` | Habilidad de las botas de Cataclysm | `V` Lanzar hechizo seleccionado (Iron's Spells) | Con botas de Cataclysm | ⚠️ puede lanzar el hechizo a la vez |
 | `Shift + E` | Llamar de vuelta el arma arrojada (Soulslike) | `E` Abrir inventario (Minecraft) | Con arma arrojada | ⚠️ puede abrir el inventario |
-| `Shift + Q` | Recoger las invocaciones en el ítem (Soulslike) | `Q` Soltar objeto (Minecraft) | Con Soul Reaper en mano | ⚠️ puede soltar un objeto |
 | `Shift + T` | Disparar luz de luna, Lunar Herald (Soulslike) | `T` Usar habilidad especial del ítem (Soulslike) | Con Lunar Herald | ⚠️ puede activar las dos habilidades |
 
 ### C. Teclas que solo funcionan dentro de pantallas
@@ -309,6 +328,10 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 - Guardar barra de objetos — `key.saveToolbarActivator`
 - Pantalla de interacciones sociales — `key.socialInteractions`
 - Progresos — `key.advancements`
+
+### The Aether (1)
+
+- Abrir/Cerrar Inventario de Accesorios — `key.aether.open_accessories.desc`
 
 ### Artifacts (3)
 
