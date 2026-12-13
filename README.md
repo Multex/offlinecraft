@@ -72,7 +72,7 @@ Ambos comandos regeneran `index.toml` y el hash de `pack.toml`. Revisa el result
 
 ## Guías y documentación
 
-- [Catálogo de mods](docs/mods.md) · [Vida de los mobs y escalado](docs/vida-mobs.md) · [TODO de configuración](docs/TODO.md) · [Bitácora técnica](docs/bitacora-configs.md) · [Keybinds](docs/keybinds.md) · [Balanceo](docs/balanceo.md) · [Magia y clases](docs/magia-y-clases.md)
+- [Catálogo de mods](docs/mods.md) · [Vida de los mobs y escalado](docs/vida-mobs.md) · [TODO de configuración](docs/TODO.md) · [Bitácora técnica](docs/bitacora-configs.md) · [Keybinds](docs/keybinds.md) · [Balanceo](docs/balanceo.md) · [Checklist de mods](docs/mods-checklist.md) · [Magia y clases](docs/magia-y-clases.md)
 
 > **Regla de documentación (Kannodi y cualquier asistente IA que lea este repo):**
 > cada cambio de configs, datapacks o mods se documenta en los **documentos principales** (`bitacora-configs.md`, `TODO.md`, `mods.md`).
