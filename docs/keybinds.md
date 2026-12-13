@@ -8,7 +8,7 @@ Lista completa de las teclas del pack, generada desde el `options.txt` de la ins
 
 Teclas recuperadas de la config antigua de Kannodi (snapshot `b369b87`, 18): `Enter` chat · `F8` árbol de habilidades · `G` círculo de hechizos · `I` transmisor de Sculk · `Bloq Mayús` impulso de Soul Elytra y de la aeronave · `Shift izq.` desmontar aeronave · `Z` desplegar vela (Small Ships) · `H` ascensor MTR · `P` lista de habilidades (Relics) · `T` usar habilidad (Hadean) · `Retroceso` saltar cinemática (FDLib) · `,` menú de herramienta (Create) · `X` colgante Nullnite · soulslike: `J` recoger invocaciones, `Y` transformar arma, `K` parry y `M` luz de luna.
 
-Cambios de Kannodi del 2026-12-13: Freyr Sword quieta `Ctrl + Z` → `Tab` y devolverla `Shift + Z` → `Ctrl + Tab`; recoger invocaciones `Shift + Q` → `Z`. Nuevas al instalar mods: The Aether (`Espacio` salto de gravedad, `Shift + G` invisibilidad) y Enlightend (`G` habilidad de las grebas de dash).
+Cambios de Kannodi del 2026-12-13: Freyr Sword quieta `Ctrl + Z` → `Tab` y devolverla `Shift + Z` → `Ctrl + Tab`; recoger invocaciones `Shift + Q` → `Z`. Nuevas al instalar mods: The Aether (`Espacio` salto de gravedad, `Shift + G` invisibilidad) y Enlightend (habilidad de las grebas de dash: venía en `G` y se movió a `H` para no chocar con el Círculo de Hechizos).
 
 Resumen: **104 asignadas** y **125 sin asignar** (229 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
 
@@ -97,7 +97,7 @@ Resumen: **104 asignadas** y **125 sin asignar** (229 en total, igual que las `k
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `G` | Habilidad de las grebas de dash (Dashing Leggings) | `key.enlightened_end.dashing_leggings_ability` |
+| `H` | Habilidad de las grebas de dash (Dashing Leggings) | `key.enlightened_end.dashing_leggings_ability` |
 
 ### EP: Nullnite's Echo
 
@@ -277,8 +277,7 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 | `Espacio` | Impulso de la aeronave (Immersive Aircraft) | Montado en aeronave | ⚠️ ver arriba |
 | `Espacio` | Desplegar vela (Small Ships) | En barco de Small Ships | ✅ (solo en barco) |
 | `Espacio` | Salto de gravedad (The Aether) | Con armadura de Gravitita | ✅ es un salto, va con el de Minecraft |
-| `G` | Abrir Círculo de Hechizos (Iron's Spells 'n Spellbooks) | Siempre | ⚠️ con las grebas de dash puestas, `G` abre el círculo y hace el dash a la vez |
-| `G` | Habilidad de las grebas de dash (Enlightend) | Con Dashing Leggings equipadas | ⚠️ ver arriba |
+| `G` | Abrir Círculo de Hechizos (Iron's Spells 'n Spellbooks) | Siempre | ✅ |
 | `R` | Dar la vuelta (Combat Roll) | A pie | ✅ |
 | `Tab` | Lista de jugadores (Minecraft) | Mantener | ⚠️ con la Freyr Sword invocada, `Tab` también la deja quieta |
 | `Tab` | Freyr Sword quieta o en guardia (Soulslike) | Freyr invocada | ⚠️ ver arriba |
@@ -299,7 +298,7 @@ Estas combinaciones usan una tecla que ya existe sola. Son las que más se pisan
 | :--- | :--- | :--- | :--- | :--- |
 | `Shift + R` | Transformar el arma Truco (Soulslike) | `R` Dar la vuelta (Combat Roll) | Con el arma Truco en mano | ⚠️ puede dar la vuelta a la vez |
 | `Ctrl + Tab` | Devolver la Freyr Sword a su dueño (Soulslike) | `Tab` Freyr quieta (Soulslike) y lista de jugadores | Freyr invocada | ⚠️ puede dejarla quieta antes de devolverla; `Ctrl` también corre |
-| `Shift + G` | Alternar invisibilidad (The Aether) | `G` Círculo de Hechizos y grebas de dash | Con Capa de invisibilidad | ⚠️ puede abrir el círculo a la vez |
+| `Shift + G` | Alternar invisibilidad (The Aether) | `G` Círculo de Hechizos | Con Capa de invisibilidad | ⚠️ puede abrir el círculo a la vez |
 | `Shift + F` | Habilidad del equipo de Cataclysm | `F` Cambiar objeto de mano (Minecraft) | Con equipo de Cataclysm | ⚠️ puede cambiar de mano a la vez |
 | `Shift + X` | Habilidad del casco de Cataclysm | `X` Usar habilidad (Hadean Breathe) | Con casco de Cataclysm | ⚠️ puede usar la habilidad de Hadean a la vez |
 | `Shift + C` | Habilidad de la pechera de Cataclysm | `C` Zoom (Ok Zoomer) | Con pechera de Cataclysm | ⚠️ puede hacer zoom a la vez |
