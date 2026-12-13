@@ -1,11 +1,12 @@
 # Checklist de mods
 
-Los 287 mods del pack, **del más nuevo al más viejo** según el commit en que entraron al repo. Marca `[x]` cuando lo hayas revisado en el juego.
+Los 288 mods del pack, **del más nuevo al más viejo** según el commit en que entraron al repo. Marca `[x]` cuando lo hayas revisado en el juego.
 
 Se regenera con `python scripts/mods-checklist.py`, que conserva las casillas marcadas. Enlace a Modrinth si el mod se baja de ahí; si no, a CurseForge.
 
 | ✔ | Añadido | Commit | Mod | Lado | Fuente |
 |---|---|---|---|---|---|
+| [ ] | 2026-12-13 | `b7f26e9` | Touhou Little Maid | Ambos | [Modrinth](https://modrinth.com/mod/R0bDWFAW) |
 | [ ] | 2026-12-13 | `34ccdcd` | AlfinoLib | Ambos | [Modrinth](https://modrinth.com/mod/I7x1hGed) |
 | [ ] | 2026-12-13 | `34ccdcd` | AmbientSounds | Cliente | [Modrinth](https://modrinth.com/mod/fM515JnW) |
 | [ ] | 2026-12-13 | `34ccdcd` | Beautiful Campfires | Ambos | [Modrinth](https://modrinth.com/mod/5rSUyK0f) |
