@@ -78,7 +78,7 @@ hash = "dfae4a12bf924a5e12380032ff257ec535c6b003fef539a3893adb05c0a69c56"
 
 [[files]]
 file = "config/artifacts/common.json5"
-hash = "736bec8c910558091bb749ac7adb013822a253a02f1f70637eb193952768d2b1"
+hash = "7840e804248063f6b6b83feccaaf485dc73222eb59ef98b498fd514602ec36a0"
 
 [[files]]
 file = "config/attributefix.json"
@@ -374,14 +374,6 @@ hash = "2dcadaf2dc23dee938cb692c9441c678de2777834bb7823b75c147c18280edfe"
 [[files]]
 file = "config/dynamiclantern-common.toml"
 hash = "e1e7d23c0e1c2e6cc8e2856dc69ae53fa38dc717b126b19161d5e148e88e651c"
-
-[[files]]
-file = "config/easymagic-client.toml"
-hash = "b268f141e63cafc4c8a29847b7c8e0400e3060f4f1ec166fc0270b00a843df03"
-
-[[files]]
-file = "config/easymagic-server.toml"
-hash = "e0c2189f0351191e8115dfa988b29ab0c3f5601ccf62e9072aad811aecf596e3"
 
 [[files]]
 file = "config/embeddium-mixins.properties"
@@ -1831,11 +1823,6 @@ hash = "2b2ea6e558ddb76edc4056428f8f2d50952b8eb522a36c247a67499df50177f0"
 metafile = true
 
 [[files]]
-file = "mods/easy-magic.pw.toml"
-hash = "f04c6bc722bee9b7f66eb9a1fd6abc016b60c77fc1c9ae05f8dd4a24225a2709"
-metafile = true
-
-[[files]]
 file = "mods/ebe-reloaded.pw.toml"
 hash = "4bd104ccc0a2bc25a840faffae3a61b10d19afe0a3fb84b94ec8502c8fc63b28"
 metafile = true
@@ -2940,6 +2927,126 @@ hash = "2b07367e1452fa06daf43582b383dc3a0b893fc1d8c12b966978d3a5836a56dd"
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gliders/pack.mcmeta"
 hash = "7c7cecb4645907fd6c7aa6e9d445d9e1b941dc848266bcd16a5140033b8097ea"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/abandoned_mineshaft.json"
+hash = "e3eafa935e9cac5316c109338e7f9a9072e7c6365c7c9ede0ae57ec22ba5f5f3"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/bastion_treasure.json"
+hash = "21e64dde5d97f32448f13510e995bc4511db0b37afc2caa2dcfa146e7ed4bfc8"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/buried_treasure.json"
+hash = "169614f219c84f0decf8e75f8ce809f4ec2c5a3bffefb9d60d9239a8ac307ec9"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/desert_pyramid.json"
+hash = "61e283000c965dbc30eea4326c3f305f0e366df31dcdc64c203b8ed40fffab92"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/igloo_chest.json"
+hash = "18a41c332141424975c3c1a32fd87d65d2b54d60bedc1ea88f97ae62ba41726d"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/jungle_temple.json"
+hash = "eaa267a3c4cabfe9f7f9a26206a59a34e8af2b1750c7f5638ae13207dacd7d0b"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/nether_bridge.json"
+hash = "65a1177865115655b700482db3b65908f3635cc040b961cd027c777bf857d2fe"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/pillager_outpost.json"
+hash = "be389f1cb2c01d89d0a3883da008a9338a9299f5a4b2ddc2abd8fdad440b4bfe"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/shipwreck_treasure.json"
+hash = "81ead493600fcfe2f5a1d83b4fb7c1da69a31b958709bf07cd2099da8eb824b8"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/simple_dungeon.json"
+hash = "4097f7e06ac762f926be3ecddd828bdd2b4e1ec9789bd6cc55f2d90857eba7bd"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/woodland_mansion.json"
+hash = "524e83c926caea32b4b5c7c6db01f23cac240d8742221633fe7774a8f6ebf826"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/abandoned_mineshaft.json"
+hash = "b3b7ac440144ccaa78e8ec05ac492deb7fcef773da765d88cd3f5672802a2723"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/ancient_city.json"
+hash = "0f4c8bdf9974a6b02aa6e1a7d97dd3f76915a0e2e12627f90d96c8e4a26f2e6e"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/bastion_treasure.json"
+hash = "3fb99a07c7f888230f1cbb1937a6ca28569745ff3344e18a932683c1bfe1edf0"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/chest_power_point.json"
+hash = "6cd52c13bdb8d36cd02d54aeefa9da29ebbbc256ef35b331a605c53e1a13ef52"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/desert_pyramid.json"
+hash = "ea06918ebcd6a2a54db6c150d872f23d241fc1bae8e4f7746c2a406b3ba6c79c"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/end_city_treasure.json"
+hash = "d97f184cbe8754b151db284ec28130eaee48cf2fe8245b446a43b2c0231c4d48"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/jungle_temple.json"
+hash = "fad11c26131dfd4f9399e4feb0a4f8db3c067ab72ba00b8c20b8dd1e62b03b35"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/maid_buried_treasure.json"
+hash = "3b9200d566e64166661e99bab4027edcbee3fc8b38565a5b2b1d652651a9e2b9"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/nether_bridge.json"
+hash = "93a2ddd411c68b171cd2939b390512b95fd16f63b17758443db7bb1f06238190"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/pillager_outpost_gift.json"
+hash = "d2620aa1fc2f513fd154ac91617020d9a0a79ee1a5d1ad92fa8c153266478238"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/simple_dungeon.json"
+hash = "3474f7aea7762f6fa18fbe1023841eda21b81f023ab76c8b85f17972fe0aa93b"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/stronghold_corridor.json"
+hash = "b85e9b3005ce6ae496775b1aeb19f8bd645ba035e797470a758f2eb7de758e0b"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/stronghold_library.json"
+hash = "b1ec6948cb8b8b1a3caeb2a68964631df4d8b0aac450b5d4337d97b7a29a8a55"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/stronghold_library_board_state.json"
+hash = "7cc334f14d4290633cc0bf3b985469ca023d2c800ab4baf92bf2bdac4d2c3ef6"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/village_cartographer.json"
+hash = "4174cafde2a046b50f69531c50b3b704906867003ad6b68e52e91371d74cd564"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/village_temple.json"
+hash = "49cfa89b3d36413603c77d6aec0fdb468b333213cfadc6e11093af57419ce768"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/woodland_mansion_bauble.json"
+hash = "9e966e5143f55fbb7182b956e8273150106207f714f5d4edf10cd5806d5987a7"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/woodland_mansion_gift.json"
+hash = "cfe6dd8afd9763c0f6738e2261a8defff919fb48021edfb346e0d0ff12b0c42f"
+
+[[files]]
+file = "moonlight-global-datapacks/kannodi-loot/pack.mcmeta"
+hash = "f2b44bdd99616286e7e73f0a3c9b372ad408fcfe84b6e05415a40bf0e551a664"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-mobs/data/kannodi_mobs/functions/big_orc_boss.mcfunction"
