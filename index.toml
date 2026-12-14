@@ -2837,6 +2837,11 @@ hash = "b8045b5cd3b12a300913a6fc066fb4d7a0c9c9ece468dcf604a5648d4c283d59"
 metafile = true
 
 [[files]]
+file = "mods/touhou-maid-affection.pw.toml"
+hash = "0237f53543d68332891735fb8b3836e0026504a93ad97c37734b2632ea3ba1ba"
+metafile = true
+
+[[files]]
 file = "mods/towns-and-towers.pw.toml"
 hash = "7b7108d879e1e1c141b24d0d8fa268a6bbcd5c227875d156fcc62c3beec55f63"
 metafile = true
