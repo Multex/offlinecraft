@@ -376,14 +376,6 @@ file = "config/dynamiclantern-common.toml"
 hash = "e1e7d23c0e1c2e6cc8e2856dc69ae53fa38dc717b126b19161d5e148e88e651c"
 
 [[files]]
-file = "config/easymagic-client.toml"
-hash = "b268f141e63cafc4c8a29847b7c8e0400e3060f4f1ec166fc0270b00a843df03"
-
-[[files]]
-file = "config/easymagic-server.toml"
-hash = "e0c2189f0351191e8115dfa988b29ab0c3f5601ccf62e9072aad811aecf596e3"
-
-[[files]]
 file = "config/embeddium-mixins.properties"
 hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
 
@@ -1951,11 +1943,6 @@ hash = "2b2ea6e558ddb76edc4056428f8f2d50952b8eb522a36c247a67499df50177f0"
 metafile = true
 
 [[files]]
-file = "mods/easy-magic.pw.toml"
-hash = "f04c6bc722bee9b7f66eb9a1fd6abc016b60c77fc1c9ae05f8dd4a24225a2709"
-metafile = true
-
-[[files]]
 file = "mods/ebe-reloaded.pw.toml"
 hash = "4bd104ccc0a2bc25a840faffae3a61b10d19afe0a3fb84b94ec8502c8fc63b28"
 metafile = true
@@ -3336,6 +3323,14 @@ hash = "314531f4ac83f1ff397fc86afabae2ad182ca8f6c16cf93ea20a774f715cddda"
 [[files]]
 file = "moonlight-global-datapacks/kannodi-skills/pack.mcmeta"
 hash = "03f2a9607f77b7c9b06225752a7ce4e76b763a0ab51393197657e4a90478d0a8"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/minecraft/mending.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/pack.mcmeta"
+hash = "cde1540c3fd031ce5aea403866b8638c026a7917a15158240b36d2a6517e4aeb"
 
 [[files]]
 file = "moonlight-global-datapacks/offlinecraft-endrem/data/integrated_stronghold/worldgen/template_pool/portal_room/portal_room.json"

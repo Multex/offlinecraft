@@ -1,6 +1,6 @@
 # Checklist de mods
 
-Los 288 mods del pack, **del más nuevo al más viejo** según el commit en que entraron al repo. Marca `[x]` cuando lo hayas revisado en el juego.
+Los 287 mods del pack, **del más nuevo al más viejo** según el commit en que entraron al repo. Marca `[x]` cuando lo hayas revisado en el juego.
 
 Se regenera con `python scripts/mods-checklist.py`, que conserva las casillas marcadas. Enlace a Modrinth si el mod se baja de ahí; si no, a CurseForge.
 
@@ -158,7 +158,6 @@ Se regenera con `python scripts/mods-checklist.py`, que conserva las casillas ma
 | [ ] | 2026-12-06 | `11f0ea1` | Display Delight | Ambos | [Modrinth](https://modrinth.com/mod/yXepZhp8) |
 | [ ] | 2026-12-06 | `11f0ea1` | Dungeon Now Loading | Ambos | [Modrinth](https://modrinth.com/mod/vZoqTqwv) |
 | [ ] | 2026-12-06 | `11f0ea1` | Dynamic FPS | Cliente | [Modrinth](https://modrinth.com/mod/LQ3K71Q1) |
-| [ ] | 2026-12-06 | `11f0ea1` | Easy Magic | Ambos | [Modrinth](https://modrinth.com/mod/9hx3AbJM) |
 | [ ] | 2026-12-06 | `11f0ea1` | ElevatorMod | Ambos | [Modrinth](https://modrinth.com/mod/hi2dSXTu) |
 | [ ] | 2026-12-06 | `11f0ea1` | Elysium API | Ambos | [Modrinth](https://modrinth.com/mod/6YTvv3aI) |
 | [ ] | 2026-12-06 | `11f0ea1` | Elytra Slot | Ambos | [Modrinth](https://modrinth.com/mod/mSQF1NpT) |

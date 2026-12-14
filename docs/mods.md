@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **288 jars** (**195 Ambos** · **44 Solo Cliente** · **49 Solo Server**; 243 Modrinth + 43 CurseForge + 2 jars propios en el repo)
+- **Instalados actualmente (`✅`):** **287 jars** (**194 Ambos** · **44 Solo Cliente** · **49 Solo Server**; 242 Modrinth + 43 CurseForge + 2 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -78,7 +78,7 @@
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (37)
+## 4. UI / QoL / Utilidad / Transporte (36)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -92,7 +92,6 @@
 | Chat Heads | `0.15.7` | Solo Cliente | ✅ | Cabeza del jugador en el chat |
 | No Chat Reports | `1.20.1-v2.2.6` | Ambos | ✅ | Opcional por lado (`demandOnClient = false` para server privado) |
 | Carry On | `2.1.2.7` | Ambos | ✅ | Configurado `pickupPlayers = false` y blacklist `minecraft:spawner` / `lootr:*` ✅ |
-| Easy Magic | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` — ⚠️ **choca con Immersive Enchanting** (los dos rehacen la mesa de encantar; Immersive abre su menú antes y los dos guardan inventario en la mesa). Pendiente de decidir cuál se queda (2026-12-13) |
 | Visual Workbench | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` |
 | Not Enough Recipe Book | `0.4.1` | Ambos | ✅ | Deps: `Architectury`, `OctoLib` |
 | OpenBlocks Elevator | `1.20.1-1.9.2-forge` | Ambos | ✅ | Bloques elevadores |
@@ -346,7 +345,7 @@
 | GeckoLib 4 | `4.8.6` | Ambos | ✅ | `YUNG's Cave Biomes`, `Whimsy Deco`, `Fantasy Armor`, `Iron's Spells`, `Enderman Overhaul`, `Ribbits`, `Born in Chaos`, `P.E.K.K.A. Craft` |
 | OctoLib | `0.5.0.2` | Ambos | ✅ | `Not Enough Recipe Book`, `Relics`, `Reliquified Artifacts` |
 | Placebo | `8.6.3` | Ambos | ✅ | `Fast Suite`, `Gateways to Eternity` |
-| Puzzles Lib | `8.1.36` | Ambos | ✅ | `Easy Magic`, `Visual Workbench`, `Illager Invasion`, `Climate Rivers`, `Death Finder`, `Cut Through` (`puzzlesaccessapi` embebida) |
+| Puzzles Lib | `8.1.36` | Ambos | ✅ | `Visual Workbench`, `Illager Invasion`, `Climate Rivers`, `Death Finder`, `Cut Through`, `Diagonal Fences` (`puzzlesaccessapi` embebida) |
 | Resourceful Lib | `2.1.29` | Ambos | ✅ | `Friends & Foes`, `Enderman Overhaul` |
 | TerraBlender | `3.0.1.11` | Ambos | ✅ | `YUNG's Cave Biomes`, `Climate Rivers`, `Regions Unexplored` |
 | YUNG's API | `1.20-Forge-4.0.6` | Ambos | ✅ | 14 mods de YUNG + `Ribbits` (en cliente por `Cave Biomes` y `Ribbits`) |
