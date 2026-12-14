@@ -9,7 +9,7 @@ Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packw
 - **288 mods**: 243 desde Modrinth, 43 desde CurseForge y 2 jars propios en el repo (Wicked Paintings y Pirate Token).
 - **44 solo cliente** (`side = "client"`) y **242 para ambos lados** (`side = "both"`), incluidos los 49 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 2 jars propios (Wicked Paintings y Pirate Token, sin `.pw.toml`, también en el servidor) son **244 jars en el servidor** y **288 en total**.
 - Los **49 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
-- **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `offlinecraft-endrem` y `offlinecraft-nether`), cargados por Moonlight Lib.
+- **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `kannodi-loot`, `offlinecraft-endrem` y `offlinecraft-nether`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
 
 ---
@@ -72,7 +72,7 @@ Ambos comandos regeneran `index.toml` y el hash de `pack.toml`. Revisa el result
 
 ## Guías y documentación
 
-- [Catálogo de mods](docs/mods.md) · [Vida de los mobs y escalado](docs/vida-mobs.md) · [TODO de configuración](docs/TODO.md) · [Bitácora técnica](docs/bitacora-configs.md) · [Keybinds](docs/keybinds.md) · [Balanceo](docs/balanceo.md) · [Magia y clases](docs/magia-y-clases.md)
+- [Catálogo de mods](docs/mods.md) · [Vida de los mobs y escalado](docs/vida-mobs.md) · [TODO de configuración](docs/TODO.md) · [Bitácora técnica](docs/bitacora-configs.md) · [Keybinds](docs/keybinds.md) · [Balanceo](docs/balanceo.md) · [Checklist de mods](docs/mods-checklist.md) · [Magia y clases](docs/magia-y-clases.md)
 
 > **Regla de documentación (Kannodi y cualquier asistente IA que lea este repo):**
 > cada cambio de configs, datapacks o mods se documenta en los **documentos principales** (`bitacora-configs.md`, `TODO.md`, `mods.md`).

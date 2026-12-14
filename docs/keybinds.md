@@ -1,14 +1,16 @@
 # Teclas (keybinds) de Offlinecraft
 
-Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-10; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
+Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-13, 18:00; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
 
-- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **225 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
+- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **241 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
 - **No se cambiarán:** estas keybinds son las definitivas de Kannodi. No se reasignan ni se remapean para evitar choques; los choques de §2 se dejan como están. Si un mod nuevo añade sus propios defaults, se documentan tal cual y se respetan estas teclas.
 
 Teclas recuperadas de la config antigua de Kannodi (snapshot `b369b87`, 18): `Enter` chat · `F8` árbol de habilidades · `G` círculo de hechizos · `I` transmisor de Sculk · `Bloq Mayús` impulso de Soul Elytra y de la aeronave · `Shift izq.` desmontar aeronave · `Z` desplegar vela (Small Ships) · `H` ascensor MTR · `P` lista de habilidades (Relics) · `T` usar habilidad (Hadean) · `Retroceso` saltar cinemática (FDLib) · `,` menú de herramienta (Create) · `X` colgante Nullnite · soulslike: `J` recoger invocaciones, `Y` transformar arma, `K` parry y `M` luz de luna.
 
-Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
+Cambios de Kannodi del 2026-12-13 (el porqué de cada uno está en [bitacora-configs.md](bitacora-configs.md)): `Ratón 4` liberado (antes "Atrás" de Quark); impulso de Soul Elytra e impulso de la aeronave en `Alt izq.` (probado en juego, no chocan con gatear); habilidades de arma separadas por mod: Cataclysm `Shift + F` → `T` y Soulslike `T` → `Y`; luz de luna del Lunar Herald `Shift + T` → `H`; Freyr Sword quieta `Ctrl + Tab`, devolverla y recoger invocaciones del Soul Reaper en `Shift + Tab`; invisibilidad del Aether `Shift + G` → `Z`. Quedan **sin asignar**: comando `/` (el chat se abre con `Enter` y se escribe `/`), parry de Soulslike,  colgante de Nullnite y grebas de dash de Enlightend (objeto retirado). "Mostrar usos" de Jade `F4` → **`Bloq Mayús`** (su `F4` pasa a Do a Barrel Roll; `Bloq Mayús` quedó libre al quitar el parry). Nuevas al instalar mods: ClickThrough Plus (`F9`) y Do a Barrel Roll (`F4` activar, `W` acelerar, `A`/`D` girar el rumbo, solo en vuelo con élitros).
+
+Resumen: **104 asignadas** y **137 sin asignar** (241 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
 
 ---
 
@@ -18,7 +20,6 @@ Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `k
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `/` | Abrir comando en el chat | `key.command` |
 | `1` | Ranura 1 | `key.hotbar.1` |
 | `2` | Ranura 2 | `key.hotbar.2` |
 | `3` | Ranura 3 | `key.hotbar.3` |
@@ -47,6 +48,13 @@ Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `k
 | `Tab` | Lista de jugadores | `key.playerlist` |
 | `W` | Caminar hacia delante | `key.forward` |
 
+### The Aether
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `Espacio` | Activar salto de gravedad (armadura de Gravitita) | `key.aether.gravitite_jump_ability.desc` |
+| `Z` | Alternar invisibilidad (Capa de invisibilidad) | `key.aether.invisibility_toggle.desc` |
+
 ### Backpacked
 
 | Tecla | Qué hace | ID |
@@ -58,6 +66,12 @@ Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `k
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `Shift izq.` | Agarrar | `key.carry.desc` |
+
+### ClickThrough Plus
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `F9` | Activar o desactivar ClickThrough (abrir cofres a través de carteles y marcos) | `key.clickthrough.toggle` |
 
 ### Combat Roll
 
@@ -82,13 +96,16 @@ Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `k
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `Bloq Mayús` | Impulso del Soul Elytra | `key.deeperdarker.boost` |
+| `Alt izq.` | Impulso del Soul Elytra | `key.deeperdarker.boost` |
 
-### EP: Nullnite's Echo
+### Do a Barrel Roll
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `Y` | Habilidad del colgante Nullnite | `key.nullnite_echo.pendant_ability` |
+| `A` | Girar el rumbo a la izquierda | `key.do_a_barrel_roll.yaw_left` |
+| `D` | Girar el rumbo a la derecha | `key.do_a_barrel_roll.yaw_right` |
+| `F4` | Activar o desactivar el vuelo de Do a Barrel Roll | `key.do_a_barrel_roll.toggle_enabled` |
+| `W` | Acelerar (empuje hacia delante) | `key.do_a_barrel_roll.thrust_forward` |
 
 ### FDLib
 
@@ -106,7 +123,7 @@ Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `k
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `Espacio` | Impulso de la aeronave | `key.immersive_aircraft.boost` |
+| `Alt izq.` | Impulso de la aeronave | `key.immersive_aircraft.boost` |
 | `Shift izq.` | Desmontar aeronave | `key.immersive_aircraft.dismount` |
 
 ### Iron's Spells 'n Spellbooks
@@ -120,33 +137,59 @@ Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `k
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `F4` | Mostrar usos | `key.jade.show_uses` |
+| `Bloq Mayús` | Mostrar usos (del bloque que miras, en JEI) | `key.jade.show_uses` |
 | `Num 0` | Open Config | `key.jade.config` |
 | `Num 1` | Show Overlay | `key.jade.show_overlay` |
 | `Num 2` | Toggle Fluid | `key.jade.toggle_liquid` |
 | `Num 3` | Show Recipes | `key.jade.show_recipes` |
+
+### Just Enough Items
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `Alt + Clic der.` | Dar un ítem al inventario | `key.jei.cheatOneItemToInventory` |
+| `Alt + Clic izq.` | Dar un stack al inventario | `key.jei.cheatItemStackToInventory` |
+| `Alt + ↑` | Búsqueda anterior | `key.jei.previousSearch` |
+| `Alt + ↓` | Búsqueda siguiente | `key.jei.nextSearch` |
+| `Clic central` | Dar un stack (alternativo, creativo) | `key.jei.cheatItemStack2` |
+| `Clic der.` | Dar un ítem (alternativo, creativo) | `key.jei.cheatOneItem2` |
+| `Clic der.` | Limpiar filtro de búsqueda | `key.jei.clearSearchBar` |
+| `Clic der.` | Mostrar usos | `key.jei.showUses2` |
+| `Clic izq.` | Dar un ítem (creativo) | `key.jei.cheatOneItem` |
+| `Clic izq.` | Mostrar receta | `key.jei.showRecipe2` |
+| `Ctrl + Clic der.` | Ocultar ingrediente (comodín) | `key.jei.toggleWildcardHideIngredient` |
+| `Ctrl + Clic der.` | Ocultar ingredientes si no se busca | `key.jei.toggleHideIngredientsWhenNotSearching` |
+| `Ctrl + Clic izq.` | Alternar modo trampa | `key.jei.toggleCheatModeConfigButton` |
+| `Ctrl + Clic izq.` | Craftear receta marcada (varias) | `key.jei.maxTransferRecipeBookmark` |
+| `Ctrl + Clic izq.` | Ocultar ingrediente | `key.jei.toggleHideIngredient` |
+| `Esc` | Cerrar la ventana de recetas | `key.jei.closeRecipeGui` |
+| `R` | Mostrar receta | `key.jei.showRecipe` |
+| `Retroceso` | Receta anterior | `key.jei.recipeBack` |
+| `Shift + Clic izq.` | Craftear receta marcada (una) | `key.jei.transferRecipeBookmark` |
+| `Shift + Clic izq.` | Dar un stack (creativo) | `key.jei.cheatItemStack` |
+| `Shift + Clic izq.` | Mover ítem fantasma | `key.jei.quickMove` |
+| `U` | Mostrar usos | `key.jei.showUses` |
 
 ### L_Ender's Cataclysm
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `Shift + C` | Habilidad de la pechera | `key.cataclysm.chestplate_ability` |
-| `Shift + F` | Habilidad del equipo de Cataclysm | `key.cataclysm.ability` |
 | `Shift + V` | Habilidad de las botas | `key.cataclysm.boots_ability` |
 | `Shift + X` | Habilidad del casco | `key.cataclysm.helmet_ability` |
+| `T` | Habilidad del equipo de Cataclysm | `key.cataclysm.ability` |
 
 ### Marium's Soulslike Weaponry
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `Bloq Mayús` | Parar el golpe con el escudo (parry) | `key.soulsweapons.parry` |
-| `Ctrl + Z` | Freyr Sword quieta o en guardia | `key.soulsweapons.freyr_sword_stationary` |
+| `Ctrl + Tab` | Freyr Sword quieta o en guardia | `key.soulsweapons.freyr_sword_stationary` |
+| `H` | Lunar Herald: disparar luz de luna | `key.soulsweapons.effect_shoot_moonlight` |
 | `Shift + E` | Llamar de vuelta el arma arrojada "Soulbound" | `key.soulsweapons.return_thrown_weapon` |
-| `Shift + Q` | Recoger las invocaciones en el ítem | `key.soulsweapons.collect_summons_soul_reaper` |
 | `Shift + R` | Transformar el arma Truco | `key.soulsweapons.switch_weapon` |
-| `Shift + T` | Lunar Herald: disparar luz de luna | `key.soulsweapons.effect_shoot_moonlight` |
-| `Shift + Z` | Devolver la Freyr Sword a su dueño | `key.soulsweapons.return_freyr_sword` |
-| `T` | Usar la habilidad especial del ítem | `key.soulsweapons.keybind_ability` |
+| `Shift + Tab` | Devolver la Freyr Sword a su dueño | `key.soulsweapons.return_freyr_sword` |
+| `Shift + Tab` | Recoger las invocaciones en el ítem | `key.soulsweapons.collect_summons_soul_reaper` |
+| `Y` | Usar la habilidad especial del ítem | `key.soulsweapons.keybind_ability` |
 
 ### Minecraft Transit Railway
 
@@ -182,14 +225,12 @@ Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `k
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `F12` | Modo cámara | `quark.keybind.camera_mode` |
-| `Ratón 4` | Atrás | `quark.keybind.back` |
 
 ### Relics
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `W` | Investigar la reliquia bajo el cursor | `key.relics.research_relic` |
-
 
 ### Skarrier Mobs
 
@@ -209,33 +250,6 @@ Resumen: **101 asignadas** y **124 sin asignar** (225 en total, igual que las `k
 | :--- | :--- | :--- |
 | `Clic izq.` | Entrada del minijuego de pesca (solo dentro del minijuego) | `key.stardew_fishing.minigame_button` |
 
-### Just Enough Items
-
-| Tecla | Qué hace | ID |
-| :--- | :--- | :--- |
-| `Alt + Clic der.` | Dar un ítem al inventario | `key.jei.cheatOneItemToInventory` |
-| `Alt + Clic izq.` | Dar un stack al inventario | `key.jei.cheatItemStackToInventory` |
-| `Alt + ↑` | Búsqueda anterior | `key.jei.previousSearch` |
-| `Alt + ↓` | Búsqueda siguiente | `key.jei.nextSearch` |
-| `Clic central` | Dar un stack (alternativo, creativo) | `key.jei.cheatItemStack2` |
-| `Clic der.` | Dar un ítem (alternativo, creativo) | `key.jei.cheatOneItem2` |
-| `Clic der.` | Limpiar filtro de búsqueda | `key.jei.clearSearchBar` |
-| `Clic der.` | Mostrar usos | `key.jei.showUses2` |
-| `Clic izq.` | Dar un ítem (creativo) | `key.jei.cheatOneItem` |
-| `Clic izq.` | Mostrar receta | `key.jei.showRecipe2` |
-| `Ctrl + Clic der.` | Ocultar ingrediente (comodín) | `key.jei.toggleWildcardHideIngredient` |
-| `Ctrl + Clic der.` | Ocultar ingredientes si no se busca | `key.jei.toggleHideIngredientsWhenNotSearching` |
-| `Ctrl + Clic izq.` | Alternar modo trampa | `key.jei.toggleCheatModeConfigButton` |
-| `Ctrl + Clic izq.` | Craftear receta marcada (varias) | `key.jei.maxTransferRecipeBookmark` |
-| `Ctrl + Clic izq.` | Ocultar ingrediente | `key.jei.toggleHideIngredient` |
-| `Esc` | Cerrar la ventana de recetas | `key.jei.closeRecipeGui` |
-| `R` | Mostrar receta | `key.jei.showRecipe` |
-| `Retroceso` | Receta anterior | `key.jei.recipeBack` |
-| `Shift + Clic izq.` | Craftear receta marcada (una) | `key.jei.transferRecipeBookmark` |
-| `Shift + Clic izq.` | Dar un stack (creativo) | `key.jei.cheatItemStack` |
-| `Shift + Clic izq.` | Mover ítem fantasma | `key.jei.quickMove` |
-| `U` | Mostrar usos | `key.jei.showUses` |
-
 ---
 
 ## 2. Teclas compartidas y choques
@@ -245,52 +259,59 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 **Cómo leer las tablas**
 
 - **Contexto:** la condición que hace que la acción responda (a pie, montado, con una pieza de armadura, con un arma, dentro de una pantalla).
-- **Riesgo:** ✅ no hay choque conocido por diseño. ⚠️ hay choque posible (o es probable) que hay que probar en juego. No se ha probado en juego todavía.
+- **Riesgo:** ✅ no hay choque (probado en juego o imposible por diseño). ⚠️ choque posible que hay que probar.
 - Las combinaciones con `Shift`, `Ctrl` o `Alt` son teclas distintas en las opciones, pero Minecraft puede disparar también la tecla base al pulsar el modificador. Eso no está verificado y por eso se marca ⚠️ en la tabla B.
 
 ### A. Teclas base compartidas
 
 | Tecla | Acción | Contexto | Riesgo |
 | :--- | :--- | :--- | :--- |
-| `4` | Ranura 4 (Minecraft) | Siempre, fuera de pantallas | ✅ |
-| `Alt izq.` | Gatear, mantener (Crawl on Demand) | A pie | ✅ |
-| `Bloq Mayús` | Impulso del Soul Elytra (Deeper and Darker) | Volando con Soul Elytra | ⚠️ con escudo y parry: volando con Soul Elytra y bloqueando, ambas acciones se activan |
-| `Bloq Mayús` | Parar el golpe con el escudo, parry (Marium's Soulslike Weaponry) | Con escudo equipado | ⚠️ ver arriba |
-| `Clic izq.` | Atacar o destruir (Minecraft) | Siempre | ✅ |
-| `Clic izq.` | Entrada del minijuego de pesca (Stardew Fishing) | Solo dentro del minijuego de pesca | ✅ |
-| `Espacio` | Saltar (Minecraft) | A pie | ⚠️ en vehículo, saltar puede activar la acción del vehículo también |
-| `Espacio` | Impulso de la aeronave (Immersive Aircraft) | Montado en aeronave | ⚠️ ver arriba |
-| `Espacio` | Desplegar vela (Small Ships) | En barco de Small Ships | ✅ (solo en barco) |
-| `G` | Abrir Círculo de Hechizos (Iron's Spells 'n Spellbooks) | Siempre | ✅ |
-| `R` | Dar la vuelta (Combat Roll) | A pie | ✅ |
+| `A` / `D` | Caminar a la izquierda / derecha (Minecraft) | Siempre | ✅ |
+| `A` / `D` | Girar el rumbo (Do a Barrel Roll) | Solo volando con élitros y Do a Barrel Roll activado (`F4`) | ✅ en vuelo no caminas |
+| `Alt izq.` | Gatear, mantener (Crawl on Demand) | A pie | ✅ probado en juego el 2026-12-13 |
+| `Alt izq.` | Impulso del Soul Elytra (Deeper and Darker) | Solo volando con Soul Elytra | ✅ probado: da el impulso sin gatear |
+| `Alt izq.` | Impulso de la aeronave (Immersive Aircraft) | Montado en una aeronave con cohetes | ✅ probado en juego el 2026-12-13 |
+| `Espacio` | Saltar (Minecraft) | A pie | ✅ |
+| `Espacio` | Salto de gravedad (The Aether) | Con armadura de Gravitita | ✅ es un salto, va con el de Minecraft |
+| `Espacio` | Desplegar vela (Small Ships) | En barco de Small Ships | ✅ solo en barco |
+| `Espacio` | Arrancar el motor (Immersive Aircraft) | Montado en aeronave (usa el salto) | ✅ probado en juego |
 | `Shift izq.` | Agacharse (Minecraft) | Siempre | ⚠️ ver Agarrar y Desmontar |
 | `Shift izq.` | Agarrar (Carry On) | Mirando un bloque o entidad que se puede agarrar | ⚠️ puede agacharte a la vez |
 | `Shift izq.` | Desmontar aeronave (Immersive Aircraft) | Montado en aeronave | ⚠️ puede agacharte a la vez |
 | `W` | Caminar hacia delante (Minecraft) | Siempre | ⚠️ ver las acciones de abajo |
+| `W` | Acelerar (Do a Barrel Roll) | Volando con élitros y el empuje activado | ✅ en vuelo no caminas |
 | `W` | Investigar la reliquia bajo el cursor (Relics) | Mirando una reliquia en el mundo | ⚠️ al caminar hacia delante puede investigar la reliquia a la vez |
 | `W` | Ponder: mantener sobre un ítem para ver su tutorial (Create) | Mirando un ítem o bloque de Create | ⚠️ al caminar puede abrir el tutorial a la vez |
 | `W` | Dash de las botas Semi-Living (Skarrier Mobs) | Con botas Semi-Living equipadas | ⚠️ caminar puede disparar el dash |
+| `R` | Dar la vuelta (Combat Roll) | A pie | ✅ |
+| `R` | Mostrar receta (JEI) | Solo dentro de pantallas | ✅ |
+| `Retroceso` | Saltar cinemática (FDLib) | Durante una cinemática | ✅ |
+| `Retroceso` | Volver a la receta anterior (JEI) | Solo dentro de pantallas | ✅ |
 
 ### B. Combinaciones con modificador que comparten tecla base
 
-Estas combinaciones usan una tecla que ya existe sola. Son las que más se pisan con armadura y armas, porque el jugador las pulsa con el mismo equipo.
-
 | Combinación | Acción | Tecla base que puede chocar | Contexto | Riesgo |
 | :--- | :--- | :--- | :--- | :--- |
-| `Shift + R` | Transformar el arma Truco (Soulslike) | `R` Dar la vuelta (Combat Roll) | Con el arma Truco en mano | ⚠️ puede dar la vuelta a la vez |
-| `Shift + Z` | Devolver la Freyr Sword a su dueño (Soulslike) | `Z` (sin acción asignada) | Freyr invocada | ✅ |
-| `Ctrl + Z` | Freyr Sword quieta o en guardia (Soulslike) | `Ctrl izq.` Correr (Minecraft) | Freyr invocada | ⚠️ Ctrl también corre |
-| `Shift + F` | Habilidad del equipo de Cataclysm | `F` Cambiar objeto de mano (Minecraft) | Con equipo de Cataclysm | ⚠️ puede cambiar de mano a la vez |
-| `Shift + X` | Habilidad del casco de Cataclysm | `X` Usar habilidad (Hadean Breathe) | Con casco de Cataclysm | ⚠️ puede usar la habilidad de Hadean a la vez |
-| `Shift + C` | Habilidad de la pechera de Cataclysm | `C` Zoom (Ok Zoomer) | Con pechera de Cataclysm | ⚠️ puede hacer zoom a la vez |
-| `Shift + V` | Habilidad de las botas de Cataclysm | `V` Lanzar hechizo seleccionado (Iron's Spells) | Con botas de Cataclysm | ⚠️ puede lanzar el hechizo a la vez |
-| `Shift + E` | Llamar de vuelta el arma arrojada (Soulslike) | `E` Abrir inventario (Minecraft) | Con arma arrojada | ⚠️ puede abrir el inventario |
-| `Shift + Q` | Recoger las invocaciones en el ítem (Soulslike) | `Q` Soltar objeto (Minecraft) | Con Soul Reaper en mano | ⚠️ puede soltar un objeto |
-| `Shift + T` | Disparar luz de luna, Lunar Herald (Soulslike) | `T` Usar habilidad especial del ítem (Soulslike) | Con Lunar Herald | ⚠️ puede activar las dos habilidades |
+| `Shift + Tab` | Devolver la Freyr Sword a su dueño (Soulslike) | `Tab` lista de jugadores | Freyr invocada | ⚠️ puede mostrar la lista |
+| `Shift + Tab` | Recoger las invocaciones en el ítem (Soulslike) | (la misma combinación) | Con Soul Reaper en la mano | ⚠️ si además tienes la Freyr invocada, hace las dos cosas. Kannodi lo deja así a propósito (2026-12-13) |
+| `Ctrl + Tab` | Freyr Sword quieta o en guardia (Soulslike) | `Tab` lista de jugadores; `Ctrl izq.` correr | Freyr invocada | ⚠️ puede mostrar la lista o correr |
+| `Shift + R` | Transformar el arma Truco (Soulslike) | `R` dar la vuelta (Combat Roll) | Con el arma Truco en mano | ⚠️ puede dar la vuelta a la vez |
+| `Shift + E` | Llamar de vuelta el arma arrojada "Soulbound" (Soulslike) | `E` abrir inventario | Leviathan Axe o Mjolnir lanzados | ⚠️ puede abrir el inventario |
+| `Shift + X` | Habilidad del casco de Cataclysm | `X` usar habilidad (Hadean Breathe) | Con casco de Cataclysm | ⚠️ puede usar la habilidad de Hadean a la vez |
+| `Shift + C` | Habilidad de la pechera de Cataclysm | `C` zoom (Ok Zoomer) | Con pechera de Cataclysm | ⚠️ puede hacer zoom a la vez |
+| `Shift + V` | Habilidad de las botas de Cataclysm | `V` lanzar hechizo (Iron's Spells) | Con botas de Cataclysm | ⚠️ puede lanzar el hechizo a la vez |
 
-### C. Teclas que solo funcionan dentro de pantallas
+### C. Habilidades de armas: `T` Cataclysm, `Y` Soulslike
 
-- **JEI** (`Clic izq.`, `Clic der.`, `Clic central`, `Shift + Clic izq.`, `Ctrl + Clic izq.`, `Ctrl + Clic der.`, `Alt + Clic`, `R`, `U`, `Retroceso`, `Esc`): solo funcionan dentro de la ventana de JEI o de inventarios. No chocan con las acciones del juego en el mundo.
+Kannodi separó las habilidades de arma por mod el 2026-12-13: **`T`** = habilidad de Cataclysm (`key.cataclysm.ability`), **`Y`** = habilidad especial del ítem de Soulslike (`key.soulsweapons.keybind_ability`). Así un arma de cada mod en las manos ya no dispara las dos a la vez. Revisado en el código de los mods:
+
+- **Cataclysm (`T`):** solo mira el objeto de la mano. Las habilidades de armadura de Cataclysm van aparte (`Shift + X/C/V`).
+- **Soulslike (`Y`):** mira **las dos manos y la armadura puesta**. Puede activar dos cosas a la vez en estos casos: ⚠️ con la pechera **Hallowheart** o **Enhanced Hallowheart** puesta (tiene habilidad de tecla) y un arma de Soulslike con habilidad en la mano; ⚠️ con un arma de Soulslike con habilidad en cada mano.
+- **`H`:** disparar luz de luna con el efecto Lunar Herald (Moonstone Ring). Sin choques.
+
+### D. Teclas que solo funcionan dentro de pantallas
+
+- **JEI** (`Clic izq.`, `Clic der.`, `Clic central`, `Shift + Clic izq.`, `Ctrl + Clic izq.`, `Ctrl + Clic der.`, `Alt + Clic`, `R`, `U`, `Retroceso`, `Esc`): solo dentro de la ventana de JEI o de inventarios. No chocan con las acciones del juego en el mundo.
 - **Stardew Fishing** (`Clic izq.`): solo dentro del minijuego de pesca.
 
 **Regla para mantener la lógica:** una tecla base nueva solo se asigna si no tiene acción en el mundo o si la acción depende de un equipo o montura distinto. Las combinaciones `Shift`, `Ctrl` y `Alt` de armadura y armas se documentan en la tabla B. Si una prueba confirma que un choque es real, se mueve la acción a una tecla libre y se actualiza esta sección.
@@ -299,16 +320,19 @@ Estas combinaciones usan una tecla que ya existe sola. Son las que más se pisan
 
 ## 3. Sin asignar
 
-Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Controles* si se necesitan.
+### Minecraft (7)
 
-### Minecraft (6)
-
+- Abrir comando en el chat — `key.command`
 - Cambiar a cámara cinemática — `key.smoothCamera`
 - Cargar barra de objetos — `key.loadToolbarActivator`
 - Destacar jugadores — `key.spectatorOutlines`
 - Guardar barra de objetos — `key.saveToolbarActivator`
 - Pantalla de interacciones sociales — `key.socialInteractions`
 - Progresos — `key.advancements`
+
+### The Aether (1)
+
+- Abrir/Cerrar Inventario de Accesorios — `key.aether.open_accessories.desc`
 
 ### Artifacts (3)
 
@@ -346,14 +370,32 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 
 - Usar el transmisor de Sculk — `key.deeperdarker.transmit`
 
+### Do a Barrel Roll (7)
+
+- Abrir la configuración — `key.do_a_barrel_roll.open_config`
+- Activar o desactivar el empuje — `key.do_a_barrel_roll.toggle_thrust`
+- Frenar (empuje hacia atrás) — `key.do_a_barrel_roll.thrust_backward`
+- Girar (alabeo) a la derecha — `key.do_a_barrel_roll.roll_right`
+- Girar (alabeo) a la izquierda — `key.do_a_barrel_roll.roll_left`
+- Inclinar el morro hacia abajo — `key.do_a_barrel_roll.pitch_down`
+- Inclinar el morro hacia arriba — `key.do_a_barrel_roll.pitch_up`
+
 ### Dynamic FPS (2)
 
 - Desactivar FPS Dinámicos (Alternar) — `key.dynamic_fps.toggle_disabled`
 - Forzar Modo Sin Foco (Alternar) — `key.dynamic_fps.toggle_forced`
 
+### Enlightend (1)
+
+- Habilidad de las grebas de dash (objeto retirado del pack el 2026-12-13) — `key.enlightened_end.dashing_leggings_ability`
+
 ### EntityCulling (1)
 
 - Cambiar a Modo Depuración — `key.entityculling.toggle`
+
+### EP: Nullnite's Echo (1)
+
+- Habilidad del colgante Nullnite — `key.nullnite_echo.pendant_ability`
 
 ### Immersive Aircraft (9)
 
@@ -392,10 +434,32 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 - Mostrar detalles — `key.jade.show_details`
 - Narrar — `key.jade.narrate`
 
-### Marium's Soulslike Weaponry (2)
+### Just Enough Items (18)
+
+- Alternar el modo de ocultar ingredientes — `key.jei.toggleEditMode`
+- Alternar ingredientes marcados — `key.jei.toggleBookmarkOverlay`
+- Alternar marcador — `key.jei.bookmark`
+- Alternar modo trampa — `key.jei.toggleCheatMode`
+- Alternar superposiciones de JEI — `key.jei.toggleOverlay`
+- Categoría de recetas anterior — `key.jei.previousCategory`
+- Categoría de recetas siguiente — `key.jei.nextCategory`
+- Copiar ID de la receta en portapapeles — `key.jei.copy.recipe.id`
+- Craft Hovered Recipe (Many) — `key.jei.maxTransferRecipeGui`
+- Craft Hovered Recipe (One) — `key.jei.transferRecipeGui`
+- Next Recipe — `key.jei.recipeForward`
+- Pausar el ciclo de ingredientes — `key.jei.pauseRecipeCycling`
+- Página anterior — `key.jei.previousPage`
+- Página de recetas anterior — `key.jei.previousRecipePage`
+- Página de recetas siguiente — `key.jei.nextRecipePage`
+- Página siguiente — `key.jei.nextPage`
+- Selecionar barra de búsqueda — `key.jei.focusSearch`
+- Share Item to Chat — `key.jei.shareToChat`
+
+### Marium's Soulslike Weaponry (3)
 
 - Mostrar descripción del ítem — `key.soulsweapons.show_tooltip`
 - Mostrar historia del ítem — `key.soulsweapons.show_lore`
+- Parar el golpe con el escudo (parry) — `key.soulsweapons.parry`
 
 ### ModernFix (1)
 
@@ -417,11 +481,12 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 - Abrir Configuración — `key.presencefootsteps.settings`
 - Alternar Modo — `key.presencefootsteps.toggle`
 
-### Quark (29)
+### Quark (30)
 
 - Animar — `quark.emote.cheer`
 - Aplauso — `quark.emote.clap`
 - Apuntar — `quark.emote.point`
+- Atrás (era `Ratón 4`; Kannodi la quitó el 2026-12-13) — `quark.keybind.back`
 - Baile (Patreon) — `quark.keybind.patreon_emote.dance`
 - Bloqueo de mayús — `quark.keybind.shift_lock`
 - Bloqueo de rotación — `quark.keybind.lock_rotation`
@@ -452,7 +517,6 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 ### Relics (1)
 
 - Mostrar el HUD de habilidades activas — `key.relics.ability_list`
-
 
 ### Simply Swords (2)
 
@@ -485,24 +549,3 @@ Acciones que existen pero no tienen tecla. Se pueden asignar en *Opciones → Co
 ### Supplementaries (1)
 
 - Carcaj - Menú de selección de flechas — `supplementaries.keybind.quiver`
-
-### Just Enough Items (18)
-
-- Alternar el modo de ocultar ingredientes — `key.jei.toggleEditMode`
-- Alternar ingredientes marcados — `key.jei.toggleBookmarkOverlay`
-- Alternar marcador — `key.jei.bookmark`
-- Alternar modo trampa — `key.jei.toggleCheatMode`
-- Alternar superposiciones de JEI — `key.jei.toggleOverlay`
-- Categoría de recetas anterior — `key.jei.previousCategory`
-- Categoría de recetas siguiente — `key.jei.nextCategory`
-- Copiar ID de la receta en portapapeles — `key.jei.copy.recipe.id`
-- Craft Hovered Recipe (Many) — `key.jei.maxTransferRecipeGui`
-- Craft Hovered Recipe (One) — `key.jei.transferRecipeGui`
-- Next Recipe — `key.jei.recipeForward`
-- Pausar el ciclo de ingredientes — `key.jei.pauseRecipeCycling`
-- Página anterior — `key.jei.previousPage`
-- Página de recetas anterior — `key.jei.previousRecipePage`
-- Página de recetas siguiente — `key.jei.nextRecipePage`
-- Página siguiente — `key.jei.nextPage`
-- Selecionar barra de búsqueda — `key.jei.focusSearch`
-- Share Item to Chat — `key.jei.shareToChat`

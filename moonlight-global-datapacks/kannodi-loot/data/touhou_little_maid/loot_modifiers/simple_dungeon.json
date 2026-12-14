@@ -1,0 +1,12 @@
+{
+  "type": "touhou_little_maid:addition",
+  "conditions": [
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.5
+    }
+  ],
+  "loot_table_add": "touhou_little_maid:chest/furnace_or_crafting_table_backpack",
+  "loot_table_id": "minecraft:chests/simple_dungeon",
+  "loot_table_type": "minecraft:chest"
+}

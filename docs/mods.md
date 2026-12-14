@@ -92,7 +92,7 @@
 | Chat Heads | `0.15.7` | Solo Cliente | ✅ | Cabeza del jugador en el chat |
 | No Chat Reports | `1.20.1-v2.2.6` | Ambos | ✅ | Opcional por lado (`demandOnClient = false` para server privado) |
 | Carry On | `2.1.2.7` | Ambos | ✅ | Configurado `pickupPlayers = false` y blacklist `minecraft:spawner` / `lootr:*` ✅ |
-| Easy Magic | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` |
+| Easy Magic | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` — ⚠️ **choca con Immersive Enchanting** (los dos rehacen la mesa de encantar; Immersive abre su menú antes y los dos guardan inventario en la mesa). Pendiente de decidir cuál se queda (2026-12-13) |
 | Visual Workbench | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` |
 | Not Enough Recipe Book | `0.4.1` | Ambos | ✅ | Deps: `Architectury`, `OctoLib` |
 | OpenBlocks Elevator | `1.20.1-1.9.2-forge` | Ambos | ✅ | Bloques elevadores |
@@ -136,7 +136,7 @@
 | Supplementaries | `3.1.45` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA`/`ISS` |
 | Amendments | `2.2.6` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA` |
 | Diagonal Fences | `v8.1.5-1.20.1-Forge` | Ambos | ✅ | Dep: `Puzzles Lib` ✅ — embebe `Diagonal Blocks`; añade bloques nuevos |
-| Wicked Paintings | `2.0.0+1.20.1` | Ambos | ✅ | Fork propio en el repo (`mods/WickedPaintings-forge-2.0.0+1.20.1.jar`, con soporte para GIFs animados; build del 2026-12-12, sha256 `9ee2899b…`); dep: `Architectury >= 9.2.14` ✅ |
+| Wicked Paintings | `2.0.0+1.20.1` | Ambos | ✅ | Fork propio en el repo (`mods/WickedPaintings-forge-2.0.0+1.20.1.jar`, con soporte para GIFs animados; build del 2026-12-13, sha256 `2c2788ad…`); dep: `Architectury >= 9.2.14` ✅ |
 | Pirate Token | `0.2.0` | Ambos | ✅ | Mod propio en el repo (`mods/piratetoken-0.2.0.jar`, MIT, sha256 `4be36391…`, `modId = piratetoken`). Fichas pirata en el loot de cofres (global loot modifier; compatible con `Lootr` y `Quark`) que desbloquean una tienda de tesoros. Sin deps (Forge `>= 47.4`). ⚠️ Falta probarlo en juego con los mods de cofres |
 | MineVegas Casino | `1.1.4` | Ambos | ✅ | CurseForge (byMehd, MIT con atribución). Blackjack, póker, ruleta, tragaperras y más; apuestas con lingotes/diamantes/esmeraldas. `modId = roulettecasino`. Sin deps (solo Forge `>= 47.1.60`) |
 | Pool Table | `1.8.1` | Ambos | ✅ | CurseForge (FunkyMonkey95, MIT). Mesa de billar 3x5 para dos jugadores con física de bolas y reglas de 8-ball. Sin deps |
@@ -272,7 +272,7 @@
 | Ender Trigon | `1.20.1-1.1` | Ambos | ✅ | Lote 7 — Modrinth — dragón de 3 cabezas con ataques nuevos (carga con fuego, atrapar, embestida que rompe bloques, huevos de dragones bebé domesticables); revisado en el jar: trae `CrackersLib 0.3.2.1` embebida (JarJar), sin otras deps. Mixins sobre el dragón sin choque: ModernFix inyecta en `render`/`aiStep` y Trigon solo reemplaza la geometría del modelo y empuje/montura; Phantasm y Amendments tocan `DragonFireball` sin `@Overwrite`. Sin `YUNG's Better End Island` en el pack: la isla principal es la vanilla, con las torres de `End's Phantasm`. Vida del dragón en 450 por el datapack `kannodi-mobs` |
 | Nullnite's Echo | `1.1-forge` | Ambos | ✅ | Deps: `End's Phantasm` ✅, `playerAnimator` ✅ — addon pequeño de `End's Phantasm` |
 | The Aether | `1.20.1-1.5.2` | Ambos | ✅ | Modrinth `YhmgMVyu` — dimensión de islas flotantes. Forge (`META-INF/mods.toml`, `loaderVersion [47,)`) aunque el nombre del jar diga `neoforge`. Deps: `Curios` ✅ (`[5.3.1+1.20.1,)`); embebidos `MixinExtras`, `Nitrogen`, `Cumulus` y `Curios 5.6.1` (Forge usa la versión más alta de Curios) |
-| Enlightend | `5.0.14` | Ambos | ✅ | Lote End — Modrinth — sin deps; estructuras, mobs y features en biomas vanilla del End. ⚠️ Sin actualizar desde 2023: el log da tags/loot rotos propios (`cerulean_stalk_block`, `sacrifice_statue_gift`, encantamiento `frost_aspect`), no fatales
+| Enlightend | `5.0.14` | Ambos | ✅ | Lote End — Modrinth — sin deps; estructuras, mobs y features en biomas vanilla del End. ⚠️ Sin actualizar desde 2023: el log da tags/loot rotos propios (`cerulean_stalk_block`, `sacrifice_statue_gift`, encantamiento `frost_aspect`), no fatales Dashing Leggings retirados por KubeJS (2026-12-13): sin receta y ocultos en JEI. |
 | Unusual End | `2.3.1d` | Ambos | ✅ | Lote End — CurseForge (`617757`) — Dep: `Blueprint` ✅ — biomas `gloopstone_lands` y `warped_reef` vía *modded biome slices* de Blueprint; convive con `End's Phantasm` (verificado con `/locate biome` en dedicado). ⚠️ Tag `void_tracker_located` roto (falta `gloopy_citadel`)
 | Nether Descent | `1.0.14` | Ambos | ✅ | Lote 2026-12-13 — Modrinth — Dep: `Oh The Trees You'll Grow` ✅ (opc. `TerraBlender` ✅) — 5 biomas del Nether vía región de `TerraBlender`, mobs, bloques y la estructura `blue_fortress`. Sobrescribe `structure_set/nether_complexes.json`, igual que `Incendium` y `Jaden's`; lo unifica el datapack global `offlinecraft-nether` (las 3 estructuras + zonas de exclusión de ambos) |
 

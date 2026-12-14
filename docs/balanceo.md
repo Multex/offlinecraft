@@ -136,9 +136,30 @@ Detalle: [bitacora-configs.md](bitacora-configs.md), fecha 2026-12-06.
 
 Análisis completo de Iron's Spells frente a Spell Engine (fórmulas, equipo, daño, grindeo) y de las clases RPG: [magia-y-clases.md](magia-y-clases.md).
 
+## Botín en cofres
+
+Regla del pack (Kannodi, 2026-12-13): el equipo fuerte (**Artifacts**, **Relics**, RPG Series) es un hallazgo raro; los objetos ocasionales de otros mods salen con una frecuencia parecida entre sí; los materiales de una dimensión o zona (Deeper and Darker, Unusual End, Aether, Nether) solo salen en su zona, como ya hace cada mod. Cambios en el datapack [`kannodi-loot`](../moonlight-global-datapacks/kannodi-loot/) y en las configs; detalle y porqué en la [bitácora](bitacora-configs.md).
+
+| Mod | Antes | Ahora |
+| :--- | :--- | :--- |
+| Touhou Little Maid | *power points* en el 33 % de **todos** los cofres; objetos de estructura | *power points* ~17 %; objetos de estructura ×0,5; los muy raros y los regalos de maid ×0,33 |
+| Artifacts | rareza 1.0, 4 campamentos por chunk, arqueología 6,25 % | rareza 2.0 (≈ mitad), 1 campamento por chunk, arqueología 3 % |
+| Relics | valores del mod | pendiente: se genera la config al abrir el juego |
+| Sin tocar | — | Iron's Spells (pergaminos ya raros), Pirate Token, Immersive Enchanting (los libros antiguos son la progresión del encantado), comida (Farmer's Delight, Croptopia, My Nether's Delight), materiales de zona |
+
 ## Nerfs de herramientas y armas
 
 Estado de cada nerf según [mods.md](mods.md).
 
 - **Vanilla+ Tools:** velocidad de picado y excavado −40 % (×0.6). Aplicado con un único script, `kubejs/startup_scripts/vanillaplustools-nerf.js`, que se registra con `ForgeEvents.onEvent` sobre `PlayerEvent.BreakSpeed` (startup: una sola vez en SP/LAN, sin acumularse con `/reload`). Sustituye a los dos scripts duplicados que había en `server_scripts/` y `client_scripts/`. **Pendiente de confirmar en el juego.**
+- **Soul Reaper (Marium's Soulslike Weaponry, 2026-12-13):** se conseguía en mid game (2 Soul Ingots, que son hierro + Lost Souls, y una Lord Soul de **cualquier** jefe del mod) pero escalaba como arma de end game: hasta 50 aliados invocados, cada uno con hasta +50 de vida y +15 de daño según las almas guardadas. Con 20 o 30 aliados los jefes y las oleadas caían solos. Kannodi lo deja como arma de invocador de mid game con un grupo pequeño:
+  - `soulsweapons.json`: `soul_reaper_damage` 11 → **9** (nivel diamante, acorde a su coste); `soul_reaper_summoned_allies_cap` 50 → **5**; vida y daño extra por alma guardada y por nivel de encantamiento → **0**, con sus topes (`summon_max_bonus_health` y `summon_max_bonus_attack_damage`) también en **0**. Los aliados quedan con sus valores base y no escalan.
+  - `soulsweapons_boss_config.json`: `soulmass_health` 75 → **35** (el Soulmass es el aliado grande; con 75 de base aguantaba más que un Ravager). Remnant (20) y Familiar Ghost (10) se quedan igual.
+  - No se puede cambiar por config la receta (solo activarla o quitarla) ni la probabilidad de levantar aliados al matar no-muertos.
+- **Choques de Immersive Aircraft (2026-12-13):** por defecto un choque casi no hacía daño (`crashDamage` 2) y nunca podía matar (`preventKillThroughCrash`), así que estrellar el avión no tenía consecuencias. Kannodi quiere que pilotar tenga riesgo:
+  - `config/immersive_aircraft.json`: `crashDamage` 2 → **6** (3 corazones de base, a los que se suma el daño de la explosión); `preventKillThroughCrash` true → **false** (un choque puede matar); `crashExplosionRadius` 2 → **4** (cráter como el de una TNT); `enableCrashBlockDestruction` false → **true** (la explosión rompe bloques).
+  - `enableCrashFire` sigue en **false**, igual que se quitó el fuego de las explosiones de Majrusz.
+  - La nube de partículas casi no cambia con el radio (Minecraft usa el mismo efecto desde radio 2); lo que crece es el cráter, los bloques que salen volando y el alcance del daño.
+  - Riesgo aceptado: un avión estrellado junto a una base la rompe. Si molesta en multijugador, volver `enableCrashBlockDestruction` a false.
+- **Dashing Leggings (Enlightend, 2026-12-13):** retirados con KubeJS (sin receta y ocultos en JEI); el mod se queda. Kannodi los probó y no le gustaron, y el dash ya lo da Combat Roll, que se ve mejor. Solo se obtenían por receta, así que no queda ninguna fuente. Su tecla queda sin asignar.
 - **Artifacts:** nerf de las botas de velocidad. **Pendiente.** Ver la nota del mod en [mods.md](mods.md).
