@@ -138,11 +138,10 @@ Análisis completo de Iron's Spells frente a Spell Engine (fórmulas, equipo, da
 
 ## Botín en cofres
 
-Regla del pack (Kannodi, 2026-12-13): el equipo fuerte (**Artifacts**, **Relics**, RPG Series) es un hallazgo raro; los objetos ocasionales de otros mods salen con una frecuencia parecida entre sí; los materiales de una dimensión o zona (Deeper and Darker, Unusual End, Aether, Nether) solo salen en su zona, como ya hace cada mod; y los **ojos de End Remastered** son difíciles, porque abrir el End depende de explorar. Cambios en el datapack [`kannodi-loot`](../moonlight-global-datapacks/kannodi-loot/) y en las configs; detalle y porqué en la [bitácora](bitacora-configs.md).
+Regla del pack (Kannodi, 2026-12-13): el equipo fuerte (**Artifacts**, **Relics**, RPG Series) es un hallazgo raro; los objetos ocasionales de otros mods salen con una frecuencia parecida entre sí; los materiales de una dimensión o zona (Deeper and Darker, Unusual End, Aether, Nether) solo salen en su zona, como ya hace cada mod. Cambios en el datapack [`kannodi-loot`](../moonlight-global-datapacks/kannodi-loot/) y en las configs; detalle y porqué en la [bitácora](bitacora-configs.md).
 
 | Mod | Antes | Ahora |
 | :--- | :--- | :--- |
-| End Remastered (ojos en cofres) | 70 % iglú … 5 % barco hundido | **÷3**: 23 % iglú … 2 % barco hundido. Ojos de mobs, clérigo y encantamiento igual |
 | Touhou Little Maid | *power points* en el 33 % de **todos** los cofres; objetos de estructura | *power points* ~17 %; objetos de estructura ×0,5; los muy raros y los regalos de maid ×0,33 |
 | Artifacts | rareza 1.0, 4 campamentos por chunk, arqueología 6,25 % | rareza 2.0 (≈ mitad), 1 campamento por chunk, arqueología 3 % |
 | Relics | valores del mod | pendiente: se genera la config al abrir el juego |

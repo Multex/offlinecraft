@@ -376,6 +376,14 @@ file = "config/dynamiclantern-common.toml"
 hash = "e1e7d23c0e1c2e6cc8e2856dc69ae53fa38dc717b126b19161d5e148e88e651c"
 
 [[files]]
+file = "config/easymagic-client.toml"
+hash = "b268f141e63cafc4c8a29847b7c8e0400e3060f4f1ec166fc0270b00a843df03"
+
+[[files]]
+file = "config/easymagic-server.toml"
+hash = "e0c2189f0351191e8115dfa988b29ab0c3f5601ccf62e9072aad811aecf596e3"
+
+[[files]]
 file = "config/embeddium-mixins.properties"
 hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
 
@@ -811,7 +819,7 @@ hash = "a22188fc95d389d7e2ed321197be409b76fa9fff7c7b6b10ed7e892afc20dcb5"
 
 [[files]]
 file = "config/relics.yaml"
-hash = "4411078ac8d2107482e0f717576b1d9e1fa6c0938d11135a2541f4d8c2518278"
+hash = "6b639bdf78022af725141301e5e0dd988ef5e6a7e541b4407db5ef52415e311c"
 
 [[files]]
 file = "config/relics/effects.json"
@@ -820,6 +828,118 @@ hash = "fb92975922dac96f03df604a65c38306da27375ee5f6195c3028bde3da1172eb"
 [[files]]
 file = "config/relics/items_v2.json"
 hash = "ec8f32890d3bb3f6aee8121d27136aa41adb500099fec6c9a2b3d26e7016f7bd"
+
+[[files]]
+file = "config/relics/relics/amphibian_boot.yaml"
+hash = "39b8a55d06987657fc8ef15c6c85ba048544c1b05396312b5f2753d583f3738e"
+
+[[files]]
+file = "config/relics/relics/aqua_walker.yaml"
+hash = "68e3e439dcb721259e3985ce4515ef5260a166212ba63b569f6b648363090dc2"
+
+[[files]]
+file = "config/relics/relics/arrow_quiver.yaml"
+hash = "524af2f5d9f1a57983936ab75d2042e53d49b657e40114d91b946f3ca78f2bf9"
+
+[[files]]
+file = "config/relics/relics/bastion_ring.yaml"
+hash = "78cc299a4c492321823721997f8b90ca5672de63976d267885e084ba5f761ac2"
+
+[[files]]
+file = "config/relics/relics/blazing_flask.yaml"
+hash = "8af42f810a66263852c16f8749376346080a5fecef9488bb3bc12912c08cc1a4"
+
+[[files]]
+file = "config/relics/relics/chorus_inhibitor.yaml"
+hash = "8d0e4663ac5e07ed77f0d5c68d06dc8710d4981b2e0a9dd4e224f7217e341153"
+
+[[files]]
+file = "config/relics/relics/drowned_belt.yaml"
+hash = "b84c6b0e5f89432ac73cd9c294ea44f58927f5f80bc96f71348f5cc824e7f03d"
+
+[[files]]
+file = "config/relics/relics/elytra_booster.yaml"
+hash = "21de4aa1b35eb1f6845f78ba0352dc4fd388b79e9ea1279f5c7524fd14282f01"
+
+[[files]]
+file = "config/relics/relics/enders_hand.yaml"
+hash = "0e64ec0885a1286814d49af57c791a9b4369382c53a33350828ec8057de2ff1c"
+
+[[files]]
+file = "config/relics/relics/holy_locket.yaml"
+hash = "3a5b2a427b9e0de593688b952ad1d0856c1c0fe2076997b65c515badacd9050f"
+
+[[files]]
+file = "config/relics/relics/horse_flute.yaml"
+hash = "03f0644ebcfbe433139f9aaaf004357c87c249eea7bbd38451984a4f5a59e961"
+
+[[files]]
+file = "config/relics/relics/hunter_belt.yaml"
+hash = "bc79e132db585506ba69baf0849a6a5aec9e8bd86951f5f5a2fcab28c9ca761e"
+
+[[files]]
+file = "config/relics/relics/ice_breaker.yaml"
+hash = "ff60615f0d0f7208f04f9b7f2fc07fe350b2a383eb71b3798df722d6105cb1cf"
+
+[[files]]
+file = "config/relics/relics/ice_skates.yaml"
+hash = "92400db4163b2cddd59104b0dca35865b9dd9ac30c1b7973aa9e2adce67342ea"
+
+[[files]]
+file = "config/relics/relics/infinity_ham.yaml"
+hash = "d8d96d73fa32983adefd3d4d5cf73585237f7fd458108c347689692840a7d186"
+
+[[files]]
+file = "config/relics/relics/jellyfish_necklace.yaml"
+hash = "f7d63686df01246598f33725ed7a347a6387653b21cee29882b4424465994744"
+
+[[files]]
+file = "config/relics/relics/leather_belt.yaml"
+hash = "ff08f2a3ffed4ac5b4e3282d4087055a15d58e722a004e9efa6919fc560bb01d"
+
+[[files]]
+file = "config/relics/relics/magic_mirror.yaml"
+hash = "b2f48329c46e363dcf406824d3819de86a4abc9d30e50b8f647738cc2416f06c"
+
+[[files]]
+file = "config/relics/relics/magma_walker.yaml"
+hash = "91495c617e65d40cb38610f300374d6ddce426a4cb32f7731280a493fb1fd105"
+
+[[files]]
+file = "config/relics/relics/midnight_robe.yaml"
+hash = "2dc72fd64caeb846661359085664b578908658104f5674f21ca6c727659eae65"
+
+[[files]]
+file = "config/relics/relics/rage_glove.yaml"
+hash = "a882a417d0654ec75f7ad6d69022a0b39de0d1214f58a3e7cf3a479d388e68aa"
+
+[[files]]
+file = "config/relics/relics/reflection_necklace.yaml"
+hash = "831de8669d3a87ac0c674a564e854ed76d2159831a083942ae5bbd894f372108"
+
+[[files]]
+file = "config/relics/relics/roller_skates.yaml"
+hash = "cf23559b6acead1187cb717a5c6baec8282022e04593cce0dcbf7b048e43f442"
+
+[[files]]
+file = "config/relics/relics/shadow_glaive.yaml"
+hash = "b2c7ded48d76878f5bf7ea69acca460dd46e7460c942e64facafe2128d171de1"
+
+[[files]]
+file = "config/relics/relics/space_dissector.yaml"
+hash = "95b5c8774dc1effb0aed7feca6f02f6a9212c6a405b8d6d7fdf3a9dbd9125417"
+
+[[files]]
+file = "config/relics/relics/spatial_sign.yaml"
+hash = "79e5e1a2d63e4677142d3254c578bb473f1f5b04bf9c13becfbfb56813f44f8e"
+
+[[files]]
+file = "config/relics/relics/spore_sack.yaml"
+hash = "1a31566828ba46d2019b9316f29a440da72eb3ce084c3013398ad734d24b926f"
+
+[[files]]
+file = "config/relics/relics/wool_mitten.yaml"
+hash = "2dc50e02a423d5c2b7b926bc03346abd1cba2bba63875b3f51747d88c3e5fd90"
 
 [[files]]
 file = "config/ribbits-forge-1_20_1.toml"
@@ -1820,6 +1940,11 @@ metafile = true
 [[files]]
 file = "mods/dynamiclantern.pw.toml"
 hash = "2b2ea6e558ddb76edc4056428f8f2d50952b8eb522a36c247a67499df50177f0"
+metafile = true
+
+[[files]]
+file = "mods/easy-magic.pw.toml"
+hash = "f04c6bc722bee9b7f66eb9a1fd6abc016b60c77fc1c9ae05f8dd4a24225a2709"
 metafile = true
 
 [[files]]
@@ -2929,50 +3054,6 @@ file = "moonlight-global-datapacks/kannodi-gliders/pack.mcmeta"
 hash = "7c7cecb4645907fd6c7aa6e9d445d9e1b941dc848266bcd16a5140033b8097ea"
 
 [[files]]
-file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/abandoned_mineshaft.json"
-hash = "e3eafa935e9cac5316c109338e7f9a9072e7c6365c7c9ede0ae57ec22ba5f5f3"
-
-[[files]]
-file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/bastion_treasure.json"
-hash = "21e64dde5d97f32448f13510e995bc4511db0b37afc2caa2dcfa146e7ed4bfc8"
-
-[[files]]
-file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/buried_treasure.json"
-hash = "169614f219c84f0decf8e75f8ce809f4ec2c5a3bffefb9d60d9239a8ac307ec9"
-
-[[files]]
-file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/desert_pyramid.json"
-hash = "61e283000c965dbc30eea4326c3f305f0e366df31dcdc64c203b8ed40fffab92"
-
-[[files]]
-file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/igloo_chest.json"
-hash = "18a41c332141424975c3c1a32fd87d65d2b54d60bedc1ea88f97ae62ba41726d"
-
-[[files]]
-file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/jungle_temple.json"
-hash = "eaa267a3c4cabfe9f7f9a26206a59a34e8af2b1750c7f5638ae13207dacd7d0b"
-
-[[files]]
-file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/nether_bridge.json"
-hash = "65a1177865115655b700482db3b65908f3635cc040b961cd027c777bf857d2fe"
-
-[[files]]
-file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/pillager_outpost.json"
-hash = "be389f1cb2c01d89d0a3883da008a9338a9299f5a4b2ddc2abd8fdad440b4bfe"
-
-[[files]]
-file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/shipwreck_treasure.json"
-hash = "81ead493600fcfe2f5a1d83b4fb7c1da69a31b958709bf07cd2099da8eb824b8"
-
-[[files]]
-file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/simple_dungeon.json"
-hash = "4097f7e06ac762f926be3ecddd828bdd2b4e1ec9789bd6cc55f2d90857eba7bd"
-
-[[files]]
-file = "moonlight-global-datapacks/kannodi-loot/data/endrem/loot_tables/minecraft/chests/woodland_mansion.json"
-hash = "524e83c926caea32b4b5c7c6db01f23cac240d8742221633fe7774a8f6ebf826"
-
-[[files]]
 file = "moonlight-global-datapacks/kannodi-loot/data/touhou_little_maid/loot_modifiers/abandoned_mineshaft.json"
 hash = "b3b7ac440144ccaa78e8ec05ac492deb7fcef773da765d88cd3f5672802a2723"
 
@@ -3046,7 +3127,7 @@ hash = "cfe6dd8afd9763c0f6738e2261a8defff919fb48021edfb346e0d0ff12b0c42f"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-loot/pack.mcmeta"
-hash = "f2b44bdd99616286e7e73f0a3c9b372ad408fcfe84b6e05415a40bf0e551a664"
+hash = "b06a73b2001796b50b39145137af1ef9b1b33f571b4717151396b682318bc7a5"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-mobs/data/kannodi_mobs/functions/big_orc_boss.mcfunction"
