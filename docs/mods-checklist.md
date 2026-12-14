@@ -253,7 +253,7 @@ Se regenera con `python scripts/mods-checklist.py`, que conserva las casillas ma
 | [ ] | 2026-12-06 | `11f0ea1` | Runes | Ambos | [Modrinth](https://modrinth.com/mod/lP9Yrr1E) |
 | [ ] | 2026-12-06 | `11f0ea1` | Server Performance - Smooth Chunk Save | Ambos | [CurseForge](https://www.curseforge.com/projects/582327) |
 | [ ] | 2026-12-06 | `11f0ea1` | ServerCore | Ambos | [Modrinth](https://modrinth.com/mod/4WWQxlQP) |
-| [ ] | 2026-12-06 | `11f0ea1` | ShatterLib | OctoLib | Ambos | [Modrinth](https://modrinth.com/mod/RH2KUdKJ) |
+| [ ] | 2026-12-06 | `11f0ea1` | ShatterLib \| OctoLib | Ambos | [Modrinth](https://modrinth.com/mod/RH2KUdKJ) |
 | [ ] | 2026-12-06 | `11f0ea1` | Shield API | Ambos | [Modrinth](https://modrinth.com/mod/y9clIFY4) |
 | [ ] | 2026-12-06 | `11f0ea1` | Simply Swords | Ambos | [Modrinth](https://modrinth.com/mod/bK3Ubu9p) |
 | [ ] | 2026-12-06 | `11f0ea1` | Simply Tooltips | Cliente | [Modrinth](https://modrinth.com/mod/6avVoBVB) |

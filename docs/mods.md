@@ -122,7 +122,7 @@
 
 ---
 
-## 5. Tech / Construcción / Decoración (15)
+## 5. Tech / Construcción / Decoración (16)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |

@@ -523,7 +523,7 @@ hash = "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa"
 
 [[files]]
 file = "config/immersive_aircraft.json"
-hash = "bbf39a21c80cd1a3713cc9d59468c8ac78e92fd30681b9ff147ac3f8a3ba0176"
+hash = "38479e6afd0acc6b0461f09f7b15237a6017b54d0ea26be9dac0f85208ddeb05"
 
 [[files]]
 file = "config/immersive_melodies.json"
@@ -1071,11 +1071,11 @@ hash = "2a59c7eec10a06bd35c9cfbc1d615a7319bd46d1ed3d9f2de1696f07770066eb"
 
 [[files]]
 file = "config/soulsweapons/soulsweapons.json"
-hash = "2ef922c768e4569cba0abf99d40591e5e52ab4b622a38bbd74e452d5da21a6d5"
+hash = "e3d18d32647f2a8324f4116f9fbad6ba5219f84b5950406a0b09118e976d7bf8"
 
 [[files]]
 file = "config/soulsweapons/soulsweapons_boss_config.json"
-hash = "9101dabc8b9a350ae226e5dd9d8d069d465fb4ab11c1c72790c56e3095351c52"
+hash = "5c3675a3c59d5adef7b35447107867fff25c4da45315480f2c03a036db0e5775"
 
 [[files]]
 file = "config/soulsweapons/soulsweapons_chungus_tonic_whitelist.json"
@@ -1520,6 +1520,10 @@ file = "kubejs/client_scripts/gliders_curios.js"
 hash = "bb83b3b87f715f891cf84e40e59d2bf4df94c356b3d771e00a10839ff0e8c6b6"
 
 [[files]]
+file = "kubejs/client_scripts/quitar_dashing_leggings.js"
+hash = "ad699af4851d140eed362578555b9e095d7f4dc8c27fada292b70220f0b3bc56"
+
+[[files]]
 file = "kubejs/data/terralith/functions/toast.mcfunction"
 hash = "2491d0f988b6618370cdc99e384a3786b5bbe411f7e7c4d7d79ac366460efa86"
 
@@ -1534,6 +1538,10 @@ hash = "b937bf21022dff4ce91ddf8dc83ebb3924aa70c85a1370e5005464ced698bb64"
 [[files]]
 file = "kubejs/server_scripts/gliders_curios.js"
 hash = "04b5ad034135c3245385d0452fd4257bce5c98d394fd87dd8035718430aaa672"
+
+[[files]]
+file = "kubejs/server_scripts/quitar_dashing_leggings.js"
+hash = "8e030a3424486c5cba1dfdb60207e28c5815c7857ec131cd2798b448552d77db"
 
 [[files]]
 file = "kubejs/startup_scripts/gliders_fire_resistant.js"

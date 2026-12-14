@@ -144,7 +144,7 @@ Regla del pack (Kannodi, 2026-12-13): el equipo fuerte (**Artifacts**, **Relics*
 | :--- | :--- | :--- |
 | Touhou Little Maid | *power points* en el 33 % de **todos** los cofres; objetos de estructura | *power points* ~17 %; objetos de estructura ×0,5; los muy raros y los regalos de maid ×0,33 |
 | Artifacts | rareza 1.0, 4 campamentos por chunk, arqueología 6,25 % | rareza 2.0 (≈ mitad), 1 campamento por chunk, arqueología 3 % |
-| Relics | valores del mod | pendiente: se genera la config al abrir el juego |
+| Relics | valores del mod | configs generadas con valores por defecto (28 archivos en `config/relics/relics/`, 2,5 %); bajar aparición pendiente |
 | Sin tocar | — | Iron's Spells (pergaminos ya raros), Pirate Token, Immersive Enchanting (los libros antiguos son la progresión del encantado), comida (Farmer's Delight, Croptopia, My Nether's Delight), materiales de zona |
 
 ## Nerfs de herramientas y armas

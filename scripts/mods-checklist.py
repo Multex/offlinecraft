@@ -24,9 +24,9 @@ for line in log.splitlines():
 checked = set()
 if os.path.exists(OUT):
     for l in open(OUT, encoding='utf-8'):
-        m = re.match(r'\| \[x\] \|[^|]*\|[^|]*\| (.+?) \|', l)
+        m = re.match(r'\| \[x\] \|[^|]*\|[^|]*\| ((?:\\.|[^|])+?) \|', l)
         if m:
-            checked.add(m.group(1))
+            checked.add(m.group(1).replace(r'\|', '|'))
 
 rows = []
 for f in sorted(glob.glob('mods/*.pw.toml')):
@@ -50,6 +50,7 @@ out = ['# Checklist de mods', '',
        '| ✔ | Añadido | Commit | Mod | Lado | Fuente |', '|---|---|---|---|---|---|']
 for (_, d, h), n, s, u, side in rows:
     mark = 'x' if n in checked else ' '
-    out.append(f'| [{mark}] | {d} | `{h}` | {n} | {SIDE.get(side, side)} | [{s}]({u}) |')
+    esc = n.replace('|', r'\|')
+    out.append(f'| [{mark}] | {d} | `{h}` | {esc} | {SIDE.get(side, side)} | [{s}]({u}) |')
 open(OUT, 'w', encoding='utf-8', newline='\n').write('\n'.join(out) + '\n')
 print(f'{OUT}: {len(rows)} mods, {len(checked)} marcados')
