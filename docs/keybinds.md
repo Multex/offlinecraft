@@ -249,6 +249,7 @@ Resumen: **108 asignadas** y **140 sin asignar** (248 en total, igual que las `k
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `Clic izq.` | Entrada del minijuego de pesca (solo dentro del minijuego) | `key.stardew_fishing.minigame_button` |
+
 ### Touhou Little Maid
 
 | Tecla | Qué hace | ID |
@@ -262,7 +263,6 @@ Resumen: **108 asignadas** y **140 sin asignar** (248 en total, igual que las `k
 | `Clic der.` | Escuchar la voz (solo en su pantalla de voces) | `key.touhou_maid_affection.voice_preview` |
 | `K` | Besar a la maid que cargas | `key.touhou_maid_affection.kiss_carried_maid` |
 | `K` | Besar a la maid que miras | `key.touhou_maid_affection.kiss_targeted_maid` |
-
 
 ---
 
