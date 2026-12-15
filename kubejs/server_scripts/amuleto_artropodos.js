@@ -4,9 +4,11 @@
 //   . H .      H = hilo
 //   F O F      F = ojo de araña fermentado, O = ojo de araña
 //   . G .      G = lingote de oro
+//
+// Sale con Maldición de ligamiento: una vez puesto en el collar no se puede quitar.
 
 ServerEvents.recipes(event => {
-    event.shaped('kubejs:amuleto_artropodos', [
+    event.shaped(Item.of('kubejs:amuleto_artropodos', '{Enchantments:[{id:"minecraft:binding_curse",lvl:1s}]}'), [
         ' H ',
         'FOF',
         ' G '

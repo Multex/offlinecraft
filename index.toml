@@ -1537,7 +1537,7 @@ hash = "2491d0f988b6618370cdc99e384a3786b5bbe411f7e7c4d7d79ac366460efa86"
 
 [[files]]
 file = "kubejs/server_scripts/amuleto_artropodos.js"
-hash = "6293545ea16d9d0726fff2a6deac6b809ef089aca9e4b1cba27d5e50576775f2"
+hash = "5252014f6bb1e68f047cdf13f1192f2c65bed27d6f81b0b5ddf9cadeace34769"
 
 [[files]]
 file = "kubejs/server_scripts/death_messages.js"
@@ -1557,7 +1557,7 @@ hash = "8e030a3424486c5cba1dfdb60207e28c5815c7857ec131cd2798b448552d77db"
 
 [[files]]
 file = "kubejs/startup_scripts/amuleto_artropodos.js"
-hash = "88f08a38a9096d7ffbe72ed316044a62ec9663925826477cae443b7f7d36cf42"
+hash = "df0f29bed45b95997ac058bfc196efd1ea388826200c8b7f8ee6bef16329d937"
 
 [[files]]
 file = "kubejs/startup_scripts/gliders_fire_resistant.js"
