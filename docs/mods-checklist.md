@@ -1,11 +1,12 @@
 # Checklist de mods
 
-Los 288 mods del pack, **del más nuevo al más viejo** según el commit en que entraron al repo. Marca `[x]` cuando lo hayas revisado en el juego.
+Los 289 mods del pack, **del más nuevo al más viejo** según el commit en que entraron al repo. Marca `[x]` cuando lo hayas revisado en el juego.
 
 Se regenera con `python scripts/mods-checklist.py`, que conserva las casillas marcadas. Enlace a Modrinth si el mod se baja de ahí; si no, a CurseForge.
 
 | ✔ | Añadido | Commit | Mod | Lado | Fuente |
 |---|---|---|---|---|---|
+| [ ] | 2026-12-14 | `4cdd307` | Touhou Maid: Affection | Ambos | [Modrinth](https://modrinth.com/mod/u2V1XW0t) |
 | [ ] | 2026-12-13 | `b7f26e9` | Touhou Little Maid | Ambos | [Modrinth](https://modrinth.com/mod/R0bDWFAW) |
 | [ ] | 2026-12-13 | `34ccdcd` | AlfinoLib | Ambos | [Modrinth](https://modrinth.com/mod/I7x1hGed) |
 | [ ] | 2026-12-13 | `34ccdcd` | AmbientSounds | Cliente | [Modrinth](https://modrinth.com/mod/fM515JnW) |
@@ -293,4 +294,4 @@ Se regenera con `python scripts/mods-checklist.py`, que conserva las casillas ma
 | [ ] | 2026-12-06 | `11f0ea1` | YUNG's Cave Biomes | Ambos | [Modrinth](https://modrinth.com/mod/cs7iGVq1) |
 | [ ] | 2026-12-06 | `11f0ea1` | YUNG's Extras | Ambos | [Modrinth](https://modrinth.com/mod/ZYgyPyfq) |
 | [ ] | 2026-12-06 | `11f0ea1` | Zeta | Ambos | [Modrinth](https://modrinth.com/mod/MVARlG2f) |
-| [ ] | ? | `` | Touhou Maid: Affection | Ambos | [Modrinth](https://modrinth.com/mod/u2V1XW0t) |
+| [ ] | ? | `` | Arthropod Phobia Expansions (ArPhEx) | Ambos | [Modrinth](https://modrinth.com/mod/k0RPP4IO) |

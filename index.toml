@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ArPhEx Configurations.toml"
+hash = "49c77e680e358cbd9a729dcf58a9a933e090e1b26ee642fcd7644922d96bbd19"
+
+[[files]]
 file = "config/NoChatReports/NCR-Client.json"
 hash = "7e4a77cdfea53a01b33beb4d3531f65ce0971d92cfada000e7508e4b9ed9ee40"
 
@@ -215,7 +219,7 @@ hash = "099145bca17d3a362f8c5078438c29a14db444ee354757d42aff232094e8a10c"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "278b8ffeb5e7fc6debea1db4db34c0b8957a6d9caa09826319c1d33814966042"
+hash = "97ce6b728c99bd85d8a1f7bd50db30e98fd7350ce436b1d0fd1e944ba5b02d82"
 
 [[files]]
 file = "config/cataclysm-client.toml"
@@ -1484,6 +1488,18 @@ file = "config/zeta-common.toml"
 hash = "b5ae0f1685b3136c29758855f06e1eb4fa9878ef78d25b7adcbcd88391074c86"
 
 [[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "d2b44cb0bb756156d43730fde1a724799d894b542a03bb05bf2e4112d95b807e"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/es_es.json"
+hash = "d2b44cb0bb756156d43730fde1a724799d894b542a03bb05bf2e4112d95b807e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/amuleto_artropodos.png"
+hash = "7676bb4f55adf3e8b0ccdb0877c91a913b7503ac45932fb8695df3cc02fb0fbc"
+
+[[files]]
 file = "kubejs/assets/wrathofpaimon/lang/en_us.json"
 hash = "4da4f1e2a6f6d61773adb74d1ea6fdab82a12b786fd038836c187f01982dc2ac"
 
@@ -1520,6 +1536,10 @@ file = "kubejs/data/terralith/functions/toast.mcfunction"
 hash = "2491d0f988b6618370cdc99e384a3786b5bbe411f7e7c4d7d79ac366460efa86"
 
 [[files]]
+file = "kubejs/server_scripts/amuleto_artropodos.js"
+hash = "5252014f6bb1e68f047cdf13f1192f2c65bed27d6f81b0b5ddf9cadeace34769"
+
+[[files]]
 file = "kubejs/server_scripts/death_messages.js"
 hash = "2d1fa3e84cb0b4ff3c34a13fde969a098552d7940cc89226e3a5ed1c1be46ce0"
 
@@ -1534,6 +1554,10 @@ hash = "04b5ad034135c3245385d0452fd4257bce5c98d394fd87dd8035718430aaa672"
 [[files]]
 file = "kubejs/server_scripts/quitar_dashing_leggings.js"
 hash = "8e030a3424486c5cba1dfdb60207e28c5815c7857ec131cd2798b448552d77db"
+
+[[files]]
+file = "kubejs/startup_scripts/amuleto_artropodos.js"
+hash = "df0f29bed45b95997ac058bfc196efd1ea388826200c8b7f8ee6bef16329d937"
 
 [[files]]
 file = "kubejs/startup_scripts/gliders_fire_resistant.js"
@@ -1605,6 +1629,11 @@ metafile = true
 [[files]]
 file = "mods/armor-model-api.pw.toml"
 hash = "b12466407d89328d050f727e07d44942b095b5b75a468522f6fc28c6b4d5b74a"
+metafile = true
+
+[[files]]
+file = "mods/arphex.pw.toml"
+hash = "e9e8056ea14c023bdae63798af0f2ae6be3ed9e5ebe13e4bf8ee2986f5d7be1c"
 metafile = true
 
 [[files]]

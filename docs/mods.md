@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **288 jars** (**195 Ambos** · **44 Solo Cliente** · **49 Solo Server**; 243 Modrinth + 43 CurseForge + 2 jars propios en el repo)
+- **Instalados actualmente (`✅`):** **289 jars** (**196 Ambos** · **44 Solo Cliente** · **49 Solo Server**; 244 Modrinth + 43 CurseForge + 2 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -91,7 +91,7 @@
 | Better Advancements | `0.6.0.73` | Solo Cliente | ✅ | Interfaz de logros mejorada |
 | Chat Heads | `0.15.7` | Solo Cliente | ✅ | Cabeza del jugador en el chat |
 | No Chat Reports | `1.20.1-v2.2.6` | Ambos | ✅ | Opcional por lado (`demandOnClient = false` para server privado) |
-| Carry On | `2.1.2.7` | Ambos | ✅ | Configurado `pickupPlayers = false` y blacklist `minecraft:spawner` / `lootr:*` ✅ |
+| Carry On | `2.1.2.7` | Ambos | ✅ | Configurado `maxDistance = 1.5` (solo lo que está pegado a ti), `pickupPlayers = false` y blacklist `minecraft:spawner` / `lootr:*` ✅ |
 | Visual Workbench | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` |
 | Not Enough Recipe Book | `0.4.1` | Ambos | ✅ | Deps: `Architectury`, `OctoLib` |
 | OpenBlocks Elevator | `1.20.1-1.9.2-forge` | Ambos | ✅ | Bloques elevadores |
@@ -219,7 +219,7 @@
 
 ---
 
-## 9. Mobs / Raids / Dificultad / Eventos (32)
+## 9. Mobs / Raids / Dificultad / Eventos (33)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -255,6 +255,7 @@
 | PlayfulCats | `1.20.1-1.0.2` | Ambos | ✅ | Lote 2026-12-13 — CurseForge (`1810038`), sin deps ni mixins — los gatos juegan, se acicalan, se abrazan y persiguen lana tirada; modelo/animaciones propios del gato |
 | Touhou Little Maid | `1.5.3` | Ambos | ✅ | Lote 2026-12-13 — Modrinth `R0bDWFAW` (= CF `355044`), sin deps (GeckoLib propio embebido; compat opcional con `Curios`, `Cloth Config`, `JEI`, `Jade`, `Farmer's Delight`, `KubeJS`) — doncellas que trabajan (granja, combate, cocina…), altar, hadas y minijuegos. Mixins sin `@Redirect`/`@Overwrite`; comparte `PersistentEntitySectionManager.tick` con el `@Redirect` de `Smooth Chunk Save`, probado en dedicado (carga y descarga de chunks y guardado sin errores). Config en el repo (`config/touhou_little_maid-common.toml`): `MaidFairySpawnProbability = 20` (default 70; zombi = 100; no salen en Nether, End ni Twilight Forest), `ReplaceAllayPercent = 0.2` (default) y 20 loot modifiers sin condiciones en cofres de estructuras vanilla. Error inofensivo: `grant_book_on_first_join` (libro de Patchouli, no instalado) |
 | Touhou Maid: Affection | `1.7.5.3` | Ambos | ✅ | Lote 2026-12-13 — Modrinth `u2V1XW0t` (= CF `1484836`, byte-idéntico) — Dep: `Touhou Little Maid [1.5.0,)` ✅ (opcional: `maid_file_manager`) — interacciones de afecto y sistema de *Bond* (besos, *Lap Pillow*, *Morning Kiss*, *Emergency Rescue*, *Random Gift* y buff *Maid's Prayer*). Añade 5 teclas propias. Mixins sin `@Overwrite` y sin choques de `@Redirect` contra el resto del pack |
+| Arthropod Phobia Expansions (ArPhEx) | `6.0.5c` | Ambos | ✅ | Lote 2026-12-14 — Modrinth `k0RPP4IO` — Dep: `GeckoLib` ✅ — terror de arañas e insectos: ~45 mobs por bioma, 10 minijefes, 6 jefes y 2 dimensiones (*The Crawling*, *The Webrooms*). **Opcional por jugador:** sus mobs solo aparecen alrededor de quien lleva el amuleto **ARPHEX** (KubeJS, slot collar de Curios); `vanilla_replacement_mode = 0`. El amuleto es **permanente**: sale con Maldición de ligamiento y no se pierde al morir. Solo decide si el mob nace; después sigue el spawn/despawn normal (jefes persistentes) |
 
 ---
 
