@@ -1,0 +1,13 @@
+name = "Arthropod Phobia Expansions (ArPhEx)"
+filename = "ArPhEx-6.0.5c-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/k0RPP4IO/versions/NhC2AQot/ArPhEx-6.0.5c-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "74bf5a147fce63a21a8dbf6d9cddf4d69488d5215d6f599822b1acd8b3b1b82e03b0d4b26aaad987099cbc08e86b923c3893d7d111048ee8c0ee290cca528591"
+
+[update]
+[update.modrinth]
+mod-id = "k0RPP4IO"
+version = "NhC2AQot"
