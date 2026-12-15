@@ -242,3 +242,10 @@ key_key.irons_spellbooks.spell_quick_cast_14:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_15:key.keyboard.unknown
 key_key.presencefootsteps.settings:key.keyboard.unknown
 key_key.presencefootsteps.toggle:key.keyboard.unknown
+key_key.touhou_maid_affection.kiss_carried_maid:key.keyboard.k
+key_key.touhou_maid_affection.kiss_targeted_maid:key.keyboard.k
+key_key.touhou_maid_affection.lap_pillow:key.keyboard.unknown
+key_key.touhou_maid_affection.lap_pillow_angle_lock:key.keyboard.unknown
+key_key.touhou_maid_affection.voice_preview:key.mouse.right
+key_key.touhou_little_maid.dismount.desc:key.keyboard.l
+key_key.touhou_little_maid.stt_chat.desc:key.keyboard.unknown

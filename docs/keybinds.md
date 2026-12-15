@@ -2,15 +2,15 @@
 
 Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-13, 18:00; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
 
-- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **241 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
+- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **248 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
 - **No se cambiarán:** estas keybinds son las definitivas de Kannodi. No se reasignan ni se remapean para evitar choques; los choques de §2 se dejan como están. Si un mod nuevo añade sus propios defaults, se documentan tal cual y se respetan estas teclas.
 
 Teclas recuperadas de la config antigua de Kannodi (snapshot `b369b87`, 18): `Enter` chat · `F8` árbol de habilidades · `G` círculo de hechizos · `I` transmisor de Sculk · `Bloq Mayús` impulso de Soul Elytra y de la aeronave · `Shift izq.` desmontar aeronave · `Z` desplegar vela (Small Ships) · `H` ascensor MTR · `P` lista de habilidades (Relics) · `T` usar habilidad (Hadean) · `Retroceso` saltar cinemática (FDLib) · `,` menú de herramienta (Create) · `X` colgante Nullnite · soulslike: `J` recoger invocaciones, `Y` transformar arma, `K` parry y `M` luz de luna.
 
-Cambios de Kannodi del 2026-12-13 (el porqué de cada uno está en [bitacora-configs.md](bitacora-configs.md)): `Ratón 4` liberado (antes "Atrás" de Quark); impulso de Soul Elytra e impulso de la aeronave en `Alt izq.` (probado en juego, no chocan con gatear); habilidades de arma separadas por mod: Cataclysm `Shift + F` → `T` y Soulslike `T` → `Y`; luz de luna del Lunar Herald `Shift + T` → `H`; Freyr Sword quieta `Ctrl + Tab`, devolverla y recoger invocaciones del Soul Reaper en `Shift + Tab`; invisibilidad del Aether `Shift + G` → `Z`. Quedan **sin asignar**: comando `/` (el chat se abre con `Enter` y se escribe `/`), parry de Soulslike,  colgante de Nullnite y grebas de dash de Enlightend (objeto retirado). "Mostrar usos" de Jade `F4` → **`Bloq Mayús`** (su `F4` pasa a Do a Barrel Roll; `Bloq Mayús` quedó libre al quitar el parry). Nuevas al instalar mods: ClickThrough Plus (`F9`) y Do a Barrel Roll (`F4` activar, `W` acelerar, `A`/`D` girar el rumbo, solo en vuelo con élitros).
+Cambios de Kannodi del 2026-12-13 (el porqué de cada uno está en [bitacora-configs.md](bitacora-configs.md)): `Ratón 4` liberado (antes "Atrás" de Quark); impulso de Soul Elytra e impulso de la aeronave en `Alt izq.` (probado en juego, no chocan con gatear); habilidades de arma separadas por mod: Cataclysm `Shift + F` → `T` y Soulslike `T` → `Y`; luz de luna del Lunar Herald `Shift + T` → `H`; Freyr Sword quieta `Ctrl + Tab`, devolverla y recoger invocaciones del Soul Reaper en `Shift + Tab`; invisibilidad del Aether `Shift + G` → `Z`. Quedan **sin asignar**: comando `/` (el chat se abre con `Enter` y se escribe `/`), parry de Soulslike,  colgante de Nullnite y grebas de dash de Enlightend (objeto retirado). "Mostrar usos" de Jade `F4` → **`Bloq Mayús`** (su `F4` pasa a Do a Barrel Roll; `Bloq Mayús` quedó libre al quitar el parry). Touhou (2026-12-14): besos de Affection `V` → **`K`** (chocaban con lanzar hechizo), bajarse de la escoba `C` → **`L`** (chocaba con el zoom), chat por voz `X` → **sin asignar** (chocaba con Hadean Breathe). Nuevas al instalar mods: ClickThrough Plus (`F9`) y Do a Barrel Roll (`F4` activar, `W` acelerar, `A`/`D` girar el rumbo, solo en vuelo con élitros).
 
-Resumen: **104 asignadas** y **137 sin asignar** (241 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
+Resumen: **108 asignadas** y **140 sin asignar** (248 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
 
 ---
 
@@ -249,6 +249,20 @@ Resumen: **104 asignadas** y **137 sin asignar** (241 en total, igual que las `k
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `Clic izq.` | Entrada del minijuego de pesca (solo dentro del minijuego) | `key.stardew_fishing.minigame_button` |
+### Touhou Little Maid
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `L` | Bajarse de la escoba | `key.touhou_little_maid.dismount.desc` |
+
+### Touhou Maid: Affection
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `Clic der.` | Escuchar la voz (solo en su pantalla de voces) | `key.touhou_maid_affection.voice_preview` |
+| `K` | Besar a la maid que cargas | `key.touhou_maid_affection.kiss_carried_maid` |
+| `K` | Besar a la maid que miras | `key.touhou_maid_affection.kiss_targeted_maid` |
+
 
 ---
 
@@ -283,6 +297,7 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 | `W` | Investigar la reliquia bajo el cursor (Relics) | Mirando una reliquia en el mundo | ⚠️ al caminar hacia delante puede investigar la reliquia a la vez |
 | `W` | Ponder: mantener sobre un ítem para ver su tutorial (Create) | Mirando un ítem o bloque de Create | ⚠️ al caminar puede abrir el tutorial a la vez |
 | `W` | Dash de las botas Semi-Living (Skarrier Mobs) | Con botas Semi-Living equipadas | ⚠️ caminar puede disparar el dash |
+| `K` | Besar a la maid que cargas / que miras (Touhou Maid: Affection) | Cargando una maid / mirándola | ✅ misma acción en dos situaciones; las defaults `V` chocaban con lanzar hechizo (Iron's Spells), movidas a `K` el 2026-12-14 |
 | `R` | Dar la vuelta (Combat Roll) | A pie | ✅ |
 | `R` | Mostrar receta (JEI) | Solo dentro de pantallas | ✅ |
 | `Retroceso` | Saltar cinemática (FDLib) | Durante una cinemática | ✅ |
@@ -313,6 +328,7 @@ Kannodi separó las habilidades de arma por mod el 2026-12-13: **`T`** = habilid
 
 - **JEI** (`Clic izq.`, `Clic der.`, `Clic central`, `Shift + Clic izq.`, `Ctrl + Clic izq.`, `Ctrl + Clic der.`, `Alt + Clic`, `R`, `U`, `Retroceso`, `Esc`): solo dentro de la ventana de JEI o de inventarios. No chocan con las acciones del juego en el mundo.
 - **Stardew Fishing** (`Clic izq.`): solo dentro del minijuego de pesca.
+- **Touhou Maid: Affection** (`Clic der.` escuchar voz): solo dentro de su pantalla de voces.
 
 **Regla para mantener la lógica:** una tecla base nueva solo se asigna si no tiene acción en el mundo o si la acción depende de un equipo o montura distinto. Las combinaciones `Shift`, `Ctrl` y `Alt` de armadura y armas se documentan en la tabla B. Si una prueba confirma que un choque es real, se mueve la acción a una tecla libre y se actualiza esta sección.
 
@@ -549,3 +565,12 @@ Kannodi separó las habilidades de arma por mod el 2026-12-13: **`T`** = habilid
 ### Supplementaries (1)
 
 - Carcaj - Menú de selección de flechas — `supplementaries.keybind.quiver`
+
+### Touhou Little Maid (1)
+
+- Chat por voz con la maid (reconocimiento de voz) — `key.touhou_little_maid.stt_chat.desc`
+
+### Touhou Maid: Affection (2)
+
+- Lap Pillow — `key.touhou_maid_affection.lap_pillow`
+- Lap Pillow: bloquear ángulo — `key.touhou_maid_affection.lap_pillow_angle_lock`
