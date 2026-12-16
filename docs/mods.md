@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **289 jars** (**196 Ambos** · **44 Solo Cliente** · **49 Solo Server**; 244 Modrinth + 43 CurseForge + 2 jars propios en el repo)
+- **Instalados actualmente (`✅`):** **293 jars** (**197 Ambos** · **44 Solo Cliente** · **52 Solo Server**; 248 Modrinth + 43 CurseForge + 2 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -29,7 +29,7 @@
 
 ---
 
-## 2. Optimización — Server y Ambos (13)
+## 2. Optimización — Server y Ambos (15)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -46,6 +46,8 @@
 | Icterine | `1.3.0` | Solo Server | ✅ | Build `1.20.0-1`, carga sin errores en 1.20.1 |
 | Structure Layout Optimizer | `1.0.12+1.20.1-forge` | Solo Server | ✅ | Dep: `Resourceful Config` ✅ — acelera colocación Jigsaw (Octree + deduplicate pools ✅) |
 | Chunk Sending | `1.20.1-4.1` | Solo Server | ✅ | CurseForge — Dep: `Cupboard` ✅ — prioriza envío de chunks sin lags |
+| Chunky | `1.3.146` | Solo Server | ✅ | Lote util 2026-12-16 — Modrinth — sin deps — pregeneración de chunks (`/chunky radius <r>` + `/chunky start`); en `scripts/server-only-mods.txt` |
+| spark | `1.10.53-forge` | Solo Server | ✅ | Lote util 2026-12-16 — Modrinth — sin deps — profiler de TPS/MSPT (`/spark profiler`, `/spark tps`); en `scripts/server-only-mods.txt` |
 
 ---
 
@@ -78,7 +80,7 @@
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (36)
+## 4. UI / QoL / Utilidad / Transporte (38)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -118,6 +120,8 @@
 | ClickThrough Plus | `3.5.1+1.20.1` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — Dep: `Architectury` ✅ — clic a través de carteles y marcos para abrir el cofre de detrás |
 | Loot Journal | `7.1.0` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — Dep: `Fragmentum` ✅ — avisos animados al recoger ítems |
 | Do a Barrel Roll | `3.5.6+1.20.1` | Ambos | ✅ | Lote 2026-12-13 visual — Modrinth (`6FtRfnLg`, build Forge nativa de 2024; la Fabric va por 3.6.1) — sin deps (config con `YACL` ✅) — vuelo con élitros libre, con alabeo. Va en ambos lados para sincronizar el giro en multijugador. ⚠️ Probar con `Better Third Person`/`Ok Zoomer` (tocan `Camera.setup`) y con los planeadores |
+| Polymorph | `0.49.11+1.20.1` | Ambos | ✅ | Lote util 2026-12-16 — Modrinth (`beta`, única rama 1.20.1) — sin deps externas (`spectrelib 0.13.17` embebida; compat `FastSuite` ✅ y `JEI` ✅) — selector de receta cuando dos mods chocan en el crafteo |
+| Simple Backups | `1.20.1-3.1.19` | Solo Server | ✅ | Lote util 2026-12-16 — Modrinth — sin deps (`displayTest = IGNORE_ALL_VERSION`) — backups automáticos del mundo; en `scripts/server-only-mods.txt` |
 
 ---
 

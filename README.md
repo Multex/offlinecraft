@@ -6,9 +6,9 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **289 mods**: 244 desde Modrinth, 43 desde CurseForge y 2 jars propios en el repo (Wicked Paintings y Pirate Token).
-- **44 solo cliente** (`side = "client"`) y **243 para ambos lados** (`side = "both"`), incluidos los 49 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 2 jars propios (Wicked Paintings y Pirate Token, sin `.pw.toml`, también en el servidor) son **245 jars en el servidor** y **289 en total**.
-- Los **49 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
+- **293 mods**: 248 desde Modrinth, 43 desde CurseForge y 2 jars propios en el repo (Wicked Paintings y Pirate Token).
+- **44 solo cliente** (`side = "client"`) y **247 para ambos lados** (`side = "both"`), incluidos los 52 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 2 jars propios (Wicked Paintings y Pirate Token, sin `.pw.toml`, también en el servidor) son **249 jars en el servidor** y **293 en total**.
+- Los **52 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `kannodi-loot`, `offlinecraft-endrem`, `offlinecraft-nether` y `offlinecraft-enchanting`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
 
@@ -32,7 +32,7 @@ Funciona igual en **Windows** y **Linux**.
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 289 mods, **288 se descargan solos** (244 Modrinth + 42 CurseForge + 2 jars propios del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 293 mods, **292 se descargan solos** (248 Modrinth + 42 CurseForge + 2 jars propios del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |
@@ -59,10 +59,10 @@ Los **44 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified
 
 ### Cliente ligero solo-multiplayer (opcional)
 
-Hoy los 49 "Solo Server" van como `both` para que Kannodi y amigos puedan jugar singleplayer con todo. Para un cliente liviano que solo se conecta al servidor:
+Hoy los 52 "Solo Server" van como `both` para que Kannodi y amigos puedan jugar singleplayer con todo. Para un cliente liviano que solo se conecta al servidor:
 
 ```bash
-python3 scripts/refresh-index.py --apply-server-only   # pasa esos 49 mods a side = "server"
+python3 scripts/refresh-index.py --apply-server-only   # pasa esos 52 mods a side = "server"
 python3 scripts/refresh-index.py --restore-both        # vuelve al modo pruebas
 ```
 

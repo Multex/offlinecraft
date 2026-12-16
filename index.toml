@@ -600,7 +600,7 @@ hash = "8657537a27c2baa882c8074daa02dbf9821e56eb57156b0641277e91eecb6acd"
 
 [[files]]
 file = "config/jei/client/jei-client.ini"
-hash = "365db7e6a63c496b550a21be21bbe9d7e598ab232c0462d8ed4500c95b61320a"
+hash = "08c99b0664902e0d5e003c1596f756a67da47feb0d0c1dd0d42e2f457061aaf3"
 preserve = true
 
 [[files]]
@@ -1767,6 +1767,11 @@ hash = "3affa87499a54ebfa8f5f8e51485f6631b9edd8992b364ceb63c8fff2ff20d0c"
 metafile = true
 
 [[files]]
+file = "mods/chunky.pw.toml"
+hash = "0e17f9758f6f67ef87aa6f8d5afc47901521a05904cd8470ef65063b48e69d73"
+metafile = true
+
+[[files]]
 file = "mods/clickthrough-plus.pw.toml"
 hash = "95ef50aad0e69eb6f7863f7e10eca874a197f80f22d25e2010fa319984114e55"
 metafile = true
@@ -2581,6 +2586,11 @@ hash = "c5bfc489c91ecc0ac2bc220fff63da874c048e83add0eb027853db57f2a37068"
 metafile = true
 
 [[files]]
+file = "mods/polymorph.pw.toml"
+hash = "ea8571ba9dc8e74bad5e4257d50e9bb80d02be8f3d5de7fe3dede969e26fa15c"
+metafile = true
+
+[[files]]
 file = "mods/pool-table.pw.toml"
 hash = "0cc2bc4989d9f17fd64540abbd98edfb0acd4e728cc2cc3906a6f24c8fad3f2d"
 metafile = true
@@ -2701,6 +2711,11 @@ hash = "fe9c92d1e6ab3deab0dbea685043c79ed11e4586525894e254bdb068b19dd435"
 metafile = true
 
 [[files]]
+file = "mods/simple-backups.pw.toml"
+hash = "6d7fc0062ebc52083e3aa7ed5d60bf5b7fbc146cc5625dece5d39b192520048f"
+metafile = true
+
+[[files]]
 file = "mods/simple-online-radio.pw.toml"
 hash = "87000bf1ab63d90b85c8f4412a4a8e5008e2529b64a47b86c46fb11e881279e4"
 metafile = true
@@ -2773,6 +2788,11 @@ metafile = true
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
 hash = "aa662713661e95a7fdd6bd4fc3bb8231a615dc144b7825fde504355dc0698a31"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "0be4976227df8e261fd362889bf8e85b93e224d1b1c3cd2a11b73a9de3b64083"
 metafile = true
 
 [[files]]
