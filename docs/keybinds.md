@@ -1,6 +1,6 @@
 # Teclas (keybinds) de Offlinecraft
 
-Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-13, 18:00; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
+Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-13, 18:00 + teclas de Touhou 2026-12-14; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
 
 - **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **248 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.

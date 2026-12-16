@@ -6,6 +6,7 @@ Se regenera con `python scripts/mods-checklist.py`, que conserva las casillas ma
 
 | ✔ | Añadido | Commit | Mod | Lado | Fuente |
 |---|---|---|---|---|---|
+| [ ] | 2026-12-15 | `534d826` | Arthropod Phobia Expansions (ArPhEx) | Ambos | [Modrinth](https://modrinth.com/mod/k0RPP4IO) |
 | [ ] | 2026-12-14 | `4cdd307` | Touhou Maid: Affection | Ambos | [Modrinth](https://modrinth.com/mod/u2V1XW0t) |
 | [ ] | 2026-12-13 | `b7f26e9` | Touhou Little Maid | Ambos | [Modrinth](https://modrinth.com/mod/R0bDWFAW) |
 | [ ] | 2026-12-13 | `34ccdcd` | AlfinoLib | Ambos | [Modrinth](https://modrinth.com/mod/I7x1hGed) |
@@ -294,4 +295,3 @@ Se regenera con `python scripts/mods-checklist.py`, que conserva las casillas ma
 | [ ] | 2026-12-06 | `11f0ea1` | YUNG's Cave Biomes | Ambos | [Modrinth](https://modrinth.com/mod/cs7iGVq1) |
 | [ ] | 2026-12-06 | `11f0ea1` | YUNG's Extras | Ambos | [Modrinth](https://modrinth.com/mod/ZYgyPyfq) |
 | [ ] | 2026-12-06 | `11f0ea1` | Zeta | Ambos | [Modrinth](https://modrinth.com/mod/MVARlG2f) |
-| [ ] | ? | `` | Arthropod Phobia Expansions (ArPhEx) | Ambos | [Modrinth](https://modrinth.com/mod/k0RPP4IO) |

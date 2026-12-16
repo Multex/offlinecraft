@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/ArPhEx Configurations.toml"
-hash = "49c77e680e358cbd9a729dcf58a9a933e090e1b26ee642fcd7644922d96bbd19"
+hash = "b5bc784ec67d83c9a9a8931dfbf223a29f7cd8e563886abfca475355aa9a3cda"
 
 [[files]]
 file = "config/NoChatReports/NCR-Client.json"
@@ -219,7 +219,7 @@ hash = "099145bca17d3a362f8c5078438c29a14db444ee354757d42aff232094e8a10c"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "97ce6b728c99bd85d8a1f7bd50db30e98fd7350ce436b1d0fd1e944ba5b02d82"
+hash = "6086f733a69fdaceb8206be62507ef956171e2fd3506603923f7348be16398f7"
 
 [[files]]
 file = "config/cataclysm-client.toml"
@@ -1489,11 +1489,11 @@ hash = "b5ae0f1685b3136c29758855f06e1eb4fa9878ef78d25b7adcbcd88391074c86"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "d2b44cb0bb756156d43730fde1a724799d894b542a03bb05bf2e4112d95b807e"
+hash = "5ba1d422847ca53bf62b207aea9d9c9fa1d6c19ac3d07fd32f959cb2944b868a"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/es_es.json"
-hash = "d2b44cb0bb756156d43730fde1a724799d894b542a03bb05bf2e4112d95b807e"
+hash = "5ba1d422847ca53bf62b207aea9d9c9fa1d6c19ac3d07fd32f959cb2944b868a"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/amuleto_artropodos.png"
