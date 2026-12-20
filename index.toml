@@ -1489,15 +1489,15 @@ hash = "b5ae0f1685b3136c29758855f06e1eb4fa9878ef78d25b7adcbcd88391074c86"
 
 [[files]]
 file = "kubejs/assets/kannodi/lang/en_us.json"
-hash = "1dbc8fc5af68720c456c6ba0290059b000dc5d8363466c9a6b69a085f8671d4c"
+hash = "ceefa3486f865660b7280e39a5e4ad3b593c72022f50b86e4f579cbcd815c919"
 
 [[files]]
 file = "kubejs/assets/kannodi/lang/es_es.json"
-hash = "e9dee4c195ca414636864baa8fcb97e00dc860ac46037601e842f37243815c34"
+hash = "f32436930af18e6366d7d89679670273aad997d88ad865755b7bfcfdcd595a71"
 
 [[files]]
 file = "kubejs/assets/kannodi/lang/es_mx.json"
-hash = "e9dee4c195ca414636864baa8fcb97e00dc860ac46037601e842f37243815c34"
+hash = "f32436930af18e6366d7d89679670273aad997d88ad865755b7bfcfdcd595a71"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
@@ -1569,7 +1569,7 @@ hash = "078658d76925872e740466f2e1573021f7abef2cf342bb3c6d1614550cabb2f3"
 
 [[files]]
 file = "kubejs/server_scripts/portales_naturales.js"
-hash = "dfd620da400093021a14a7e05004f25110dcccfc1872aebdd6f8f3bd5752a072"
+hash = "0b94345a8f28cc5f3da644f91accc7f5c6de7e0e92fe36159f7b5f77a7a09ee5"
 
 [[files]]
 file = "kubejs/server_scripts/quitar_dashing_leggings.js"
@@ -3264,7 +3264,7 @@ hash = "a548e58472dd869751e84a127980c520e4ef677d6df6e79fa0333c72a9957ba0"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/bestias_final.json"
-hash = "db320fb966677090b04735ddd89b85cabaa0cd048b306ccfa2c432a7abc5802f"
+hash = "9f5d1ebea0e9d8aeebef399dbea9f80646a7857e8c103810bff39c053468951c"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/bestias_oleada.json"
@@ -3304,7 +3304,7 @@ hash = "dd92ba5213fa51dfeaa8915af88dd0f886eebb6e51de57025422bbd2e9f3b9ca"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/end_final.json"
-hash = "62b83003e69986b3cc2f564fd517305406c79b6efd6a96857b6ce509f6b78703"
+hash = "b9b60712a6160fc1d9a93c4456f198abc6bc9e59d92eaddb46a866899f7e9b4f"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/end_oleada.json"
@@ -3312,7 +3312,7 @@ hash = "f5d80192d1a06c1d5c77e749d4b90066e432e73826710d3cf3925a092495d1b1"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/endermans_final.json"
-hash = "5fcfc1161712b909051956b9f7366e5645216491ffe841f0821b9f0987856d38"
+hash = "a517622697d42e9799e66e9e55f4b078062f022ac4c87156a74db9c3c249279b"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/enjambre_final.json"
@@ -3344,7 +3344,7 @@ hash = "206a8dbc96ee1023eb886ce1d8a78b040c2e832fd18ce97e4e23321ab3de403a"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/magos_final.json"
-hash = "b3ba14047e2aa6e8ccfd8daaa0af789f743d38138240c35d2173e4d0d1f9764d"
+hash = "294d5805c78fb9ce948ae00dd394edf6d30d23536f6b240a393b9a337c7c3b42"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/magos_oleada.json"
@@ -3460,7 +3460,7 @@ hash = "c178393a97ad84a0e57c81f04870dfec2999892245f25682b2e6e0c8bcf2dab4"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/sculk_final.json"
-hash = "ff903530436baded732d880ea08b9565a354a12017e07baf576fba3d2e6a610d"
+hash = "c9bf1fb3ea03978b90a5902a6ed551bb32f3c48726ccfcec2ba1486a04976f39"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/sculk_oleada.json"

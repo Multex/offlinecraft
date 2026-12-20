@@ -2,6 +2,19 @@
   "type": "minecraft:empty",
   "pools": [
     {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 10,
+        "max": 14
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:totem_of_undying"
+        }
+      ]
+    },
+    {
       "rolls": 1,
       "entries": [
         {
@@ -132,17 +145,11 @@
               "function": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
-                "min": 3,
-                "max": 4
+                "min": 20,
+                "max": 28
               }
             }
           ]
-        }
-      ],
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.9
         }
       ]
     },
@@ -168,21 +175,6 @@
         {
           "condition": "minecraft:random_chance",
           "chance": 0.59
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:totem_of_undying"
-        }
-      ],
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.23
         }
       ]
     }

@@ -39,7 +39,7 @@ Portales de oleadas del mod *Gateways to Eternity* `4.2.6`. Los del pack están 
 |---|---|---|---|---|---|
 | 6/10 | 90 %: 1–4 | 6–12 frascos | 10–13 | – | 2–4 |
 | 8/10 | 4–6 | 9–19 frascos | 10–23 | 30 %: 1 | 6–9 |
-| 9/10 | 6–9 | 14–28 frascos | 90 %: 3–4 | 59 %: 1–2 | 23 %: 1 |
+| 9/10 | 6–9 | 14–28 frascos | 20–28 | 59 %: 1–2 | 10–14 |
 
 La raid y los de ArPhEx tienen premios propios (la Plaga sí lleva todo lo de 8/10, y además manzanas de Notch).
 
@@ -665,7 +665,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 - **Oleada 3** (`perlas_3.json`): 10–12 al azar: Perla de ender 16 %, Bubble Pearl 16 %, Icy Pearl 16 %, Crimson Pearl 12 %, Warped Pearl 12 %, Summoner Pearl 12 %, Corrupted Pearl 5 %, Soul Pearl 5 %, Ancient Pearl 5 %
 - **Oleada 4** (`perlas_4.json`): 13–16 al azar: Perla de ender 12 %, Bubble Pearl 12 %, Icy Pearl 12 %, Crimson Pearl 14 %, Warped Pearl 14 %, Summoner Pearl 14 %, Corrupted Pearl 7 %, Soul Pearl 7 %, Ancient Pearl 7 %
 - **Oleada 5** (`perlas_5.json`): 18–21 al azar: Perla de ender 10 %, Bubble Pearl 10 %, Icy Pearl 10 %, Crimson Pearl 13 %, Warped Pearl 13 %, Summoner Pearl 13 %, Corrupted Pearl 10 %, Soul Pearl 10 %, Ancient Pearl 10 %
-- **Al terminar** (`endermans_final.json`): 65 %: 1–3 Enderman Tooth; 6–9 Diamante; 14–28 Frasco con experiencia; 90 %: 3–4 Manzana dorada; 59 %: 1–2 Fragmentos de netherita; 23 %: 1 Tótem de inmortalidad
+- **Al terminar** (`endermans_final.json`): 10–14 Tótem de inmortalidad; 20–28 Manzana dorada; 65 %: 1–3 Enderman Tooth; 6–9 Diamante; 14–28 Frasco con experiencia; 59 %: 1–2 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -690,7 +690,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | End Islands Enderman | 80 | 10 | 1× en la 5 | 0,2 Perla de ender, 0,2 Ancient Pearl |
 | Behemoth | 60 | 15 | 1× en la 5 | 1 Behemoth Meat |
 
-**Total esperado del portal entero** (premios + mobs, media): 21 Frasco con experiencia, 16,7 Perla de ender, 9,5 Icy Pearl, 8,8 Crimson Pearl, 8,5 Bubble Pearl, 8,3 Warped Pearl, 8,3 Summoner Pearl, 7,5 Hueso, 7,5 Diamante, 6 Corrupted Pearl, 6 Carbón, 6 Hierro en bruto, 5,5 Soul Pearl, 4,5 Bola de nieve, 4,5 Hongo carmesí, 4,3 Ancient Pearl, 4 Tronco de acacia, 4 Fruta chorus, 3,1 Manzana dorada, 3 Hongo distorsionado, 1,5 Hielo compacto, 1,5 Enderman Tooth, 1 Behemoth Meat, 0,9 Fragmentos de netherita, 0,5 Esmeralda, 0,3 Snowy Hood, 0,2 Tótem de inmortalidad, 0,2 Savanna Hood, 0,1 Tiny Skull, 0,1 Badlands Hood.
+**Total esperado del portal entero** (premios + mobs, media): 24 Manzana dorada, 12 Tótem de inmortalidad, 21 Frasco con experiencia, 16,7 Perla de ender, 9,5 Icy Pearl, 8,8 Crimson Pearl, 8,5 Bubble Pearl, 8,3 Warped Pearl, 8,3 Summoner Pearl, 7,5 Hueso, 7,5 Diamante, 6 Corrupted Pearl, 6 Carbón, 6 Hierro en bruto, 5,5 Soul Pearl, 4,5 Bola de nieve, 4,5 Hongo carmesí, 4,3 Ancient Pearl, 4 Tronco de acacia, 4 Fruta chorus, 3 Hongo distorsionado, 1,5 Hielo compacto, 1,5 Enderman Tooth, 1 Behemoth Meat, 0,9 Fragmentos de netherita, 0,5 Esmeralda, 0,3 Snowy Hood, 0,2 Savanna Hood, 0,1 Tiny Skull, 0,1 Badlands Hood.
 
 - Golpes más fuertes, con la subida incluida y sin contar armadura: Behemoth 18, End y End Islands 17.
 - Snowy y Windswept Hills ralentizan, Swamp envenena y Dark Oak da oscuridad.
@@ -712,7 +712,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`magos_oleada.json`): 3–7 Arcane Essence; 7–12 Lapislázuli
-- **Al terminar** (`magos_final.json`): 8–16 Arcane Essence; 3–7 Common Ink; 78 %: 1 Uncommon Ink; 45 %: 1 Blank Runestone; 6–9 Diamante; 14–28 Frasco con experiencia; 90 %: 3–4 Manzana dorada; 59 %: 1–2 Fragmentos de netherita; 23 %: 1 Tótem de inmortalidad
+- **Al terminar** (`magos_final.json`): 10–14 Tótem de inmortalidad; 20–28 Manzana dorada; 8–16 Arcane Essence; 3–7 Common Ink; 78 %: 1 Uncommon Ink; 45 %: 1 Blank Runestone; 6–9 Diamante; 14–28 Frasco con experiencia; 59 %: 1–2 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -728,7 +728,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Ancient Knight | 60 | 10 | 2× en la 4 | nada (quitado) |
 | Archevoker | 60 | 3 | 1× en la 4 | nada (quitado) |
 
-**Total esperado del portal entero** (premios + mobs, media): 38 Lapislázuli, 32 Arcane Essence, 21 Frasco con experiencia, 7,5 Diamante, 5 Common Ink, 3,1 Manzana dorada, 0,9 Fragmentos de netherita, 0,8 Uncommon Ink, 0,5 Blank Runestone, 0,2 Tótem de inmortalidad.
+**Total esperado del portal entero** (premios + mobs, media): 24 Manzana dorada, 12 Tótem de inmortalidad, 38 Lapislázuli, 32 Arcane Essence, 21 Frasco con experiencia, 7,5 Diamante, 5 Common Ink, 0,9 Fragmentos de netherita, 0,8 Uncommon Ink, 0,5 Blank Runestone.
 
 - Los magos no sueltan su botín propio: en el mundo dan un pergamino cada uno y sería una granja de pergaminos.
 
@@ -748,7 +748,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`sculk_oleada.json`): 3–7 Soul Dust; 3–4 Sculk Bone
-- **Al terminar** (`sculk_final.json`): 7–10 Soul Dust; 3–7 Resonarium; 12–23 Fragmento de amatista; 65 %: 1–2 Fragmento resonante; 6–9 Diamante; 14–28 Frasco con experiencia; 90 %: 3–4 Manzana dorada; 59 %: 1–2 Fragmentos de netherita; 23 %: 1 Tótem de inmortalidad
+- **Al terminar** (`sculk_final.json`): 10–14 Tótem de inmortalidad; 20–28 Manzana dorada; 7–10 Soul Dust; 3–7 Resonarium; 12–23 Fragmento de amatista; 65 %: 1–2 Fragmento resonante; 6–9 Diamante; 14–28 Frasco con experiencia; 59 %: 1–2 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -762,7 +762,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Sludge | 16 | 4 | 3× en la 3 | 0,5 Resonarium |
 | Shriek Worm | 100 | 7 | 1× en la 4 | nada |
 
-**Total esperado del portal entero** (premios + mobs, media): 36 Sculk Bone, 31,5 Soul Dust, 21 Frasco con experiencia, 17,5 Fragmento de amatista, 7,5 Diamante, 6,5 Resonarium, 3,5 Hilo, 3,1 Manzana dorada, 1 Fragmento resonante, 0,9 Fragmentos de netherita, 0,2 Tótem de inmortalidad.
+**Total esperado del portal entero** (premios + mobs, media): 24 Manzana dorada, 12 Tótem de inmortalidad, 36 Sculk Bone, 31,5 Soul Dust, 21 Frasco con experiencia, 17,5 Fragmento de amatista, 7,5 Diamante, 6,5 Resonarium, 3,5 Hilo, 1 Fragmento resonante, 0,9 Fragmentos de netherita.
 
 - El Shriek Worm no se mueve, golpea de cerca.
 
@@ -782,7 +782,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`end_oleada.json`): 3–7 Perla de ender; 3–4 Spectral Scrap
-- **Al terminar** (`end_final.json`): 7–12 Perla de ender; 12–23 Fruta chorus; 4–8 Shiny Crystal; 45 %: 1 Caparazón de shulker; 6–9 Diamante; 14–28 Frasco con experiencia; 90 %: 3–4 Manzana dorada; 59 %: 1–2 Fragmentos de netherita; 23 %: 1 Tótem de inmortalidad
+- **Al terminar** (`end_final.json`): 10–14 Tótem de inmortalidad; 20–28 Manzana dorada; 7–12 Perla de ender; 12–23 Fruta chorus; 4–8 Shiny Crystal; 45 %: 1 Caparazón de shulker; 6–9 Diamante; 14–28 Frasco con experiencia; 59 %: 1–2 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -796,7 +796,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Stalker | 50 | 10 | 3× en la 3, 2× en la 4 | 1,5 Raw Stalker, 0,5 Stalker Tooth |
 | Behemoth | 60 | 15 | 1× en la 4 | 1 Behemoth Meat |
 
-**Total esperado del portal entero** (premios + mobs, media): 33,6 Perla de ender, 22,2 Spectral Scrap, 21 Frasco con experiencia, 17,5 Fruta chorus, 7,5 Raw Stalker, 7,5 Diamante, 7 Shiny Crystal, 3,1 Manzana dorada, 2,5 End Blob, 2,5 Stalker Tooth, 2,1 Hueso, 2 Ranaluz nacarada, 1,5 Enderbulb Lens, 1 Behemoth Meat, 0,9 Fragmentos de netherita, 0,5 Caparazón de shulker, 0,2 Tótem de inmortalidad.
+**Total esperado del portal entero** (premios + mobs, media): 24 Manzana dorada, 12 Tótem de inmortalidad, 33,6 Perla de ender, 22,2 Spectral Scrap, 21 Frasco con experiencia, 17,5 Fruta chorus, 7,5 Raw Stalker, 7,5 Diamante, 7 Shiny Crystal, 2,5 End Blob, 2,5 Stalker Tooth, 2,1 Hueso, 2 Ranaluz nacarada, 1,5 Enderbulb Lens, 1 Behemoth Meat, 0,9 Fragmentos de netherita, 0,5 Caparazón de shulker.
 
 ### Bestias de Skarrier (`bestias`)
 
@@ -814,7 +814,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`bestias_oleada.json`): 4–8 Cuero; 4–10 Hueso
-- **Al terminar** (`bestias_final.json`): 3–4 Venom Sack; 8–16 Lingote de hierro; 7–12 Lingote de oro; 45 %: 1 Magmadermis; 6–9 Diamante; 14–28 Frasco con experiencia; 90 %: 3–4 Manzana dorada; 59 %: 1–2 Fragmentos de netherita; 23 %: 1 Tótem de inmortalidad
+- **Al terminar** (`bestias_final.json`): 10–14 Tótem de inmortalidad; 20–28 Manzana dorada; 3–4 Venom Sack; 8–16 Lingote de hierro; 7–12 Lingote de oro; 45 %: 1 Magmadermis; 6–9 Diamante; 14–28 Frasco con experiencia; 59 %: 1–2 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -827,7 +827,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Viruleon | 100 | 5 | 1× en la 3, 1× en la 4 | 1,5 Venom Sack |
 | Hellamander | 80 | 12 | 3× en la 4 | nada (quitado) |
 
-**Total esperado del portal entero** (premios + mobs, media): 28 Hueso, 24 Cuero, 21 Frasco con experiencia, 14 Carne podrida, 12 Lingote de hierro, 9,5 Lingote de oro, 7,5 Diamante, 6,5 Venom Sack, 3,1 Manzana dorada, 1 Breacher Skull, 0,9 Fragmentos de netherita, 0,5 Magmadermis, 0,2 Tótem de inmortalidad.
+**Total esperado del portal entero** (premios + mobs, media): 24 Manzana dorada, 12 Tótem de inmortalidad, 28 Hueso, 24 Cuero, 21 Frasco con experiencia, 14 Carne podrida, 12 Lingote de hierro, 9,5 Lingote de oro, 7,5 Diamante, 6,5 Venom Sack, 1 Breacher Skull, 0,9 Fragmentos de netherita, 0,5 Magmadermis.
 
 - Los Hellamander no sueltan su botín propio: darían Magmadermis seguro.
 
