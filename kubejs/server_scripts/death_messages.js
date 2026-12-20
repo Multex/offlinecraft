@@ -1,7 +1,9 @@
-// Mensajes de muerte aleatorios para jugadores (KubeJS 2001.6.5 / Minecraft 1.20.1 Forge).
+// Mensajes de muerte personalizados para jugadores (KubeJS 2001.6.5 / Minecraft 1.20.1 Forge).
+// Son raros: solo salen en PROBABILIDAD_FRASE de las muertes, además del mensaje normal
+// de Minecraft, que sale siempre (el script activa showDeathMessages al cargar el mundo).
 // Death Finder se queda solo con mascotas (player_deaths = false en config/deathfinder-server.toml).
 // Placeholders: {jugador} = nombre del jugador, {coordenadas} = X Y Z.
-// Público: la frase sin coordenadas. Privado: las coordenadas solo las ve el jugador que murió.
+// Público: la frase (a veces), sin coordenadas. Privado: las coordenadas solo las ve el jugador que murió.
 // KubeJS en esta build no expone PlayerEvents.died; se usa EntityEvents.death y la API Java de Minecraft.
 
 const FRASES_MUERTE = [
@@ -14,21 +16,28 @@ const FRASES_MUERTE = [
     "siempre seras un insano {jugador}"
 ];
 
+const PROBABILIDAD_FRASE = 0.05; // 0.05 = 5 %, 1 de cada 20 muertes
+
 const ServerPlayer = Java.loadClass("net.minecraft.server.level.ServerPlayer");
 const Component = Java.loadClass("net.minecraft.network.chat.Component");
+
+ServerEvents.loaded(event => {
+    event.server.runCommandSilent("gamerule showDeathMessages true");
+});
 
 EntityEvents.death(event => {
     const jugador = event.entity;
     if (!(jugador instanceof ServerPlayer)) {
         return;
     }
-    const frase = FRASES_MUERTE[Math.floor(Math.random() * FRASES_MUERTE.length)];
-    const nombre = jugador.getName().getString();
     const coordenadas = Math.round(jugador.getX()) + " " + Math.round(jugador.getY()) + " " + Math.round(jugador.getZ());
 
-    // Mensaje público para todos: la cita junto al nombre, sin coordenadas.
-    const publico = frase.replace("{jugador}", nombre);
-    jugador.getServer().getPlayerList().broadcastSystemMessage(Component.literal(publico), false);
+    // Mensaje público para todos, pocas veces: la frase con el nombre, sin coordenadas.
+    if (Math.random() < PROBABILIDAD_FRASE) {
+        let frase = FRASES_MUERTE[Math.floor(Math.random() * FRASES_MUERTE.length)];
+        let publico = frase.replace("{jugador}", jugador.getName().getString());
+        jugador.getServer().getPlayerList().broadcastSystemMessage(Component.literal(publico), false);
+    }
 
     // Mensaje privado: solo al jugador que murió.
     jugador.sendSystemMessage(Component.literal("Coordenadas de tu muerte: " + coordenadas));

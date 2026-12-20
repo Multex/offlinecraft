@@ -1,0 +1,274 @@
+{
+  "size": "medium",
+  "color": "#4A5A3A",
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "born_in_chaos_v1:baby_spider",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        },
+        {
+          "entity": "minecraft:spider",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.2
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/aranas_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.aranas_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        {
+          "entity": "skarrier_mobs:dragger",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        },
+        {
+          "entity": "minecraft:cave_spider",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.35
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/aranas_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.aranas_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "skarrier_mobs:dangle",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.3
+            }
+          ]
+        },
+        {
+          "entity": "born_in_chaos_v1:baby_spider",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.3
+            }
+          ]
+        },
+        {
+          "entity": "minecraft:cave_spider",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.3
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.5
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/aranas_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.aranas_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "born_in_chaos_v1:mother_spider",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.4
+            }
+          ]
+        },
+        {
+          "entity": "skarrier_mobs:dangle",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.4
+            }
+          ]
+        },
+        {
+          "entity": "skarrier_mobs:dragger",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.4
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.75
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/aranas_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.aranas_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:loot_table",
+      "loot_table": "kannodi:gateways/aranas_final",
+      "rolls": 1,
+      "desc": "rewards.kannodi.aranas_final"
+    },
+    {
+      "type": "gateways:chanced",
+      "chance": 0.01,
+      "reward": {
+        "type": "gateways:loot_table",
+        "loot_table": "kannodi:gateways/legendaria",
+        "rolls": 1,
+        "desc": "rewards.kannodi.legendaria"
+      }
+    }
+  ],
+  "failures": [],
+  "rules": {
+    "leash_range": 80,
+    "allow_discarding": true,
+    "default_drop_chance": 0
+  }
+}

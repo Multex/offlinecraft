@@ -26,6 +26,8 @@ Un atributo de un sistema **no sirve** para el otro: el Fire de Iron's no sube l
 
 Sets de armadura por escuela (Pyromancer, Cryomancer, Electromancer, Archevoker, Cultist, Priest, Shadowwalker, Plagued): cada pieza da +125 de maná, +10 % a su escuela y +5 % de Spell Power. Los sets Wizard y Netherite Battlemage dan +125 de maná y +5 % de Spell Power por pieza. No hay bonus de set: cada pieza suma por separado.
 
+**Libro inicial:** al entrar por primera vez, cada jugador recibe el Libro de Hechizos de Hierro (6 espacios, vacío) ya equipado. Cualquier libro de Iron's Spells puesto en Curios se conserva al morir con sus hechizos; en el inventario normal cae.
+
 Además: libros de hechizos (Curios), bastones (Pyrium, Graybeard, Ice, Rod o' Lightning, Blood), anillos y collares (solo botín), Upgrade Orbs en el Arcane Anvil y gemas de Apotheosis.
 
 - La **armadura de mago** necesita 24 telas mágicas, unas 192 de Arcane Essence. Pasar a una escuela pide una runa por pieza.
