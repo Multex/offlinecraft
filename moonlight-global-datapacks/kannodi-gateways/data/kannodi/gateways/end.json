@@ -1,0 +1,258 @@
+{
+  "size": "medium",
+  "color": "#B58CFF",
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "unusualend:undead_enderling",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        },
+        {
+          "entity": "unusualend:small_enderbulb",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/end_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.end_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        {
+          "entity": "unusualend:enderbulb",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.35
+            }
+          ]
+        },
+        {
+          "entity": "unusualend:undead_enderling",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.35
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.6
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/end_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.end_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "enlightened_end:stalker",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "entity": "unusualend:enderbulb",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.9
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/end_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.end_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "phantasm:behemoth",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.15
+            }
+          ]
+        },
+        {
+          "entity": "enlightened_end:stalker",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.7
+            }
+          ]
+        },
+        {
+          "entity": "unusualend:undead_enderling",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.7
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 1.25
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/end_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.end_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:loot_table",
+      "loot_table": "kannodi:gateways/end_final",
+      "rolls": 1,
+      "desc": "rewards.kannodi.end_final"
+    },
+    {
+      "type": "gateways:chanced",
+      "chance": 0.01,
+      "reward": {
+        "type": "gateways:loot_table",
+        "loot_table": "kannodi:gateways/legendaria",
+        "rolls": 1,
+        "desc": "rewards.kannodi.legendaria"
+      }
+    }
+  ],
+  "failures": [],
+  "rules": {
+    "leash_range": 80,
+    "allow_discarding": true,
+    "default_drop_chance": 0
+  }
+}

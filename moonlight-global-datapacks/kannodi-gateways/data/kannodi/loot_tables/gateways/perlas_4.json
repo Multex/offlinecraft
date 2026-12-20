@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:empty",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 13,
+        "max": 16
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "endermanoverhaul:bubble_pearl",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "endermanoverhaul:icy_pearl",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "endermanoverhaul:crimson_pearl",
+          "weight": 13
+        },
+        {
+          "type": "minecraft:item",
+          "name": "endermanoverhaul:warped_pearl",
+          "weight": 13
+        },
+        {
+          "type": "minecraft:item",
+          "name": "endermanoverhaul:summoner_pearl",
+          "weight": 13
+        },
+        {
+          "type": "minecraft:item",
+          "name": "endermanoverhaul:corrupted_pearl",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "endermanoverhaul:soul_pearl",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "endermanoverhaul:ancient_pearl",
+          "weight": 7
+        }
+      ]
+    }
+  ]
+}

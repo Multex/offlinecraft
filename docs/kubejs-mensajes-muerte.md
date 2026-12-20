@@ -14,15 +14,15 @@ Dependencias comprobadas en el `mods.toml` del jar: `forge [47.1.0,)`, `rhino [2
 2. Usa `{jugador}` (nombre) en la frase. No pongas `{coordenadas}`: las coordenadas se envían aparte, solo al jugador que murió.
 3. Reinicia el servidor/mundo (los scripts de servidor se cargan al arrancar). Con `/reload` de KubeJS también suele valer, pero no lo hemos probado.
 
-El mensaje se elige al azar en cada muerte. Todos ven la frase con el nombre; solo el jugador que murió recibe sus coordenadas en privado.
+Al morir sale siempre el mensaje normal de Minecraft. Solo en el **5 %** de las muertes (`PROBABILIDAD_FRASE = 0.05`) sale además una frase al azar con el nombre. El jugador que murió recibe siempre sus coordenadas en privado.
 
 ## Cómo probarlo
 1. Arranca el mundo y comprueba en `logs/latest.log` que aparece `KubeJS` sin errores de script (`[kubejs]`).
-2. Muere con un personaje de prueba (`/kill @s`): los demás jugadores ven solo la frase con el nombre, y el que murió recibe "Coordenadas de tu muerte: X Y Z".
+2. Muere con un personaje de prueba (`/kill @s`): todos ven el mensaje normal de Minecraft, y el que murió recibe "Coordenadas de tu muerte: X Y Z". Para ver una frase, sube `PROBABILIDAD_FRASE` a `1` un momento.
 3. Si sale el mensaje de Death Finder además del de KubeJS, revisa que `player_deaths` siga en `false`.
 4. Las mascotas siguen usando el mensaje de Death Finder; prueba matando un lobo/gato tuyo.
 
 ## Limitaciones
 - Carga verificada en Forge 47.4.28 (0 errores); el script usa `broadcastSystemMessage` y `getName().getString()`. Falta probar una muerte en juego.
-- En mundos nuevos, ejecuta `/gamerule showDeathMessages false`; si no, sale además el mensaje de muerte vanilla.
+- El script pone `showDeathMessages` en `true` cada vez que carga el mundo, así que cambiarlo a mano no dura.
 - Los mensajes se envían a todo el servidor en el chat del sistema; no van en el chat de muerte de vanilla.

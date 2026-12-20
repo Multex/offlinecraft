@@ -1,0 +1,227 @@
+{
+  "type": "minecraft:empty",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "simplyswords:lootable_uniques",
+          "expand": true
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:comet_spear"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:leviathan_axe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:mjolnir"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:excalibur"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:moonveil"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:master_sword"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:dawnbreaker"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:draupnir_spear"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:dragonslayer_swordspear"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:galeforce"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:lich_bane"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:nightfall"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:glaive_of_hodir"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:moonlight_greatsword"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "too_many_bows:astral_bound"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "too_many_bows:auroras_grace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "too_many_bows:spectral_whisper"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "too_many_bows:vitality_weaver"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "too_many_bows:solar_bow"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "too_many_bows:dragons_breath"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "too_many_bows:arcane_bow"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "too_many_bows:aethers_call"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:infernal_forge"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:brontes"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:zweiender"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:gauntlet_of_guard"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:gauntlet_of_bulwark"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:gauntlet_of_maelstrom"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:the_incinerator"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:the_immolator"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:the_annihilator"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:soul_render"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:cursed_bow"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:wrath_of_the_desert"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:void_forge"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:wither_assault_shoulder_weapon"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:void_assault_shoulder_weapon"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:meat_shredder"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:laser_gatling"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:tidal_claws"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:astrape"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cataclysm:ceraunus"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:frostmourne"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:nights_edge_item"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:empowered_dawnbreaker"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:darkin_scythe_pre"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:pure_moonlight_greatsword"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "soulsweapons:soul_reaper"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "too_many_bows:dark_bow"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:holy_sword"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:flaming_sword"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:valkyrie_lance"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:vampire_blade"
+        }
+      ]
+    }
+  ]
+}

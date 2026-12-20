@@ -10,6 +10,8 @@
 // Minecraft genera y borra mobs. Si ese jugador no lleva el amuleto, se cancela.
 // Dentro de las dimensiones del propio mod (The Crawling, The Webrooms) todo
 // aparece siempre: entrar ya es decisión de cada jugador.
+// Los mobs de los portales de ArPhEx (etiqueta "gate_arphex") no se filtran: esos
+// portales ya piden el amuleto para salir y abrirse (server_scripts/portales_naturales.js).
 // Solo filtra mobs (no proyectiles ni efectos de armas de ArPhEx).
 //
 // Para siempre: sale del crafteo con Maldición de ligamiento (Curios no deja
@@ -51,8 +53,8 @@ function arphexItem() {
 }
 
 function arphexLlevaAmuleto(player) {
-    try {
-        const handler = ArphexCuriosApi.getCuriosInventory(player).resolve()
+    try { // dentro de try: let, no const (Rhino falla con "redeclaration of var")
+        let handler = ArphexCuriosApi.getCuriosInventory(player).resolve()
         return handler.isPresent() && handler.get().isEquipped(arphexItem())
     } catch (e) {
         console.warn('[amuleto_artropodos] no se pudo leer Curios: ' + e)
@@ -66,7 +68,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.EntityJoinLevelEvent', even
     const entity = event.getEntity()
     if (!(entity instanceof ArphexMob)) return
     const id = String(ArphexForgeRegistries.ENTITY_TYPES.getKey(entity.getType()))
-    if (!id.startsWith('arphex:')) return
+    if (!id.startsWith('arphex:') || entity.getTags().contains('gate_arphex')) return
     if (String(level.dimension().location()).startsWith('arphex:')) return
     const player = level.getNearestPlayer(entity.getX(), entity.getY(), entity.getZ(), ARPHEX_RADIO, ArphexEntitySelector.NO_SPECTATORS)
     if (player == null || !arphexLlevaAmuleto(player)) {
@@ -83,11 +85,11 @@ ForgeEvents.onEvent('top.theillusivec4.curios.api.event.DropRulesEvent', event =
 ForgeEvents.onEvent('top.theillusivec4.curios.api.event.CurioChangeEvent', event => {
     const entity = event.getEntity()
     if (entity.level().isClientSide() || event.getTo().getItem() != arphexItem()) return
-    try {
-        const handler = ArphexCuriosApi.getCuriosInventory(entity).resolve()
+    try { // dentro de try: let, no const (Rhino falla con "redeclaration of var")
+        let handler = ArphexCuriosApi.getCuriosInventory(entity).resolve()
         if (!handler.isPresent()) return
         handler.get().findCurios(arphexItem()).forEach(result => {
-            const stack = result.stack()
+            let stack = result.stack()
             if (!ArphexEnchantmentHelper.hasBindingCurse(stack)) {
                 stack.enchant(ArphexEnchantments.BINDING_CURSE, 1)
             }

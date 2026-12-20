@@ -1,0 +1,275 @@
+{
+  "size": "medium",
+  "color": "#BFE9FF",
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "skarrier_mobs:frost",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        },
+        {
+          "entity": "skarrier_mobs:freeze",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.3
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/invierno_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.invierno_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        {
+          "entity": "skarrier_mobs:freeze",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.3
+            }
+          ]
+        },
+        {
+          "entity": "born_in_chaos_v1:krampus_henchman",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.3
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.5
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/invierno_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.invierno_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "born_in_chaos_v1:krampus_henchman",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.4
+            }
+          ]
+        },
+        {
+          "entity": "skarrier_mobs:freeze",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.4
+            }
+          ]
+        },
+        {
+          "entity": "skarrier_mobs:frost",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.4
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.75
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/invierno_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.invierno_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "irons_spellbooks:ice_spider",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "entity": "skarrier_mobs:freeze",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "entity": "born_in_chaos_v1:krampus_henchman",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 1.0
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/invierno_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.invierno_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:loot_table",
+      "loot_table": "kannodi:gateways/invierno_final",
+      "rolls": 1,
+      "desc": "rewards.kannodi.invierno_final"
+    },
+    {
+      "type": "gateways:chanced",
+      "chance": 0.01,
+      "reward": {
+        "type": "gateways:loot_table",
+        "loot_table": "kannodi:gateways/legendaria",
+        "rolls": 1,
+        "desc": "rewards.kannodi.legendaria"
+      }
+    }
+  ],
+  "failures": [],
+  "rules": {
+    "leash_range": 80,
+    "allow_discarding": true,
+    "default_drop_chance": 0
+  }
+}

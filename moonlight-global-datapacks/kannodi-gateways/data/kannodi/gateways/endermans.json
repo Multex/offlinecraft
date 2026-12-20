@@ -1,0 +1,389 @@
+{
+  "size": "medium",
+  "color": "#9B30FF",
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "endermanoverhaul:savanna_enderman",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        },
+        {
+          "entity": "endermanoverhaul:badlands_enderman",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        },
+        {
+          "entity": "endermanoverhaul:desert_enderman",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.2
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/perlas_1",
+          "rolls": 1,
+          "desc": "rewards.kannodi.perlas_1"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        {
+          "entity": "endermanoverhaul:snowy_enderman",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        },
+        {
+          "entity": "endermanoverhaul:swamp_enderman",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        },
+        {
+          "entity": "endermanoverhaul:windswept_hills_enderman",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/perlas_2",
+          "rolls": 1,
+          "desc": "rewards.kannodi.perlas_2"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "endermanoverhaul:crimson_forest_enderman",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.35
+            }
+          ]
+        },
+        {
+          "entity": "endermanoverhaul:warped_forest_enderman",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.35
+            }
+          ]
+        },
+        {
+          "entity": "endermanoverhaul:nether_wastes_enderman",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.35
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.6
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/perlas_3",
+          "rolls": 1,
+          "desc": "rewards.kannodi.perlas_3"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "endermanoverhaul:cave_enderman",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "entity": "endermanoverhaul:soulsand_valley_enderman",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "entity": "endermanoverhaul:dark_oak_enderman",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.9
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/perlas_4",
+          "rolls": 1,
+          "desc": "rewards.kannodi.perlas_4"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "endermanoverhaul:end_enderman",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.7
+            }
+          ]
+        },
+        {
+          "entity": "endermanoverhaul:ice_spikes_enderman",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.7
+            }
+          ]
+        },
+        {
+          "entity": "endermanoverhaul:end_islands_enderman",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.7
+            }
+          ]
+        },
+        {
+          "entity": "phantasm:behemoth",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.15
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 1.25
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/perlas_5",
+          "rolls": 1,
+          "desc": "rewards.kannodi.perlas_5"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 400
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:loot_table",
+      "loot_table": "kannodi:gateways/endermans_final",
+      "rolls": 1,
+      "desc": "rewards.kannodi.endermans_final"
+    },
+    {
+      "type": "gateways:chanced",
+      "chance": 0.01,
+      "reward": {
+        "type": "gateways:loot_table",
+        "loot_table": "kannodi:gateways/legendaria",
+        "rolls": 1,
+        "desc": "rewards.kannodi.legendaria"
+      }
+    }
+  ],
+  "failures": [],
+  "rules": {
+    "leash_range": 80
+  }
+}

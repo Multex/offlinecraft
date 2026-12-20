@@ -1,0 +1,332 @@
+{
+  "size": "medium",
+  "color": "#9A9478",
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "minecraft:skeleton",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "ActiveEffects": [
+              {
+                "Id": 12,
+                "Amplifier": 0,
+                "Duration": -1,
+                "ShowParticles": false
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        },
+        {
+          "entity": "quark:wraith",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "ActiveEffects": [
+              {
+                "Id": 12,
+                "Amplifier": 0,
+                "Duration": -1,
+                "ShowParticles": false
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.2
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/cripta_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.cripta_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        {
+          "entity": "quark:wraith",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "ActiveEffects": [
+              {
+                "Id": 12,
+                "Amplifier": 0,
+                "Duration": -1,
+                "ShowParticles": false
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        },
+        {
+          "entity": "minecraft:skeleton",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "ActiveEffects": [
+              {
+                "Id": 12,
+                "Amplifier": 0,
+                "Duration": -1,
+                "ShowParticles": false
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.35
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/cripta_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.cripta_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "quark:forgotten",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "ActiveEffects": [
+              {
+                "Id": 12,
+                "Amplifier": 0,
+                "Duration": -1,
+                "ShowParticles": false
+              }
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.3
+            }
+          ]
+        },
+        {
+          "entity": "quark:wraith",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "ActiveEffects": [
+              {
+                "Id": 12,
+                "Amplifier": 0,
+                "Duration": -1,
+                "ShowParticles": false
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.3
+            }
+          ]
+        },
+        {
+          "entity": "minecraft:skeleton",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "ActiveEffects": [
+              {
+                "Id": 12,
+                "Amplifier": 0,
+                "Duration": -1,
+                "ShowParticles": false
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.3
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.5
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/cripta_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.cripta_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "quark:forgotten",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "ActiveEffects": [
+              {
+                "Id": 12,
+                "Amplifier": 0,
+                "Duration": -1,
+                "ShowParticles": false
+              }
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.4
+            }
+          ]
+        },
+        {
+          "entity": "quark:wraith",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "ActiveEffects": [
+              {
+                "Id": 12,
+                "Amplifier": 0,
+                "Duration": -1,
+                "ShowParticles": false
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.4
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.75
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/cripta_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.cripta_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:loot_table",
+      "loot_table": "kannodi:gateways/cripta_final",
+      "rolls": 1,
+      "desc": "rewards.kannodi.cripta_final"
+    },
+    {
+      "type": "gateways:chanced",
+      "chance": 0.01,
+      "reward": {
+        "type": "gateways:loot_table",
+        "loot_table": "kannodi:gateways/legendaria",
+        "rolls": 1,
+        "desc": "rewards.kannodi.legendaria"
+      }
+    }
+  ],
+  "failures": [],
+  "rules": {
+    "leash_range": 80,
+    "allow_discarding": true,
+    "default_drop_chance": 0
+  }
+}

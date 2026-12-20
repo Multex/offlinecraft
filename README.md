@@ -98,6 +98,7 @@ Cuando Kannodi (o su asistente) cambia una config, un datapack o un mod, actuali
 | [`docs/TODO.md`](docs/TODO.md) | cerrar lo resuelto o abrir nuevos pendientes |
 | [`docs/mods.md`](docs/mods.md) | si se añade, quita o actualiza un mod, manteniendo el `side` coherente con su `.pw.toml` |
 | [`docs/balanceo.md`](docs/balanceo.md) | si cambia un balance (cooldowns, costos, generación, restricciones), con sus valores y motivo |
+| [`docs/portales-gateways.md`](docs/portales-gateways.md) | si cambia un portal de Gateways (oleadas, premios, aparición) |
 
 `scripts/refresh-index.py` reescribe `index.toml` y el hash de `pack.toml`; es idempotente cuando no hay cambios reales.
 

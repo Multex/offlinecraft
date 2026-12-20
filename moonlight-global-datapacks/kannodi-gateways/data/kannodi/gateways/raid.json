@@ -1,0 +1,1165 @@
+{
+  "size": "large",
+  "color": "#B00020",
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "minecraft:pillager",
+          "count": 5,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          }
+        },
+        {
+          "entity": "takesapillage:archer",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/raid_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.raid_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        {
+          "entity": "minecraft:vindicator",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        },
+        {
+          "entity": "takesapillage:skirmisher",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        },
+        {
+          "entity": "raided:savager",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        },
+        {
+          "entity": "illagerinvasion:basher",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.15
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/raid_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.raid_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "immersive_pillagers:undead_pillager",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        },
+        {
+          "entity": "immersive_pillagers:undead_vindicator",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        },
+        {
+          "entity": "illagerinvasion:provoker",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        },
+        {
+          "entity": "illagerinvasion:marauder",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.3
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/raid_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.raid_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "minecraft:witch",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.35
+            }
+          ]
+        },
+        {
+          "entity": "illagerinvasion:alchemist",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.35
+            }
+          ]
+        },
+        {
+          "entity": "illagerinvasion:firecaller",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.35
+            }
+          ]
+        },
+        {
+          "entity": "raided:incinerator",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.35
+            }
+          ]
+        },
+        {
+          "entity": "skarrier_mobs:rager",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.35
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.5
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/raid_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.raid_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "raided:inquisitor",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "entity": "illagerinvasion:inquisitor",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "entity": "takesapillage:legioner",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "entity": "minecraft:ravager",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "entity": "skarrier_mobs:stone_golem",
+          "count": 1,
+          "desc": "name.kannodi.golem_guerra",
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_golem"
+            ],
+            "CustomNameVisible": true,
+            "CustomName": "{\"translate\":\"name.kannodi.golem_guerra\",\"color\":\"red\"}"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.max_health",
+              "operation": "ADDITION",
+              "value": 80
+            },
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "ADDITION",
+              "value": 9
+            },
+            {
+              "attribute": "generic.knockback_resistance",
+              "operation": "ADDITION",
+              "value": 0.8
+            },
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.7
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/raid_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.raid_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "illagerinvasion:sorcerer",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.6
+            }
+          ]
+        },
+        {
+          "entity": "illagerinvasion:archivist",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.6
+            }
+          ]
+        },
+        {
+          "entity": "illagerinvasion:necromancer",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.6
+            }
+          ]
+        },
+        {
+          "entity": "raided:necromancer",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.6
+            }
+          ]
+        },
+        {
+          "entity": "raided:electromancer",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.6
+            }
+          ]
+        },
+        {
+          "entity": "immersive_pillagers:undead_evoker",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.6
+            }
+          ]
+        },
+        {
+          "entity": "friendsandfoes:iceologer",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.6
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.9
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/raid_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.raid_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "friendsandfoes:illusioner",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.75
+            }
+          ]
+        },
+        {
+          "entity": "minecraft:illusioner",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.75
+            }
+          ]
+        },
+        {
+          "entity": "minecraft:evoker",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.75
+            }
+          ]
+        },
+        {
+          "entity": "irons_spellbooks:magehunter_vindicator",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.75
+            }
+          ]
+        },
+        {
+          "entity": "raidsenhanced:zapper",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.75
+            }
+          ]
+        },
+        {
+          "entity": "skarrier_mobs:sorcerer",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.75
+            }
+          ]
+        },
+        {
+          "entity": "skarrier_mobs:stone_golem",
+          "count": 2,
+          "desc": "name.kannodi.golem_guerra",
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_golem"
+            ],
+            "CustomNameVisible": true,
+            "CustomName": "{\"translate\":\"name.kannodi.golem_guerra\",\"color\":\"red\"}"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.max_health",
+              "operation": "ADDITION",
+              "value": 80
+            },
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "ADDITION",
+              "value": 9
+            },
+            {
+              "attribute": "generic.knockback_resistance",
+              "operation": "ADDITION",
+              "value": 0.8
+            },
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.75
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 1.1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/raid_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.raid_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "minecraft:ravager",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.9
+            }
+          ]
+        },
+        {
+          "entity": "illagerinvasion:basher",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.9
+            }
+          ]
+        },
+        {
+          "entity": "takesapillage:legioner",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.9
+            }
+          ]
+        },
+        {
+          "entity": "irons_spellbooks:archevoker",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.9
+            }
+          ]
+        },
+        {
+          "entity": "born_in_chaos_v1:missionary_raider",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.9
+            }
+          ]
+        },
+        {
+          "entity": "immersive_pillagers:undead_vindicator",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.9
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 1.4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/raid_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.raid_oleada"
+        }
+      ],
+      "max_wave_time": 12000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "raidsenhanced:golem_of_last_resort",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.1
+            }
+          ]
+        },
+        {
+          "entity": "skarrier_mobs:stone_golem",
+          "count": 3,
+          "desc": "name.kannodi.golem_guerra",
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_golem"
+            ],
+            "CustomNameVisible": true,
+            "CustomName": "{\"translate\":\"name.kannodi.golem_guerra\",\"color\":\"red\"}"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.max_health",
+              "operation": "ADDITION",
+              "value": 80
+            },
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "ADDITION",
+              "value": 9
+            },
+            {
+              "attribute": "generic.knockback_resistance",
+              "operation": "ADDITION",
+              "value": 0.8
+            },
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.1
+            }
+          ]
+        },
+        {
+          "entity": "illagerinvasion:inquisitor",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.1
+            }
+          ]
+        },
+        {
+          "entity": "minecraft:evoker",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.1
+            }
+          ]
+        },
+        {
+          "entity": "raidsenhanced:zapper",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.1
+            }
+          ]
+        },
+        {
+          "entity": "irons_spellbooks:magehunter_vindicator",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.1
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 1.7
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/raid_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.raid_oleada"
+        }
+      ],
+      "max_wave_time": 12000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "skarrier_mobs:carnager",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.3
+            }
+          ]
+        },
+        {
+          "entity": "illagerinvasion:invoker",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.3
+            }
+          ]
+        },
+        {
+          "entity": "born_in_chaos_v1:missionary_raider",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.3
+            }
+          ]
+        },
+        {
+          "entity": "skarrier_mobs:stone_golem",
+          "count": 3,
+          "desc": "name.kannodi.golem_guerra",
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_golem"
+            ],
+            "CustomNameVisible": true,
+            "CustomName": "{\"translate\":\"name.kannodi.golem_guerra\",\"color\":\"red\"}"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.max_health",
+              "operation": "ADDITION",
+              "value": 80
+            },
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "ADDITION",
+              "value": 9
+            },
+            {
+              "attribute": "generic.knockback_resistance",
+              "operation": "ADDITION",
+              "value": 0.8
+            },
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.3
+            }
+          ]
+        },
+        {
+          "entity": "minecraft:ravager",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.3
+            }
+          ]
+        },
+        {
+          "entity": "irons_spellbooks:archevoker",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.3
+            }
+          ]
+        },
+        {
+          "entity": "minecraft:evoker",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.3
+            }
+          ]
+        },
+        {
+          "entity": "friendsandfoes:illusioner",
+          "count": 1,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 1.3
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 2.0
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/raid_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.raid_oleada"
+        }
+      ],
+      "max_wave_time": 12000,
+      "setup_time": 300
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:loot_table",
+      "loot_table": "kannodi:gateways/raid_final",
+      "rolls": 1,
+      "desc": "rewards.kannodi.raid_final"
+    },
+    {
+      "type": "gateways:chanced",
+      "chance": 0.1,
+      "reward": {
+        "type": "gateways:loot_table",
+        "loot_table": "kannodi:gateways/legendaria",
+        "rolls": 1,
+        "desc": "rewards.kannodi.legendaria"
+      }
+    }
+  ],
+  "failures": [],
+  "rules": {
+    "leash_range": 80,
+    "allow_discarding": true,
+    "default_drop_chance": 0,
+    "spawn_range": 14
+  }
+}

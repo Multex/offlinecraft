@@ -206,7 +206,7 @@
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
-| Iron's Spells 'n Spellbooks | `3.16.4` | Ambos | ✅ | Deps: `GeckoLib`, `playerAnimator`, `Curios API`, `Iron's Lib` (Forge ≥47.4.0 ✅) Análisis y equipo en [magia-y-clases.md](magia-y-clases.md). Pyrium solo en la Citadel. |
+| Iron's Spells 'n Spellbooks | `3.16.4` | Ambos | ✅ | Deps: `GeckoLib`, `playerAnimator`, `Curios API`, `Iron's Lib` (Forge ≥47.4.0 ✅) Análisis y equipo en [magia-y-clases.md](magia-y-clases.md). Pyrium solo en la Citadel. Todos empiezan con el Libro de Hechizos de Hierro equipado y los libros puestos en Curios no se pierden al morir (KubeJS). |
 | Spell Engine | `1.10.10+1.20.1` | Ambos | ✅ | Deps: `Cloth Config`, `playerAnimator`, `Spell Power Attributes` (Curios opcional) |
 | Spell Power Attributes | `1.6.1+1.20.1` | Ambos | ✅ | Sin deps — base de daño/atributos mágicos de la serie RPG |
 | Runes | `1.3.2+1.20.1` | Ambos | ✅ | Sin deps — munición/crafteo de hechizos |
@@ -238,7 +238,7 @@
 | Nyf's Spiders | `3.0.2` | Ambos | ✅ | Arañas trepan paredes y techos (AWCAPI embebida) |
 | Enderman Overhaul | `1.0.4` | Ambos | ✅ | Deps: `Resourceful Config`, `GeckoLib`, `Resourceful Lib` |
 | From The Fog | `1.9.2` | Ambos | ✅ | Mod jar Forge-Fabric instalado (funciona con funciones de datapack, namespace `watching`) — ⚠️ desactivar eventos destructivos. |
-| Gateways to Eternity | `4.2.6` | Ambos | ✅ | Deps: `Placebo`, `Apothic Attributes` — portales de oleadas |
+| Gateways to Eternity | `4.2.6` | Ambos | ✅ | Deps: `Placebo`, `Apothic Attributes` — portales de oleadas. 24 portales propios (2 de ArPhEx, solo con el amuleto) en el datapack `kannodi-gateways` y aparición natural por KubeJS; ver [portales-gateways.md](portales-gateways.md) |
 | Majrusz's Progressive Difficulty | `1.9.10` | Ambos | ✅ | Dep: `Majrusz Library` — escalado por tiempo/progreso elegido **Sangrado desactivado (2026-12-10).** Su `deadlier_explosions` ya no deja fuego (`fire_chance` 0). |
 | Wither: Reincarnated | `1.0.5` | Ambos | ✅ | Overhaul completo del Wither — balancear con `Majrusz` y `Gateways` |
 | Soul Fire'd | `4.0.11` | Ambos | ✅ | Dep: `Cobweb 1.0.1` ✅ — obligatorio en ambos lados |

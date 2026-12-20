@@ -1,0 +1,247 @@
+{
+  "size": "medium",
+  "color": "#6B8E23",
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "arphex:centipede_stalker",
+          "count": 5,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          }
+        },
+        {
+          "entity": "arphex:spider_funnel",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/plaga_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.plaga_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        {
+          "entity": "arphex:ant_arsonist_soldier",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        },
+        {
+          "entity": "arphex:centipede_stalker",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/plaga_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.plaga_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "arphex:spider_goliath",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.15
+            }
+          ]
+        },
+        {
+          "entity": "arphex:spider_lunger",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.15
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.2
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/plaga_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.plaga_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "arphex:mantis_mutilator",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        },
+        {
+          "entity": "arphex:spider_goliath",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        },
+        {
+          "entity": "arphex:spider_recluse",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.2
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.3
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/plaga_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.plaga_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:loot_table",
+      "loot_table": "kannodi:gateways/plaga_final",
+      "rolls": 1,
+      "desc": "rewards.kannodi.plaga_final"
+    },
+    {
+      "type": "gateways:chanced",
+      "chance": 0.1,
+      "reward": {
+        "type": "gateways:loot_table",
+        "loot_table": "kannodi:gateways/legendaria",
+        "rolls": 1,
+        "desc": "rewards.kannodi.legendaria"
+      }
+    }
+  ],
+  "failures": [],
+  "rules": {
+    "leash_range": 80,
+    "allow_discarding": false,
+    "default_drop_chance": 0
+  }
+}

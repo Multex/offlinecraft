@@ -1,0 +1,525 @@
+{
+  "size": "large",
+  "color": "#4B0F0F",
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "arphex:centipede_stalker",
+          "count": 6,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          }
+        },
+        {
+          "entity": "arphex:spider_funnel",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/enjambre_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.enjambre_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        {
+          "entity": "arphex:ant_arsonist_soldier",
+          "count": 5,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        },
+        {
+          "entity": "arphex:spider_recluse",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.1
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.15
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/enjambre_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.enjambre_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "arphex:spider_goliath",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.15
+            }
+          ]
+        },
+        {
+          "entity": "arphex:spider_funnel",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.15
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.3
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/enjambre_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.enjambre_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "arphex:spider_lunger",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.25
+            }
+          ]
+        },
+        {
+          "entity": "arphex:spider_ambusher",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.25
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/enjambre_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.enjambre_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "arphex:mantis_mutilator",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.3
+            }
+          ]
+        },
+        {
+          "entity": "arphex:spider_entangler",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.3
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.5
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/enjambre_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.enjambre_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "arphex:spider_goliath",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.4
+            }
+          ]
+        },
+        {
+          "entity": "arphex:spider_snatcher",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.4
+            }
+          ]
+        },
+        {
+          "entity": "arphex:centipede_stalker",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.4
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.6
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/enjambre_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.enjambre_oleada"
+        }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "arphex:spider_ambusher",
+          "count": 4,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "entity": "arphex:mantis_mutilator",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "entity": "arphex:spider_lunger",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.5
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.75
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/enjambre_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.enjambre_oleada"
+        }
+      ],
+      "max_wave_time": 12000,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "arphex:centipede_evictor",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.6
+            }
+          ]
+        },
+        {
+          "entity": "arphex:spider_snatcher",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.6
+            }
+          ]
+        },
+        {
+          "entity": "arphex:mantis_mutilator",
+          "count": 2,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ],
+            "DeathLootTable": "minecraft:empty"
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.6
+            }
+          ]
+        },
+        {
+          "entity": "arphex:spider_goliath",
+          "count": 3,
+          "nbt": {
+            "Tags": [
+              "gate_agresivo",
+              "gate_arphex"
+            ]
+          },
+          "modifiers": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_TOTAL",
+              "value": 0.6
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTIPLY_TOTAL",
+          "value": 1.0
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "kannodi:gateways/enjambre_oleada",
+          "rolls": 1,
+          "desc": "rewards.kannodi.enjambre_oleada"
+        }
+      ],
+      "max_wave_time": 12000,
+      "setup_time": 300
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:loot_table",
+      "loot_table": "kannodi:gateways/enjambre_final",
+      "rolls": 1,
+      "desc": "rewards.kannodi.enjambre_final"
+    },
+    {
+      "type": "gateways:chanced",
+      "chance": 0.1,
+      "reward": {
+        "type": "gateways:loot_table",
+        "loot_table": "kannodi:gateways/legendaria",
+        "rolls": 1,
+        "desc": "rewards.kannodi.legendaria"
+      }
+    }
+  ],
+  "failures": [],
+  "rules": {
+    "leash_range": 80,
+    "allow_discarding": false,
+    "default_drop_chance": 0,
+    "spawn_range": 12
+  }
+}
