@@ -80,9 +80,9 @@ Todo está en [`moonlight-global-datapacks/kannodi-gateways/data/kannodi/`](../m
 
 Al cambiar algo hay que actualizar también su ficha.
 
-## Arma legendaria (1 %)
+## Arma legendaria
 
-Al completar **cualquiera de los 24 portales** hay un **1 %** de que salga además un arma legendaria. Se tira una sola vez por portal y, si toca, sale **una sola** arma para todo el grupo, elegida al azar entre 93 con la misma probabilidad.
+Al completar **cualquiera de los 24 portales** hay un **1 %** de que salga además un arma legendaria (**10 %** en la Gran Raid y el Gran Enjambre). Se tira una sola vez por portal y, si toca, sale **una sola** arma para todo el grupo, elegida al azar entre 93 con la misma probabilidad.
 
 - **Simply Swords (40, sus armas únicas):** Arcanethyst, Bloodwake, Bramblethorn, Brimstone Claymore, Caelestis, Chomp'olotl, Dawnquiver, Dormant Relic, Emberblade, Emberlash, Flamewind, Frostfall, Hearthflame, Hiveheart, Icewhisper, Livyatan, Longsword of the Plague, Mjolnir, Molten Edge, Ribboncleaver, Riftmane, Shadowsting, Slumbering Lichblade, Soul Pyre, Soulkeeper, Soulrender, Soulstealer, Star's Edge, Storm's Edge, Stormbringer, Stormscale, Tempest, The Watcher, Thunderbrand, Twisted Blade, Watching Warglaive, Waxweaver, Whisperwind, Wickpiercer, Wraithfang.
 - **Marium's Soulslike Weaponry (20):** Comet Spear, Dawnbreaker, Dragonslayer Swordspear, Draupnir Spear, Excalibur, Frostmourne, Galeforce, Genesis Fracture, Glaive of Hodir, Leviathan Axe, Lich Bane, Master Sword, Mjölnir, Moonlight Greatsword, Moonveil, Night's Edge, Nightfall, Pure Moonlight Greatsword, Soul Reaper, The Darkin Scythe.
@@ -90,7 +90,7 @@ Al completar **cualquiera de los 24 portales** hay un **1 %** de que salga adem�
 - **Too Many Bows (9 arcos sin receta):** Aether's Call, Arcane Bow, Astral Bound, Aurora's Grace, Dark Bow, Dragons Breath, Solar Flare, Spectral Whisper, Vitality Weaver.
 - **The Aether (4):** Flaming Sword, Holy Sword, Valkyrie Lance, Vampire Blade.
 
-Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fracture, Soul Reaper, Dark Bow); entran porque el 1 % es para todas juntas.
+Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fracture, Soul Reaper, Dark Bow); entran porque la probabilidad es para todas juntas.
 
 **Fuera:** Final Fractal de Cataclysm, que no tiene receta ni sale de ningún jefe o cofre.
 
@@ -115,7 +115,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`orcos_oleada.json`): 4–8 Orc Teeth; 7–12 Pepita de hierro
 - **Al terminar** (`orcos_final.json`): 8–16 Orc Teeth; 4–8 Lingote de hierro; 3–4 Orcz Stew; 59 %: 1–2 Orc Steel; 90 %: 1–4 Diamante; 6–12 Frasco con experiencia; 59 %: 1 Manzana dorada
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -151,7 +151,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`selva_oleada.json`): 8–16 Pepita de oro; 7–12 Semillas de cacao
 - **Al terminar** (`selva_final.json`): 8–16 Lingote de oro; 8–16 Pluma; 95 %: 2–5 Esmeralda; 90 %: 1–4 Diamante; 6–12 Frasco con experiencia; 59 %: 1 Manzana dorada
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -180,7 +180,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`aranas_oleada.json`): 7–12 Hilo; 3–4 Ojo de araña
 - **Al terminar** (`aranas_final.json`): 3–7 Dragger Silk; 3–4 Dangle Fang; 4–8 Telaraña; 65 %: 2–5 Esmeralda; 90 %: 1–4 Diamante; 6–12 Frasco con experiencia; 59 %: 1 Manzana dorada
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -212,7 +212,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`cripta_oleada.json`): 4–10 Hueso; 8–16 Flecha
 - **Al terminar** (`cripta_final.json`): 7–12 Lingote de hierro; 3–4 Soul Bead; 90 %: 1–4 Diamante; 6–12 Frasco con experiencia; 59 %: 1 Manzana dorada
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -244,7 +244,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`aether_oleada.json`): 4–10 Ambrosium Shard
 - **Al terminar** (`aether_final.json`): 8–16 Ambrosium Shard; 4–10 Blue Aercloud; 95 %: 2–5 Zanite Gemstone; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -275,7 +275,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 - **En cada oleada** (`piedra_oleada.json`): 1–3 Bowlder Dust; 4–8 Hierro en bruto
 - **Al terminar** (`piedra_final.json`): 4–10 Wrought Scale; 8–16 Hierro en bruto; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 95 %: un Stone Golem para domesticar
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -306,7 +306,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`illagers_oleada.json`): 4–8 Esmeralda; 3–7 Lingote de hierro
 - **Al terminar** (`illagers_final.json`): 12–20 Esmeralda; 3–4 Platinum Chunk; 95 %: 1–2 Unusual Dust; 33 %: 1–2 Illusionary Dust; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -341,7 +341,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`draugr_oleada.json`): 3–7 Black Steel Nugget; 3–7 Lingote de hierro
 - **Al terminar** (`draugr_final.json`): 7–12 Black Steel Nugget; 7–12 Lingote de oro; 91 %: 2–5 Ancient Metal Nugget; 59 %: 1 Black Steel Ingot; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -371,7 +371,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`invierno_oleada.json`): 3–4 Frost Crystal; 4–8 Hielo compacto
 - **Al terminar** (`invierno_final.json`): 4–8 Frost Crystal; 3–4 Freezing Essence; 4–10 Hielo azul; 59 %: 1 Permafrost Shard; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -403,7 +403,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`calabazas_oleada.json`): 3–7 Calabaza; 3–4 Mint Candy
 - **Al terminar** (`calabazas_final.json`): 4–8 Holiday Candy; 3–7 Caramel Pepper; 4–8 Tarta de calabaza; 78 %: 2–5 Esmeralda; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -434,7 +434,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`nether_profundo_oleada.json`): 7–12 Cuarzo del Nether; 3–4 Soul Blaze Powder
 - **Al terminar** (`nether_profundo_final.json`): 3–7 Soul Blaze Rod; 7–12 Lingote de oro; 4–8 Crema de magma; 65 %: 1 Lágrima de ghast; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -463,7 +463,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`nether_oleada.json`): 8–16 Cuarzo del Nether; 3–7 Lingote de oro
 - **Al terminar** (`nether_final.json`): 8–16 Lingote de oro; 4–8 Vara de blaze; 8–16 Polvo de piedra luminosa; 59 %: 2–5 Netherite Scrap Nugget; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -494,7 +494,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`caos_oleada.json`): 3–4 Piece of Dark Metal; 3–4 Monster Skin
 - **Al terminar** (`caos_final.json`): 4–8 Piece of Dark Metal; 3–4 Seed of Chaos; 65 %: 1–2 Ethereal Spirit; 45 %: 1–2 Pile of Dark Metal; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -528,7 +528,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`almas_oleada.json`): 7–12 Cuarzo del Nether; 4–10 Arena de almas
 - **Al terminar** (`almas_final.json`): 4–8 Wraithing Flesh; 7–12 Lingote de oro; 78 %: 2–3 Lágrima de ghast; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -559,7 +559,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`malditos_oleada.json`): 4–8 Lingote de hierro; 3–7 Pólvora
 - **Al terminar** (`malditos_final.json`): 12–20 Lingote de hierro; 4–8 Cloth; 8–16 Hueso; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -590,7 +590,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`marea_oleada.json`): 4–8 Fragmento de prismarina; 3–7 Cristales de prismarina
 - **Al terminar** (`marea_final.json`): 3–7 Lacrima; 8–16 Fragmento de prismarina; 7–12 Lingote de oro; 33 %: 1 Caparazón de nautilo; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -629,7 +629,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 - **Oleada 4** (`perlas_4.json`): 13–16 al azar: Perla de ender 12 %, Bubble Pearl 12 %, Icy Pearl 12 %, Crimson Pearl 14 %, Warped Pearl 14 %, Summoner Pearl 14 %, Corrupted Pearl 7 %, Soul Pearl 7 %, Ancient Pearl 7 %
 - **Oleada 5** (`perlas_5.json`): 18–21 al azar: Perla de ender 10 %, Bubble Pearl 10 %, Icy Pearl 10 %, Crimson Pearl 13 %, Warped Pearl 13 %, Summoner Pearl 13 %, Corrupted Pearl 10 %, Soul Pearl 10 %, Ancient Pearl 10 %
 - **Al terminar** (`endermans_final.json`): 65 %: 1–3 Enderman Tooth; 6–9 Diamante; 14–28 Frasco con experiencia; 90 %: 3–4 Manzana dorada; 59 %: 1–2 Fragmentos de netherita; 23 %: 1 Tótem de inmortalidad
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -675,7 +675,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`magos_oleada.json`): 3–7 Arcane Essence; 7–12 Lapislázuli
 - **Al terminar** (`magos_final.json`): 8–16 Arcane Essence; 3–7 Common Ink; 78 %: 1 Uncommon Ink; 45 %: 1 Blank Runestone; 6–9 Diamante; 14–28 Frasco con experiencia; 90 %: 3–4 Manzana dorada; 59 %: 1–2 Fragmentos de netherita; 23 %: 1 Tótem de inmortalidad
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -710,7 +710,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`sculk_oleada.json`): 3–7 Soul Dust; 3–4 Sculk Bone
 - **Al terminar** (`sculk_final.json`): 7–10 Soul Dust; 3–7 Resonarium; 12–23 Fragmento de amatista; 65 %: 1–2 Fragmento resonante; 6–9 Diamante; 14–28 Frasco con experiencia; 90 %: 3–4 Manzana dorada; 59 %: 1–2 Fragmentos de netherita; 23 %: 1 Tótem de inmortalidad
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -743,7 +743,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`end_oleada.json`): 3–7 Perla de ender; 3–4 Spectral Scrap
 - **Al terminar** (`end_final.json`): 7–12 Perla de ender; 12–23 Fruta chorus; 4–8 Shiny Crystal; 45 %: 1 Caparazón de shulker; 6–9 Diamante; 14–28 Frasco con experiencia; 90 %: 3–4 Manzana dorada; 59 %: 1–2 Fragmentos de netherita; 23 %: 1 Tótem de inmortalidad
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -774,7 +774,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`bestias_oleada.json`): 4–8 Cuero; 4–10 Hueso
 - **Al terminar** (`bestias_final.json`): 3–4 Venom Sack; 8–16 Lingote de hierro; 7–12 Lingote de oro; 45 %: 1 Magmadermis; 6–9 Diamante; 14–28 Frasco con experiencia; 90 %: 3–4 Manzana dorada; 59 %: 1–2 Fragmentos de netherita; 23 %: 1 Tótem de inmortalidad
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -806,7 +806,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 
 - **En cada oleada** (`plaga_oleada.json`): 2–4 Chitin; 1–3 Necrotic Fang
 - **Al terminar** (`plaga_final.json`): 1–2 Tótem de inmortalidad; 4–6 Manzana dorada; 2–3 al azar: Abyssal Crystal Shard 33 %, Fire Opal Shard 33 %, Void Geode Shard 33 %; 2–4 Scorch Charge; 50 %: 1 Mantle Of Vitality; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -844,8 +844,8 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`raid_oleada.json`): 5–10 Esmeralda; 3 Manzana dorada
-- **Al terminar** (`raid_final.json`): 26–33 Tótem de inmortalidad; 29–38 Manzana dorada; 5–10 Bloque de esmeralda; 4–8 Platinum Chunk; 33 %: 1 Manzana dorada encantada
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar** (`raid_final.json`): 26–33 Tótem de inmortalidad; 29–38 Manzana dorada; 5–10 Bloque de esmeralda; 4–8 Platinum Chunk; 10–13 Manzana dorada encantada
+- **Al terminar:** 10 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -890,7 +890,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Carnager | 300 | 15 | 2× en la 10 | nada |
 | Invoker | 250 | 8 | 2× en la 10 | 4 Esmeralda, 1 Primal Essence |
 
-**Total esperado del portal entero** (premios + mobs, media): 108,1 Esmeralda, 63,5 Manzana dorada, 29,5 Tótem de inmortalidad, 25 Pepita de hierro, 15,5 Piece of Dark Metal, 12 Flecha, 11 Hueso, 8 Platinum Chunk, 7,5 Bloque de esmeralda, 7 Ravager Horn, 6 Lingote de hierro, 5 Ethereal Spirit, 4 Carga ígnea, 4 Cuero, 4 Zapper Staff, 3 Libro, 2,5 Frasco de cristal, 2,5 Pólvora, 2 Papel, 2 Totem of Illusion, 2 Primal Essence, 1 Palo, 1 Totem of Freezing, 1 Hielo azul, 1 Handcannon, 0,8 Unusual Dust, 0,6 Charm of Strength, 0,6 Charm of Resistance, 0,6 Charm of Stealth, 0,6 Charm of Endurance, 0,5 Polvo de piedra luminosa, 0,5 Azúcar, 0,5 Polvo de redstone, 0,5 Ojo de araña, 0,4 Charm of Fury, 0,3 Manzana dorada encantada, 0,3 Orb of the Summoner, 0,2 Rusty Key, 0,2 Pile of Dark Metal, 0,1 Missionary Hat.
+**Total esperado del portal entero** (premios + mobs, media): 108,1 Esmeralda, 63,5 Manzana dorada, 29,5 Tótem de inmortalidad, 25 Pepita de hierro, 15,5 Piece of Dark Metal, 12 Flecha, 11,5 Manzana dorada encantada, 11 Hueso, 8 Platinum Chunk, 7,5 Bloque de esmeralda, 7 Ravager Horn, 6 Lingote de hierro, 5 Ethereal Spirit, 4 Carga ígnea, 4 Cuero, 4 Zapper Staff, 3 Libro, 2,5 Frasco de cristal, 2,5 Pólvora, 2 Papel, 2 Totem of Illusion, 2 Primal Essence, 1 Palo, 1 Totem of Freezing, 1 Hielo azul, 1 Handcannon, 0,8 Unusual Dust, 0,6 Charm of Strength, 0,6 Charm of Resistance, 0,6 Charm of Stealth, 0,6 Charm of Endurance, 0,5 Polvo de piedra luminosa, 0,5 Azúcar, 0,5 Polvo de redstone, 0,5 Ojo de araña, 0,4 Charm of Fury, 0,3 Orb of the Summoner, 0,2 Rusty Key, 0,2 Pile of Dark Metal, 0,1 Missionary Hat.
 
 - Es la excepción a las reglas: lleva minijefes y da premios muy fuertes. Pensada para un grupo con el mejor equipo.
 - Evoker y Archevoker no sueltan su botín propio: así los tótems quedan siempre en 26–33.
@@ -918,8 +918,8 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`enjambre_oleada.json`): 3 Manzana dorada; 3–6 Chitin
-- **Al terminar** (`enjambre_final.json`): 18–24 Tótem de inmortalidad; 16–24 Manzana dorada; 4–6 Abyssal Crystal Shard; 4–6 Fire Opal Shard; 4–6 Void Geode Shard; 1–2 Mantle Of Vitality; 1–2 Giant Spinneret; 6–10 Scorch Charge; 25 %: 1 Heavy Chitin; 20 %: 1 Tectonic Tunneler; 10–14 Diamante; 20–35 Frasco con experiencia; 2–3 Fragmentos de netherita; 33 %: 1 Manzana dorada encantada
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria-1-)
+- **Al terminar** (`enjambre_final.json`): 18–24 Tótem de inmortalidad; 16–24 Manzana dorada; 4–6 Abyssal Crystal Shard; 4–6 Fire Opal Shard; 4–6 Void Geode Shard; 1–2 Mantle Of Vitality; 1–2 Giant Spinneret; 6–10 Scorch Charge; 25 %: 1 Heavy Chitin; 20 %: 1 Tectonic Tunneler; 10–14 Diamante; 20–35 Frasco con experiencia; 2–3 Fragmentos de netherita; 10–13 Manzana dorada encantada
+- **Al terminar:** 10 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -937,7 +937,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Spider Snatcher | 200 | 14 | 2× en la 6, 2× en la 8 | nada (quitado) |
 | Centipede Evictor | 350 | 15 | 2× en la 8 | nada (quitado) |
 
-**Total esperado del portal entero** (premios + mobs, media): 44 Manzana dorada, 36 Chitin, 27,5 Frasco con experiencia, 21 Tótem de inmortalidad, 18 Necrotic Fang, 12 Diamante, 11 Mangled Spider Flesh, 10,5 Telaraña, 8 Scorch Charge, 7 Spider Supplement, 5 Abyssal Crystal Shard, 5 Fire Opal Shard, 5 Void Geode Shard, 3 Hilo, 2,5 Fragmentos de netherita, 1,5 Mantle Of Vitality, 1,5 Giant Spinneret, 0,3 Manzana dorada encantada, 0,2 Heavy Chitin, 0,2 Tectonic Tunneler.
+**Total esperado del portal entero** (premios + mobs, media): 44 Manzana dorada, 36 Chitin, 27,5 Frasco con experiencia, 21 Tótem de inmortalidad, 18 Necrotic Fang, 12 Diamante, 11,5 Manzana dorada encantada, 11 Mangled Spider Flesh, 10,5 Telaraña, 8 Scorch Charge, 7 Spider Supplement, 5 Abyssal Crystal Shard, 5 Fire Opal Shard, 5 Void Geode Shard, 3 Hilo, 2,5 Fragmentos de netherita, 1,5 Mantle Of Vitality, 1,5 Giant Spinneret, 0,2 Heavy Chitin, 0,2 Tectonic Tunneler.
 
 ## Mobs descartados
 
