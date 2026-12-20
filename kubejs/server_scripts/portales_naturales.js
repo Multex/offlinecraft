@@ -149,7 +149,7 @@ function portalesColocar(server, mundo, datos, jugadores) {
     datos.putBoolean('colocado', true)
     server.tell(Text.lightPurple('Ha aparecido un portal: ').append(Text.translate('kannodi.' + portal.id).gold())
         .append(Text.lightPurple(' (dificultad ' + portal.nivel + ')')))
-    server.tell(Text.yellow('Premios: ' + portal.premios))
+    server.tell(Text.yellow('Premios: ' + portal.premios + '. Además, 5 pergaminos de magia'))
     server.tell(Text.aqua('Coordenadas: X ' + sitio.x + ', Y ' + sitio.y + ', Z ' + sitio.z))
     if (portal.amuleto) server.tell(Text.red('Es de ArPhEx (arañas e insectos): solo lo abre quien lleve el amuleto ARPHEX.'))
 }
