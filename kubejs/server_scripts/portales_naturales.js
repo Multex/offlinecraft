@@ -43,7 +43,7 @@ const PORTALES_LISTA = [
     { id: 'end', nivel: '9/10', premios: 'perlas, 6-9 diamantes y quizá concha de shulker o netherite' },
     { id: 'bestias', nivel: '9/10', premios: 'Venom Sack, 6-9 diamantes y quizá Magmadermis o netherite' },
     { id: 'raid', nivel: '10/10', premios: '26-33 tótems, 10-13 manzanas de Notch, 59-68 doradas y esmeraldas. Son 119 enemigos: ve en grupo' },
-    { id: 'plaga', nivel: '8/10', amuleto: true, premios: '1-2 tótems, 4-6 manzanas doradas, fragmentos de ArPhEx y 4-6 diamantes' },
+    { id: 'plaga', nivel: '8/10', amuleto: true, premios: '1-2 tótems, 10-13 manzanas de Notch, 4-6 doradas, fragmentos de ArPhEx y 4-6 diamantes' },
     { id: 'enjambre', nivel: '10/10', amuleto: true, premios: '18-24 tótems, 10-13 manzanas de Notch, 40-48 doradas y el loot avanzado de ArPhEx. Son 68 bichos: ve en grupo' }
 ]
 

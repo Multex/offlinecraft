@@ -82,7 +82,7 @@ Al cambiar algo hay que actualizar también su ficha.
 
 ## Arma legendaria
 
-Al completar **cualquiera de los 24 portales** hay un **1 %** de que salga además un arma legendaria (**10 %** en la Gran Raid y el Gran Enjambre). Se tira una sola vez por portal y, si toca, sale **una sola** arma para todo el grupo, elegida al azar entre 93 con la misma probabilidad.
+Al completar **cualquiera de los 24 portales** hay un **1 %** de que salga además un arma legendaria (**10 %** en la Gran Raid, el Gran Enjambre y la Plaga de Artrópodos). Se tira una sola vez por portal y, si toca, sale **una sola** arma para todo el grupo, elegida al azar entre 93 con la misma probabilidad.
 
 - **Simply Swords (40, sus armas únicas):** Arcanethyst, Bloodwake, Bramblethorn, Brimstone Claymore, Caelestis, Chomp'olotl, Dawnquiver, Dormant Relic, Emberblade, Emberlash, Flamewind, Frostfall, Hearthflame, Hiveheart, Icewhisper, Livyatan, Longsword of the Plague, Mjolnir, Molten Edge, Ribboncleaver, Riftmane, Shadowsting, Slumbering Lichblade, Soul Pyre, Soulkeeper, Soulrender, Soulstealer, Star's Edge, Storm's Edge, Stormbringer, Stormscale, Tempest, The Watcher, Thunderbrand, Twisted Blade, Watching Warglaive, Waxweaver, Whisperwind, Wickpiercer, Wraithfang.
 - **Marium's Soulslike Weaponry (20):** Comet Spear, Dawnbreaker, Dragonslayer Swordspear, Draupnir Spear, Excalibur, Frostmourne, Galeforce, Genesis Fracture, Glaive of Hodir, Leviathan Axe, Lich Bane, Master Sword, Mjölnir, Moonlight Greatsword, Moonveil, Night's Edge, Nightfall, Pure Moonlight Greatsword, Soul Reaper, The Darkin Scythe.
@@ -805,8 +805,8 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`plaga_oleada.json`): 2–4 Chitin; 1–3 Necrotic Fang
-- **Al terminar** (`plaga_final.json`): 1–2 Tótem de inmortalidad; 4–6 Manzana dorada; 2–3 al azar: Abyssal Crystal Shard 33 %, Fire Opal Shard 33 %, Void Geode Shard 33 %; 2–4 Scorch Charge; 50 %: 1 Mantle Of Vitality; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
-- **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
+- **Al terminar** (`plaga_final.json`): 1–2 Tótem de inmortalidad; 4–6 Manzana dorada; 2–3 al azar: Abyssal Crystal Shard 33 %, Fire Opal Shard 33 %, Void Geode Shard 33 %; 2–4 Scorch Charge; 50 %: 1 Mantle Of Vitality; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita; 10–13 Manzana dorada encantada
+- **Al terminar:** 10 %: un [arma legendaria](#arma-legendaria)
 
 **Mobs y lo que suelta cada uno**
 
@@ -820,7 +820,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Mantis Mutilator | 120 | 15 | 2× en la 4 | nada (quitado) |
 | Spider Recluse | 50 | 6 | 2× en la 4 | 1 Hilo |
 
-**Total esperado del portal entero** (premios + mobs, media): 19 Necrotic Fang, 14 Frasco con experiencia, 12 Chitin, 5 Manzana dorada, 5 Diamante, 4 Mangled Spider Flesh, 3 Scorch Charge, 2 Spider Supplement, 2 Hilo, 1,5 Tótem de inmortalidad, 0,8 Abyssal Crystal Shard, 0,8 Fire Opal Shard, 0,8 Void Geode Shard, 0,5 Mantle Of Vitality, 0,3 Fragmentos de netherita.
+**Total esperado del portal entero** (premios + mobs, media): 19 Necrotic Fang, 14 Frasco con experiencia, 12 Chitin, 11,5 Manzana dorada encantada, 5 Manzana dorada, 5 Diamante, 4 Mangled Spider Flesh, 3 Scorch Charge, 2 Spider Supplement, 2 Hilo, 1,5 Tótem de inmortalidad, 0,8 Abyssal Crystal Shard, 0,8 Fire Opal Shard, 0,8 Void Geode Shard, 0,5 Mantle Of Vitality, 0,3 Fragmentos de netherita.
 
 ### Gran Raid Illager (`raid`)
 

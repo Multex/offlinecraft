@@ -1489,15 +1489,15 @@ hash = "b5ae0f1685b3136c29758855f06e1eb4fa9878ef78d25b7adcbcd88391074c86"
 
 [[files]]
 file = "kubejs/assets/kannodi/lang/en_us.json"
-hash = "530c33091f86acf7b3c945550bad6edcb0cca8214393d169d72d7a435e73ebdf"
+hash = "36b0a4ce7fa479f4e02f5eb6ac9b53917366f9787d4fef4029303ce4b73bb2b2"
 
 [[files]]
 file = "kubejs/assets/kannodi/lang/es_es.json"
-hash = "803721ed1fc1343eeb03d91feffbd3d1ba925d90b36467349d1f20b45800a0f8"
+hash = "1d4c21b7cde02f537042950736081a016f6e29072a9d06ea7d1c37e5c3ec0967"
 
 [[files]]
 file = "kubejs/assets/kannodi/lang/es_mx.json"
-hash = "803721ed1fc1343eeb03d91feffbd3d1ba925d90b36467349d1f20b45800a0f8"
+hash = "1d4c21b7cde02f537042950736081a016f6e29072a9d06ea7d1c37e5c3ec0967"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
@@ -1569,7 +1569,7 @@ hash = "078658d76925872e740466f2e1573021f7abef2cf342bb3c6d1614550cabb2f3"
 
 [[files]]
 file = "kubejs/server_scripts/portales_naturales.js"
-hash = "d7933ff8e78083328567fc36793114116e4f3223f12371eb5d4894534447cba3"
+hash = "c07bece248c7060f90c5799329b3ad190fbdd8e635e0391c1031cb9885d0bf7b"
 
 [[files]]
 file = "kubejs/server_scripts/quitar_dashing_leggings.js"
@@ -3224,7 +3224,7 @@ hash = "f460678f671af0cb6937192b6c75d3d41c310b6b5926a888e5c5f44328adc56f"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/gateways/plaga.json"
-hash = "3004a53c4ccb40017840bff6f6d21f8a6c84a1a552d211e303ac596a32b7278b"
+hash = "1867c349cc3f2660c524adad38df5edce230fd60d76993737cb93678510c1d4a"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/gateways/raid.json"
@@ -3420,7 +3420,7 @@ hash = "7841ce3a6d93db728c7cfb9fb358f88c09c43d9a748ae719d596ad6d6e233fa4"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/plaga_final.json"
-hash = "5cd1e054c101f2afa4129be220c35490be8661dabee187056e98f3d6da86dc0a"
+hash = "ff21ee19a6ae883c8ecfa41fda97cae03303c6c40d248069e05d3922dd20e1c2"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/plaga_oleada.json"
