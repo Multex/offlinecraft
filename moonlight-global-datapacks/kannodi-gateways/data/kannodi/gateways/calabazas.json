@@ -255,6 +255,12 @@
       "desc": "rewards.kannodi.calabazas_final"
     },
     {
+      "type": "gateways:loot_table",
+      "loot_table": "kannodi:gateways/pergaminos",
+      "rolls": 1,
+      "desc": "rewards.kannodi.pergaminos"
+    },
+    {
       "type": "gateways:chanced",
       "chance": 0.01,
       "reward": {

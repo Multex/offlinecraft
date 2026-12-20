@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:empty",
+  "pools": [
+    {
+      "rolls": 5,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "weight": 40,
+          "name": "kannodi:gateways/pergamino_comun"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 28,
+          "name": "kannodi:gateways/pergamino_poco_comun"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 18,
+          "name": "kannodi:gateways/pergamino_raro"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 10,
+          "name": "kannodi:gateways/pergamino_epico"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 4,
+          "name": "kannodi:gateways/pergamino_legendario"
+        }
+      ]
+    }
+  ]
+}

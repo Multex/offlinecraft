@@ -505,6 +505,12 @@
       "desc": "rewards.kannodi.enjambre_final"
     },
     {
+      "type": "gateways:loot_table",
+      "loot_table": "kannodi:gateways/pergaminos",
+      "rolls": 1,
+      "desc": "rewards.kannodi.pergaminos"
+    },
+    {
       "type": "gateways:chanced",
       "chance": 0.1,
       "reward": {

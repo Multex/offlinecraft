@@ -1,0 +1,124 @@
+{
+  "type": "minecraft:empty",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 9,
+          "name": "irons_spellbooks:scroll",
+          "functions": [
+            {
+              "function": "irons_spellbooks:randomize_spell",
+              "quality": {
+                "min": 0.0,
+                "max": 0.1125
+              },
+              "spell_filter": {
+                "force": true,
+                "spells": [
+                  "irons_spellbooks:cloud_of_regeneration",
+                  "irons_spellbooks:divine_smite",
+                  "irons_spellbooks:flaming_strike",
+                  "irons_spellbooks:gluttony",
+                  "irons_spellbooks:ray_of_frost",
+                  "irons_spellbooks:shadow_slash",
+                  "irons_spellbooks:summon_horse",
+                  "irons_spellbooks:throw",
+                  "irons_spellbooks:wall_of_fire"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "irons_spellbooks:scroll",
+          "functions": [
+            {
+              "function": "irons_spellbooks:randomize_spell",
+              "quality": {
+                "min": 0.0,
+                "max": 0.09
+              },
+              "spell_filter": {
+                "force": true,
+                "spells": [
+                  "irons_spellbooks:heat_surge"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "irons_spellbooks:scroll",
+          "functions": [
+            {
+              "function": "irons_spellbooks:randomize_spell",
+              "quality": {
+                "min": 0.0,
+                "max": 0.2071
+              },
+              "spell_filter": {
+                "force": true,
+                "spells": [
+                  "irons_spellbooks:acid_orb",
+                  "irons_spellbooks:fang_ward",
+                  "irons_spellbooks:frostwave",
+                  "irons_spellbooks:oakskin",
+                  "irons_spellbooks:shockwave"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 23,
+          "name": "irons_spellbooks:scroll",
+          "functions": [
+            {
+              "function": "irons_spellbooks:randomize_spell",
+              "quality": {
+                "min": 0.0,
+                "max": 0.2722
+              },
+              "spell_filter": {
+                "force": true,
+                "spells": [
+                  "irons_spellbooks:ball_lightning",
+                  "irons_spellbooks:blaze_storm",
+                  "irons_spellbooks:blessing_of_life",
+                  "irons_spellbooks:burning_dash",
+                  "irons_spellbooks:cone_of_cold",
+                  "irons_spellbooks:dragon_breath",
+                  "irons_spellbooks:electrocute",
+                  "irons_spellbooks:fang_strike",
+                  "irons_spellbooks:fire_breath",
+                  "irons_spellbooks:firebolt",
+                  "irons_spellbooks:firecracker",
+                  "irons_spellbooks:fortify",
+                  "irons_spellbooks:guiding_bolt",
+                  "irons_spellbooks:healing_circle",
+                  "irons_spellbooks:ice_spikes",
+                  "irons_spellbooks:icicle",
+                  "irons_spellbooks:magic_missile",
+                  "irons_spellbooks:poison_arrow",
+                  "irons_spellbooks:poison_breath",
+                  "irons_spellbooks:ray_of_siphoning",
+                  "irons_spellbooks:shield",
+                  "irons_spellbooks:volt_strike",
+                  "irons_spellbooks:wisp"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
