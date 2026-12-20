@@ -14,6 +14,7 @@
 // portales ya piden el amuleto para salir y abrirse (server_scripts/portales_naturales.js).
 // Solo filtra mobs (no proyectiles ni efectos de armas de ArPhEx).
 //
+// Se empieza SIN amuleto: hay que craftearlo y ponérselo.
 // Para siempre: sale del crafteo con Maldición de ligamiento (Curios no deja
 // sacarlo del slot) y, una vez puesto en el collar, nunca se pierde al morir
 // (DropRule ALWAYS_KEEP de Curios). Si se equipa uno sin la maldición (crafteado
@@ -22,6 +23,9 @@
 
 const ARPHEX_AMULETO_ID = 'kubejs:amuleto_artropodos'
 const ARPHEX_RADIO = 128
+
+// KubeJS convierte level, dimension y overworld en propiedades: escribir level() o
+// dimension() da error y cierra el juego. Por eso se usan getLevel() y getDimension().
 
 StartupEvents.registry('item', event => {
     event.create('amuleto_artropodos')
@@ -40,6 +44,7 @@ const ArphexMob = Java.loadClass('net.minecraft.world.entity.Mob')
 const ArphexResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 
 const ArphexDropRule = Java.loadClass('top.theillusivec4.curios.api.type.capability.ICurio$DropRule')
+const ArphexEventResult = Java.loadClass('net.minecraftforge.eventbus.api.Event$Result')
 const ArphexEnchantments = Java.loadClass('net.minecraft.world.item.enchantment.Enchantments')
 const ArphexEnchantmentHelper = Java.loadClass('net.minecraft.world.item.enchantment.EnchantmentHelper')
 
@@ -67,9 +72,9 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.EntityJoinLevelEvent', even
     if (level.isClientSide() || event.loadedFromDisk()) return
     const entity = event.getEntity()
     if (!(entity instanceof ArphexMob)) return
-    const id = String(ArphexForgeRegistries.ENTITY_TYPES.getKey(entity.getType()))
+    const id = String(entity.getEncodeId())
     if (!id.startsWith('arphex:') || entity.getTags().contains('gate_arphex')) return
-    if (String(level.dimension().location()).startsWith('arphex:')) return
+    if (String(level.getDimension()).startsWith('arphex:')) return
     const player = level.getNearestPlayer(entity.getX(), entity.getY(), entity.getZ(), ARPHEX_RADIO, ArphexEntitySelector.NO_SPECTATORS)
     if (player == null || !arphexLlevaAmuleto(player)) {
         event.setCanceled(true)
@@ -81,19 +86,28 @@ ForgeEvents.onEvent('top.theillusivec4.curios.api.event.DropRulesEvent', event =
     event.addOverride(stack => stack.getItem() == arphexItem(), ArphexDropRule.ALWAYS_KEEP)
 })
 
+// Una vez puesto no se puede sacar del slot, tenga o no la maldición (en creativo sí).
+ForgeEvents.onEvent('top.theillusivec4.curios.api.event.CurioUnequipEvent', event => {
+    if (event.getStack().getItem() != arphexItem()) return
+    const entity = event.getEntity()
+    if (entity.isPlayer() && entity.isCreative()) return
+    event.setResult(ArphexEventResult.DENY)
+})
+
 // Al equiparlo: si no tiene Maldición de ligamiento, se la pone (ya no se puede sacar).
 ForgeEvents.onEvent('top.theillusivec4.curios.api.event.CurioChangeEvent', event => {
     const entity = event.getEntity()
-    if (entity.level().isClientSide() || event.getTo().getItem() != arphexItem()) return
+    if (entity.getLevel().isClientSide() || event.getTo().getItem() != arphexItem()) return
     try { // dentro de try: let, no const (Rhino falla con "redeclaration of var")
         let handler = ArphexCuriosApi.getCuriosInventory(entity).resolve()
         if (!handler.isPresent()) return
-        handler.get().findCurios(arphexItem()).forEach(result => {
-            let stack = result.stack()
-            if (!ArphexEnchantmentHelper.hasBindingCurse(stack)) {
-                stack.enchant(ArphexEnchantments.BINDING_CURSE, 1)
-            }
-        })
+        let slot = handler.get().getStacksHandler(event.getIdentifier())
+        if (!slot.isPresent()) return
+        let stack = slot.get().getStacks().getStackInSlot(event.getSlotIndex())
+        if (stack.getItem() == arphexItem() && !ArphexEnchantmentHelper.hasBindingCurse(stack)) {
+            // en KubeJS, enchant() no cambia el objeto: devuelve una copia encantada
+            slot.get().getStacks().setStackInSlot(event.getSlotIndex(), stack.enchant(ArphexEnchantments.BINDING_CURSE, 1))
+        }
     } catch (e) {
         console.warn('[amuleto_artropodos] no se pudo maldecir el amuleto: ' + e)
     }

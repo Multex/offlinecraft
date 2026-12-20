@@ -20,7 +20,7 @@ let gateAgresivoMobs = []
 let gateAgresivoTicks = 0
 
 function gateAgresivoAtacar(mob) {
-    let player = mob.level().getNearestPlayer(mob.getX(), mob.getY(), mob.getZ(), GATE_AGRESIVO_RADIO, GateAgresivoSelector.NO_CREATIVE_OR_SPECTATOR)
+    let player = mob.getLevel().getNearestPlayer(mob.getX(), mob.getY(), mob.getZ(), GATE_AGRESIVO_RADIO, GateAgresivoSelector.NO_CREATIVE_OR_SPECTATOR)
     if (player == null) return
     // A los Endermans se les repite siempre: así no llegan a calmarse de día.
     if (mob instanceof GateAgresivoEnderMan || mob.getTarget() != player) mob.setTarget(player)

@@ -1569,7 +1569,7 @@ hash = "078658d76925872e740466f2e1573021f7abef2cf342bb3c6d1614550cabb2f3"
 
 [[files]]
 file = "kubejs/server_scripts/portales_naturales.js"
-hash = "c07bece248c7060f90c5799329b3ad190fbdd8e635e0391c1031cb9885d0bf7b"
+hash = "0e70307a25aacd27471a2ef7af1157c93e6c235c19e86abf58618e60d1f905b3"
 
 [[files]]
 file = "kubejs/server_scripts/quitar_dashing_leggings.js"
@@ -1577,11 +1577,11 @@ hash = "8e030a3424486c5cba1dfdb60207e28c5815c7857ec131cd2798b448552d77db"
 
 [[files]]
 file = "kubejs/startup_scripts/amuleto_artropodos.js"
-hash = "6d455dd466e697c3b4005dfd54e559058880b5ae2763d1dc833da69107ac386e"
+hash = "c28a5464f73d2b7d8907e5e6505ddbd9d86805c611a3b95c06bef52b34721ae8"
 
 [[files]]
 file = "kubejs/startup_scripts/gateways_agresivos.js"
-hash = "f1b09ff81aa98ddf0e1460643c2cb4b0ffac034853231faf5c66d12399b96cf3"
+hash = "beeaf1224629af70893621e3d5af0b5ea4330ac4304b42544ed8a2ec13053971"
 
 [[files]]
 file = "kubejs/startup_scripts/gliders_fire_resistant.js"
@@ -3340,7 +3340,7 @@ hash = "6d7b3f71ba18eea7195ee01b9a3a95574a906082dedf1b3c8b89d3ea90d525ac"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/legendaria.json"
-hash = "6a24afd382bb7f038f90f18ea6b385fdaee86c885b3c28b7619808038b9c4dca"
+hash = "206a8dbc96ee1023eb886ce1d8a78b040c2e832fd18ce97e4e23321ab3de403a"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-gateways/data/kannodi/loot_tables/gateways/magos_final.json"

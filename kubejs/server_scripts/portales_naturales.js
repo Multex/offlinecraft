@@ -78,7 +78,7 @@ function portalesElegir(jugadores) {
 function portalesJugadores(server, mundo) {
     let lista = []
     server.getPlayerList().getPlayers().forEach(p => {
-        if (p.level() == mundo && p.isAlive() && !p.isCreative() && !p.isSpectator()) lista.push(p)
+        if (p.getLevel() == mundo && p.isAlive() && !p.isCreative() && !p.isSpectator()) lista.push(p)
     })
     return lista
 }
@@ -145,7 +145,7 @@ function portalesColocar(server, mundo, datos, jugadores) {
     datos.putInt('x', sitio.x)
     datos.putInt('y', sitio.y)
     datos.putInt('z', sitio.z)
-    datos.putLong('fin', mundo.getGameTime() + PORTALES_CONFIG.DURACION)
+    datos.putInt('queda', PORTALES_CONFIG.DURACION) // ticks que le quedan
     datos.putBoolean('colocado', true)
     server.tell(Text.lightPurple('Ha aparecido un portal: ').append(Text.translate('kannodi.' + portal.id).gold())
         .append(Text.lightPurple(' (dificultad ' + portal.nivel + ')')))
@@ -154,8 +154,14 @@ function portalesColocar(server, mundo, datos, jugadores) {
     if (portal.amuleto) server.tell(Text.red('Es de ArPhEx (arañas e insectos): solo lo abre quien lleve el amuleto ARPHEX.'))
 }
 
+// Distancia al cuadrado (distanceToSqr no se puede llamar desde KubeJS).
+function portalesDistancia2(p, x, y, z) {
+    return Math.pow(p.getX() - x, 2) + Math.pow(p.getY() - y, 2) + Math.pow(p.getZ() - z, 2)
+}
+
 function portalesVigilar(server, mundo, datos, jugadores) {
-    if (mundo.getGameTime() >= datos.getLong('fin')) {
+    datos.putInt('queda', datos.getInt('queda') - 20) // se llama una vez por segundo
+    if (datos.getInt('queda') <= 0) {
         datos.putString('gate', '')
         server.tell(Text.gray('El portal se ha desvanecido.'))
         return
@@ -165,11 +171,11 @@ function portalesVigilar(server, mundo, datos, jugadores) {
     let z = datos.getInt('z') + 0.5
     let radio = PORTALES_CONFIG.RADIO_ACTIVAR
     let portal = PORTALES_LISTA.find(p => p.id == datos.getString('gate'))
-    let cerca = jugadores.filter(p => p.distanceToSqr(x, y, z) <= radio * radio)
+    let cerca = jugadores.filter(p => portalesDistancia2(p, x, y, z) <= radio * radio)
     if (cerca.length > 0 && portalesAptos(portal, cerca).length > 0) {
         server.runCommandSilent(`execute in minecraft:overworld run open_gateway ${x} ${y} ${z} kannodi:${datos.getString('gate')}`)
         datos.putString('gate', '')
-    } else if (jugadores.some(p => p.distanceToSqr(x, y, z) <= 160 * 160)) {
+    } else if (jugadores.some(p => portalesDistancia2(p, x, y, z) <= 160 * 160)) {
         server.runCommandSilent(`execute in minecraft:overworld run particle minecraft:end_rod ${x} ${y + 6} ${z} 0.2 4 0.2 0.01 30 force`)
     }
 }
@@ -178,7 +184,7 @@ ServerEvents.tick(event => {
     const server = event.server
     const ticks = server.getTickCount()
     if (ticks % 20 != 0) return
-    const mundo = server.overworld()
+    const mundo = server.getOverworld()
     const raiz = server.persistentData
     const datos = raiz.getCompound('portales_naturales')
     raiz.put('portales_naturales', datos) // si no existía, queda guardado

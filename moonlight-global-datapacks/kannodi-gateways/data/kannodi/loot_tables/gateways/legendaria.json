@@ -107,10 +107,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "cataclysm:zweiender"
-        },
-        {
-          "type": "minecraft:item",
           "name": "cataclysm:gauntlet_of_guard"
         },
         {

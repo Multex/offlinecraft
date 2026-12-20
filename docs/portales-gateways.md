@@ -82,17 +82,17 @@ Al cambiar algo hay que actualizar también su ficha.
 
 ## Arma legendaria
 
-Al completar **cualquiera de los 24 portales** hay un **1 %** de que salga además un arma legendaria (**10 %** en la Gran Raid, el Gran Enjambre y la Plaga de Artrópodos). Se tira una sola vez por portal y, si toca, sale **una sola** arma para todo el grupo, elegida al azar entre 93 con la misma probabilidad.
+Al completar **cualquiera de los 24 portales** hay un **1 %** de que salga además un arma legendaria (**10 %** en la Gran Raid, el Gran Enjambre y la Plaga de Artrópodos). Se tira una sola vez por portal y, si toca, sale **una sola** arma para todo el grupo, elegida al azar entre 92 con la misma probabilidad.
 
 - **Simply Swords (40, sus armas únicas):** Arcanethyst, Bloodwake, Bramblethorn, Brimstone Claymore, Caelestis, Chomp'olotl, Dawnquiver, Dormant Relic, Emberblade, Emberlash, Flamewind, Frostfall, Hearthflame, Hiveheart, Icewhisper, Livyatan, Longsword of the Plague, Mjolnir, Molten Edge, Ribboncleaver, Riftmane, Shadowsting, Slumbering Lichblade, Soul Pyre, Soulkeeper, Soulrender, Soulstealer, Star's Edge, Storm's Edge, Stormbringer, Stormscale, Tempest, The Watcher, Thunderbrand, Twisted Blade, Watching Warglaive, Waxweaver, Whisperwind, Wickpiercer, Wraithfang.
 - **Marium's Soulslike Weaponry (20):** Comet Spear, Dawnbreaker, Dragonslayer Swordspear, Draupnir Spear, Excalibur, Frostmourne, Galeforce, Genesis Fracture, Glaive of Hodir, Leviathan Axe, Lich Bane, Master Sword, Mjölnir, Moonlight Greatsword, Moonveil, Night's Edge, Nightfall, Pure Moonlight Greatsword, Soul Reaper, The Darkin Scythe.
-- **L_Ender's Cataclysm (20):** Astrape, Brontes, Ceraunus, Cursed Bow, Gauntlet of Bulwark, Gauntlet of Guard, Gauntlet of Maelstrom, Infernal Forge, Laser Gatling, Meat Shredder, Soul Render, The Annihilator, The Immolator, The Incinerator, Tidal Claws, Void Assault Shoulder Weapon, Void Forge, Wither Assault Shoulder Weapon, Wrath of the Desert, Zweiender.
+- **L_Ender's Cataclysm (19):** Astrape, Brontes, Ceraunus, Cursed Bow, Gauntlet of Bulwark, Gauntlet of Guard, Gauntlet of Maelstrom, Infernal Forge, Laser Gatling, Meat Shredder, Soul Render, The Annihilator, The Immolator, The Incinerator, Tidal Claws, Void Assault Shoulder Weapon, Void Forge, Wither Assault Shoulder Weapon, Wrath of the Desert.
 - **Too Many Bows (9 arcos sin receta):** Aether's Call, Arcane Bow, Astral Bound, Aurora's Grace, Dark Bow, Dragons Breath, Solar Flare, Spectral Whisper, Vitality Weaver.
 - **The Aether (4):** Flaming Sword, Holy Sword, Valkyrie Lance, Vampire Blade.
 
 Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fracture, Soul Reaper, Dark Bow); entran porque la probabilidad es para todas juntas.
 
-**Fuera:** Final Fractal de Cataclysm, que no tiene receta ni sale de ningún jefe o cofre.
+**Fuera:** Final Fractal y Zweiender de Cataclysm: están en los textos del mod, pero Zweiender no existe como objeto y Final Fractal no se consigue de ninguna forma. **Ojo:** un solo objeto que no exista deja vacía la lista entera.
 
 **Cambiarlo:** la lista está en `loot_tables/gateways/legendaria.json` y vale para todos los portales. La probabilidad está en cada `gateways/<portal>.json`, en el premio `gateways:chanced` de `legendaria` (`0.01` = 1 %).
 
@@ -974,6 +974,10 @@ Cuando sale un portal se elige uno de los 22 al azar (24 si hay alguien con el a
 
 La Plaga de Artrópodos (8/10) y el Gran Enjambre (10/10) respetan a quien no quiere ver esos bichos:
 
+- **Cómo funciona el amuleto:**
+  1. Se empieza **sin** el amuleto ARPHEX: sin él no aparecen bichos de ArPhEx.
+  2. Se craftea: hilo arriba; ojo de araña fermentado, ojo de araña y ojo de araña fermentado en medio; lingote de oro abajo.
+  3. Al ponérselo en el collar **ya no se puede quitar** ni se pierde al morir (solo se saca en creativo).
 - Solo entran en el sorteo si hay alguien con el amuleto ARPHEX puesto, salen cerca de esa persona y solo quien lo lleva puede abrirlos. El chat avisa de que son de ArPhEx.
 - Si quien lo lleva se va antes de que aparezca, se sortea otro portal.
 - Un amigo sin amuleto que se acerque a un portal abierto **sí** verá los bichos: los del portal no pasan por el filtro (etiqueta `gate_arphex`).
