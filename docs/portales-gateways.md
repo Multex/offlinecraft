@@ -37,11 +37,13 @@ Portales de oleadas del mod *Gateways to Eternity* `4.2.6`. Los del pack están 
 
 | Dificultad | Diamantes | Experiencia | Manzanas doradas | Restos de netherite | Tótem |
 |---|---|---|---|---|---|
-| 6/10 | 90 %: 1–4 | 6–12 frascos | 59 %: 1 | – | – |
-| 8/10 | 4–6 | 9–19 frascos | 90 %: 1–3 | 30 %: 1 | – |
+| 6/10 | 90 %: 1–4 | 6–12 frascos | 10–13 | – | 2–4 |
+| 8/10 | 4–6 | 9–19 frascos | 10–23 | 30 %: 1 | 6–9 |
 | 9/10 | 6–9 | 14–28 frascos | 90 %: 3–4 | 59 %: 1–2 | 23 %: 1 |
 
-La raid y los de ArPhEx tienen premios propios (la Plaga sí lleva los diamantes, la experiencia y el netherite de 8/10).
+La raid y los de ArPhEx tienen premios propios (la Plaga sí lleva todo lo de 8/10, y además manzanas de Notch).
+
+**Al cambiar cantidades:** si el objeto no se apila (tótems, armas, comida en cuenco), pon la cantidad en `rolls`; con `set_count` saldría solo 1.
 
 Las dificultades son estimadas; falta probarlas en el juego.
 
@@ -133,7 +135,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`orcos_oleada.json`): 4–8 Orc Teeth; 7–12 Pepita de hierro
-- **Al terminar** (`orcos_final.json`): 8–16 Orc Teeth; 4–8 Lingote de hierro; 3–4 Orcz Stew; 59 %: 1–2 Orc Steel; 90 %: 1–4 Diamante; 6–12 Frasco con experiencia; 59 %: 1 Manzana dorada
+- **Al terminar** (`orcos_final.json`): 2–4 Tótem de inmortalidad; 10–13 Manzana dorada; 8–16 Orc Teeth; 4–8 Lingote de hierro; 3–4 Orcz Stew; 59 %: 1–2 Orc Steel; 90 %: 1–4 Diamante; 6–12 Frasco con experiencia
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -150,7 +152,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Orc with Shield | 20 | 4 | 2× en la 4 | 2,3 Orc Teeth, Orc Skull 4,8 %, Iron Scrap 4,5 %, Orc Eye 4,5 % |
 | Orc Iron GroupLeader | 55 | 7 | 1× en la 4 | 5 Iron Scrap, 2,7 Orc Teeth, 0,1 Orc Eye |
 
-**Total esperado del portal entero** (premios + mobs, media): 58,4 Orc Teeth, 38 Pepita de hierro, 9 Frasco con experiencia, 6,2 Iron Scrap, 6 Lingote de hierro, 3,5 Orcz Stew, 2,2 Diamante, 0,9 Orc Steel, 0,6 Manzana dorada, 0,4 Orc Eye, 0,4 Orc Skull.
+**Total esperado del portal entero** (premios + mobs, media): 11,5 Manzana dorada, 3 Tótem de inmortalidad, 58,4 Orc Teeth, 38 Pepita de hierro, 9 Frasco con experiencia, 6,2 Iron Scrap, 6 Lingote de hierro, 3,5 Orcz Stew, 2,2 Diamante, 0,9 Orc Steel, 0,4 Orc Eye, 0,4 Orc Skull.
 
 - El portal no da Iron Scrap: las pocas que salen las sueltan los orcos. Antes daba para unas 16 Orc Steel, casi diamante.
 
@@ -170,7 +172,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`selva_oleada.json`): 8–16 Pepita de oro; 7–12 Semillas de cacao
-- **Al terminar** (`selva_final.json`): 8–16 Lingote de oro; 8–16 Pluma; 95 %: 2–5 Esmeralda; 90 %: 1–4 Diamante; 6–12 Frasco con experiencia; 59 %: 1 Manzana dorada
+- **Al terminar** (`selva_final.json`): 2–4 Tótem de inmortalidad; 10–13 Manzana dorada; 8–16 Lingote de oro; 8–16 Pluma; 95 %: 2–5 Esmeralda; 90 %: 1–4 Diamante; 6–12 Frasco con experiencia
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -182,7 +184,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Foliaath | 10 | 8 | 2× en la 2, 2× en la 4 | 1 Foliaath Seed |
 | Naga | 30 | 4 | 1× en la 3, 2× en la 4 | 0,5 Naga Fang |
 
-**Total esperado del portal entero** (premios + mobs, media): 48 Pepita de oro, 38 Semillas de cacao, 12 Lingote de oro, 12 Pluma, 9 Frasco con experiencia, 4 Foliaath Seed, 3,3 Esmeralda, 2,2 Diamante, 1,5 Naga Fang, 0,6 Manzana dorada.
+**Total esperado del portal entero** (premios + mobs, media): 11,5 Manzana dorada, 3 Tótem de inmortalidad, 48 Pepita de oro, 38 Semillas de cacao, 12 Lingote de oro, 12 Pluma, 9 Frasco con experiencia, 4 Foliaath Seed, 3,3 Esmeralda, 2,2 Diamante, 1,5 Naga Fang.
 
 ### Nido de Arañas (`aranas`)
 
@@ -200,7 +202,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`aranas_oleada.json`): 7–12 Hilo; 3–4 Ojo de araña
-- **Al terminar** (`aranas_final.json`): 3–7 Dragger Silk; 3–4 Dangle Fang; 4–8 Telaraña; 65 %: 2–5 Esmeralda; 90 %: 1–4 Diamante; 6–12 Frasco con experiencia; 59 %: 1 Manzana dorada
+- **Al terminar** (`aranas_final.json`): 2–4 Tótem de inmortalidad; 10–13 Manzana dorada; 3–7 Dragger Silk; 3–4 Dangle Fang; 4–8 Telaraña; 65 %: 2–5 Esmeralda; 90 %: 1–4 Diamante; 6–12 Frasco con experiencia
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -215,7 +217,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Dangle | 40 | 5 | 2× en la 3, 2× en la 4 | 2,5 Dangle Fang, 1 Ojo de araña |
 | Spiders Mother | 90 | 6 | 1× en la 4 | 9,5 Hilo, 3 Ojo de araña, 1,5 Spider Mandible |
 
-**Total esperado del portal entero** (premios + mobs, media): 58,5 Hilo, 25,2 Ojo de araña, 15 Dragger Silk, 13,5 Dangle Fang, 9 Frasco con experiencia, 6 Telaraña, 2,3 Esmeralda, 2,2 Diamante, 1,5 Spider Mandible, 0,6 Manzana dorada.
+**Total esperado del portal entero** (premios + mobs, media): 11,5 Manzana dorada, 3 Tótem de inmortalidad, 58,5 Hilo, 25,2 Ojo de araña, 15 Dragger Silk, 13,5 Dangle Fang, 9 Frasco con experiencia, 6 Telaraña, 2,3 Esmeralda, 2,2 Diamante, 1,5 Spider Mandible.
 
 ### Cripta Olvidada (`cripta`)
 
@@ -233,7 +235,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`cripta_oleada.json`): 4–10 Hueso; 8–16 Flecha
-- **Al terminar** (`cripta_final.json`): 7–12 Lingote de hierro; 3–4 Soul Bead; 90 %: 1–4 Diamante; 6–12 Frasco con experiencia; 59 %: 1 Manzana dorada
+- **Al terminar** (`cripta_final.json`): 2–4 Tótem de inmortalidad; 10–13 Manzana dorada; 7–12 Lingote de hierro; 3–4 Soul Bead; 90 %: 1–4 Diamante; 6–12 Frasco con experiencia
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -245,7 +247,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Wraith | 20 | 3 | 1× en la 1, 4× en la 2, 3× en la 3, 3× en la 4 | 1 Soul Bead |
 | Forgotten | 60 | – | 1× en la 3, 2× en la 4 | nada (quitado) |
 
-**Total esperado del portal entero** (premios + mobs, media): 54 Flecha, 34 Hueso, 14,5 Soul Bead, 9,5 Lingote de hierro, 9 Frasco con experiencia, 2,2 Diamante, 0,6 Manzana dorada.
+**Total esperado del portal entero** (premios + mobs, media): 11,5 Manzana dorada, 3 Tótem de inmortalidad, 54 Flecha, 34 Hueso, 14,5 Soul Bead, 9,5 Lingote de hierro, 9 Frasco con experiencia, 2,2 Diamante.
 
 - El Forgotten no suelta su botín propio: daría siempre su sombrero.
 - Todos los mobs llevan resistencia al fuego para que no ardan de día.
@@ -266,7 +268,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`aether_oleada.json`): 4–10 Ambrosium Shard
-- **Al terminar** (`aether_final.json`): 8–16 Ambrosium Shard; 4–10 Blue Aercloud; 95 %: 2–5 Zanite Gemstone; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
+- **Al terminar** (`aether_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 8–16 Ambrosium Shard; 4–10 Blue Aercloud; 95 %: 2–5 Zanite Gemstone; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -279,7 +281,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Sentry | 10 | 8 | 4× en la 3, 3× en la 4 | 0,8 Carved Stone, 0,2 Sentry Stone |
 | Zephyr | 5 | – | 2× en la 3, 2× en la 4 | 1 Cold Aercloud |
 
-**Total esperado del portal entero** (premios + mobs, media): 40 Ambrosium Shard, 30 Pluma, 14 Frasco con experiencia, 11 Blue Aercloud, 5,6 Carved Stone, 5 Diamante, 4 Swet Ball, 4 Cold Aercloud, 3,3 Zanite Gemstone, 1,8 Manzana dorada, 1,4 Sentry Stone, 0,3 Fragmentos de netherita.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 40 Ambrosium Shard, 30 Pluma, 14 Frasco con experiencia, 11 Blue Aercloud, 5,6 Carved Stone, 5 Diamante, 4 Swet Ball, 4 Cold Aercloud, 3,3 Zanite Gemstone, 1,4 Sentry Stone, 0,3 Fragmentos de netherita.
 
 ### Portal de Piedra (`piedra`)
 
@@ -297,7 +299,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`piedra_oleada.json`): 1–3 Bowlder Dust; 4–8 Hierro en bruto
-- **Al terminar** (`piedra_final.json`): 4–10 Wrought Scale; 8–16 Hierro en bruto; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
+- **Al terminar** (`piedra_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 4–10 Wrought Scale; 8–16 Hierro en bruto; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 95 %: un Stone Golem para domesticar
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
@@ -309,7 +311,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Bowlder | 60 | 5 | 3× en la 1, 5× en la 2, 3× en la 3, 2× en la 4 | 1,5 Bowlder Dust |
 | Wrought | 120 | 3 | 1× en la 3, 3× en la 4 | nada (quitado) |
 
-**Total esperado del portal entero** (premios + mobs, media): 36 Hierro en bruto, 27,5 Bowlder Dust, 14 Frasco con experiencia, 7 Wrought Scale, 5 Diamante, 1,8 Manzana dorada, 0,3 Fragmentos de netherita.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 36 Hierro en bruto, 27,5 Bowlder Dust, 14 Frasco con experiencia, 7 Wrought Scale, 5 Diamante, 0,3 Fragmentos de netherita.
 
 - Los Wrought no sueltan su botín propio: daban unas 18 escamas por portal (18 lingotes de Resisteel).
 - El Stone Golem es pacífico, por eso es premio y no enemigo.
@@ -330,7 +332,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`illagers_oleada.json`): 4–8 Esmeralda; 3–7 Lingote de hierro
-- **Al terminar** (`illagers_final.json`): 12–20 Esmeralda; 3–4 Platinum Chunk; 95 %: 1–2 Unusual Dust; 33 %: 1–2 Illusionary Dust; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
+- **Al terminar** (`illagers_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 12–20 Esmeralda; 3–4 Platinum Chunk; 95 %: 1–2 Unusual Dust; 33 %: 1–2 Illusionary Dust; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -348,7 +350,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Legioner | 40 | 6,5 | 4× en la 4 | 0,5 Esmeralda |
 | Sorcerer (Illager Invasion) | 32 | 2 | 1× en la 4 | 1 Libro, 0,5 Esmeralda, 0,4 Unusual Dust |
 
-**Total esperado del portal entero** (premios + mobs, media): 51 Esmeralda, 20 Lingote de hierro, 15 Pepita de hierro, 14 Frasco con experiencia, 6 Flecha, 5 Diamante, 3,5 Platinum Chunk, 1,8 Unusual Dust, 1,8 Manzana dorada, 1 Libro, 0,5 Illusionary Dust, 0,3 Fragmentos de netherita.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 51 Esmeralda, 20 Lingote de hierro, 15 Pepita de hierro, 14 Frasco con experiencia, 6 Flecha, 5 Diamante, 3,5 Platinum Chunk, 1,8 Unusual Dust, 1 Libro, 0,5 Illusionary Dust, 0,3 Fragmentos de netherita.
 
 ### Tumba de los Draugr (`draugr`)
 
@@ -366,7 +368,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`draugr_oleada.json`): 3–7 Black Steel Nugget; 3–7 Lingote de hierro
-- **Al terminar** (`draugr_final.json`): 7–12 Black Steel Nugget; 7–12 Lingote de oro; 91 %: 2–5 Ancient Metal Nugget; 59 %: 1 Black Steel Ingot; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
+- **Al terminar** (`draugr_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 7–12 Black Steel Nugget; 7–12 Lingote de oro; 91 %: 2–5 Ancient Metal Nugget; 59 %: 1 Black Steel Ingot; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -379,7 +381,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Elite Draugr | 32 | 5 | 2× en la 3, 5× en la 4 | 1 Hueso, 1 Carne podrida, 0,5 Black Steel Nugget, Black Steel Ingot 2,5 % |
 | Koboleton | 25 | 3 | 2× en la 3 | 1 Koboleton Bone, 0,5 Ancient Metal Nugget, Ancient Metal Ingot 2,5 % |
 
-**Total esperado del portal entero** (premios + mobs, media): 41,5 Black Steel Nugget, 24 Hueso, 24 Carne podrida, 20 Lingote de hierro, 14 Frasco con experiencia, 9,5 Lingote de oro, 5 Diamante, 4,2 Ancient Metal Nugget, 2 Koboleton Bone, 1,8 Manzana dorada, 1,2 Black Steel Ingot, 0,3 Fragmentos de netherita, 0,1 Ancient Metal Ingot.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 41,5 Black Steel Nugget, 24 Hueso, 24 Carne podrida, 20 Lingote de hierro, 14 Frasco con experiencia, 9,5 Lingote de oro, 5 Diamante, 4,2 Ancient Metal Nugget, 2 Koboleton Bone, 1,2 Black Steel Ingot, 0,3 Fragmentos de netherita, 0,1 Ancient Metal Ingot.
 
 ### Invierno Eterno (`invierno`)
 
@@ -397,7 +399,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`invierno_oleada.json`): 3–4 Frost Crystal; 4–8 Hielo compacto
-- **Al terminar** (`invierno_final.json`): 4–8 Frost Crystal; 3–4 Freezing Essence; 4–10 Hielo azul; 59 %: 1 Permafrost Shard; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
+- **Al terminar** (`invierno_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 4–8 Frost Crystal; 3–4 Freezing Essence; 4–10 Hielo azul; 59 %: 1 Permafrost Shard; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -410,7 +412,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Krampus Henchman | 30 | 4 | 2× en la 2, 4× en la 3, 2× en la 4 | 2,5 Carbón, 1,3 Monster Flesh, 0,1 Permafrost Shard |
 | Ice Spider | 50 | 8 | 3× en la 4 | nada (quitado) |
 
-**Total esperado del portal entero** (premios + mobs, media): 24 Hielo compacto, 23,5 Frost Crystal, 20 Carbón, 14 Frasco con experiencia, 11,5 Freezing Essence, 10,5 Monster Flesh, 7 Hielo azul, 5 Diamante, 1,8 Manzana dorada, 1,6 Permafrost Shard, 0,3 Fragmentos de netherita.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 24 Hielo compacto, 23,5 Frost Crystal, 20 Carbón, 14 Frasco con experiencia, 11,5 Freezing Essence, 10,5 Monster Flesh, 7 Hielo azul, 5 Diamante, 1,6 Permafrost Shard, 0,3 Fragmentos de netherita.
 
 - Las Ice Spider no sueltan su botín propio.
 
@@ -430,7 +432,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`calabazas_oleada.json`): 3–7 Calabaza; 3–4 Mint Candy
-- **Al terminar** (`calabazas_final.json`): 4–8 Holiday Candy; 3–7 Caramel Pepper; 4–8 Tarta de calabaza; 78 %: 2–5 Esmeralda; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
+- **Al terminar** (`calabazas_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 4–8 Holiday Candy; 3–7 Caramel Pepper; 4–8 Tarta de calabaza; 78 %: 2–5 Esmeralda; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -444,7 +446,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Senor Pumpkin | 35 | 5 | 4× en la 3, 2× en la 4 | 0,1 Smoldering Infernal Ember, Holiday Candy 3,4 %, Caramel Pepper 3,4 %, Gummy Vampire Teeth 3,4 %, Chocolate Heart 3,4 %, Coffee Candy 3,4 %, Mint Candy 3,4 % |
 | Pumpkin Bruiser | 90 | 9 | 2× en la 4 | 4 Carne podrida, 3,9 Smoldering Infernal Ember, 0,4 Holiday Candy, 0,4 Mint Candy, 0,4 Mint Ice Cream, 0,4 Caramel Pepper, 0,4 Gummy Vampire Teeth, 0,4 Chocolate Heart, 0,4 Coffee Candy, 0,1 Rotten Infernal Pumpkin |
 
-**Total esperado del portal entero** (premios + mobs, media): 20,9 Smoldering Infernal Ember, 20 Calabaza, 15,7 Mint Candy, 14 Frasco con experiencia, 8 Carne podrida, 7,7 Holiday Candy, 6,7 Caramel Pepper, 6 Tarta de calabaza, 5 Diamante, 2,7 Esmeralda, 1,8 Manzana dorada, 1,7 Gummy Vampire Teeth, 1,7 Chocolate Heart, 1,7 Coffee Candy, 1,5 Mint Ice Cream, 0,3 Fragmentos de netherita, 0,3 Rotten Infernal Pumpkin.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 20,9 Smoldering Infernal Ember, 20 Calabaza, 15,7 Mint Candy, 14 Frasco con experiencia, 8 Carne podrida, 7,7 Holiday Candy, 6,7 Caramel Pepper, 6 Tarta de calabaza, 5 Diamante, 2,7 Esmeralda, 1,7 Gummy Vampire Teeth, 1,7 Chocolate Heart, 1,7 Coffee Candy, 1,5 Mint Ice Cream, 0,3 Fragmentos de netherita, 0,3 Rotten Infernal Pumpkin.
 
 ### Nether Profundo (`nether_profundo`)
 
@@ -462,7 +464,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`nether_profundo_oleada.json`): 7–12 Cuarzo del Nether; 3–4 Soul Blaze Powder
-- **Al terminar** (`nether_profundo_final.json`): 3–7 Soul Blaze Rod; 7–12 Lingote de oro; 4–8 Crema de magma; 65 %: 1 Lágrima de ghast; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
+- **Al terminar** (`nether_profundo_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 3–7 Soul Blaze Rod; 7–12 Lingote de oro; 4–8 Crema de magma; 65 %: 1 Lágrima de ghast; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -474,7 +476,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Soul Blaze | 20 | 7 | 2× en la 2, 2× en la 3, 3× en la 4 | 0,5 Soul Blaze Rod |
 | Pendorite Blaze | 40 | 4 | 3× en la 3, 4× en la 4 | nada |
 
-**Total esperado del portal entero** (premios + mobs, media): 38 Cuarzo del Nether, 14 Soul Blaze Powder, 14 Frasco con experiencia, 9,5 Lingote de oro, 8,5 Soul Blaze Rod, 6 Crema de magma, 5 Diamante, 1,8 Manzana dorada, 0,7 Lágrima de ghast, 0,3 Fragmentos de netherita.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 38 Cuarzo del Nether, 14 Soul Blaze Powder, 14 Frasco con experiencia, 9,5 Lingote de oro, 8,5 Soul Blaze Rod, 6 Crema de magma, 5 Diamante, 0,7 Lágrima de ghast, 0,3 Fragmentos de netherita.
 
 ### Legión del Nether (`nether`)
 
@@ -492,7 +494,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`nether_oleada.json`): 8–16 Cuarzo del Nether; 3–7 Lingote de oro
-- **Al terminar** (`nether_final.json`): 8–16 Lingote de oro; 4–8 Vara de blaze; 8–16 Polvo de piedra luminosa; 59 %: 2–5 Netherite Scrap Nugget; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
+- **Al terminar** (`nether_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 8–16 Lingote de oro; 4–8 Vara de blaze; 8–16 Polvo de piedra luminosa; 59 %: 2–5 Netherite Scrap Nugget; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -506,7 +508,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Corpor | 60 | 4 | 4× en la 3 | 1 Hueso, 0,3 Carbón, Calavera de esqueleto del Wither 2,5 % |
 | Wither Skeleton Knight | 60 | – | 4× en la 4 | 1 Hueso, 0,3 Carbón, Calavera de esqueleto del Wither 2,5 % |
 
-**Total esperado del portal entero** (premios + mobs, media): 48 Cuarzo del Nether, 32 Lingote de oro, 19 Hueso, 14 Frasco con experiencia, 12 Polvo de piedra luminosa, 7,5 Vara de blaze, 6,3 Carbón, 5 Diamante, 2,1 Netherite Scrap Nugget, 1,8 Manzana dorada, 0,5 Calavera de esqueleto del Wither, 0,3 Fragmentos de netherita.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 48 Cuarzo del Nether, 32 Lingote de oro, 19 Hueso, 14 Frasco con experiencia, 12 Polvo de piedra luminosa, 7,5 Vara de blaze, 6,3 Carbón, 5 Diamante, 2,1 Netherite Scrap Nugget, 0,5 Calavera de esqueleto del Wither, 0,3 Fragmentos de netherita.
 
 ### Noche del Caos (`caos`)
 
@@ -524,7 +526,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`caos_oleada.json`): 3–4 Piece of Dark Metal; 3–4 Monster Skin
-- **Al terminar** (`caos_final.json`): 4–8 Piece of Dark Metal; 3–4 Seed of Chaos; 65 %: 1–2 Ethereal Spirit; 45 %: 1–2 Pile of Dark Metal; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
+- **Al terminar** (`caos_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 4–8 Piece of Dark Metal; 3–4 Seed of Chaos; 65 %: 1–2 Ethereal Spirit; 45 %: 1–2 Pile of Dark Metal; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -541,7 +543,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Zombie Bruiser | 60 | 6 | 3× en la 4 | 4 Carne podrida, 0,7 Tronco de roble, 0,6 Piece of Dark Metal, 0,4 Lingote de hierro, Zanahoria dorada 4,4 % |
 | Skeleton Thrasher | 50 | 8 | 1× en la 4 | 4 Hueso, 3,9 Piece of Dark Metal, 0,5 Shattered Skull, 0,2 Escudo, 0,1 Pile of Dark Metal, Skullbreaker Hammer 0,7 % |
 
-**Total esperado del portal entero** (premios + mobs, media): 31 Piece of Dark Metal, 18 Carne podrida, 16,5 Monster Skin, 14 Frasco con experiencia, 13,5 Hueso, 5 Diamante, 4,4 Carbón, 4 Monster Flesh, 4 Seed of Chaos, 2,1 Fire Light Dust, 2 Tronco de roble, 1,9 Lingote de hierro, 1,8 Manzana dorada, 1 Gnawed Bones, 1 Ethereal Spirit, 0,9 Shattered Skull, 0,8 Pile of Dark Metal, 0,5 Zanahoria, 0,3 Cubo, 0,3 Fragmentos de netherita, 0,2 Escudo, 0,1 Zanahoria dorada, 0,1 Pitchfork, 0,1 Mesh Door.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 31 Piece of Dark Metal, 18 Carne podrida, 16,5 Monster Skin, 14 Frasco con experiencia, 13,5 Hueso, 5 Diamante, 4,4 Carbón, 4 Monster Flesh, 4 Seed of Chaos, 2,1 Fire Light Dust, 2 Tronco de roble, 1,9 Lingote de hierro, 1 Gnawed Bones, 1 Ethereal Spirit, 0,9 Shattered Skull, 0,8 Pile of Dark Metal, 0,5 Zanahoria, 0,3 Cubo, 0,3 Fragmentos de netherita, 0,2 Escudo, 0,1 Zanahoria dorada, 0,1 Pitchfork, 0,1 Mesh Door.
 
 ### Almas del Nether (`almas`)
 
@@ -559,7 +561,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`almas_oleada.json`): 7–12 Cuarzo del Nether; 4–10 Arena de almas
-- **Al terminar** (`almas_final.json`): 4–8 Wraithing Flesh; 7–12 Lingote de oro; 78 %: 2–3 Lágrima de ghast; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
+- **Al terminar** (`almas_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 4–8 Wraithing Flesh; 7–12 Lingote de oro; 78 %: 2–3 Lágrima de ghast; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -573,7 +575,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Banshee | 20 | 6 | 2× en la 2, 2× en la 3 | 0,5 Banshee Rod |
 | Stampede | 80 | 8 | 2× en la 4 | nada |
 
-**Total esperado del portal entero** (premios + mobs, media): 38 Cuarzo del Nether, 28 Arena de almas, 24 Wraithing Flesh, 14 Frasco con experiencia, 9,5 Lingote de oro, 6 Hueso, 5 Cadena, 5 Diamante, 2 Banshee Rod, 2 Lágrima de ghast, 1,8 Manzana dorada, 0,3 Fragmentos de netherita.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 38 Cuarzo del Nether, 28 Arena de almas, 24 Wraithing Flesh, 14 Frasco con experiencia, 9,5 Lingote de oro, 6 Hueso, 5 Cadena, 5 Diamante, 2 Banshee Rod, 2 Lágrima de ghast, 0,3 Fragmentos de netherita.
 
 ### Armaduras Malditas (`malditos`)
 
@@ -591,7 +593,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`malditos_oleada.json`): 4–8 Lingote de hierro; 3–7 Pólvora
-- **Al terminar** (`malditos_final.json`): 12–20 Lingote de hierro; 4–8 Cloth; 8–16 Hueso; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
+- **Al terminar** (`malditos_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 12–20 Lingote de hierro; 4–8 Cloth; 8–16 Hueso; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -603,7 +605,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Creeperling | 6 | – | 3× en la 2, 3× en la 3 | 0,2 Pólvora |
 | Tank | 140 | 6 | 1× en la 4 | 4,5 Hueso |
 
-**Total esperado del portal entero** (premios + mobs, media): 40 Lingote de hierro, 21,5 Pólvora, 16,5 Hueso, 14 Frasco con experiencia, 6 Cloth, 5 Diamante, 1,8 Manzana dorada, 0,3 Fragmentos de netherita.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 40 Lingote de hierro, 21,5 Pólvora, 16,5 Hueso, 14 Frasco con experiencia, 6 Cloth, 5 Diamante, 0,3 Fragmentos de netherita.
 
 - Los Creeperling explotan.
 
@@ -623,7 +625,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`marea_oleada.json`): 4–8 Fragmento de prismarina; 3–7 Cristales de prismarina
-- **Al terminar** (`marea_final.json`): 3–7 Lacrima; 8–16 Fragmento de prismarina; 7–12 Lingote de oro; 33 %: 1 Caparazón de nautilo; 4–6 Diamante; 9–19 Frasco con experiencia; 90 %: 1–3 Manzana dorada; 30 %: 1 Fragmentos de netherita
+- **Al terminar** (`marea_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 3–7 Lacrima; 8–16 Fragmento de prismarina; 7–12 Lingote de oro; 33 %: 1 Caparazón de nautilo; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 1 %: un [arma legendaria](#arma-legendaria)
 
@@ -637,7 +639,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Deepling Angler | 30 | 4 | 2× en la 3, 2× en la 4 | Caparazón de nautilo 2,5 % |
 | Deepling Brute | 60 | 5 | 3× en la 4 | 0,1 Caparazón de nautilo |
 
-**Total esperado del portal entero** (premios + mobs, media): 36 Fragmento de prismarina, 20 Cristales de prismarina, 14 Frasco con experiencia, 9,5 Lingote de oro, 6,4 Lacrima, 6 Carne podrida, 5 Diamante, 1,8 Manzana dorada, 0,8 Caparazón de nautilo, 0,3 Fragmentos de netherita.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 36 Fragmento de prismarina, 20 Cristales de prismarina, 14 Frasco con experiencia, 9,5 Lingote de oro, 6,4 Lacrima, 6 Carne podrida, 5 Diamante, 0,8 Caparazón de nautilo, 0,3 Fragmentos de netherita.
 
 - Los Drowned Host llevan resistencia al fuego para que no ardan de día.
 - Falta ver en el juego que los Deepling y Urchinkin peleen bien en tierra.
@@ -845,7 +847,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 **Premios del portal**
 
 - **En cada oleada** (`plaga_oleada.json`): 2–4 Chitin; 1–3 Necrotic Fang
-- **Al terminar** (`plaga_final.json`): 1–2 Tótem de inmortalidad; 4–6 Manzana dorada; 2–3 al azar: Abyssal Crystal Shard 33 %, Fire Opal Shard 33 %, Void Geode Shard 33 %; 2–4 Scorch Charge; 50 %: 1 Mantle Of Vitality; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita; 10–13 Manzana dorada encantada
+- **Al terminar** (`plaga_final.json`): 6–9 Tótem de inmortalidad; 10–23 Manzana dorada; 2–3 al azar: Abyssal Crystal Shard 33 %, Fire Opal Shard 33 %, Void Geode Shard 33 %; 2–4 Scorch Charge; 50 %: 1 Mantle Of Vitality; 4–6 Diamante; 9–19 Frasco con experiencia; 30 %: 1 Fragmentos de netherita; 10–13 Manzana dorada encantada
 - **Al terminar:** 5 [pergaminos de magia](#pergaminos-de-magia) al azar
 - **Al terminar:** 10 %: un [arma legendaria](#arma-legendaria)
 
@@ -861,7 +863,7 @@ Muchas son de jefes o de final de partida (Cataclysm, Frostmourne, Genesis Fract
 | Mantis Mutilator | 120 | 15 | 2× en la 4 | nada (quitado) |
 | Spider Recluse | 50 | 6 | 2× en la 4 | 1 Hilo |
 
-**Total esperado del portal entero** (premios + mobs, media): 19 Necrotic Fang, 14 Frasco con experiencia, 12 Chitin, 11,5 Manzana dorada encantada, 5 Manzana dorada, 5 Diamante, 4 Mangled Spider Flesh, 3 Scorch Charge, 2 Spider Supplement, 2 Hilo, 1,5 Tótem de inmortalidad, 0,8 Abyssal Crystal Shard, 0,8 Fire Opal Shard, 0,8 Void Geode Shard, 0,5 Mantle Of Vitality, 0,3 Fragmentos de netherita.
+**Total esperado del portal entero** (premios + mobs, media): 16,5 Manzana dorada, 7,5 Tótem de inmortalidad, 19 Necrotic Fang, 14 Frasco con experiencia, 12 Chitin, 11,5 Manzana dorada encantada, 5 Diamante, 4 Mangled Spider Flesh, 3 Scorch Charge, 2 Spider Supplement, 2 Hilo, 0,8 Abyssal Crystal Shard, 0,8 Fire Opal Shard, 0,8 Void Geode Shard, 0,5 Mantle Of Vitality, 0,3 Fragmentos de netherita.
 
 ### Gran Raid Illager (`raid`)
 
