@@ -1,8 +1,8 @@
 # Teclas (keybinds) de Offlinecraft
 
-Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-13, 18:00 + teclas de Touhou 2026-12-14; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
+Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-13, 18:00 + teclas de Touhou 2026-12-14 + ArPhEx y SmartCraft 2026-12-21, con sus valores por defecto; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
 
-- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **248 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
+- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **252 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
 - **No se cambiarán:** estas keybinds son las definitivas de Kannodi. No se reasignan ni se remapean para evitar choques; los choques de §2 se dejan como están. Si un mod nuevo añade sus propios defaults, se documentan tal cual y se respetan estas teclas.
 
@@ -10,7 +10,7 @@ Teclas recuperadas de la config antigua de Kannodi (snapshot `b369b87`, 18): `En
 
 Cambios de Kannodi del 2026-12-13 (el porqué de cada uno está en [bitacora-configs.md](bitacora-configs.md)): `Ratón 4` liberado (antes "Atrás" de Quark); impulso de Soul Elytra e impulso de la aeronave en `Alt izq.` (probado en juego, no chocan con gatear); habilidades de arma separadas por mod: Cataclysm `Shift + F` → `T` y Soulslike `T` → `Y`; luz de luna del Lunar Herald `Shift + T` → `H`; Freyr Sword quieta `Ctrl + Tab`, devolverla y recoger invocaciones del Soul Reaper en `Shift + Tab`; invisibilidad del Aether `Shift + G` → `Z`. Quedan **sin asignar**: comando `/` (el chat se abre con `Enter` y se escribe `/`), parry de Soulslike,  colgante de Nullnite y grebas de dash de Enlightend (objeto retirado). "Mostrar usos" de Jade `F4` → **`Bloq Mayús`** (su `F4` pasa a Do a Barrel Roll; `Bloq Mayús` quedó libre al quitar el parry). Touhou (2026-12-14): besos de Affection `V` → **`K`** (chocaban con lanzar hechizo), bajarse de la escoba `C` → **`L`** (chocaba con el zoom), chat por voz `X` → **sin asignar** (chocaba con Hadean Breathe). Nuevas al instalar mods: ClickThrough Plus (`F9`) y Do a Barrel Roll (`F4` activar, `W` acelerar, `A`/`D` girar el rumbo, solo en vuelo con élitros).
 
-Resumen: **108 asignadas** y **140 sin asignar** (248 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
+Resumen: **112 asignadas** y **140 sin asignar** (252 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
 
 ---
 
@@ -54,6 +54,13 @@ Resumen: **108 asignadas** y **140 sin asignar** (248 en total, igual que las `k
 | :--- | :--- | :--- |
 | `Espacio` | Activar salto de gravedad (armadura de Gravitita) | `key.aether.gravitite_jump_ability.desc` |
 | `Z` | Alternar invisibilidad (Capa de invisibilidad) | `key.aether.invisibility_toggle.desc` |
+
+### ArPhEx
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `C` | Poder especial del equipo (set Immortal, cada 10 minutos) | `key.arphex.power_bind` |
+| `Espacio` | Saltos y escalada del equipo de ArPhEx (debe coincidir con la tecla de saltar) | `key.arphex.space_press` |
 
 ### Backpacked
 
@@ -244,6 +251,13 @@ Resumen: **108 asignadas** y **140 sin asignar** (248 en total, igual que las `k
 | :--- | :--- | :--- |
 | `Espacio` | Desplegar vela | `key.smallships.ship_sail` |
 
+### SmartCraft
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `J` | Habilidad especial del personaje | `key.smartcraft.special` |
+| `N` | Pasiva de pieza (Kannodi: Clavos; Exio: Parry) | `key.smartcraft.kannodi_nails` |
+
 ### Stardew Fishing
 
 | Tecla | Qué hace | ID |
@@ -289,6 +303,9 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 | `Espacio` | Salto de gravedad (The Aether) | Con armadura de Gravitita | ✅ es un salto, va con el de Minecraft |
 | `Espacio` | Desplegar vela (Small Ships) | En barco de Small Ships | ✅ solo en barco |
 | `Espacio` | Arrancar el motor (Immersive Aircraft) | Montado en aeronave (usa el salto) | ✅ probado en juego |
+| `Espacio` | Saltos y escalada de ArPhEx | Con botas, armadura o ganchos de ArPhEx | ✅ usa el salto a propósito, va con el de Minecraft |
+| `C` | Zoom (Ok Zoomer) | Siempre | ⚠️ ver ArPhEx |
+| `C` | Poder especial (ArPhEx) | Con el set Immortal | ⚠️ puede hacer zoom a la vez |
 | `Shift izq.` | Agacharse (Minecraft) | Siempre | ⚠️ ver Agarrar y Desmontar |
 | `Shift izq.` | Agarrar (Carry On) | Mirando un bloque o entidad que se puede agarrar | ⚠️ puede agacharte a la vez |
 | `Shift izq.` | Desmontar aeronave (Immersive Aircraft) | Montado en aeronave | ⚠️ puede agacharte a la vez |

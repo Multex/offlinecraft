@@ -28,7 +28,7 @@ Funciona igual en **Windows** y **Linux**.
    ```
 
    El instalador descarga y actualiza el pack en cada arranque.
-4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 248 líneas `key_*` de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave). Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
+4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 252 líneas `key_*` de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave). Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
