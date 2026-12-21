@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SIDES = {"client", "server", "both"}
-ALLOWED_JARS = {"mods/WickedPaintings-forge-2.0.0+1.20.1.jar", "mods/piratetoken-0.2.0.jar"}
+ALLOWED_JARS = {"mods/WickedPaintings-forge-2.0.0+1.20.1.jar", "mods/piratetoken-0.2.0.jar", "mods/smartcraft-0.1.0-alpha.1.jar"}
 ALWAYS_IGNORED = [".git/", "pack.toml", "index.toml"]
 PRESERVE = {
     "config/embeddium-options.json",
@@ -19,6 +19,7 @@ PRESERVE = {
     "config/ixeris.toml",
     "config/streamsreflowing-client.properties",
     "config/jei/client/jei-client.ini",
+    "config/simpleonlineradio-client.json",
 }
 q = json.dumps  # JSON string escaping is valid TOML basic-string escaping
 

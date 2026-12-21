@@ -2,7 +2,7 @@
 // Son raros: solo salen en PROBABILIDAD_FRASE de las muertes, además del mensaje normal
 // de Minecraft, que sale siempre (el script activa showDeathMessages al cargar el mundo).
 // Death Finder se queda solo con mascotas (player_deaths = false en config/deathfinder-server.toml).
-// Placeholders: {jugador} = nombre del jugador, {coordenadas} = X Y Z.
+// Placeholders: {jugador} = nombre del jugador.
 // Público: la frase (a veces), sin coordenadas. Privado: las coordenadas solo las ve el jugador que murió.
 // KubeJS en esta build no expone PlayerEvents.died; se usa EntityEvents.death y la API Java de Minecraft.
 
@@ -19,6 +19,7 @@ const FRASES_MUERTE = [
 const PROBABILIDAD_FRASE = 0.05; // 0.05 = 5 %, 1 de cada 20 muertes
 
 const ServerPlayer = Java.loadClass("net.minecraft.server.level.ServerPlayer");
+const FakePlayer = Java.loadClass("net.minecraftforge.common.util.FakePlayer");
 const Component = Java.loadClass("net.minecraft.network.chat.Component");
 
 ServerEvents.loaded(event => {
@@ -27,7 +28,7 @@ ServerEvents.loaded(event => {
 
 EntityEvents.death(event => {
     const jugador = event.entity;
-    if (!(jugador instanceof ServerPlayer)) {
+    if (!(jugador instanceof ServerPlayer) || jugador instanceof FakePlayer) {
         return;
     }
     const coordenadas = Math.round(jugador.getX()) + " " + Math.round(jugador.getY()) + " " + Math.round(jugador.getZ());

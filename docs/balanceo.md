@@ -121,7 +121,7 @@ Pendiente, según [TODO.md](TODO.md) sección 4: revisar `raidDrill` en Raids: E
 Detalle: [bitacora-configs.md](bitacora-configs.md), fecha 2026-12-06.
 
 - **Skill trees:** el datapack `kannodi-skills` sube 10 % el XP por nivel de todos los árboles. Los árboles nuevos son Magic II y School I.
-- **Árboles:** `treeHeight` pasa de 2 a 4 bloques más altos, en chunks nuevos. Aplica a todos los árboles que usan ese tronco, vanilla y de mods.
+- **Árboles:** `treeHeight` pasa de 2 a 3 bloques más altos (bajado de 4 a 3 en `f700f51`), en chunks nuevos. Aplica a todos los árboles que usan ese tronco, vanilla y de mods.
 - **Árbol Mining (2026-12-10):** cada nodo de Mining Speed da +5 % (antes +1 %); son 69 nodos, +345 % con el árbol completo. XP por nivel: 400 en el nivel 1 y +50 por nivel, hasta 1400 en el 21 (18 900 XP en total). Solo da XP picar piedra (1), deepslate (2) y menas vanilla (10, o 12 si son de deepslate), sin Silk Touch.
 - **Árbol Combat (2026-12-10):** Luck +0.5 por nodo (antes +0.25) y Healing +2 % por nodo (antes +2.5 %).
 - **Class Skills (Skill Tree RPGs, 2026-12-10):** los nodos de poder de clase dan +2 % (antes +1 %): Arcano, Fuego y Escarcha (Spell Power), Guerrero (daño de ataque), Pícaro (velocidad de ataque) y Arquero (daño del arco). Paladín +0.4 de Healing Power (antes +0.2). Sacerdote +2.5 % de Healing Power (antes +1 %). Archivos en `kannodi-skills/data/skill_tree_rpgs/.../class_skills` y `weapon_skills`.

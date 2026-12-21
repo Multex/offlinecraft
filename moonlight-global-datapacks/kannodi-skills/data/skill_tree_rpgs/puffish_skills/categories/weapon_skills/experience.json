@@ -33,6 +33,9 @@
           "limit_per_chunk": 15,
           "reset_after_seconds": 300
         }
+      },
+      "team_sharing": {
+        "distance_limit": 200
       }
     }
   ]

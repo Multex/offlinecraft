@@ -32,6 +32,7 @@ function gateAgresivoQuitarReglas(enderman) {
 // El Cave Enderman mira cada 20 ticks si le da la luz, y entonces se daña y se
 // teletransporta. Saltándole ese tick, en los portales no lo hace nunca.
 function gateAgresivoSinSol(cave) {
+    if (cave.isRemoved() || !cave.isAlive()) return
     // age es el nombre de tickCount en KubeJS
     if ((cave.age + 1) % 20 == 0) cave.age = cave.age + 1
 }
@@ -48,6 +49,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.EntityJoinLevelEvent', even
     if (event.getLevel().isClientSide()) return
     const entity = event.getEntity()
     if (!(entity instanceof GateAgresivoMob) || !entity.getTags().contains(GATE_AGRESIVO_TAG)) return
+    if (gateAgresivoMobs.indexOf(entity) !== -1) return // misma instancia reentrando: no duplicar reglas
     if (entity.getTags().contains(GATE_GOLEM_TAG)) entity.goalSelector.addGoal(0, new GateAgresivoMelee(entity, 1.3, true))
     if (entity instanceof GateAgresivoEnderMan) gateAgresivoQuitarReglas(entity)
     if (String(entity.getEncodeId()) == 'endermanoverhaul:cave_enderman') gateAgresivoCaves.push(entity)
@@ -65,9 +67,11 @@ ForgeEvents.onEvent('net.minecraftforge.event.TickEvent$ServerTickEvent', event 
 ForgeEvents.onEvent('net.minecraftforge.event.server.ServerStoppedEvent', event => {
     gateAgresivoMobs = []
     gateAgresivoCaves = []
+    gateAgresivoTicks = 0
 })
 
 ForgeEvents.onEvent('net.minecraftforge.event.entity.player.PlayerInteractEvent$EntityInteract', event => {
+    if (event.getLevel().isClientSide()) return
     const tags = event.getTarget().getTags()
     if (tags.contains(GATE_GOLEM_TAG) || tags.contains('gate_arphex')) event.setCanceled(true)
 })

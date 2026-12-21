@@ -134,6 +134,12 @@ function portalesTirada(datos, hoy, jugadores) {
 
 function portalesColocar(server, mundo, datos, jugadores) {
     let portal = PORTALES_LISTA.find(p => p.id == datos.getString('gate'))
+    if (portal == null) { // el portal guardado ya no existe en la lista (borrado o renombrado)
+        console.warn('[portales_naturales] portal desconocido: ' + datos.getString('gate'))
+        datos.putString('gate', '')
+        datos.putBoolean('colocado', false)
+        return
+    }
     let aptos = portalesAptos(portal, jugadores)
     if (aptos.length == 0) { // quien llevaba el amuleto se fue: se sortea otro portal
         datos.putString('gate', portalesElegir(jugadores))
@@ -160,6 +166,7 @@ function portalesDistancia2(p, x, y, z) {
 }
 
 function portalesVigilar(server, mundo, datos, jugadores) {
+    if (jugadores.length == 0) return // sin jugadores el portal no caduca ni se anuncia a nadie
     datos.putInt('queda', datos.getInt('queda') - 20) // se llama una vez por segundo
     if (datos.getInt('queda') <= 0) {
         datos.putString('gate', '')
@@ -171,10 +178,17 @@ function portalesVigilar(server, mundo, datos, jugadores) {
     let z = datos.getInt('z') + 0.5
     let radio = PORTALES_CONFIG.RADIO_ACTIVAR
     let portal = PORTALES_LISTA.find(p => p.id == datos.getString('gate'))
+    if (portal == null) { // el portal guardado ya no existe en la lista (borrado o renombrado)
+        console.warn('[portales_naturales] portal desconocido: ' + datos.getString('gate'))
+        datos.putString('gate', '')
+        datos.putBoolean('colocado', false)
+        return
+    }
     let cerca = jugadores.filter(p => portalesDistancia2(p, x, y, z) <= radio * radio)
     if (cerca.length > 0 && portalesAptos(portal, cerca).length > 0) {
-        server.runCommandSilent(`execute in minecraft:overworld run open_gateway ${x} ${y} ${z} kannodi:${datos.getString('gate')}`)
-        datos.putString('gate', '')
+        let resultado = server.runCommandSilent(`execute in minecraft:overworld run open_gateway ${x} ${y} ${z} kannodi:${datos.getString('gate')}`)
+        if (resultado > 0) datos.putString('gate', '')
+        else console.warn('[portales_naturales] open_gateway falló (' + resultado + ') para ' + datos.getString('gate') + ' en ' + x + ' ' + y + ' ' + z + '; se reintenta en 1 s')
     } else if (jugadores.some(p => portalesDistancia2(p, x, y, z) <= 160 * 160)) {
         server.runCommandSilent(`execute in minecraft:overworld run particle minecraft:end_rod ${x} ${y + 6} ${z} 0.2 4 0.2 0.01 30 force`)
     }

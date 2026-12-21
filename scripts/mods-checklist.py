@@ -4,7 +4,7 @@ Conserva las casillas [x] ya marcadas (por nombre del mod)."""
 import glob, os, re, subprocess
 
 OUT = 'docs/mods-checklist.md'
-LOCAL_JARS = {'mods/piratetoken-': 'Pirate Token', 'mods/WickedPaintings-': 'Wicked Paintings'}
+LOCAL_JARS = {'mods/piratetoken-': 'Pirate Token', 'mods/WickedPaintings-': 'Wicked Paintings', 'mods/smartcraft-': 'SmartCraft'}
 REPO_MODS = 'https://github.com/Multex/offlinecraft/tree/main/mods'
 SIDE = {'both': 'Ambos', 'client': 'Cliente', 'server': 'Servidor'}
 

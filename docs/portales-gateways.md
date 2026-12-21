@@ -89,13 +89,13 @@ Al completar **cualquiera de los 24 portales** salen siempre **5 pergaminos alea
 
 | Rareza | Probabilidad de cada pergamino | Al menos uno entre los 5 | Hechizos posibles |
 |---|---|---|---|
-| Común | 40 % | 92 % | 37 |
-| Poco común | 28 % | 81 % | 64 |
-| Raro | 18 % | 63 % | 89 |
-| Épico | 10 % | 41 % | 95 |
-| Legendario | 4 % | 18 % | 105 |
+| Común | 40 % | 92 % | 38 |
+| Poco común | 28 % | 81 % | 65 |
+| Raro | 18 % | 63 % | 90 |
+| Épico | 10 % | 41 % | 96 |
+| Legendario | 4 % | 18 % | 106 |
 
-- Entran los **110 hechizos** activos del mod, de sus 9 escuelas. También los 7 de **Eldritch**, que el mod no pone en cofres: para usarlos hay que aprenderlos antes.
+- Entran los **111 hechizos** activos del mod, de sus 9 escuelas. También los 7 de **Eldritch**, que el mod no pone en cofres: para usarlos hay que aprenderlos antes.
 - La rareza depende del nivel: el mismo hechizo puede salir común a nivel bajo y legendario a nivel máximo.
 - Los pergaminos de los cofres del mundo no cambian.
 

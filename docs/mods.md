@@ -1,8 +1,8 @@
 # Catálogo de Mods — Offlinecraft 2026
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
-- **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **294 jars** (**197 Ambos** · **45 Solo Cliente** · **52 Solo Server**; 249 Modrinth + 43 CurseForge + 2 jars propios en el repo)
+- **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; las excepciones son los 3 jars propios en el repo: `WickedPaintings-forge-2.0.0+1.20.1.jar`, `piratetoken-0.2.0.jar` y `smartcraft-0.1.0-alpha.1.jar`)
+- **Instalados actualmente (`✅`):** **295 jars** (**198 Ambos** · **45 Solo Cliente** · **52 Solo Server**; 249 Modrinth + 43 CurseForge + 3 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -101,7 +101,7 @@
 | Waystones | `14.1.21` | Ambos | ✅ | Dep: `Balm` |
 | Lootr | `0.7.35.94` | Ambos | ✅ | Obligatorio en ambos lados — loot individual por jugador |
 | Death Finder | `8.0.1` | Ambos | ✅ | Dep: `Puzzles Lib` — cliente **obligatorio** (`MATCH_VERSION`) |
-| KubeJS | `2001.6.5-build.26` | Ambos | ✅ | Scripts de servidor. Deps: `Rhino` ✅, `Architectury` ✅. Usado para los mensajes de muerte aleatorios (`kubejs/server_scripts/death_messages.js`) |
+| KubeJS | `2001.6.5-build.26` | Ambos | ✅ | Scripts de servidor, cliente y startup. Deps: `Rhino` ✅, `Architectury` ✅. Mensajes de muerte (`death_messages.js`), portales naturales y agresividad (`portales_naturales.js`, `gateways_agresivos.js`), gliders en Curios/indestructibles, amuleto ARPHEX, libros de magia, nerf de Vanilla+ Tools, retirada de Dashing Leggings y config de FTF |
 | Horseman | `1.3.17` | Ambos | ✅ | QoL de rienda/valla en caballos (cuerno es 1.21+) |
 | MmmMmmMmmMmm | `2.0.12-forge` | Ambos | ✅ | Dep: `Moonlight Lib` — Target Dummy para medir DPS |
 | Custom Nether Portals | `3.0.0` | Ambos | ✅ | Deps: `Architectury` ✅, `NightLib` ✅ |
@@ -140,7 +140,7 @@
 | Supplementaries | `3.1.45` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA`/`ISS` |
 | Amendments | `2.2.6` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA` |
 | Diagonal Fences | `v8.1.5-1.20.1-Forge` | Ambos | ✅ | Dep: `Puzzles Lib` ✅ — embebe `Diagonal Blocks`; añade bloques nuevos |
-| Wicked Paintings | `2.0.0+1.20.1` | Ambos | ✅ | Fork propio en el repo (`mods/WickedPaintings-forge-2.0.0+1.20.1.jar`, con soporte para GIFs animados; build del 2026-12-13, sha256 `2c2788ad…`); dep: `Architectury >= 9.2.14` ✅ |
+| Wicked Paintings | `2.0.0+1.20.1` | Ambos | ✅ | Fork propio en el repo (`mods/WickedPaintings-forge-2.0.0+1.20.1.jar`, con soporte para GIFs animados; build del 2026-12-21, sha256 `5d18378a…`); dep: `Architectury >= 9.2.14` ✅ |
 | Pirate Token | `0.2.0` | Ambos | ✅ | Mod propio en el repo (`mods/piratetoken-0.2.0.jar`, MIT, sha256 `4be36391…`, `modId = piratetoken`). Fichas pirata en el loot de cofres (global loot modifier; compatible con `Lootr` y `Quark`) que desbloquean una tienda de tesoros. Sin deps (Forge `>= 47.4`). ⚠️ Falta probarlo en juego con los mods de cofres |
 | MineVegas Casino | `1.1.4` | Ambos | ✅ | CurseForge (byMehd, MIT con atribución). Blackjack, póker, ruleta, tragaperras y más; apuestas con lingotes/diamantes/esmeraldas. `modId = roulettecasino`. Sin deps (solo Forge `>= 47.1.60`) |
 | Pool Table | `1.8.1` | Ambos | ✅ | CurseForge (FunkyMonkey95, MIT). Mesa de billar 3x5 para dos jugadores con física de bolas y reglas de 8-ball. Sin deps |
@@ -220,7 +220,7 @@
 | Default Skill Trees | `1.1` | Solo Server | ✅ | Deps: `Pufferfish's Skills`, `Pufferfish's Attributes` — ⚠️ verificar formato con Skills `0.19.2` |
 | Iron's Spells Dynamic Skill Trees | `1.1.0` | Ambos | ✅ | Deps: `Iron's Spells`, `Pufferfish's Skills`, `Pufferfish's Attributes`, `Pufferfish's Unofficial Additions` |
 | Skill Tree (RPG Series) | `1.6.2+1.20.1` | Ambos | ✅ | Deps: `Pufferfish's Skills`, `Spell Engine` (+ `Pufferfish's Attributes` / las 4 clases RPG) Nodos de clase reajustados el 2026-12-10. ⚠️ 6 nodos de arma piden `critical_strike`, que no está instalado. |
-| Immersive Enchanting | `6.0.1` (beta) | Ambos | ✅ | Lote 2026-12-13 — Modrinth `DfWQAvS4` — Dep: `AlfinoLib` ✅ — rehace la mesa de encantar: cada encantamiento se desbloquea con *Ancient Books* (loot de estructuras) y se guarda en librerías cinceladas. Defaults (`serverconfig/immersiveenchanting-server.toml`): `enchantedBookLootMode = "REPLACE"` (los libros encantados del loot pasan a *Ancient Books*) y `disableEnchantedBookTrades = true` (los bibliotecarios dejan de vender libros encantados). 3 errores de carga inofensivos: costes para objetos de 1.21 (`breeze_rod`, `wind_charge`, `heavy_core`). ⚠️ Probar con `Easy Magic` (los dos tocan la mesa) |
+| Immersive Enchanting | `6.0.1` (beta) | Ambos | ✅ | Lote 2026-12-13 — Modrinth `DfWQAvS4` — Dep: `AlfinoLib` ✅ — rehace la mesa de encantar: cada encantamiento se desbloquea con *Ancient Books* (loot de estructuras) y se guarda en librerías cinceladas. Defaults (`serverconfig/immersiveenchanting-server.toml`): `enchantedBookLootMode = "REPLACE"` (los libros encantados del loot pasan a *Ancient Books*) y `disableEnchantedBookTrades = true` (los bibliotecarios dejan de vender libros encantados). 3 errores de carga inofensivos: costes para objetos de 1.21 (`breeze_rod`, `wind_charge`, `heavy_core`). |
 
 ---
 
@@ -264,7 +264,7 @@
 
 ---
 
-## 10. Dimensión / Biomas / Progresión del End (13)
+## 10. Dimensión / Biomas / Progresión del End (14)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -278,9 +278,10 @@
 | Ender Trigon | `1.20.1-1.1` | Ambos | ✅ | Lote 7 — Modrinth — dragón de 3 cabezas con ataques nuevos (carga con fuego, atrapar, embestida que rompe bloques, huevos de dragones bebé domesticables); revisado en el jar: trae `CrackersLib 0.3.2.1` embebida (JarJar), sin otras deps. Mixins sobre el dragón sin choque: ModernFix inyecta en `render`/`aiStep` y Trigon solo reemplaza la geometría del modelo y empuje/montura; Phantasm y Amendments tocan `DragonFireball` sin `@Overwrite`. Sin `YUNG's Better End Island` en el pack: la isla principal es la vanilla, con las torres de `End's Phantasm`. Vida del dragón en 450 por el datapack `kannodi-mobs` |
 | Nullnite's Echo | `1.1-forge` | Ambos | ✅ | Deps: `End's Phantasm` ✅, `playerAnimator` ✅ — addon pequeño de `End's Phantasm` |
 | The Aether | `1.20.1-1.5.2` | Ambos | ✅ | Modrinth `YhmgMVyu` — dimensión de islas flotantes. Forge (`META-INF/mods.toml`, `loaderVersion [47,)`) aunque el nombre del jar diga `neoforge`. Deps: `Curios` ✅ (`[5.3.1+1.20.1,)`); embebidos `MixinExtras`, `Nitrogen`, `Cumulus` y `Curios 5.6.1` (Forge usa la versión más alta de Curios) |
-| Enlightend | `5.0.14` | Ambos | ✅ | Lote End — Modrinth — sin deps; estructuras, mobs y features en biomas vanilla del End. ⚠️ Sin actualizar desde 2023: el log da tags/loot rotos propios (`cerulean_stalk_block`, `sacrifice_statue_gift`, encantamiento `frost_aspect`), no fatales Dashing Leggings retirados por KubeJS (2026-12-13): sin receta y ocultos en JEI. |
+| Enlightend | `5.0.14` | Ambos | ✅ | Lote End — Modrinth — sin deps; estructuras, mobs y features en biomas vanilla del End. ⚠️ Sin actualizar desde 2023: el log da tags/loot rotos propios (`cerulean_stalk_block`, `sacrifice_statue_gift`, encantamiento `frost_aspect`), no fatales. Dashing Leggings retirados por KubeJS (2026-12-13): sin receta y ocultos en JEI. |
 | Unusual End | `2.3.1d` | Ambos | ✅ | Lote End — CurseForge (`617757`) — Dep: `Blueprint` ✅ — biomas `gloopstone_lands` y `warped_reef` vía *modded biome slices* de Blueprint; convive con `End's Phantasm` (verificado con `/locate biome` en dedicado). ⚠️ Tag `void_tracker_located` roto (falta `gloopy_citadel`)
 | Nether Descent | `1.0.14` | Ambos | ✅ | Lote 2026-12-13 — Modrinth — Dep: `Oh The Trees You'll Grow` ✅ (opc. `TerraBlender` ✅) — 5 biomas del Nether vía región de `TerraBlender`, mobs, bloques y la estructura `blue_fortress`. Sobrescribe `structure_set/nether_complexes.json`, igual que `Incendium` y `Jaden's`; lo unifica el datapack global `offlinecraft-nether` (las 3 estructuras + zonas de exclusión de ambos) |
+| SmartCraft | `0.1.0-alpha.1` | Ambos | ✅ | Mod propio en el repo (`mods/smartcraft-0.1.0-alpha.1.jar`, `AweonasosOfflineDevs/smartcraft` PR #3, sha256 `c02ab4a8…`, `modId = smartcraft`). Dimensión Smart, bloques/minerales (`Smartgorita`, `Darkgonita`, `Aweonanium`), Smartizador, jefes/mobs personalizados, armaduras con habilidades y soporte opcional de JEI `[15,)` ✅ |
 
 ---
 
@@ -305,7 +306,7 @@
 | Climate Rivers | `20.1.0` | Solo Server | ✅ | Deps: `Puzzles Lib`, `TerraBlender` |
 | Villages & Pillages | `2.0.0` | Solo Server | ✅ | Estructuras y aldeas hostiles de pillagers |
 | Friends & Foes – Beekeeper Hut | `2.0.1` | Solo Server | ✅ | Dep: `Friends & Foes` |
-| Taller Trees | `1.0.1` | Solo Server | ✅ | Árboles más altos en chunks nuevos — `treeHeight = 4` (+4 bloques, Kannodi 2026-12-06) |
+| Taller Trees | `1.0.1` | Solo Server | ✅ | Árboles más altos en chunks nuevos — `treeHeight = 3` (bajado de `4` en `f700f51`) |
 | Integrated Dungeons Arise | `2.1.3` | Solo Server | ✅ | Deps completas (`Integrated API`, `Quark`, `Supplementaries`, `Amendments`, `Integrated Patches` ✅) |
 | Integrated Seven Seas | `1.2.0` | Solo Server | ✅ | Deps completas (`Integrated API`, `Quark`, `Supplementaries`, `WDA: Seven Seas` ✅) |
 | When Dungeons Arise: Seven Seas | `1.0.2` *(jar `1.20.x`)* | Solo Server | ✅ | Requerido por `Integrated Seven Seas` |

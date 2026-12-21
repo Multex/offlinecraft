@@ -1,6 +1,7 @@
 *.jar
 !mods/WickedPaintings-forge-2.0.0+1.20.1.jar
 !mods/piratetoken-0.2.0.jar
+!mods/smartcraft-0.1.0-alpha.1.jar
 mods/*.jar.part
 saves/
 logs/
@@ -38,3 +39,13 @@ kubejs/client_scripts/*
 !kubejs/client_scripts/quitar_dashing_leggings.js
 kubejs/config/
 config/mezz_config_gui/client/mezz_config_gui.ini
+
+# Informe que RPG Series regenera solo al arrancar
+config/rpg_series/loot_fallback_report.json
+
+# Pack de recursos que Touhou Little Maid genera en el cliente
+/tlm_custom_pack/
+# Copias de mundo de Simple Backups
+/simplebackups/
+# Copias de seguridad de options.txt
+/options.txt.bak-*
