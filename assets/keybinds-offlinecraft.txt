@@ -1,7 +1,8 @@
-# TECLAS FINALES DE OFFLINECRAFT: las 252 lineas key_* definitivas del pack
-# (sincronizado 2026-12-21; +2 de ArPhEx y +2 de SmartCraft respecto al snapshot del 2026-12-13).
+# TECLAS FINALES DE OFFLINECRAFT: las 252 lineas key_* definitivas del pack.
 # El pack las reparte solo con Default Options desde config/defaultoptions/keybindings.txt;
 # este archivo es la copia legible y la que se fusiona a mano en una instancia ya jugada.
+# NO editar a mano: se genera con `python scripts/sync-keybinds.py --apply`
+# desde el options.txt de la instancia DEV. Ver docs/keybinds.md.
 key_key.attack:key.mouse.left
 key_key.use:key.mouse.right
 key_key.forward:key.keyboard.w
@@ -49,7 +50,7 @@ key_placebo.toggleTrails:key.keyboard.unknown
 key_placebo.toggleWings:key.keyboard.unknown
 key_key.carry.desc:key.keyboard.left.shift
 key_key.touhou_little_maid.stt_chat.desc:key.keyboard.unknown
-key_key.touhou_little_maid.dismount.desc:key.keyboard.l
+key_key.touhou_little_maid.dismount.desc:key.keyboard.p
 key_key.cataclysm.ability:key.keyboard.t
 key_key.cataclysm.helmet_ability:key.keyboard.x:SHIFT
 key_key.cataclysm.chestplate_ability:key.keyboard.c:SHIFT
@@ -114,51 +115,51 @@ key_keybindings.spell_engine.spell_hotbar_6:key.keyboard.unknown
 key_keybindings.spell_engine.spell_hotbar_7:key.keyboard.unknown
 key_keybindings.spell_engine.spell_hotbar_8:key.keyboard.unknown
 key_keybindings.spell_engine.spell_hotbar_9:key.keyboard.unknown
-key_key.touhou_maid_affection.kiss_carried_maid:key.keyboard.k
-key_key.touhou_maid_affection.kiss_targeted_maid:key.keyboard.j
+key_key.touhou_maid_affection.kiss_carried_maid:key.keyboard.o
+key_key.touhou_maid_affection.kiss_targeted_maid:key.keyboard.i
 key_key.touhou_maid_affection.lap_pillow:key.keyboard.unknown
 key_key.touhou_maid_affection.lap_pillow_angle_lock:key.keyboard.unknown
 key_key.touhou_maid_affection.voice_preview:key.mouse.right
-key_key.jei.showUses2:key.mouse.right
-key_key.jei.cheatItemStack2:key.mouse.middle
-key_key.jei.cheatOneItem:key.mouse.left
-key_key.jei.closeRecipeGui:key.keyboard.escape
-key_key.jei.recipeForward:key.keyboard.unknown
-key_key.jei.pauseRecipeCycling:key.keyboard.unknown
-key_key.jei.transferRecipeGui:key.keyboard.unknown
-key_key.jei.previousCategory:key.keyboard.unknown
-key_key.jei.toggleBookmarkOverlay:key.keyboard.unknown
-key_key.jei.transferRecipeBookmark:key.mouse.left:SHIFT
-key_key.jei.showRecipe:key.keyboard.r
-key_key.jei.showUses:key.keyboard.u
-key_key.jei.nextSearch:key.keyboard.down:ALT
-key_key.jei.recipeBack:key.keyboard.backspace
-key_key.jei.toggleWildcardHideIngredient:key.mouse.right:CONTROL
-key_key.jei.previousSearch:key.keyboard.up:ALT
-key_key.jei.quickMove:key.mouse.left:SHIFT
 key_key.jei.previousRecipePage:key.keyboard.unknown
-key_key.jei.maxTransferRecipeGui:key.keyboard.unknown
-key_key.jei.clearSearchBar:key.mouse.right
-key_key.jei.nextRecipePage:key.keyboard.unknown
-key_key.jei.nextCategory:key.keyboard.unknown
-key_key.jei.cheatOneItem2:key.mouse.right
-key_key.jei.toggleHideIngredient:key.mouse.left:CONTROL
+key_key.jei.pauseRecipeCycling:key.keyboard.unknown
+key_key.jei.cheatOneItem:key.mouse.left
 key_key.jei.toggleOverlay:key.keyboard.unknown
+key_key.jei.nextCategory:key.keyboard.unknown
+key_key.jei.copy.recipe.id:key.keyboard.unknown
+key_key.jei.cheatItemStackToInventory:key.mouse.left:ALT
+key_key.jei.toggleEditMode:key.keyboard.unknown
+key_key.jei.showUses:key.keyboard.u
+key_key.jei.maxTransferRecipeGui:key.keyboard.unknown
+key_key.jei.showUses2:key.mouse.right
+key_key.jei.previousPage:key.keyboard.unknown
+key_key.jei.showRecipe2:key.mouse.left
+key_key.jei.cheatOneItem2:key.mouse.right
+key_key.jei.cheatItemStack:key.mouse.left:SHIFT
+key_key.jei.shareToChat:key.keyboard.unknown
+key_key.jei.cheatItemStack2:key.mouse.middle
+key_key.jei.showRecipe:key.keyboard.r
 key_key.jei.bookmark:key.keyboard.unknown
 key_key.jei.cheatOneItemToInventory:key.mouse.right:ALT
-key_key.jei.toggleCheatMode:key.keyboard.unknown
-key_key.jei.previousPage:key.keyboard.unknown
-key_key.jei.maxTransferRecipeBookmark:key.mouse.left:CONTROL
-key_key.jei.cheatItemStack:key.mouse.left:SHIFT
-key_key.jei.cheatItemStackToInventory:key.mouse.left:ALT
+key_key.jei.quickMove:key.mouse.left:SHIFT
+key_key.jei.previousSearch:key.keyboard.up:ALT
+key_key.jei.toggleWildcardHideIngredient:key.mouse.right:CONTROL
+key_key.jei.transferRecipeBookmark:key.mouse.left:SHIFT
+key_key.jei.recipeForward:key.keyboard.unknown
+key_key.jei.closeRecipeGui:key.keyboard.escape
+key_key.jei.transferRecipeGui:key.keyboard.unknown
 key_key.jei.nextPage:key.keyboard.unknown
+key_key.jei.toggleHideIngredient:key.mouse.left:CONTROL
+key_key.jei.previousCategory:key.keyboard.unknown
+key_key.jei.toggleCheatMode:key.keyboard.unknown
+key_key.jei.nextSearch:key.keyboard.down:ALT
+key_key.jei.nextRecipePage:key.keyboard.unknown
+key_key.jei.recipeBack:key.keyboard.backspace
+key_key.jei.maxTransferRecipeBookmark:key.mouse.left:CONTROL
 key_key.jei.focusSearch:key.keyboard.unknown
-key_key.jei.toggleEditMode:key.keyboard.unknown
+key_key.jei.clearSearchBar:key.mouse.right
 key_key.jei.toggleCheatModeConfigButton:key.mouse.left:CONTROL
 key_key.jei.toggleHideIngredientsWhenNotSearching:key.mouse.right:CONTROL
-key_key.jei.showRecipe2:key.mouse.left
-key_key.jei.copy.recipe.id:key.keyboard.unknown
-key_key.jei.shareToChat:key.keyboard.unknown
+key_key.jei.toggleBookmarkOverlay:key.keyboard.unknown
 key_keybinds.bettercombat.feint:key.keyboard.unknown
 key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
 key_keybinds.combatroll.roll:key.keyboard.r

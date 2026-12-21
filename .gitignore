@@ -49,3 +49,5 @@ config/rpg_series/loot_fallback_report.json
 /simplebackups/
 # Copias de seguridad de options.txt
 /options.txt.bak-*
+# Progreso de lectura de los libros de Patchouli (por jugador)
+/patchouli_data.json

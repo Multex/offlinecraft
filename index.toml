@@ -517,7 +517,7 @@ hash = "d962a1b6b22f6ab840aad4a4601229de4d4f2f8ac01b36b5fef5a41d05d99efc"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "7e4d68dd2e28608bdb006d0323bd5acda100d1cd1ee78abd73b62b2fa346c599"
+hash = "36b76d7f96d75d3aef563dd7d65d75044b27d78f45264f4249090fe6cc804e44"
 
 [[files]]
 file = "config/displaydelight-common.toml"
@@ -927,6 +927,10 @@ hash = "1f6f35489bc3b5df6476bd59a50d82919e393fa6b43715afb9d3428b0aacf780"
 [[files]]
 file = "config/paladins/villages.json"
 hash = "1f055f8cdc62d4035fecc05af7a1b6398ff0f9efdacc4422c4e58d8ec0a253bb"
+
+[[files]]
+file = "config/patchouli-client.toml"
+hash = "3b6236845f6a5ff8804487b63b0d74305b91316dc9a008362838607b0be3bd8e"
 
 [[files]]
 file = "config/phantasm.json"

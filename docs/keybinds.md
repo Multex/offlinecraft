@@ -1,6 +1,8 @@
 # Teclas (keybinds) de Offlinecraft
 
-**Teclas finales de Offlinecraft**: la lista completa y definitiva del pack, leída del `options.txt` de la instancia DEV (snapshot 2026-12-13, 18:00 + teclas de Touhou 2026-12-14 + ArPhEx y SmartCraft 2026-12-21, con sus valores por defecto; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
+**Teclas finales de Offlinecraft**: la lista completa y definitiva del pack, leída del `options.txt` de la instancia DEV el **2026-12-21 a las 18:43**, cuando Kannodi terminó de ajustarlas una por una. Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
+
+> **Estas son las teclas definitivas.** No son las preferencias personales de nadie: son las del juego, y las que recibe cualquiera que instale el pack. Para cambiar o añadir una, sigue el procedimiento de aquí abajo; si no, el cambio se queda en una instancia y no llega a nadie.
 
 - **Aplicarlas:** desde el 2026-12-20 **las reparte el pack solo**. *Default Options* lee las mismas 252 líneas `key_*` desde [`config/defaultoptions/keybindings.txt`](../config/defaultoptions/keybindings.txt) y las asigna en el primer arranque de una instancia nueva; **una tecla que el jugador ya tenga puesta no se toca** (el mod registra `Key ... is already configured in options.txt` y la deja). Para forzarlas en una instancia ya jugada, con el juego cerrado, copiar esas líneas al `options.txt` (también están en [`assets/keybinds-offlinecraft.txt`](../assets/keybinds-offlinecraft.txt)), o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
@@ -12,9 +14,55 @@ Cambios de Kannodi del 2026-12-13 (el porqué de cada uno está en [bitacora-con
 
 Resumen: **112 asignadas** y **140 sin asignar** (252 en total, igual que las `key_*` de `options.txt`); el archivo de referencia guarda todas esas líneas.
 
-Sincronización del 2026-12-21: el archivo del pack se quedó en el snapshot del 13/12 y le faltaban las **2 teclas de ArPhEx**, instalado después. Sin ellas, `key.arphex.power_bind` salía en su valor de fábrica, la **`C`**, y chocaba con el zoom. Kannodi ya la tenía en **Bloq Mayús** en su `options.txt`, así que el archivo se regeneró entero desde ahí. De paso se actualizaron 4 teclas que habían cambiado después del snapshot: desmontar aeronave `Shift izq.` → **`Shift + Bloq Mayús`**, "Mostrar usos" de Jade `Bloq Mayús` → **`F6`** (para dejarle sitio a ArPhEx), devolver arma arrojada `Shift + E` → **`Shift + Z`** y beso a maid objetivo `K` → **`J`**.
+### Cómo se llegó a estas 252 (2026-12-21)
 
-Y al arrancar con **SmartCraft** (añadido por Multex el 21/12) el juego registró sus 2 teclas en sus valores de fábrica: `key.smartcraft.kannodi_nails` en **`N`** (libre) y `key.smartcraft.special` en **`J`**, que **choca con "Kiss Targeted Maid"** de Touhou Maid: Affection. Queda anotado aquí sin reasignar, siguiendo la regla de que las teclas las decide Kannodi.
+El archivo del pack se había quedado en el snapshot del 13/12 y le faltaban las **2 teclas de ArPhEx**, instalado después. Sin ellas `key.arphex.power_bind` salía en su valor de fábrica, la **`C`**, y a quien instalaba el pack le aparecían **5 acciones en esa tecla**. Al arrancar con **SmartCraft** el juego registró además sus 2 teclas de fábrica, una de ellas en la `J`, encima de un beso de Touhou.
+
+El archivo se regeneró entero desde el `options.txt`, y Kannodi repasó las teclas una por una y movió las que chocaban a letras libres:
+
+| Acción | Antes | Ahora | Por qué |
+| :--- | :--- | :--- | :--- |
+| Poder especial de ArPhEx | `C` *(fábrica)* | **`Bloq Mayús`** | la `C` es el zoom |
+| Mostrar usos (Jade) | `Bloq Mayús` | **`F6`** | dejarle sitio a ArPhEx |
+| Desmontar aeronave | `Shift izq.` | **`Shift + Bloq Mayús`** | `Shift izq.` ya era agacharse y agarrar |
+| Devolver arma arrojada | `Shift + E` | **`Shift + Z`** | `E` es el inventario |
+| Bajarse de la escoba | `L` | **`P`** | repaso final de Kannodi |
+| Besar a la maid que cargas | `K` | **`O`** | repaso final de Kannodi |
+| Besar a la maid que miras | `K` → `J` | **`I`** | la `J` se la quedó SmartCraft |
+
+Con eso la `C` queda solo con el zoom, la `J` solo con SmartCraft, y `K`, `L` y `M` quedan libres. Los 15 choques que siguen en §2 son todos contextuales y están ahí explicados.
+
+---
+
+## 0. Cómo añadir o cambiar una tecla
+
+Minecraft solo escribe las teclas en el `options.txt` de cada instancia, que está en `.gitignore`. Un cambio hecho en *Opciones → Controles* **no sale de esa instancia** por sí solo: hay que pasarlo a los archivos del pack, o no le llega a nadie.
+
+1. **Cambia la tecla en el juego**, en *Opciones → Controles*. Es el único sitio donde tocarla.
+2. **Cierra Minecraft.** Escribe el `options.txt` al salir; si lo tocas con el juego abierto, lo pisa.
+3. **Mira qué cambió**, sin escribir nada todavía:
+
+   ```
+   python scripts/sync-keybinds.py
+   ```
+
+4. **Guárdalo** en los dos archivos del pack:
+
+   ```
+   python scripts/sync-keybinds.py --apply
+   ```
+
+5. **Mete el cambio al pack**, que recalcula el hash de `keybindings.txt` en `index.toml`:
+
+   ```
+   python scripts/refresh-index.py
+   ```
+
+6. **Documenta la tecla aquí**: su fila en la tabla del mod en §1 (o quítala de §3 si estaba sin asignar), y si pasa a compartir tecla con otra acción, su fila en §2 con el contexto y el riesgo. Una fila en [bitacora-configs.md](bitacora-configs.md) con el porqué.
+
+**Nunca edites a mano** `config/defaultoptions/keybindings.txt` ni [`assets/keybinds-offlinecraft.txt`](../assets/keybinds-offlinecraft.txt): los genera el script desde el `options.txt` y tu edición se pierde en la siguiente sincronización. Si una tecla hay que ponerla sin tocar el juego, desasignarla o cambiarla en *Controles* y volver a sincronizar.
+
+**Si un mod nuevo trae teclas propias**, arranca el juego una vez: el mod las registra en su valor de fábrica dentro del `options.txt` y a partir de ahí el script las ve. Comprueba entonces que no haya caído encima de una que ya estaba usada — es justo lo que pasó con ArPhEx en la `C` y con SmartCraft en la `J`.
 
 ---
 
@@ -272,15 +320,15 @@ Y al arrancar con **SmartCraft** (añadido por Multex el 21/12) el juego registr
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `L` | Bajarse de la escoba | `key.touhou_little_maid.dismount.desc` |
+| `P` | Bajarse de la escoba | `key.touhou_little_maid.dismount.desc` |
 
 ### Touhou Maid: Affection
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `Clic der.` | Escuchar la voz (solo en su pantalla de voces) | `key.touhou_maid_affection.voice_preview` |
-| `J` | Besar a la maid que miras | `key.touhou_maid_affection.kiss_targeted_maid` |
-| `K` | Besar a la maid que cargas | `key.touhou_maid_affection.kiss_carried_maid` |
+| `I` | Besar a la maid que miras | `key.touhou_maid_affection.kiss_targeted_maid` |
+| `O` | Besar a la maid que cargas | `key.touhou_maid_affection.kiss_carried_maid` |
 
 ---
 
@@ -316,9 +364,6 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 | `W` | Investigar la reliquia bajo el cursor (Relics) | Mirando una reliquia en el mundo | ⚠️ al caminar hacia delante puede investigar la reliquia a la vez |
 | `W` | Ponder: mantener sobre un ítem para ver su tutorial (Create) | Mirando un ítem o bloque de Create | ⚠️ al caminar puede abrir el tutorial a la vez |
 | `W` | Dash de las botas Semi-Living (Skarrier Mobs) | Con botas Semi-Living equipadas | ⚠️ caminar puede disparar el dash |
-| `J` | Besar a la maid que miras (Touhou Maid: Affection) | Mirando una maid | ⚠️ ver SmartCraft |
-| `J` | Habilidad especial del personaje (SmartCraft) | Siempre | ⚠️ **choque sin resolver desde el 2026-12-21**: SmartCraft registró su valor de fábrica encima. Sin probar en juego |
-| `K` | Besar a la maid que cargas (Touhou Maid: Affection) | Cargando una maid | ✅ sola; las defaults `V` chocaban con lanzar hechizo (Iron's Spells), movidas a `K`/`J` el 2026-12-14 |
 | `R` | Dar la vuelta (Combat Roll) | A pie | ✅ |
 | `R` | Mostrar receta (JEI) | Solo dentro de pantallas | ✅ |
 | `Retroceso` | Saltar cinemática (FDLib) | Durante una cinemática | ✅ |
