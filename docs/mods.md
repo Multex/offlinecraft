@@ -113,7 +113,7 @@
 | Crawl on Demand | `1.3.0` | Ambos | ✅ | Sin deps (solo Forge). Gatear con tecla: *Crawl* (mantener) en `Alt izq.`, *Toggle Crawl* sin asignar (teclas de Kannodi) — Lote 7 |
 | Fireproof Boats | `1.20.1-1.0.3` | Ambos | ✅ | Barcos que no se queman en lava/fuego. Sin deps |
 | Storage Drawers | `1.20.1-12.15.1` | Ambos | ✅ | Cajones de almacenamiento. Sin deps |
-| Simple Online Radio | `9.1` | Ambos | ✅ | CurseForge (NMSRB95). Radio en bloque/ítem portátil. Sin deps. **Se conecta a `nmsrb95.com`** (comprobación de actualizaciones, lista de emisoras, favoritos y votos) |
+| Simple Online Radio | `9.2` | Ambos | ✅ | CurseForge (NMSRB95). Radio en bloque/ítem portátil. Sin deps. **Se conecta a `nmsrb95.com`** (comprobación de actualizaciones, lista de emisoras, favoritos y votos). **No subir a la 10.0:** envía el UUID del jugador a esa web cada vez que entra a un mundo, aunque la sincronización de favoritos esté apagada |
 | NetherPortalFix | `13.0.1` | Solo Server | ✅ | Lote Nether — Modrinth — arregla los destinos de retorno al usar portales del Nether; usa `Balm` ✅ ya instalado; en `scripts/server-only-mods.txt` |
 | Better Nether Map | `1.2-1.20.1` | Solo Server | ✅ | Lote Nether — Modrinth — mapas legibles en el Nether y dimensiones tipo cueva; en `scripts/server-only-mods.txt` |
 | Mouse Tweaks | `2.25.1` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — sin deps — arrastrar para repartir y rueda para mover ítems |

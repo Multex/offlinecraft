@@ -2747,7 +2747,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-online-radio.pw.toml"
-hash = "87000bf1ab63d90b85c8f4412a4a8e5008e2529b64a47b86c46fb11e881279e4"
+hash = "a15ecd0c7fd9c306408730515450aa7f2349dbe226be7762edfd118a8e62b37f"
 metafile = true
 
 [[files]]
