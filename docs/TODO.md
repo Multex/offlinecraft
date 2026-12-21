@@ -1,6 +1,6 @@
 # TODO de Configuración — Offlinecraft 2026
 
-Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **293 `.jar` en `mods/`** (291 `.pw.toml` + 2 jars propios), **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
+Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del repo · **294 `.jar` en `mods/`** (291 `.pw.toml` + 3 jars propios), **0 dependencias obligatorias faltantes** · Registro de cambios aplicados en [bitacora-configs.md](./bitacora-configs.md)).
 
 > **Handoff para configuración (división de trabajo):** comparte [mods.md](./mods.md), [TODO.md](./TODO.md), [bitacora-configs.md](./bitacora-configs.md) y tu carpeta `config/` (o el export de la instancia en Prism) para partir sobre los ajustes ya aplicados. Los puntos marcados con **(Amigo)** son de balance/contenido, y conviene anotar cualquier cambio nuevo de config en [bitacora-configs.md](./bitacora-configs.md).
 
@@ -232,7 +232,7 @@ Añadidos **6 mods** (`241 → 247` en su momento; el pack cerró en **245** tra
 - [ ] **Cataclysm en juego:** generar/entrar a una estructura, comprobar jefes, armas (Cataclysmic Combat se retiró el 2026-12-10).
 - [ ] **Mowzie's / Skarrier:** (Skarrier reducido al Tunnel Gore el 2026-12-10) verificar spawns, modelos y animaciones; viejos mundos pueden necesitar chunks nuevos.
 - [ ] **EntityCulling:** decidir si añadir los IDs de jefes a `entityWhitelist` en `config/entityculling.json` para evitar que desaparezcan al mirar fuera de cámara.
-- [ ] **Docs:** conteos actualizados a `293` jars (`197 Ambos · 44 Solo Cliente · 52 Solo Server`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
+- [ ] **Docs:** conteos actualizados a `294` jars (`198 Ambos · 44 Solo Cliente · 52 Solo Server`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
 - [x] **Saint's Dragons retirado (2026-12-10):** se quitan su `.pw.toml`, su jar y `config/saintsdragons/`. GeckoLib se queda: lo usan Mowzie's, Skarrier y Cataclysm. Sus teclas salen de `docs/keybinds.md` y de `assets/keybinds-kannodi.txt`; el `options.txt` local aún las conserva, sin efecto.
 - [x] **FNF:** no estaba en el pack (sin jar, `.pw.toml`, config ni entrada en `index.toml`). No hay nada que quitar.
 - [x] **Aether:** en ese momento no estaba instalado (sin jar ni `.pw.toml`); el `aethers_call` de Too Many Bows era solo el nombre de un arco. Se añadió después (The Aether 1.5.2, Lote 17).

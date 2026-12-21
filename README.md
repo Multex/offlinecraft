@@ -6,8 +6,8 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **293 mods**: 248 desde Modrinth, 43 desde CurseForge y 2 jars propios en el repo (Wicked Paintings y Pirate Token).
-- **44 solo cliente** (`side = "client"`) y **247 para ambos lados** (`side = "both"`), incluidos los 52 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 2 jars propios (Wicked Paintings y Pirate Token, sin `.pw.toml`, también en el servidor) son **249 jars en el servidor** y **293 en total**.
+- **294 mods**: 248 desde Modrinth, 43 desde CurseForge y 3 jars propios en el repo (Wicked Paintings, Pirate Token y SmartCraft).
+- **44 solo cliente** (`side = "client"`) y **247 para ambos lados** (`side = "both"`), incluidos los 52 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 3 jars propios (Wicked Paintings, Pirate Token y SmartCraft, sin `.pw.toml`, también en el servidor) son **250 jars en el servidor** y **294 en total**.
 - Los **52 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `kannodi-loot`, `kannodi-gateways`, `offlinecraft-endrem`, `offlinecraft-nether` y `offlinecraft-enchanting`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).

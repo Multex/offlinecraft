@@ -1,6 +1,6 @@
 # Checklist de mods
 
-Los 293 mods del pack, **del más nuevo al más viejo** según el commit en que entraron al repo. Marca `[x]` cuando lo hayas revisado en el juego.
+Los 294 mods del pack, **del más nuevo al más viejo** según el commit en que entraron al repo. Marca `[x]` cuando lo hayas revisado en el juego.
 
 Se regenera con `python scripts/mods-checklist.py`, que conserva las casillas marcadas. Enlace a Modrinth si el mod se baja de ahí; si no, a CurseForge.
 
@@ -299,3 +299,4 @@ Se regenera con `python scripts/mods-checklist.py`, que conserva las casillas ma
 | [ ] | 2026-12-06 | `11f0ea1` | YUNG's Cave Biomes | Ambos | [Modrinth](https://modrinth.com/mod/cs7iGVq1) |
 | [ ] | 2026-12-06 | `11f0ea1` | YUNG's Extras | Ambos | [Modrinth](https://modrinth.com/mod/ZYgyPyfq) |
 | [ ] | 2026-12-06 | `11f0ea1` | Zeta | Ambos | [Modrinth](https://modrinth.com/mod/MVARlG2f) |
+| [ ] | ? | `` | SmartCraft | Ambos | [Jar local (repo)](https://github.com/Multex/offlinecraft/tree/main/mods) |

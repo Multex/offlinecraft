@@ -1,8 +1,8 @@
 # Catálogo de Mods — Offlinecraft 2026
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
-- **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; las excepciones son los 2 jars propios en el repo: `WickedPaintings-forge-2.0.0+1.20.1.jar` y `piratetoken-0.2.0.jar`)
-- **Instalados actualmente (`✅`):** **293 jars** (**197 Ambos** · **44 Solo Cliente** · **52 Solo Server**; 248 Modrinth + 43 CurseForge + 2 jars propios en el repo)
+- **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; las excepciones son los 3 jars propios en el repo: `WickedPaintings-forge-2.0.0+1.20.1.jar`, `piratetoken-0.2.0.jar` y `smartcraft-0.1.0-alpha.1.jar`)
+- **Instalados actualmente (`✅`):** **294 jars** (**198 Ambos** · **44 Solo Cliente** · **52 Solo Server**; 248 Modrinth + 43 CurseForge + 3 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -263,7 +263,7 @@
 
 ---
 
-## 10. Dimensión / Biomas / Progresión del End (13)
+## 10. Dimensión / Biomas / Progresión del End (14)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
@@ -280,6 +280,7 @@
 | Enlightend | `5.0.14` | Ambos | ✅ | Lote End — Modrinth — sin deps; estructuras, mobs y features en biomas vanilla del End. ⚠️ Sin actualizar desde 2023: el log da tags/loot rotos propios (`cerulean_stalk_block`, `sacrifice_statue_gift`, encantamiento `frost_aspect`), no fatales. Dashing Leggings retirados por KubeJS (2026-12-13): sin receta y ocultos en JEI. |
 | Unusual End | `2.3.1d` | Ambos | ✅ | Lote End — CurseForge (`617757`) — Dep: `Blueprint` ✅ — biomas `gloopstone_lands` y `warped_reef` vía *modded biome slices* de Blueprint; convive con `End's Phantasm` (verificado con `/locate biome` en dedicado). ⚠️ Tag `void_tracker_located` roto (falta `gloopy_citadel`)
 | Nether Descent | `1.0.14` | Ambos | ✅ | Lote 2026-12-13 — Modrinth — Dep: `Oh The Trees You'll Grow` ✅ (opc. `TerraBlender` ✅) — 5 biomas del Nether vía región de `TerraBlender`, mobs, bloques y la estructura `blue_fortress`. Sobrescribe `structure_set/nether_complexes.json`, igual que `Incendium` y `Jaden's`; lo unifica el datapack global `offlinecraft-nether` (las 3 estructuras + zonas de exclusión de ambos) |
+| SmartCraft | `0.1.0-alpha.1` | Ambos | ✅ | Mod propio en el repo (`mods/smartcraft-0.1.0-alpha.1.jar`, `AweonasosOfflineDevs/smartcraft` PR #3, sha256 `c02ab4a8…`, `modId = smartcraft`). Dimensión Smart, bloques/minerales (`Smartgorita`, `Darkgonita`, `Aweonanium`), Smartizador, jefes/mobs personalizados, armaduras con habilidades y soporte opcional de JEI `[15,)` ✅ |
 
 ---
 
