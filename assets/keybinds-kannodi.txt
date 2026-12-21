@@ -1,4 +1,4 @@
-# Teclas de Kannodi: todas las líneas key_* de su options.txt (sincronizado 2026-12-13, 18:00; sin Saint's Dragons, mod retirado; ArPhEx y SmartCraft añadidos el 2026-12-21 con sus teclas por defecto).
+# Teclas de Kannodi: todas las líneas key_* de su options.txt (sincronizado 2026-12-13, 18:00; sin Saint's Dragons, mod retirado; ArPhEx y SmartCraft añadidos el 2026-12-21 con sus teclas por defecto, salvo el menú de poderes de ArPhEx, de C a P).
 # options.txt no se versiona; para aplicarlas, copiar estas líneas al options.txt de la instancia
 # con el juego cerrado (reemplazando las líneas con la misma clave).
 key_key.attack:key.mouse.left
@@ -250,6 +250,6 @@ key_key.touhou_maid_affection.voice_preview:key.mouse.right
 key_key.touhou_little_maid.dismount.desc:key.keyboard.l
 key_key.touhou_little_maid.stt_chat.desc:key.keyboard.unknown
 key_key.arphex.space_press:key.keyboard.space
-key_key.arphex.power_bind:key.keyboard.c
+key_key.arphex.power_bind:key.keyboard.p
 key_key.smartcraft.kannodi_nails:key.keyboard.n
 key_key.smartcraft.special:key.keyboard.j

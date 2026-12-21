@@ -1446,7 +1446,7 @@ hash = "3331de48adc09492b5b472a6255a50208a87e0e179dc0c9d31bc0a55850cc5c2"
 
 [[files]]
 file = "config/weatherglass.properties"
-hash = "01d111da2c3fbed5453d5f187254aba1ae32e59d25c273d2bfffea08b405e472"
+hash = "d19ee4e9e74afafffc2d09146d2fd4d1279c2f1fbc7bae749ed1a1b2107f2877"
 
 [[files]]
 file = "config/witherreincarnated/client.toml"

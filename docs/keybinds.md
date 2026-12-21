@@ -1,6 +1,6 @@
 # Teclas (keybinds) de Offlinecraft
 
-Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-13, 18:00 + teclas de Touhou 2026-12-14 + ArPhEx y SmartCraft 2026-12-21, con sus valores por defecto; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
+Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-13, 18:00 + teclas de Touhou 2026-12-14 + ArPhEx y SmartCraft 2026-12-21, con sus valores por defecto salvo `P`; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
 
 - **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **252 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
@@ -59,8 +59,8 @@ Resumen: **112 asignadas** y **140 sin asignar** (252 en total, igual que las `k
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `C` | Poder especial del equipo (set Immortal, cada 10 minutos) | `key.arphex.power_bind` |
 | `Espacio` | Saltos y escalada del equipo de ArPhEx (debe coincidir con la tecla de saltar) | `key.arphex.space_press` |
+| `P` | Abrir el menú de poderes (POWERS). Default `C`, movida porque lo abre a cualquiera y cortaba el zoom | `key.arphex.power_bind` |
 
 ### Backpacked
 
@@ -304,8 +304,6 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 | `Espacio` | Desplegar vela (Small Ships) | En barco de Small Ships | ✅ solo en barco |
 | `Espacio` | Arrancar el motor (Immersive Aircraft) | Montado en aeronave (usa el salto) | ✅ probado en juego |
 | `Espacio` | Saltos y escalada de ArPhEx | Con botas, armadura o ganchos de ArPhEx | ✅ usa el salto a propósito, va con el de Minecraft |
-| `C` | Zoom (Ok Zoomer) | Siempre | ⚠️ ver ArPhEx |
-| `C` | Poder especial (ArPhEx) | Con el set Immortal | ⚠️ puede hacer zoom a la vez |
 | `Shift izq.` | Agacharse (Minecraft) | Siempre | ⚠️ ver Agarrar y Desmontar |
 | `Shift izq.` | Agarrar (Carry On) | Mirando un bloque o entidad que se puede agarrar | ⚠️ puede agacharte a la vez |
 | `Shift izq.` | Desmontar aeronave (Immersive Aircraft) | Montado en aeronave | ⚠️ puede agacharte a la vez |
