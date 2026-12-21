@@ -28,7 +28,7 @@ Funciona igual en **Windows** y **Linux**.
    ```
 
    El instalador descarga y actualiza el pack en cada arranque.
-4. **Las teclas de Kannodi se aplican solas.** El pack trae *Default Options* y las 250 líneas `key_*` en [`config/defaultoptions/keybindings.txt`](config/defaultoptions/keybindings.txt): en una instancia nueva se asignan al primer arranque, y **si ya tienes una tecla puesta, el mod la respeta** (no sobrescribe tu `options.txt`). Para forzarlas sobre una instancia que ya jugaste, con Minecraft **cerrado**, fusiona esas mismas líneas en tu `options.txt` reemplazando las de la misma clave. Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
+4. **Las teclas de Kannodi se aplican solas.** El pack trae *Default Options* y las 252 líneas `key_*` en [`config/defaultoptions/keybindings.txt`](config/defaultoptions/keybindings.txt): en una instancia nueva se asignan al primer arranque, y **si ya tienes una tecla puesta, el mod la respeta** (no sobrescribe tu `options.txt`). Para forzarlas sobre una instancia que ya jugaste, con Minecraft **cerrado**, fusiona esas mismas líneas en tu `options.txt` reemplazando las de la misma clave. Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
 5. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia.
 
 ### Descarga manual de CurseForge (verificado en vivo)

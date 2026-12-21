@@ -512,8 +512,12 @@ file = "config/deeperdarker-common.toml"
 hash = "456c664072bff23a9d6a45a571d6a09f4b4be2c0ad0423281894d836a4f679a7"
 
 [[files]]
+file = "config/defaultoptions-common.toml"
+hash = "d962a1b6b22f6ab840aad4a4601229de4d4f2f8ac01b36b5fef5a41d05d99efc"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "19f0e21402392a33f9640c5ca2550f0d228e11938fe9ade77f4a47f118d61bfa"
+hash = "7e4d68dd2e28608bdb006d0323bd5acda100d1cd1ee78abd73b62b2fa346c599"
 
 [[files]]
 file = "config/displaydelight-common.toml"
