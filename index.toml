@@ -30,7 +30,7 @@ hash = "a1a025996c8e64ac5e98fbde4540e88f60688be0e48176a1e3988d0eebb29313"
 
 [[files]]
 file = "config/aether-client.toml"
-hash = "aac882ba031f5627300230933352c862b12f3fd5e8bd5f5a02f0372e8b1ea2b3"
+hash = "02245b02c6f6a64032e144abedcf66347094ca77bc94e73fed414424bbe3ddf3"
 
 [[files]]
 file = "config/aether-common.toml"
@@ -85,8 +85,172 @@ file = "config/artifacts/common.json5"
 hash = "7840e804248063f6b6b83feccaaf485dc73222eb59ef98b498fd514602ec36a0"
 
 [[files]]
+file = "config/artifacts/relics/anglers_hat.yaml"
+hash = "ffb6318bcd5522d8fb30149d97f81faf4c42707f0c29af6119a81e574fa22674"
+
+[[files]]
+file = "config/artifacts/relics/antidote_vessel.yaml"
+hash = "a3aaf2eef553adb3153e181259c1944b663ea975f83be5386936bfb82ef5c1c3"
+
+[[files]]
+file = "config/artifacts/relics/bunny_hoppers.yaml"
+hash = "2b1d270605d24cc7086a3afafafea48462d4ebd37d9c698eb3df0b05baa2fef2"
+
+[[files]]
+file = "config/artifacts/relics/charm_of_sinking.yaml"
+hash = "983a10264f78c2dc01f22ae0197f25f06640a9a282d86e17207188bd925c94ca"
+
+[[files]]
+file = "config/artifacts/relics/chorus_totem.yaml"
+hash = "aaa779829af043e69b1f0d6fe6117ddf5c84515ae57db8fa3ef3f8f0a1c00009"
+
+[[files]]
+file = "config/artifacts/relics/cloud_in_a_bottle.yaml"
+hash = "5c65806f23270b9af0e30687d2542a2bde24062109a8d624b1a4efc4d6474838"
+
+[[files]]
+file = "config/artifacts/relics/cowboy_hat.yaml"
+hash = "4872b0c5f442c47c0c7fbc35a34b3222a2cccfd8d296b5b6c7a416699e6be979"
+
+[[files]]
+file = "config/artifacts/relics/cross_necklace.yaml"
+hash = "a26cfd9a2bec627398eb6c67ded1e2aa480e2ebb450549bccedecf60cdafe3cf"
+
+[[files]]
+file = "config/artifacts/relics/crystal_heart.yaml"
+hash = "ae2820446df9a397d8787b3bf53aaf6ad09acc4b9eb7b4701f80131fc9825498"
+
+[[files]]
+file = "config/artifacts/relics/digging_claws.yaml"
+hash = "0429338020ef6418e58e9f79683628b4d5fe426b39deb5df620409fe9d9f5ba1"
+
+[[files]]
+file = "config/artifacts/relics/feral_claws.yaml"
+hash = "f437c4e94464ace45f1b5122bb1a88f435cc15e5359ba5b7ac7a3dcd058bcc16"
+
+[[files]]
+file = "config/artifacts/relics/fire_gauntlet.yaml"
+hash = "6194fa0c0537e31fd7bb548223ff3c02514f817ec1882d00a17a3ee9246fa398"
+
+[[files]]
+file = "config/artifacts/relics/flame_pendant.yaml"
+hash = "de58763a8af3ca919eecf4b759946223fd78a7a77c61fc537f7178a3ec9b6fbb"
+
+[[files]]
+file = "config/artifacts/relics/flippers.yaml"
+hash = "89eca92f087c84c233de7afd51716bd094c985acff198aa8c4a72a59f6a0dca0"
+
+[[files]]
+file = "config/artifacts/relics/golden_hook.yaml"
+hash = "e4704f68ad96594c6e61d78b2315a17149ef4647e305c38203028a0493531931"
+
+[[files]]
+file = "config/artifacts/relics/helium_flamingo.yaml"
+hash = "79fd5349648c9df6a5bccae8d83db4eb299a0b8baeff773f75138c52418d23a1"
+
+[[files]]
+file = "config/artifacts/relics/kitty_slippers.yaml"
+hash = "be2515afdc0bb6ca9f19e91513b5c0ad231a2621585cec1b1ad6ea4995834ffb"
+
+[[files]]
+file = "config/artifacts/relics/lucky_scarf.yaml"
+hash = "fbc59298843eba538892ce24bab84687169534ada5699cec431a43125bd907ca"
+
+[[files]]
+file = "config/artifacts/relics/night_vision_goggles.yaml"
+hash = "a4b18db843cd716e0c812edc3f0d21371321d3ac79d4a77bb00cdc3206040a5d"
+
+[[files]]
+file = "config/artifacts/relics/novelty_drinking_hat.yaml"
+hash = "cae207df1ce184eb60a3e0f4781e5a95246672a72a46bc4773e33057aa88933a"
+
+[[files]]
+file = "config/artifacts/relics/obsidian_skull.yaml"
+hash = "b0160568b096b774a230092db1d605002bbfb8e462b8de15825d45de72245d70"
+
+[[files]]
+file = "config/artifacts/relics/onion_ring.yaml"
+hash = "bdf204e8dc8f36936ab66268dd8068b2f4e11be6873e9e414795bdbf23ff2426"
+
+[[files]]
+file = "config/artifacts/relics/panic_necklace.yaml"
+hash = "d8b235b2d2edde1bcc149513f0e491a0bca1846635210d081e1526cc9ae214fa"
+
+[[files]]
+file = "config/artifacts/relics/pickaxe_heater.yaml"
+hash = "a10eb1ab0b034d3c6c0a956686ee721f6718ce64073b5b8c98b3091225b7e29d"
+
+[[files]]
+file = "config/artifacts/relics/plastic_drinking_hat.yaml"
+hash = "cae207df1ce184eb60a3e0f4781e5a95246672a72a46bc4773e33057aa88933a"
+
+[[files]]
+file = "config/artifacts/relics/pocket_piston.yaml"
+hash = "f96bd8de5cca6b6ef71d00f32c5560427994e35ed2d3a3f1f932434648e4c195"
+
+[[files]]
+file = "config/artifacts/relics/power_glove.yaml"
+hash = "6199a1c56c5a49695f1a00df071233f2abec66a607c97a8af4207fb0612a414b"
+
+[[files]]
+file = "config/artifacts/relics/rooted_boots.yaml"
+hash = "3212eb237c1a1159479d7d540bd56c68210ee0fa6dd82486896326d7fd033d5a"
+
+[[files]]
+file = "config/artifacts/relics/running_shoes.yaml"
+hash = "070438118aa981078da63253d1deab6744f3f561d1a920fa1bc6749f57e29575"
+
+[[files]]
+file = "config/artifacts/relics/scarf_of_invisibility.yaml"
+hash = "c007db17065d44e89ef5d9770bb1f8de2cf1c1a5812836114d0d050966f81132"
+
+[[files]]
+file = "config/artifacts/relics/shock_pendant.yaml"
+hash = "7bbd38dbe65da53021f345af80d8717eb3d6ded4ff1ea2a7afac664398dc19f5"
+
+[[files]]
+file = "config/artifacts/relics/snorkel.yaml"
+hash = "6f6ff5f5385bd3a4dff0ae64425147668bdc3ea427147647c90efa02b9a1381e"
+
+[[files]]
+file = "config/artifacts/relics/snowshoes.yaml"
+hash = "be4b2af2de9225da2cc7bc7c4d9ba9fb424bb70323312ebcc84f00c869291889"
+
+[[files]]
+file = "config/artifacts/relics/steadfast_spikes.yaml"
+hash = "2eb921a956e4c4ae192e4b636d5e78ebf2f11f47e44564a0e267fcc591a7ebde"
+
+[[files]]
+file = "config/artifacts/relics/superstitious_hat.yaml"
+hash = "6d6aa4c3ec6632e06bb5e633fb75ab5202d74d14b619390c5ab7bd64eed63a99"
+
+[[files]]
+file = "config/artifacts/relics/thorn_pendant.yaml"
+hash = "9137632143ea82df554dd5f4913decc081dfad5966e0982363c981a461335253"
+
+[[files]]
+file = "config/artifacts/relics/umbrella.yaml"
+hash = "64197df0ed8e1ee6097bc97094aa903c69a88904c58bb7cd90aab974c95e01ed"
+
+[[files]]
+file = "config/artifacts/relics/universal_attractor.yaml"
+hash = "48fc6f9f034373b2332d564ca9562a09054df5302ca1d61af6ab83d17c1eae85"
+
+[[files]]
+file = "config/artifacts/relics/vampiric_glove.yaml"
+hash = "a90beba14c81da18b49d74d18c8182216d36f2095e54cdc2df1a81c1468cf1bb"
+
+[[files]]
+file = "config/artifacts/relics/villager_hat.yaml"
+hash = "c0b92dfd6ace5ebe4fb3715dc469de2d4c8edd35f4f773cc7ef8ef8757ef8565"
+
+[[files]]
+file = "config/artifacts/relics/whoopee_cushion.yaml"
+hash = "92ed42702534ffd43baaff04a1ca003d60fc8be7b88d2400596f2fc97545ddb8"
+
+[[files]]
 file = "config/attributefix.json"
-hash = "8232bc3efa393bc895256e02bc4896513f2e4ed84443efd9ab18e08a8bca8e2f"
+hash = "f29b96c014ec374d81c1301614e24f063e9f4b72972f7b9cf68a7befb35afbb3"
 
 [[files]]
 file = "config/attributeslib.cfg"
@@ -348,6 +512,10 @@ file = "config/deeperdarker-common.toml"
 hash = "456c664072bff23a9d6a45a571d6a09f4b4be2c0ad0423281894d836a4f679a7"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "19f0e21402392a33f9640c5ca2550f0d228e11938fe9ade77f4a47f118d61bfa"
+
+[[files]]
 file = "config/displaydelight-common.toml"
 hash = "f82396610cbc2b96a6be4dcbd03e9d4f36759083d45d31e362e61d79172c5880"
 
@@ -523,7 +691,7 @@ hash = "38479e6afd0acc6b0461f09f7b15237a6017b54d0ea26be9dac0f85208ddeb05"
 
 [[files]]
 file = "config/immersive_melodies.json"
-hash = "02c8a4986aeca22956f1845322a96924045b77991bc6396b5196fd48fb2b44ad"
+hash = "8aaf0b2576f9d899d2e48692f05e303d2c23e6eb66ccf017015c400709b879a9"
 
 [[files]]
 file = "config/immersive_pillagers.json"
@@ -564,11 +732,11 @@ hash = "d6deb1c5b85c80369b539e022e75a91854594b4f6457b9697f3aa1251d43a5f4"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "2302ece3a2da3d30de4103f60ecc1bcf9e3a28dc336c7204d8914ca69a749279"
+hash = "d09fc17f87bd76e99273e02fcba468790c74e1e763d5e3c4a9f697d6722e0b6d"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "3d27a3a32d386d91ffb8c56e7e048393b7420d521334eb29171f48ef0e4eb985"
+hash = "0063edc484039944bf47de0b8cd1307706afc31d782fc76b2c90b109c875e69d"
 
 [[files]]
 file = "config/jei/blacklist.json"
@@ -592,7 +760,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "e699441ff57baedcb9a827c0e86666e4223048f45ac0d027480f11e86189d680"
+hash = "fdc25546b943392cd075f2d4962e08fab29b1b7a4f1644c0e26b5035e5114650"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -605,7 +773,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "ddbf1bec95299880e70061c93e674d080c6b0590974c522b5603602a11a93390"
+hash = "278ecddedaf4ff404ea46868857e63eb9a06a6778fbc52fa7474ebed502d4797"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -641,7 +809,7 @@ hash = "cb33d48e8c3d60d977d6957a29baad2b219b447cdf2c7bcb3f9cb93961df4c50"
 
 [[files]]
 file = "config/majruszsdifficulty.json"
-hash = "51530b9b1443a9ea921fd6640f66ee0a4a3b2db01dba36e2c3542171c4428e01"
+hash = "9bbf09f6c68363de95f2bb43a937a1f6eb4edd52b64bef3744295d2066f0b031"
 
 [[files]]
 file = "config/matlib/matlib.properties"
@@ -669,7 +837,7 @@ hash = "74368646007f826a2a77e862a2b4a984a7105d0533fca8e1aa7e99c67805831c"
 
 [[files]]
 file = "config/moogs_structures.json"
-hash = "c3516a4b53c902c0533869f7e0a83401a5273d75d4c92eab77a24ddb8f3374b8"
+hash = "db860fe96eacfed4d731e6b129ef189aaec81faf2df88f978f5bcbc4d7fc99d8"
 
 [[files]]
 file = "config/moonlight-client.toml"
@@ -738,7 +906,7 @@ hash = "5a0edce0b4ada345fd38de01f61e677a1e70f522ba68690f7b46008ab73189b7"
 
 [[files]]
 file = "config/paladins/equipment_v2.json"
-hash = "436872897563ab767192fd5e2008ffa2c5e90395c9fa7880818782f810cf6173"
+hash = "af9f7e7cabc88c3b524eff5b6a0a496564bb162d69d38eeca776fdc66abbbbbf"
 
 [[files]]
 file = "config/paladins/shields.json"
@@ -795,7 +963,7 @@ hash = "e6fc1a9331fe77bd60135994707bb802e4395202c51ab1955eb4739f6ba43429"
 
 [[files]]
 file = "config/ragdollified-common.toml"
-hash = "eed5c7fa17a36419135820242f4064d32d7582fdef6439d86d99790f6bfc59cc"
+hash = "76bd3044c1b736f015e96be57e4ed5b72a6788cff82b8eff09163907d07f7048"
 
 [[files]]
 file = "config/raided-common.toml"
@@ -951,7 +1119,7 @@ hash = "1fd6eef19ca8b0a97f15588f17f7f6b8b159114cc255cd4c7161f46f6d01ba39"
 
 [[files]]
 file = "config/rogues/equipment_v3.json"
-hash = "06a0f6c983ba4729bbe07bb491f7af0788995699a6b85082906ab8c581dbecf9"
+hash = "dcd36796cfe3b276cf5bc9480847b18eff82d9414582548ede4a56f7a3ce59e3"
 
 [[files]]
 file = "config/rogues/tweaks.json"
@@ -1449,7 +1617,7 @@ hash = "3331de48adc09492b5b472a6255a50208a87e0e179dc0c9d31bc0a55850cc5c2"
 
 [[files]]
 file = "config/weatherglass.properties"
-hash = "2c4a5bf6e65606f8bfd4513cd0af65933057dee5b825970178d6a3fed42111cd"
+hash = "10451dd015cec5091656f4be953524325ecc7b8b1959032813466ccea816f048"
 
 [[files]]
 file = "config/witherreincarnated/client.toml"
@@ -1465,7 +1633,7 @@ hash = "44947251f981edcb51684f348b65678d485d313cfc6c3d01bd7e82a6e1de0b4a"
 
 [[files]]
 file = "config/wizards/equipment_v2.json"
-hash = "7216928e52dd7d351405847c40206e24ab210dc418f827a24c1cd632e8807ad2"
+hash = "d5fb5863c8df60a9d7dc77a711adbfe8959c6bcbf8bf1a3db730b1ed71a81854"
 
 [[files]]
 file = "config/wizards/summoned_entities.json"
@@ -1947,6 +2115,11 @@ metafile = true
 [[files]]
 file = "mods/deeperdarker.pw.toml"
 hash = "eb60f70cc84efa111a51c35311a44ae352b3b9c98ec7ba4e64595ae627e33006"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "6311134242af3f639923e825caea40821c7e7ee7caadf4105234f5d7fa44ec8b"
 metafile = true
 
 [[files]]

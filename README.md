@@ -6,8 +6,8 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **293 mods**: 248 desde Modrinth, 43 desde CurseForge y 2 jars propios en el repo (Wicked Paintings y Pirate Token).
-- **44 solo cliente** (`side = "client"`) y **247 para ambos lados** (`side = "both"`), incluidos los 52 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 2 jars propios (Wicked Paintings y Pirate Token, sin `.pw.toml`, también en el servidor) son **249 jars en el servidor** y **293 en total**.
+- **294 mods**: 249 desde Modrinth, 43 desde CurseForge y 2 jars propios en el repo (Wicked Paintings y Pirate Token).
+- **45 solo cliente** (`side = "client"`) y **247 para ambos lados** (`side = "both"`), incluidos los 52 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 2 jars propios (Wicked Paintings y Pirate Token, sin `.pw.toml`, también en el servidor) son **249 jars en el servidor** y **294 en total**.
 - Los **52 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `kannodi-loot`, `offlinecraft-endrem`, `offlinecraft-nether` y `offlinecraft-enchanting`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
@@ -28,11 +28,12 @@ Funciona igual en **Windows** y **Linux**.
    ```
 
    El instalador descarga y actualiza el pack en cada arranque.
-4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 248 líneas `key_*` de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave). Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
+4. **Las teclas de Kannodi se aplican solas.** El pack trae *Default Options* y las 250 líneas `key_*` en [`config/defaultoptions/keybindings.txt`](config/defaultoptions/keybindings.txt): en una instancia nueva se asignan al primer arranque, y **si ya tienes una tecla puesta, el mod la respeta** (no sobrescribe tu `options.txt`). Para forzarlas sobre una instancia que ya jugaste, con Minecraft **cerrado**, fusiona esas mismas líneas en tu `options.txt` reemplazando las de la misma clave. Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
+5. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia.
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 293 mods, **292 se descargan solos** (248 Modrinth + 42 CurseForge + 2 jars propios del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 294 mods, **293 se descargan solos** (249 Modrinth + 42 CurseForge + 2 jars propios del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |

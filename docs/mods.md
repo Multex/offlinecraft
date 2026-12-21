@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; la excepción es el fork de Wicked Paintings, que va en el repo)
-- **Instalados actualmente (`✅`):** **293 jars** (**197 Ambos** · **44 Solo Cliente** · **52 Solo Server**; 248 Modrinth + 43 CurseForge + 2 jars propios en el repo)
+- **Instalados actualmente (`✅`):** **294 jars** (**197 Ambos** · **45 Solo Cliente** · **52 Solo Server**; 249 Modrinth + 43 CurseForge + 2 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -80,10 +80,11 @@
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (38)
+## 4. UI / QoL / Utilidad / Transporte (39)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Default Options | `18.0.5+forge-1.20.1` | Solo Cliente | ✅ | Reparte las teclas del pack desde `config/defaultoptions/keybindings.txt` sin pisar el `options.txt` del jugador (2026-12-20) — Modrinth — sin deps |
 | Villager Names | `9.0` | Ambos | ✅ | Nombres de aldeanos; lista propia en `config/serilum/villagernames/customnames.txt`. Dep: `Collective [8.84,)` |
 | Immersive Aircraft | `1.5.0` | Ambos | ✅ | Biplanos, zeppelines y aeronaves. Dep **opcional**: `Ad Astra [1.15.6,)` (`mandatory = false`, no instalado) |
 | Small Ships | `2.0.2` | Ambos | ✅ | Lote 9 — sin deps — barcos con velas y cañones |

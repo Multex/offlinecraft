@@ -2,7 +2,7 @@
 
 Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-13, 18:00 + teclas de Touhou 2026-12-14; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
 
-- **Aplicarlas:** con el juego cerrado, copiar las líneas `key_*` de [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt) (hoy **248 líneas `key_*`**) al `options.txt` de la instancia, o cambiarlas en *Opciones → Controles*.
+- **Aplicarlas:** desde el 2026-12-20 **las reparte el pack solo**. *Default Options* lee las mismas 250 líneas `key_*` desde [`config/defaultoptions/keybindings.txt`](../config/defaultoptions/keybindings.txt) y las asigna en el primer arranque de una instancia nueva; **una tecla que el jugador ya tenga puesta no se toca** (el mod registra `Key ... is already configured in options.txt` y la deja). Para forzarlas en una instancia ya jugada, con el juego cerrado, copiar esas líneas al `options.txt` (también están en [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt)), o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
 - **No se cambiarán:** estas keybinds son las definitivas de Kannodi. No se reasignan ni se remapean para evitar choques; los choques de §2 se dejan como están. Si un mod nuevo añade sus propios defaults, se documentan tal cual y se respetan estas teclas.
 
@@ -10,7 +10,9 @@ Teclas recuperadas de la config antigua de Kannodi (snapshot `b369b87`, 18): `En
 
 Cambios de Kannodi del 2026-12-13 (el porqué de cada uno está en [bitacora-configs.md](bitacora-configs.md)): `Ratón 4` liberado (antes "Atrás" de Quark); impulso de Soul Elytra e impulso de la aeronave en `Alt izq.` (probado en juego, no chocan con gatear); habilidades de arma separadas por mod: Cataclysm `Shift + F` → `T` y Soulslike `T` → `Y`; luz de luna del Lunar Herald `Shift + T` → `H`; Freyr Sword quieta `Ctrl + Tab`, devolverla y recoger invocaciones del Soul Reaper en `Shift + Tab`; invisibilidad del Aether `Shift + G` → `Z`. Quedan **sin asignar**: comando `/` (el chat se abre con `Enter` y se escribe `/`), parry de Soulslike,  colgante de Nullnite y grebas de dash de Enlightend (objeto retirado). "Mostrar usos" de Jade `F4` → **`Bloq Mayús`** (su `F4` pasa a Do a Barrel Roll; `Bloq Mayús` quedó libre al quitar el parry). Touhou (2026-12-14): besos de Affection `V` → **`K`** (chocaban con lanzar hechizo), bajarse de la escoba `C` → **`L`** (chocaba con el zoom), chat por voz `X` → **sin asignar** (chocaba con Hadean Breathe). Nuevas al instalar mods: ClickThrough Plus (`F9`) y Do a Barrel Roll (`F4` activar, `W` acelerar, `A`/`D` girar el rumbo, solo en vuelo con élitros).
 
-Resumen: **108 asignadas** y **140 sin asignar** (248 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
+Resumen: **110 asignadas** y **140 sin asignar** (250 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
+
+Sincronización del 2026-12-21: el archivo del pack se quedó en el snapshot del 13/12 y le faltaban las **2 teclas de ArPhEx**, instalado después. Sin ellas, `key.arphex.power_bind` salía en su valor de fábrica, la **`C`**, y chocaba con el zoom. Kannodi ya la tenía en **Bloq Mayús** en su `options.txt`, así que el archivo se regeneró entero desde ahí. De paso se actualizaron 4 teclas que habían cambiado después del snapshot: desmontar aeronave `Shift izq.` → **`Shift + Bloq Mayús`**, "Mostrar usos" de Jade `Bloq Mayús` → **`F6`** (para dejarle sitio a ArPhEx), devolver arma arrojada `Shift + E` → **`Shift + Z`** y beso a maid objetivo `K` → **`J`**.
 
 ---
 
