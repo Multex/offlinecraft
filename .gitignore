@@ -38,3 +38,6 @@ kubejs/client_scripts/*
 !kubejs/client_scripts/quitar_dashing_leggings.js
 kubejs/config/
 config/mezz_config_gui/client/mezz_config_gui.ini
+
+# Informe que RPG Series regenera solo al arrancar
+config/rpg_series/loot_fallback_report.json

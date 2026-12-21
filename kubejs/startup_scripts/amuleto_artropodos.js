@@ -75,7 +75,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.EntityJoinLevelEvent', even
     const id = String(entity.getEncodeId())
     if (!id.startsWith('arphex:') || entity.getTags().contains('gate_arphex')) return
     if (String(level.getDimension()).startsWith('arphex:')) return
-    const player = level.getNearestPlayer(entity.getX(), entity.getY(), entity.getZ(), ARPHEX_RADIO, ArphexEntitySelector.NO_SPECTATORS)
+    const player = level.getNearestPlayer(entity.getX(), entity.getY(), entity.getZ(), ARPHEX_RADIO, ArphexEntitySelector.NO_CREATIVE_OR_SPECTATOR)
     if (player == null || !arphexLlevaAmuleto(player)) {
         event.setCanceled(true)
     }

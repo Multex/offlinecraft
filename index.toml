@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/ArPhEx Configurations.toml"
-hash = "b5bc784ec67d83c9a9a8931dfbf223a29f7cd8e563886abfca475355aa9a3cda"
+hash = "3e675221a802fae451fc4075ee2f8bf4e0231c615dfbca622bac970a88c8051b"
 
 [[files]]
 file = "config/NoChatReports/NCR-Client.json"
@@ -592,7 +592,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "e699441ff57baedcb9a827c0e86666e4223048f45ac0d027480f11e86189d680"
+hash = "f2fe648e0c37764c6aac15634468152a638a29134786a0d1f2875beadcb9d2e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -966,10 +966,6 @@ file = "config/rpg_series/loot_equipment_v2.json"
 hash = "def36ccc6f024b1fb9686148d62a9b58637acf227a6dec37fa536101736807c6"
 
 [[files]]
-file = "config/rpg_series/loot_fallback_report.json"
-hash = "107e58ede454a109f135af79dab669106506e309542d645922e651286e1acd9b"
-
-[[files]]
 file = "config/rpg_series/loot_misc.json"
 hash = "9c2a19fe10a7b6cb5ce5bec7da83bd37d348eeace71157c76697ff9371b172d7"
 
@@ -1008,6 +1004,7 @@ hash = "bd13a380afc950c545e8421fb81caae575645e85d354ec0368deedb4df72e2a5"
 [[files]]
 file = "config/simpleonlineradio-client.json"
 hash = "2ea23a0554ea97cc89df3ea39b243153ffd0a711ef47ea1e3272fe82531312f6"
+preserve = true
 
 [[files]]
 file = "config/simplyswords/compatibility.toml"
@@ -1553,7 +1550,7 @@ hash = "5252014f6bb1e68f047cdf13f1192f2c65bed27d6f81b0b5ddf9cadeace34769"
 
 [[files]]
 file = "kubejs/server_scripts/death_messages.js"
-hash = "3cfcbab16754c17bf214f48e262f8a98d37bd6353c4778363bc8ac979b921eff"
+hash = "97648d3a88d32cae18bcad1a3f478a60b2b625d69c330992bb751abfee72b99d"
 
 [[files]]
 file = "kubejs/server_scripts/ftf_pack_config.js"
@@ -1569,7 +1566,7 @@ hash = "078658d76925872e740466f2e1573021f7abef2cf342bb3c6d1614550cabb2f3"
 
 [[files]]
 file = "kubejs/server_scripts/portales_naturales.js"
-hash = "0b94345a8f28cc5f3da644f91accc7f5c6de7e0e92fe36159f7b5f77a7a09ee5"
+hash = "1bc38773d7f2584dc0191d905dc61d89c9ec88d31714e635838f9cdeefb64d1f"
 
 [[files]]
 file = "kubejs/server_scripts/quitar_dashing_leggings.js"
@@ -1577,11 +1574,11 @@ hash = "8e030a3424486c5cba1dfdb60207e28c5815c7857ec131cd2798b448552d77db"
 
 [[files]]
 file = "kubejs/startup_scripts/amuleto_artropodos.js"
-hash = "c28a5464f73d2b7d8907e5e6505ddbd9d86805c611a3b95c06bef52b34721ae8"
+hash = "289c095d47347a1a94ae85cfde5dc611f022a1d5db51ad5c14363707562e6fcc"
 
 [[files]]
 file = "kubejs/startup_scripts/gateways_agresivos.js"
-hash = "382f5ecf2261139a03a4abbda82e685b1a2e602693e04f53444a5040aa98c26c"
+hash = "49063cb1ad578a1ff1a972d3a080910c1970ad51e88106ae2aa6c86675cc7f8e"
 
 [[files]]
 file = "kubejs/startup_scripts/gliders_fire_resistant.js"
@@ -3788,11 +3785,11 @@ hash = "ae202a14193603a0dfaf06ea462cb786ed498ab635728e9f97e5633c3f495154"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-skills/data/skill_tree_rpgs/puffish_skills/categories/class_skills/experience.json"
-hash = "43f3d565c04ff026680139ed7d8139093d4401ac17cbf6c70c7251e97542a002"
+hash = "3a2f61e1ecf3caaa88a252c70e63b9a85b6b1be9ab26c2cffe94f3716a2c14c2"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-skills/data/skill_tree_rpgs/puffish_skills/categories/weapon_skills/experience.json"
-hash = "314531f4ac83f1ff397fc86afabae2ad182ca8f6c16cf93ea20a774f715cddda"
+hash = "d937325452914bca99552e2d4a430fc9eed01caf19115e0afa590143d73b2e7c"
 
 [[files]]
 file = "moonlight-global-datapacks/kannodi-skills/pack.mcmeta"

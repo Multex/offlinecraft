@@ -44,3 +44,4 @@
 /rhino.local.properties
 /packwiz-installer.jar
 /packwiz-installer-bootstrap.jar
+/config/rpg_series/loot_fallback_report.json

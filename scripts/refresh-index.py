@@ -19,6 +19,7 @@ PRESERVE = {
     "config/ixeris.toml",
     "config/streamsreflowing-client.properties",
     "config/jei/client/jei-client.ini",
+    "config/simpleonlineradio-client.json",
 }
 q = json.dumps  # JSON string escaping is valid TOML basic-string escaping
 

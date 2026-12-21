@@ -1,6 +1,6 @@
 # Mensajes de muerte aleatorios (KubeJS)
 
-Los mensajes de muerte de jugadores los genera **KubeJS** con el script [`kubejs/server_scripts/death_messages.js`](../kubejs/server_scripts/death_messages.js). Death Finder solo notifica mascotas (`player_deaths = false` en [`config/deathfinder-server.toml`](../config/deathfinder-server.toml)).
+Al morir sale siempre el mensaje normal de Minecraft; **KubeJS** ([`kubejs/server_scripts/death_messages.js`](../kubejs/server_scripts/death_messages.js)) añade en el 5 % de las muertes una frase aleatoria y envía siempre las coordenadas en privado al jugador que murió. Death Finder solo notifica mascotas (`player_deaths = false` en [`config/deathfinder-server.toml`](../config/deathfinder-server.toml)).
 
 ## Qué se añadió
 - `mods/kubejs.pw.toml` (KubeJS `2001.6.5-build.26`, forge, both)
