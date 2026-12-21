@@ -111,7 +111,7 @@
 | Backpacked | `3.0.9` | Ambos | ✅ | Dep: `Framework 0.8.0` ✅ — slot propio, no Curios |
 | Ok Zoomer | `5.4.0-beta.9+forge` | Solo Cliente | ✅ | Sin deps externas; embebe `wrench_wrapper` — zoom configurable |
 | FancyMenu | `3.11.1` | Solo Cliente | ✅ | Deps: `Konkrete` ✅, `Melody` ✅. Logo de Offlinecraft en el menú principal (layout en `config/fancymenu/customization/`) — Lote 7 |
-| Crawl on Demand | `1.3.0` | Ambos | ✅ | Sin deps (solo Forge). Gatear con tecla: *Crawl* (mantener) en `Alt izq.`, *Toggle Crawl* sin asignar (teclas de Kannodi) — Lote 7 |
+| Crawl on Demand | `1.3.0` | Ambos | ✅ | Sin deps (solo Forge). Gatear con tecla: *Crawl* (mantener) en `Alt izq.`, *Toggle Crawl* sin asignar (teclas del pack) — Lote 7 |
 | Fireproof Boats | `1.20.1-1.0.3` | Ambos | ✅ | Barcos que no se queman en lava/fuego. Sin deps |
 | Storage Drawers | `1.20.1-12.15.1` | Ambos | ✅ | Cajones de almacenamiento. Sin deps |
 | Simple Online Radio | `9.1` | Ambos | ✅ | CurseForge (NMSRB95). Radio en bloque/ítem portátil. Sin deps. **Se conecta a `nmsrb95.com`** (comprobación de actualizaciones, lista de emisoras, favoritos y votos) |

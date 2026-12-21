@@ -1,16 +1,16 @@
 # Teclas (keybinds) de Offlinecraft
 
-Lista completa de las teclas del pack, generada desde el `options.txt` de la instancia DEV de Kannodi (snapshot 2026-12-13, 18:00 + teclas de Touhou 2026-12-14; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
+**Teclas finales de Offlinecraft**: la lista completa y definitiva del pack, leída del `options.txt` de la instancia DEV (snapshot 2026-12-13, 18:00 + teclas de Touhou 2026-12-14 + ArPhEx y SmartCraft 2026-12-21, con sus valores por defecto; Saint's Dragons retirado). Los nombres de las acciones vienen de los archivos de idioma de cada mod (en español cuando el mod lo trae).
 
-- **Aplicarlas:** desde el 2026-12-20 **las reparte el pack solo**. *Default Options* lee las mismas 252 líneas `key_*` desde [`config/defaultoptions/keybindings.txt`](../config/defaultoptions/keybindings.txt) y las asigna en el primer arranque de una instancia nueva; **una tecla que el jugador ya tenga puesta no se toca** (el mod registra `Key ... is already configured in options.txt` y la deja). Para forzarlas en una instancia ya jugada, con el juego cerrado, copiar esas líneas al `options.txt` (también están en [`assets/keybinds-kannodi.txt`](../assets/keybinds-kannodi.txt)), o cambiarlas en *Opciones → Controles*.
+- **Aplicarlas:** desde el 2026-12-20 **las reparte el pack solo**. *Default Options* lee las mismas 252 líneas `key_*` desde [`config/defaultoptions/keybindings.txt`](../config/defaultoptions/keybindings.txt) y las asigna en el primer arranque de una instancia nueva; **una tecla que el jugador ya tenga puesta no se toca** (el mod registra `Key ... is already configured in options.txt` y la deja). Para forzarlas en una instancia ya jugada, con el juego cerrado, copiar esas líneas al `options.txt` (también están en [`assets/keybinds-offlinecraft.txt`](../assets/keybinds-offlinecraft.txt)), o cambiarlas en *Opciones → Controles*.
 - **Teclas de JEI:** solo funcionan dentro de inventarios y de la ventana de recetas, así que no chocan con las del juego.
-- **No se cambiarán:** estas keybinds son las definitivas de Kannodi. No se reasignan ni se remapean para evitar choques; los choques de §2 se dejan como están. Si un mod nuevo añade sus propios defaults, se documentan tal cual y se respetan estas teclas.
+- **No se cambiarán:** estas son las teclas **finales** del juego. No se reasignan ni se remapean para evitar choques; los choques de §2 se dejan como están. Si un mod nuevo añade sus propios defaults, se documentan tal cual y se respetan estas teclas.
 
 Teclas recuperadas de la config antigua de Kannodi (snapshot `b369b87`, 18): `Enter` chat · `F8` árbol de habilidades · `G` círculo de hechizos · `I` transmisor de Sculk · `Bloq Mayús` impulso de Soul Elytra y de la aeronave · `Shift izq.` desmontar aeronave · `Z` desplegar vela (Small Ships) · `H` ascensor MTR · `P` lista de habilidades (Relics) · `T` usar habilidad (Hadean) · `Retroceso` saltar cinemática (FDLib) · `,` menú de herramienta (Create) · `X` colgante Nullnite · soulslike: `J` recoger invocaciones, `Y` transformar arma, `K` parry y `M` luz de luna.
 
 Cambios de Kannodi del 2026-12-13 (el porqué de cada uno está en [bitacora-configs.md](bitacora-configs.md)): `Ratón 4` liberado (antes "Atrás" de Quark); impulso de Soul Elytra e impulso de la aeronave en `Alt izq.` (probado en juego, no chocan con gatear); habilidades de arma separadas por mod: Cataclysm `Shift + F` → `T` y Soulslike `T` → `Y`; luz de luna del Lunar Herald `Shift + T` → `H`; Freyr Sword quieta `Ctrl + Tab`, devolverla y recoger invocaciones del Soul Reaper en `Shift + Tab`; invisibilidad del Aether `Shift + G` → `Z`. Quedan **sin asignar**: comando `/` (el chat se abre con `Enter` y se escribe `/`), parry de Soulslike,  colgante de Nullnite y grebas de dash de Enlightend (objeto retirado). "Mostrar usos" de Jade `F4` → **`Bloq Mayús`** (su `F4` pasa a Do a Barrel Roll; `Bloq Mayús` quedó libre al quitar el parry). Touhou (2026-12-14): besos de Affection `V` → **`K`** (chocaban con lanzar hechizo), bajarse de la escoba `C` → **`L`** (chocaba con el zoom), chat por voz `X` → **sin asignar** (chocaba con Hadean Breathe). Nuevas al instalar mods: ClickThrough Plus (`F9`) y Do a Barrel Roll (`F4` activar, `W` acelerar, `A`/`D` girar el rumbo, solo en vuelo con élitros).
 
-Resumen: **112 asignadas** y **140 sin asignar** (252 en total, igual que las `key_*` de `options.txt`); el archivo de Kannodi guarda todas esas líneas.
+Resumen: **112 asignadas** y **140 sin asignar** (252 en total, igual que las `key_*` de `options.txt`); el archivo de referencia guarda todas esas líneas.
 
 Sincronización del 2026-12-21: el archivo del pack se quedó en el snapshot del 13/12 y le faltaban las **2 teclas de ArPhEx**, instalado después. Sin ellas, `key.arphex.power_bind` salía en su valor de fábrica, la **`C`**, y chocaba con el zoom. Kannodi ya la tenía en **Bloq Mayús** en su `options.txt`, así que el archivo se regeneró entero desde ahí. De paso se actualizaron 4 teclas que habían cambiado después del snapshot: desmontar aeronave `Shift izq.` → **`Shift + Bloq Mayús`**, "Mostrar usos" de Jade `Bloq Mayús` → **`F6`** (para dejarle sitio a ArPhEx), devolver arma arrojada `Shift + E` → **`Shift + Z`** y beso a maid objetivo `K` → **`J`**.
 
@@ -58,6 +58,13 @@ Y al arrancar con **SmartCraft** (añadido por Multex el 21/12) el juego registr
 | :--- | :--- | :--- |
 | `Espacio` | Activar salto de gravedad (armadura de Gravitita) | `key.aether.gravitite_jump_ability.desc` |
 | `Z` | Alternar invisibilidad (Capa de invisibilidad) | `key.aether.invisibility_toggle.desc` |
+
+### ArPhEx
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `Bloq Mayús` | Poder especial del equipo (set Immortal, cada 10 minutos) | `key.arphex.power_bind` |
+| `Espacio` | Saltos y escalada del equipo de ArPhEx (debe coincidir con la tecla de saltar) | `key.arphex.space_press` |
 
 ### Backpacked
 
@@ -128,7 +135,7 @@ Y al arrancar con **SmartCraft** (añadido por Multex el 21/12) el juego registr
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `Alt izq.` | Impulso de la aeronave | `key.immersive_aircraft.boost` |
-| `Shift izq.` | Desmontar aeronave | `key.immersive_aircraft.dismount` |
+| `Shift + Bloq Mayús` | Desmontar aeronave | `key.immersive_aircraft.dismount` |
 
 ### Iron's Spells 'n Spellbooks
 
@@ -141,7 +148,7 @@ Y al arrancar con **SmartCraft** (añadido por Multex el 21/12) el juego registr
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `Bloq Mayús` | Mostrar usos (del bloque que miras, en JEI) | `key.jade.show_uses` |
+| `F6` | Mostrar usos (del bloque que miras, en JEI) | `key.jade.show_uses` |
 | `Num 0` | Open Config | `key.jade.config` |
 | `Num 1` | Show Overlay | `key.jade.show_overlay` |
 | `Num 2` | Toggle Fluid | `key.jade.toggle_liquid` |
@@ -189,10 +196,10 @@ Y al arrancar con **SmartCraft** (añadido por Multex el 21/12) el juego registr
 | :--- | :--- | :--- |
 | `Ctrl + Tab` | Freyr Sword quieta o en guardia | `key.soulsweapons.freyr_sword_stationary` |
 | `H` | Lunar Herald: disparar luz de luna | `key.soulsweapons.effect_shoot_moonlight` |
-| `Shift + E` | Llamar de vuelta el arma arrojada "Soulbound" | `key.soulsweapons.return_thrown_weapon` |
 | `Shift + R` | Transformar el arma Truco | `key.soulsweapons.switch_weapon` |
 | `Shift + Tab` | Devolver la Freyr Sword a su dueño | `key.soulsweapons.return_freyr_sword` |
 | `Shift + Tab` | Recoger las invocaciones en el ítem | `key.soulsweapons.collect_summons_soul_reaper` |
+| `Shift + Z` | Llamar de vuelta el arma arrojada "Soulbound" | `key.soulsweapons.return_thrown_weapon` |
 | `Y` | Usar la habilidad especial del ítem | `key.soulsweapons.keybind_ability` |
 
 ### Minecraft Transit Railway
@@ -248,6 +255,13 @@ Y al arrancar con **SmartCraft** (añadido por Multex el 21/12) el juego registr
 | :--- | :--- | :--- |
 | `Espacio` | Desplegar vela | `key.smallships.ship_sail` |
 
+### SmartCraft
+
+| Tecla | Qué hace | ID |
+| :--- | :--- | :--- |
+| `J` | Habilidad especial del personaje | `key.smartcraft.special` |
+| `N` | Pasiva de pieza (Kannodi: Clavos; Exio: Parry) | `key.smartcraft.kannodi_nails` |
+
 ### Stardew Fishing
 
 | Tecla | Qué hace | ID |
@@ -265,8 +279,8 @@ Y al arrancar con **SmartCraft** (añadido por Multex el 21/12) el juego registr
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
 | `Clic der.` | Escuchar la voz (solo en su pantalla de voces) | `key.touhou_maid_affection.voice_preview` |
+| `J` | Besar a la maid que miras | `key.touhou_maid_affection.kiss_targeted_maid` |
 | `K` | Besar a la maid que cargas | `key.touhou_maid_affection.kiss_carried_maid` |
-| `K` | Besar a la maid que miras | `key.touhou_maid_affection.kiss_targeted_maid` |
 
 ---
 
@@ -293,15 +307,18 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 | `Espacio` | Salto de gravedad (The Aether) | Con armadura de Gravitita | ✅ es un salto, va con el de Minecraft |
 | `Espacio` | Desplegar vela (Small Ships) | En barco de Small Ships | ✅ solo en barco |
 | `Espacio` | Arrancar el motor (Immersive Aircraft) | Montado en aeronave (usa el salto) | ✅ probado en juego |
-| `Shift izq.` | Agacharse (Minecraft) | Siempre | ⚠️ ver Agarrar y Desmontar |
+| `Espacio` | Saltos y escalada de ArPhEx | Con botas, armadura o ganchos de ArPhEx | ✅ usa el salto a propósito, va con el de Minecraft |
+| `C` | Zoom (Ok Zoomer) | Siempre | ✅ sola desde el 2026-12-21; ver `Shift + C` en la tabla B |
+| `Shift izq.` | Agacharse (Minecraft) | Siempre | ⚠️ ver Agarrar |
 | `Shift izq.` | Agarrar (Carry On) | Mirando un bloque o entidad que se puede agarrar | ⚠️ puede agacharte a la vez |
-| `Shift izq.` | Desmontar aeronave (Immersive Aircraft) | Montado en aeronave | ⚠️ puede agacharte a la vez |
 | `W` | Caminar hacia delante (Minecraft) | Siempre | ⚠️ ver las acciones de abajo |
 | `W` | Acelerar (Do a Barrel Roll) | Volando con élitros y el empuje activado | ✅ en vuelo no caminas |
 | `W` | Investigar la reliquia bajo el cursor (Relics) | Mirando una reliquia en el mundo | ⚠️ al caminar hacia delante puede investigar la reliquia a la vez |
 | `W` | Ponder: mantener sobre un ítem para ver su tutorial (Create) | Mirando un ítem o bloque de Create | ⚠️ al caminar puede abrir el tutorial a la vez |
 | `W` | Dash de las botas Semi-Living (Skarrier Mobs) | Con botas Semi-Living equipadas | ⚠️ caminar puede disparar el dash |
-| `K` | Besar a la maid que cargas / que miras (Touhou Maid: Affection) | Cargando una maid / mirándola | ✅ misma acción en dos situaciones; las defaults `V` chocaban con lanzar hechizo (Iron's Spells), movidas a `K` el 2026-12-14 |
+| `J` | Besar a la maid que miras (Touhou Maid: Affection) | Mirando una maid | ⚠️ ver SmartCraft |
+| `J` | Habilidad especial del personaje (SmartCraft) | Siempre | ⚠️ **choque sin resolver desde el 2026-12-21**: SmartCraft registró su valor de fábrica encima. Sin probar en juego |
+| `K` | Besar a la maid que cargas (Touhou Maid: Affection) | Cargando una maid | ✅ sola; las defaults `V` chocaban con lanzar hechizo (Iron's Spells), movidas a `K`/`J` el 2026-12-14 |
 | `R` | Dar la vuelta (Combat Roll) | A pie | ✅ |
 | `R` | Mostrar receta (JEI) | Solo dentro de pantallas | ✅ |
 | `Retroceso` | Saltar cinemática (FDLib) | Durante una cinemática | ✅ |
@@ -315,7 +332,8 @@ Una tecla puede tener varias acciones porque cada una depende de **dónde estás
 | `Shift + Tab` | Recoger las invocaciones en el ítem (Soulslike) | (la misma combinación) | Con Soul Reaper en la mano | ⚠️ si además tienes la Freyr invocada, hace las dos cosas. Kannodi lo deja así a propósito (2026-12-13) |
 | `Ctrl + Tab` | Freyr Sword quieta o en guardia (Soulslike) | `Tab` lista de jugadores; `Ctrl izq.` correr | Freyr invocada | ⚠️ puede mostrar la lista o correr |
 | `Shift + R` | Transformar el arma Truco (Soulslike) | `R` dar la vuelta (Combat Roll) | Con el arma Truco en mano | ⚠️ puede dar la vuelta a la vez |
-| `Shift + E` | Llamar de vuelta el arma arrojada "Soulbound" (Soulslike) | `E` abrir inventario | Leviathan Axe o Mjolnir lanzados | ⚠️ puede abrir el inventario |
+| `Shift + Z` | Llamar de vuelta el arma arrojada "Soulbound" (Soulslike) | `Z` alternar invisibilidad (The Aether) | Leviathan Axe o Mjolnir lanzados | ⚠️ puede volverte invisible a la vez |
+| `Shift + Bloq Mayús` | Desmontar aeronave (Immersive Aircraft) | `Bloq Mayús` poder especial de ArPhEx | Montado en aeronave | ⚠️ puede disparar el poder de ArPhEx si llevas el set Immortal |
 | `Shift + X` | Habilidad del casco de Cataclysm | `X` usar habilidad (Hadean Breathe) | Con casco de Cataclysm | ⚠️ puede usar la habilidad de Hadean a la vez |
 | `Shift + C` | Habilidad de la pechera de Cataclysm | `C` zoom (Ok Zoomer) | Con pechera de Cataclysm | ⚠️ puede hacer zoom a la vez |
 | `Shift + V` | Habilidad de las botas de Cataclysm | `V` lanzar hechizo (Iron's Spells) | Con botas de Cataclysm | ⚠️ puede lanzar el hechizo a la vez |
