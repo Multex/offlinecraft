@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; las excepciones son los 3 jars propios en el repo: `WickedPaintings-forge-2.0.0+1.20.1.jar`, `piratetoken-0.2.0.jar` y `smartcraft-0.1.0-alpha.1.jar`)
-- **Instalados actualmente (`✅`):** **294 jars** (**198 Ambos** · **44 Solo Cliente** · **52 Solo Server**; 248 Modrinth + 43 CurseForge + 3 jars propios en el repo)
+- **Instalados actualmente (`✅`):** **295 jars** (**199 Ambos** · **44 Solo Cliente** · **52 Solo Server**; 249 Modrinth + 43 CurseForge + 3 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -219,7 +219,7 @@
 | Default Skill Trees | `1.1` | Solo Server | ✅ | Deps: `Pufferfish's Skills`, `Pufferfish's Attributes` — ⚠️ verificar formato con Skills `0.19.2` |
 | Iron's Spells Dynamic Skill Trees | `1.1.0` | Ambos | ✅ | Deps: `Iron's Spells`, `Pufferfish's Skills`, `Pufferfish's Attributes`, `Pufferfish's Unofficial Additions` |
 | Skill Tree (RPG Series) | `1.6.2+1.20.1` | Ambos | ✅ | Deps: `Pufferfish's Skills`, `Spell Engine` (+ `Pufferfish's Attributes` / las 4 clases RPG) Nodos de clase reajustados el 2026-12-10. ⚠️ 6 nodos de arma piden `critical_strike`, que no está instalado. |
-| Immersive Enchanting | `6.0.1` (beta) | Ambos | ✅ | Lote 2026-12-13 — Modrinth `DfWQAvS4` — Dep: `AlfinoLib` ✅ — rehace la mesa de encantar: cada encantamiento se desbloquea con *Ancient Books* (loot de estructuras) y se guarda en librerías cinceladas. Defaults (`serverconfig/immersiveenchanting-server.toml`): `enchantedBookLootMode = "REPLACE"` (los libros encantados del loot pasan a *Ancient Books*) y `disableEnchantedBookTrades = true` (los bibliotecarios dejan de vender libros encantados). 3 errores de carga inofensivos: costes para objetos de 1.21 (`breeze_rod`, `wind_charge`, `heavy_core`). |
+| Immersive Enchanting | `6.0.1` (beta) | Ambos | ✅ | Lote 2026-12-13 — Modrinth `DfWQAvS4` — Dep: `AlfinoLib` ✅ — rehace la mesa de encantar: cada encantamiento se desbloquea con *Ancient Books* (loot de estructuras) y se guarda en librerías cinceladas. Defaults (`serverconfig/immersiveenchanting-server.toml`): `enchantedBookLootMode = "REPLACE"` (los libros encantados del loot pasan a *Ancient Books*) y `disableEnchantedBookTrades = true` (los bibliotecarios dejan de vender libros encantados). 3 errores de carga inofensivos: costes para objetos de 1.21 (`breeze_rod`, `wind_charge`, `heavy_core`). Los 71 encantamientos de otros mods tienen su coste en el datapack `offlinecraft-enchanting` (68 activos y 3 maldiciones apagadas); si se añade un mod con encantamientos, hay que crearle los suyos. |
 
 ---
 
@@ -257,7 +257,7 @@
 | Creatures and Beasts: Continued | `1.7.12` | Ambos | ✅ | Lote End — CurseForge (`1197295`) — Dep: `GeckoLib [4.0,4.9]` ✅ — mobs nuevos con spawns propios (no es del End)
 | Ender Beetles | `1.0.0` | Ambos | ✅ | Lote End — Modrinth — GeckoLib opcional ✅ — escarabajos y colmenas de endermites en `end_highlands`/`end_midlands`
 | PlayfulCats | `1.20.1-1.0.2` | Ambos | ✅ | Lote 2026-12-13 — CurseForge (`1810038`), sin deps ni mixins — los gatos juegan, se acicalan, se abrazan y persiguen lana tirada; modelo/animaciones propios del gato |
-| Touhou Little Maid | `1.5.3` | Ambos | ✅ | Lote 2026-12-13 — Modrinth `R0bDWFAW` (= CF `355044`), sin deps (GeckoLib propio embebido; compat opcional con `Curios`, `Cloth Config`, `JEI`, `Jade`, `Farmer's Delight`, `KubeJS`) — doncellas que trabajan (granja, combate, cocina…), altar, hadas y minijuegos. Mixins sin `@Redirect`/`@Overwrite`; comparte `PersistentEntitySectionManager.tick` con el `@Redirect` de `Smooth Chunk Save`, probado en dedicado (carga y descarga de chunks y guardado sin errores). Config en el repo (`config/touhou_little_maid-common.toml`): `MaidFairySpawnProbability = 20` (default 70; zombi = 100; no salen en Nether, End ni Twilight Forest), `ReplaceAllayPercent = 0.2` (default) y 20 loot modifiers sin condiciones en cofres de estructuras vanilla. Error inofensivo: `grant_book_on_first_join` (libro de Patchouli, no instalado) |
+| Touhou Little Maid | `1.5.3` | Ambos | ✅ | Lote 2026-12-13 — Modrinth `R0bDWFAW` (= CF `355044`), sin deps (GeckoLib propio embebido; compat opcional con `Curios`, `Cloth Config`, `JEI`, `Jade`, `Farmer's Delight`, `KubeJS`) — doncellas que trabajan (granja, combate, cocina…), altar, hadas y minijuegos. Mixins sin `@Redirect`/`@Overwrite`; comparte `PersistentEntitySectionManager.tick` con el `@Redirect` de `Smooth Chunk Save`, probado en dedicado (carga y descarga de chunks y guardado sin errores). Config en el repo (`config/touhou_little_maid-common.toml`): `MaidFairySpawnProbability = 20` (default 70; zombi = 100; no salen en Nether, End ni Twilight Forest), `ReplaceAllayPercent = 0.2` (default) y 20 loot modifiers sin condiciones en cofres de estructuras vanilla. Con `Patchouli` instalado, cada jugador recibe su manual al entrar por primera vez (`GivePatchouliBook = true`) |
 | Touhou Maid: Affection | `1.7.5.3` | Ambos | ✅ | Lote 2026-12-13 — Modrinth `u2V1XW0t` (= CF `1484836`, byte-idéntico) — Dep: `Touhou Little Maid [1.5.0,)` ✅ (opcional: `maid_file_manager`) — interacciones de afecto y sistema de *Bond* (besos, *Lap Pillow*, *Morning Kiss*, *Emergency Rescue*, *Random Gift* y buff *Maid's Prayer*). Añade 5 teclas propias. Mixins sin `@Overwrite` y sin choques de `@Redirect` contra el resto del pack |
 | Arthropod Phobia Expansions (ArPhEx) | `6.0.5c` | Ambos | ✅ | Lote 2026-12-14 — Modrinth `k0RPP4IO` — Dep: `GeckoLib` ✅ — terror de arañas e insectos: ~45 mobs por bioma, 10 minijefes, 6 jefes y 2 dimensiones (*The Crawling*, *The Webrooms*). **Opcional por jugador:** sus mobs solo aparecen alrededor de quien lleva el amuleto **ARPHEX** (KubeJS, slot collar de Curios); `vanilla_replacement_mode = 0`. Se empieza **sin** él; hay que craftearlo. Una vez puesto es **permanente**, no se puede quitar: sale con Maldición de ligamiento y no se pierde al morir. Solo decide si el mob nace; después sigue el spawn/despawn normal (jefes persistentes) |
 
@@ -391,6 +391,7 @@
 | Oh The Trees You'll Grow | `1.20.1-1.7.4` | Ambos | ✅ | `Nether Descent` |
 | Diegesis | `1.0.0-beta.26` | Ambos | ✅ | `Hands-On Delight` |
 | AlfinoLib | `1.2.0` | Ambos | ✅ | `Immersive Enchanting` |
+| Patchouli | `1.20.1-85` | Ambos | ✅ | Modrinth `nU0bVIaL`, sin deps. Opcional: abre los libros guía de `Touhou Little Maid`, `Croptopia` e `Iron's Spells` |
 | CreativeCore | `2.12.42` | Solo Cliente | ✅ | `AmbientSounds` |
 
 *(No hay dependencias obligatorias faltantes.)*
