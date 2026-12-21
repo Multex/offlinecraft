@@ -1599,7 +1599,7 @@ metafile = true
 
 [[files]]
 file = "mods/WickedPaintings-forge-2.0.0+1.20.1.jar"
-hash = "2c2788ade9d70b52c2edfea70b9512ad9ba3d95494e80a91715e20f2c933f834"
+hash = "5d18378a5e89500d684b3220d6d273a354d287cfba3f2a7f4db53d1184a59cdb"
 
 [[files]]
 file = "mods/advanced-netherite.pw.toml"

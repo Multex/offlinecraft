@@ -139,7 +139,7 @@
 | Supplementaries | `3.1.45` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA`/`ISS` |
 | Amendments | `2.2.6` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA` |
 | Diagonal Fences | `v8.1.5-1.20.1-Forge` | Ambos | ✅ | Dep: `Puzzles Lib` ✅ — embebe `Diagonal Blocks`; añade bloques nuevos |
-| Wicked Paintings | `2.0.0+1.20.1` | Ambos | ✅ | Fork propio en el repo (`mods/WickedPaintings-forge-2.0.0+1.20.1.jar`, con soporte para GIFs animados; build del 2026-12-13, sha256 `2c2788ad…`); dep: `Architectury >= 9.2.14` ✅ |
+| Wicked Paintings | `2.0.0+1.20.1` | Ambos | ✅ | Fork propio en el repo (`mods/WickedPaintings-forge-2.0.0+1.20.1.jar`, con soporte para GIFs animados; build del 2026-12-21, sha256 `5d18378a…`); dep: `Architectury >= 9.2.14` ✅ |
 | Pirate Token | `0.2.0` | Ambos | ✅ | Mod propio en el repo (`mods/piratetoken-0.2.0.jar`, MIT, sha256 `4be36391…`, `modId = piratetoken`). Fichas pirata en el loot de cofres (global loot modifier; compatible con `Lootr` y `Quark`) que desbloquean una tienda de tesoros. Sin deps (Forge `>= 47.4`). ⚠️ Falta probarlo en juego con los mods de cofres |
 | MineVegas Casino | `1.1.4` | Ambos | ✅ | CurseForge (byMehd, MIT con atribución). Blackjack, póker, ruleta, tragaperras y más; apuestas con lingotes/diamantes/esmeraldas. `modId = roulettecasino`. Sin deps (solo Forge `>= 47.1.60`) |
 | Pool Table | `1.8.1` | Ambos | ✅ | CurseForge (FunkyMonkey95, MIT). Mesa de billar 3x5 para dos jugadores con física de bolas y reglas de 8-ball. Sin deps |
