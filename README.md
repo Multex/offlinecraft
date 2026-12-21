@@ -6,8 +6,8 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **295 mods**: 249 desde Modrinth, 43 desde CurseForge y 3 jars propios en el repo (Wicked Paintings, Pirate Token y SmartCraft).
-- **45 solo cliente** (`side = "client"`) y **247 para ambos lados** (`side = "both"`), incluidos los 52 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 3 jars propios (Wicked Paintings, Pirate Token y SmartCraft, sin `.pw.toml`, también en el servidor) son **250 jars en el servidor** y **295 en total**.
+- **296 mods**: 250 desde Modrinth, 43 desde CurseForge y 3 jars propios en el repo (Wicked Paintings, Pirate Token y SmartCraft).
+- **45 solo cliente** (`side = "client"`) y **251 para ambos lados** (`side = "both"`), incluidos los 52 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 3 jars propios (Wicked Paintings, Pirate Token y SmartCraft, sin `.pw.toml`, también en el servidor) son **251 jars en el servidor** y **295 en total**.
 - Los **52 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `kannodi-loot`, `kannodi-gateways`, `offlinecraft-endrem`, `offlinecraft-nether` y `offlinecraft-enchanting`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
@@ -33,7 +33,7 @@ Funciona igual en **Windows** y **Linux**.
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 295 mods, **294 se descargan solos** (249 Modrinth + 42 CurseForge + 3 jars propios del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 296 mods, **295 se descargan solos** (250 Modrinth + 42 CurseForge + 3 jars propios del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |

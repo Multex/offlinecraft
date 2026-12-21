@@ -1318,7 +1318,7 @@ preserve = true
 
 [[files]]
 file = "config/streamsreflowing.properties"
-hash = "5c24d6f9de2fe392cc43942bc5d43c7a78bbff54319a74f758d9b1bb64c8f9c1"
+hash = "4021b1e31cdc5dc6dcdee68a0e8c4eb2ab637a7063fed341166cd97de5da4f93"
 
 [[files]]
 file = "config/streamsreflowing/bank_features/.guide_version"
@@ -2759,6 +2759,11 @@ hash = "4fb5b8c12c5b5fd652b46fabaa69c1005d10bea2353a58b2afd488e1a2d66eda"
 metafile = true
 
 [[files]]
+file = "mods/patchouli.pw.toml"
+hash = "2242b76f7c4ee6d7f396a2d1380bee615d78408d00bff5cca38e4df777b18dc5"
+metafile = true
+
+[[files]]
 file = "mods/piglin-proliferation.pw.toml"
 hash = "57f32183698c58fb9ad06b68d0486c305dc71fa3b2782678bb05d9f4892b4516"
 metafile = true
@@ -3977,8 +3982,292 @@ file = "moonlight-global-datapacks/kannodi-skills/pack.mcmeta"
 hash = "03f2a9607f77b7c9b06225752a7ce4e76b763a0ab51393197657e4a90478d0a8"
 
 [[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/arphex/wither_aura.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/combatroll/acrobat.json"
+hash = "38b162fbbcbe756440b06d529b20a77572680163eb9f547e42f0fea23b1c9198"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/combatroll/longfooted.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/combatroll/multi_roll.json"
+hash = "fb7d2be0d40f7834ff64b41376b863b0392372526d29e51ad5ea5c1b4f26413e"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/create/capacity.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/create/potato_recovery.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/deeperdarker/catalysis.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/deeperdarker/sculk_smite.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/dungeonnowloading/amplification.json"
+hash = "fb7d2be0d40f7834ff64b41376b863b0392372526d29e51ad5ea5c1b4f26413e"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/dungeonnowloading/arc_shot.json"
+hash = "ec9137553d3697508231d2a36dce440fefb46c07977700aeda5937e7a08e3fa5"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/dungeonnowloading/break_protection.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/dungeonnowloading/durable.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/dungeonnowloading/gigantism.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/dungeonnowloading/nullification.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/dungeonnowloading/overworked.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/dungeonnowloading/pack_blessing.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/dungeonnowloading/pulse_shot.json"
+hash = "ec9137553d3697508231d2a36dce440fefb46c07977700aeda5937e7a08e3fa5"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/dungeonnowloading/reckless.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/dungeonnowloading/sacrifice.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/enlightened_end/permafrost_curse.json"
+hash = "f809e30d8095a19467f3556afbffe4ea9784a544de1ee2a0a53a4b41499869a3"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/farmersdelight/backstabbing.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
 file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/minecraft/mending.json"
 hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/minecraft/soul_fire_aspect.json"
+hash = "ec9137553d3697508231d2a36dce440fefb46c07977700aeda5937e7a08e3fa5"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/minecraft/soul_flame.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/mynethersdelight/poaching.json"
+hash = "f809e30d8095a19467f3556afbffe4ea9784a544de1ee2a0a53a4b41499869a3"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/netherdepthsupgrade/hell_strider.json"
+hash = "ec9137553d3697508231d2a36dce440fefb46c07977700aeda5937e7a08e3fa5"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/netherexp/artemis.json"
+hash = "ec9137553d3697508231d2a36dce440fefb46c07977700aeda5937e7a08e3fa5"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/netherexp/barrage.json"
+hash = "fb7d2be0d40f7834ff64b41376b863b0392372526d29e51ad5ea5c1b4f26413e"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/netherexp/cartridge.json"
+hash = "ec9137553d3697508231d2a36dce440fefb46c07977700aeda5937e7a08e3fa5"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/netherexp/phantasm_hull.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/netherexp/recoil.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/orcz/preventspores.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/piglinproliferation/bang.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/piglinproliferation/turning.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/skarrier_mobs/bluntness.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/skarrier_mobs/mass.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/skarrier_mobs/mobility.json"
+hash = "fb7d2be0d40f7834ff64b41376b863b0392372526d29e51ad5ea5c1b4f26413e"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/soulsweapons/blight_carrier.json"
+hash = "ec9137553d3697508231d2a36dce440fefb46c07977700aeda5937e7a08e3fa5"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/soulsweapons/chain_lightning.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/soulsweapons/ethereal.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/soulsweapons/explosive_rounds.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/soulsweapons/fast_hands.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/soulsweapons/frostsilver.json"
+hash = "ec9137553d3697508231d2a36dce440fefb46c07977700aeda5937e7a08e3fa5"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/soulsweapons/misfire_curse.json"
+hash = "f809e30d8095a19467f3556afbffe4ea9784a544de1ee2a0a53a4b41499869a3"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/soulsweapons/phantom_trace.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/soulsweapons/ricochet.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/soulsweapons/stagger.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/soulsweapons/tether.json"
+hash = "ec9137553d3697508231d2a36dce440fefb46c07977700aeda5937e7a08e3fa5"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/soulsweapons/visceral.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/spell_engine/spell_infinity.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/spell_power/critical_chance.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/spell_power/critical_damage.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/spell_power/energize.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/spell_power/haste.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/spell_power/magic_protection.json"
+hash = "fb7d2be0d40f7834ff64b41376b863b0392372526d29e51ad5ea5c1b4f26413e"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/spell_power/soulfrost.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/spell_power/spell_power.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/spell_power/sunfire.json"
+hash = "b2589b61e98fe4211ab7fbb29459dae21f42590d00e268af06fd1df1ba4ae0e9"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/supplementaries/stasis.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/too_many_bows/ricochet.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/too_many_bows/spectral.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/touhou_little_maid/enders_ender.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/touhou_little_maid/impeding.json"
+hash = "fb7d2be0d40f7834ff64b41376b863b0392372526d29e51ad5ea5c1b4f26413e"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/touhou_little_maid/speedy.json"
+hash = "ec9137553d3697508231d2a36dce440fefb46c07977700aeda5937e7a08e3fa5"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/unusualend/arcane_recovery.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/unusualend/benevolence.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/unusualend/boloks_fury.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/unusualend/boloks_head.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/unusualend/boloks_wings.json"
+hash = "254b2c6390dfd7efbd90fe9d81f30679673b5bf38958340b6ac35aa3dc784471"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/unusualend/bonding.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/unusualend/everlasting.json"
+hash = "7a04870b41f33f73ae08857003a9023b0871f93a7be27f1d12dbe1e63d948e45"
+
+[[files]]
+file = "moonlight-global-datapacks/offlinecraft-enchanting/data/immersiveenchanting/enchantment_costs/unusualend/joust.json"
+hash = "ec9137553d3697508231d2a36dce440fefb46c07977700aeda5937e7a08e3fa5"
 
 [[files]]
 file = "moonlight-global-datapacks/offlinecraft-enchanting/pack.mcmeta"
