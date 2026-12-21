@@ -4,8 +4,8 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
-          "count": 1
+          "item": "minecraft:quartz",
+          "count": 8
         }
       }
     ],
@@ -13,22 +13,22 @@
       {
         "item_cost": {
           "item": "minecraft:amethyst_shard",
-          "count": 1
+          "count": 8
         }
       }
     ],
     "3": [
       {
         "item_cost": {
-          "item": "minecraft:prismarine_shard",
-          "count": 1
+          "item": "minecraft:glowstone",
+          "count": 4
         }
       }
     ],
     "4": [
       {
         "item_cost": {
-          "item": "minecraft:quartz",
+          "item": "minecraft:ghast_tear",
           "count": 1
         }
       }

@@ -4,15 +4,15 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
-          "count": 1
+          "item": "minecraft:amethyst_shard",
+          "count": 4
         }
       }
     ],
     "2": [
       {
         "item_cost": {
-          "item": "minecraft:amethyst_shard",
+          "item": "minecraft:phantom_membrane",
           "count": 1
         }
       }
@@ -20,7 +20,7 @@
     "3": [
       {
         "item_cost": {
-          "item": "minecraft:prismarine_shard",
+          "item": "minecraft:nautilus_shell",
           "count": 1
         }
       }
@@ -28,7 +28,7 @@
     "4": [
       {
         "item_cost": {
-          "item": "minecraft:quartz",
+          "item": "minecraft:shulker_shell",
           "count": 1
         }
       }

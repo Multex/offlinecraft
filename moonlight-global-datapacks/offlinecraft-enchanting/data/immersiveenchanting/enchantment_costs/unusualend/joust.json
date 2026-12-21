@@ -4,15 +4,15 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
-          "count": 1
+          "item": "minecraft:hay_block",
+          "count": 8
         }
       }
     ],
     "2": [
       {
         "item_cost": {
-          "item": "minecraft:amethyst_shard",
+          "item": "minecraft:golden_apple",
           "count": 1
         }
       }

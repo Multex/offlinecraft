@@ -4,23 +4,23 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
-          "count": 1
+          "item": "minecraft:magma_cream",
+          "count": 2
         }
       }
     ],
     "2": [
       {
         "item_cost": {
-          "item": "minecraft:amethyst_shard",
-          "count": 1
+          "item": "minecraft:blaze_rod",
+          "count": 4
         }
       }
     ],
     "3": [
       {
         "item_cost": {
-          "item": "minecraft:prismarine_shard",
+          "item": "minecraft:wither_skeleton_skull",
           "count": 1
         }
       }

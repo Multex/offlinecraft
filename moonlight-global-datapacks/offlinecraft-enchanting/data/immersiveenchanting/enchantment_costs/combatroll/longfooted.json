@@ -4,23 +4,23 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
-          "count": 1
+          "item": "minecraft:slime_ball",
+          "count": 2
         }
       }
     ],
     "2": [
       {
         "item_cost": {
-          "item": "minecraft:amethyst_shard",
-          "count": 1
+          "item": "minecraft:rabbit_hide",
+          "count": 4
         }
       }
     ],
     "3": [
       {
         "item_cost": {
-          "item": "minecraft:prismarine_shard",
+          "item": "minecraft:rabbit_foot",
           "count": 1
         }
       }
@@ -28,16 +28,16 @@
     "4": [
       {
         "item_cost": {
-          "item": "minecraft:quartz",
-          "count": 1
+          "item": "minecraft:phantom_membrane",
+          "count": 2
         }
       }
     ],
     "5": [
       {
         "item_cost": {
-          "item": "minecraft:echo_shard",
-          "count": 1
+          "item": "minecraft:ender_pearl",
+          "count": 8
         }
       }
     ]

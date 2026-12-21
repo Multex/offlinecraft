@@ -4,8 +4,8 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:echo_shard",
-          "count": 1
+          "item": "minecraft:slime_block",
+          "count": 8
         }
       }
     ]

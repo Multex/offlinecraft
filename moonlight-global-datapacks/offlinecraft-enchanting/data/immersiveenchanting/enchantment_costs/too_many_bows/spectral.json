@@ -4,24 +4,24 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
-          "count": 1
+          "item": "minecraft:spectral_arrow",
+          "count": 4
         }
       }
     ],
     "2": [
       {
         "item_cost": {
-          "item": "minecraft:amethyst_shard",
-          "count": 1
+          "item": "minecraft:phantom_membrane",
+          "count": 2
         }
       }
     ],
     "3": [
       {
         "item_cost": {
-          "item": "minecraft:prismarine_shard",
-          "count": 1
+          "item": "minecraft:ender_pearl",
+          "count": 8
         }
       }
     ]

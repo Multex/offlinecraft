@@ -4,7 +4,7 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
+          "item": "minecraft:lapis_block",
           "count": 1
         }
       }
@@ -13,14 +13,14 @@
       {
         "item_cost": {
           "item": "minecraft:amethyst_shard",
-          "count": 1
+          "count": 8
         }
       }
     ],
     "3": [
       {
         "item_cost": {
-          "item": "minecraft:prismarine_shard",
+          "item": "minecraft:blaze_rod",
           "count": 1
         }
       }
@@ -28,8 +28,8 @@
     "4": [
       {
         "item_cost": {
-          "item": "minecraft:quartz",
-          "count": 1
+          "item": "minecraft:ender_eye",
+          "count": 2
         }
       }
     ],
