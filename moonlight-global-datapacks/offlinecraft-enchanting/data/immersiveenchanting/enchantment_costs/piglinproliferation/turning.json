@@ -4,39 +4,39 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
-          "count": 1
+          "item": "minecraft:feather",
+          "count": 4
         }
       }
     ],
     "2": [
       {
         "item_cost": {
-          "item": "minecraft:amethyst_shard",
-          "count": 1
+          "item": "minecraft:leather",
+          "count": 4
         }
       }
     ],
     "3": [
       {
         "item_cost": {
-          "item": "minecraft:prismarine_shard",
-          "count": 1
+          "item": "minecraft:gold_ingot",
+          "count": 4
         }
       }
     ],
     "4": [
       {
         "item_cost": {
-          "item": "minecraft:quartz",
-          "count": 1
+          "item": "minecraft:lead",
+          "count": 2
         }
       }
     ],
     "5": [
       {
         "item_cost": {
-          "item": "minecraft:echo_shard",
+          "item": "minecraft:gold_block",
           "count": 1
         }
       }

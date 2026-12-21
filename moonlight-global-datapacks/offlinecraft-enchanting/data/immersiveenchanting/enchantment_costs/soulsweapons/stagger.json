@@ -4,7 +4,7 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
+          "item": "minecraft:piston",
           "count": 1
         }
       }
@@ -12,15 +12,15 @@
     "2": [
       {
         "item_cost": {
-          "item": "minecraft:amethyst_shard",
-          "count": 1
+          "item": "minecraft:obsidian",
+          "count": 4
         }
       }
     ],
     "3": [
       {
         "item_cost": {
-          "item": "minecraft:prismarine_shard",
+          "item": "minecraft:anvil",
           "count": 1
         }
       }

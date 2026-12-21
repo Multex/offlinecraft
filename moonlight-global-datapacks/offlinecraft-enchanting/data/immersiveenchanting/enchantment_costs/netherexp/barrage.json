@@ -4,15 +4,15 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
-          "count": 1
+          "item": "minecraft:gunpowder",
+          "count": 8
         }
       }
     ],
     "2": [
       {
         "item_cost": {
-          "item": "minecraft:amethyst_shard",
+          "item": "minecraft:iron_block",
           "count": 1
         }
       }
@@ -20,16 +20,16 @@
     "3": [
       {
         "item_cost": {
-          "item": "minecraft:prismarine_shard",
-          "count": 1
+          "item": "minecraft:fire_charge",
+          "count": 8
         }
       }
     ],
     "4": [
       {
         "item_cost": {
-          "item": "minecraft:quartz",
-          "count": 1
+          "item": "minecraft:blaze_rod",
+          "count": 4
         }
       }
     ]

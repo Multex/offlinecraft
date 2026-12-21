@@ -4,16 +4,16 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
-          "count": 1
+          "item": "minecraft:spectral_arrow",
+          "count": 8
         }
       }
     ],
     "2": [
       {
         "item_cost": {
-          "item": "minecraft:amethyst_shard",
-          "count": 1
+          "item": "minecraft:ghast_tear",
+          "count": 2
         }
       }
     ]

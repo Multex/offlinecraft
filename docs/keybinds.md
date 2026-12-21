@@ -111,7 +111,7 @@ Minecraft solo escribe las teclas en el `options.txt` de cada instancia, que est
 
 | Tecla | Qué hace | ID |
 | :--- | :--- | :--- |
-| `Bloq Mayús` | Poder especial del equipo (set Immortal, cada 10 minutos) | `key.arphex.power_bind` |
+| `Bloq Mayús` | Abrir el menú de poderes (POWERS) del set Immortal, cada 10 minutos. Su default es la `C`, que es el zoom | `key.arphex.power_bind` |
 | `Espacio` | Saltos y escalada del equipo de ArPhEx (debe coincidir con la tecla de saltar) | `key.arphex.space_press` |
 
 ### Backpacked

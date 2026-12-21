@@ -4,16 +4,16 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
-          "count": 1
+          "item": "minecraft:fermented_spider_eye",
+          "count": 4
         }
       }
     ],
     "2": [
       {
         "item_cost": {
-          "item": "minecraft:amethyst_shard",
-          "count": 1
+          "item": "minecraft:ghast_tear",
+          "count": 2
         }
       }
     ]

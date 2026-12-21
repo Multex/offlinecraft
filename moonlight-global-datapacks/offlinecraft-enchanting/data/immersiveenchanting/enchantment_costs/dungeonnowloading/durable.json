@@ -4,7 +4,7 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
+          "item": "minecraft:iron_block",
           "count": 1
         }
       }
@@ -12,7 +12,7 @@
     "2": [
       {
         "item_cost": {
-          "item": "minecraft:amethyst_shard",
+          "item": "minecraft:scute",
           "count": 1
         }
       }
@@ -20,7 +20,7 @@
     "3": [
       {
         "item_cost": {
-          "item": "minecraft:prismarine_shard",
+          "item": "minecraft:crying_obsidian",
           "count": 1
         }
       }

@@ -4,8 +4,8 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
-          "count": 1
+          "item": "minecraft:sculk",
+          "count": 2
         }
       }
     ],
@@ -13,22 +13,22 @@
       {
         "item_cost": {
           "item": "minecraft:amethyst_shard",
-          "count": 1
+          "count": 4
         }
       }
     ],
     "3": [
       {
         "item_cost": {
-          "item": "minecraft:prismarine_shard",
-          "count": 1
+          "item": "minecraft:note_block",
+          "count": 4
         }
       }
     ],
     "4": [
       {
         "item_cost": {
-          "item": "minecraft:quartz",
+          "item": "minecraft:sculk_sensor",
           "count": 1
         }
       }

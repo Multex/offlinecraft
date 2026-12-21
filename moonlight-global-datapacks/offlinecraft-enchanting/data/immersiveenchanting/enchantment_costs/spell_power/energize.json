@@ -4,7 +4,7 @@
     "1": [
       {
         "item_cost": {
-          "item": "minecraft:cactus",
+          "item": "minecraft:lightning_rod",
           "count": 1
         }
       }
@@ -12,23 +12,23 @@
     "2": [
       {
         "item_cost": {
-          "item": "minecraft:amethyst_shard",
-          "count": 1
+          "item": "minecraft:glistering_melon_slice",
+          "count": 2
         }
       }
     ],
     "3": [
       {
         "item_cost": {
-          "item": "minecraft:prismarine_shard",
-          "count": 1
+          "item": "minecraft:golden_carrot",
+          "count": 8
         }
       }
     ],
     "4": [
       {
         "item_cost": {
-          "item": "minecraft:quartz",
+          "item": "minecraft:golden_apple",
           "count": 1
         }
       }
@@ -36,8 +36,8 @@
     "5": [
       {
         "item_cost": {
-          "item": "minecraft:echo_shard",
-          "count": 1
+          "item": "minecraft:ghast_tear",
+          "count": 2
         }
       }
     ]
