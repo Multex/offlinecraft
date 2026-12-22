@@ -42,3 +42,12 @@ config/mezz_config_gui/client/mezz_config_gui.ini
 
 # Informe que RPG Series regenera solo al arrancar
 config/rpg_series/loot_fallback_report.json
+
+# Pack de recursos que Touhou Little Maid genera en el cliente
+/tlm_custom_pack/
+# Copias de mundo de Simple Backups
+/simplebackups/
+# Copias de seguridad de options.txt
+/options.txt.bak-*
+# Progreso de lectura de los libros de Patchouli (por jugador)
+/patchouli_data.json

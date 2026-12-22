@@ -144,8 +144,11 @@ Regla del pack (Kannodi, 2026-12-13): el equipo fuerte (**Artifacts**, **Relics*
 | :--- | :--- | :--- |
 | Touhou Little Maid | *power points* en el 33 % de **todos** los cofres; objetos de estructura | *power points* ~17 %; objetos de estructura ×0,5; los muy raros y los regalos de maid ×0,33 |
 | Artifacts | rareza 1.0, 4 campamentos por chunk, arqueología 6,25 % | rareza 2.0 (≈ mitad), 1 campamento por chunk, arqueología 3 % |
-| Relics | valores del mod | configs generadas con valores por defecto (28 archivos en `config/relics/relics/`, 2,5 %); bajar aparición pendiente |
+| Relics | valores del mod | **2,5 % sin tocar** (28 archivos en `config/relics/relics/`): son objetos propios del mod, no artefactos |
+| Reliquified Artifacts (`rarcompat`) | 2,5 % por entrada, y la carpeta fuera del pack | **0,75 %** en las 128 entradas de los 41 archivos de `config/artifacts/relics/`, ya dentro del pack (2026-12-21). Mansión del bosque: 36,6 % → **20,1 %** |
 | Sin tocar | — | Iron's Spells (pergaminos ya raros), Pirate Token, Immersive Enchanting (los libros antiguos son la progresión del encantado), comida (Farmer's Delight, Croptopia, My Nether's Delight), materiales de zona |
+
+> **Las dos vías de un artefacto.** `rarcompat` convierte 41 de los 50 objetos de Artifacts en reliquias subibles de nivel, y al hacerlo les da **su propio reparto de botín**, que no pasa por `artifactRarity`. Es decir: bajar `artifactRarity` a 2.0 nerfea la vía del mod Artifacts, pero no la de Relics. Por eso el 2026-12-21 se bajaron también esas 128 entradas a la mitad, para que las dos vías vayan al mismo ritmo. Queda por confirmar en juego si ambas disparan a la vez para un mismo objeto o si `rarcompat` sustituye a la original.
 
 ## Nerfs de herramientas y armas
 

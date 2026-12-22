@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; las excepciones son los 3 jars propios en el repo: `WickedPaintings-forge-2.0.0+1.20.1.jar`, `piratetoken-0.2.0.jar` y `smartcraft-0.1.0-alpha.1.jar`)
-- **Instalados actualmente (`✅`):** **295 jars** (**199 Ambos** · **44 Solo Cliente** · **52 Solo Server**; 249 Modrinth + 43 CurseForge + 3 jars propios en el repo)
+- **Instalados actualmente (`✅`):** **296 jars** (**199 Ambos** · **45 Solo Cliente** · **52 Solo Server**; 250 Modrinth + 43 CurseForge + 3 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -80,10 +80,11 @@
 
 ---
 
-## 4. UI / QoL / Utilidad / Transporte (38)
+## 4. UI / QoL / Utilidad / Transporte (39)
 
 | Mod | Versión 1.20.1 | Lado | Estado | Notas / Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
+| Default Options | `18.0.5+forge-1.20.1` | Solo Cliente | ✅ | Reparte las teclas del pack desde `config/defaultoptions/keybindings.txt` sin pisar el `options.txt` del jugador (2026-12-20) — Modrinth — sin deps |
 | Villager Names | `9.0` | Ambos | ✅ | Nombres de aldeanos; lista propia en `config/serilum/villagernames/customnames.txt`. Dep: `Collective [8.84,)` |
 | Immersive Aircraft | `1.5.0` | Ambos | ✅ | Biplanos, zeppelines y aeronaves. Dep **opcional**: `Ad Astra [1.15.6,)` (`mandatory = false`, no instalado) |
 | Small Ships | `2.0.2` | Ambos | ✅ | Lote 9 — sin deps — barcos con velas y cañones |
@@ -110,7 +111,7 @@
 | Backpacked | `3.0.9` | Ambos | ✅ | Dep: `Framework 0.8.0` ✅ — slot propio, no Curios |
 | Ok Zoomer | `5.4.0-beta.9+forge` | Solo Cliente | ✅ | Sin deps externas; embebe `wrench_wrapper` — zoom configurable |
 | FancyMenu | `3.11.1` | Solo Cliente | ✅ | Deps: `Konkrete` ✅, `Melody` ✅. Logo de Offlinecraft en el menú principal (layout en `config/fancymenu/customization/`) — Lote 7 |
-| Crawl on Demand | `1.3.0` | Ambos | ✅ | Sin deps (solo Forge). Gatear con tecla: *Crawl* (mantener) en `Alt izq.`, *Toggle Crawl* sin asignar (teclas de Kannodi) — Lote 7 |
+| Crawl on Demand | `1.3.0` | Ambos | ✅ | Sin deps (solo Forge). Gatear con tecla: *Crawl* (mantener) en `Alt izq.`, *Toggle Crawl* sin asignar (teclas del pack) — Lote 7 |
 | Fireproof Boats | `1.20.1-1.0.3` | Ambos | ✅ | Barcos que no se queman en lava/fuego. Sin deps |
 | Storage Drawers | `1.20.1-12.15.1` | Ambos | ✅ | Cajones de almacenamiento. Sin deps |
 | Simple Online Radio | `9.2` | Ambos | ✅ | CurseForge (NMSRB95). Radio en bloque/ítem portátil. Sin deps. **Se conecta a `nmsrb95.com`** (comprobación de actualizaciones, lista de emisoras, favoritos y votos). **No subir a la 10.0:** envía el UUID del jugador a esa web cada vez que entra a un mundo, aunque la sincronización de favoritos esté apagada |

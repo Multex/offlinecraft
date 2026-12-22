@@ -23,7 +23,7 @@ Documento para no volver a perder los `mods/` ni las configs al lanzar la instan
 ## Configs y keybinds
 
 - Las configs con cambios reales se versionan en `config/`. Los cambios que solo tocan saltos de línea (CRLF/LF) no se commitean.
-- Las keybinds están en `docs/keybinds.md` y `assets/keybinds-kannodi.txt`.
+- Las keybinds están en `docs/keybinds.md` y `assets/keybinds-offlinecraft.txt`.
 - Los `.bak` de `options.txt` no se versionan.
 
 ## Respaldo

@@ -6,8 +6,8 @@
 
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
-- **295 mods**: 249 desde Modrinth, 43 desde CurseForge y 3 jars propios en el repo (Wicked Paintings, Pirate Token y SmartCraft).
-- **44 solo cliente** (`side = "client"`) y **248 para ambos lados** (`side = "both"`), incluidos los 52 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 3 jars propios (Wicked Paintings, Pirate Token y SmartCraft, sin `.pw.toml`, también en el servidor) son **251 jars en el servidor** y **295 en total**.
+- **296 mods**: 250 desde Modrinth, 43 desde CurseForge y 3 jars propios en el repo (Wicked Paintings, Pirate Token y SmartCraft).
+- **45 solo cliente** (`side = "client"`) y **251 para ambos lados** (`side = "both"`), incluidos los 52 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 3 jars propios (Wicked Paintings, Pirate Token y SmartCraft, sin `.pw.toml`, también en el servidor) son **251 jars en el servidor** y **295 en total**.
 - Los **52 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `kannodi-loot`, `kannodi-gateways`, `offlinecraft-endrem`, `offlinecraft-nether` y `offlinecraft-enchanting`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
@@ -28,11 +28,12 @@ Funciona igual en **Windows** y **Linux**.
    ```
 
    El instalador descarga y actualiza el pack en cada arranque.
-4. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia. Para las teclas de Kannodi, con Minecraft **cerrado**, fusiona las 252 líneas `key_*` de [`assets/keybinds-kannodi.txt`](assets/keybinds-kannodi.txt) en tu `options.txt` (reemplazando las líneas con la misma clave). Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md).
+4. **Las teclas finales del pack se aplican solas.** El pack trae *Default Options* y las 252 líneas `key_*` en [`config/defaultoptions/keybindings.txt`](config/defaultoptions/keybindings.txt): en una instancia nueva se asignan al primer arranque, y **si ya tienes una tecla puesta, el mod la respeta** (no sobrescribe tu `options.txt`). Para forzarlas sobre una instancia que ya jugaste, con Minecraft **cerrado**, fusiona esas mismas líneas en tu `options.txt` reemplazando las de la misma clave. Lista completa de teclas (asignadas, qué hacen y sin asignar) en [`docs/keybinds.md`](docs/keybinds.md). Para **cambiar o añadir** una tecla, el procedimiento está en [docs/keybinds.md §0](docs/keybinds.md): se cambia en el juego y se guarda con `python scripts/sync-keybinds.py --apply`, porque editar los archivos a mano no sirve.
+5. *(Opcional)* Copia `assets/offlinecraft-icon.webp` como icono de la instancia.
 
 ### Descarga manual de CurseForge (verificado en vivo)
 
-Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 295 mods, **294 se descargan solos** (249 Modrinth + 42 CurseForge + 3 jars propios del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
+Verificado con `packwiz-installer-bootstrap.jar` contra este repo: de los 296 mods, **295 se descargan solos** (250 Modrinth + 42 CurseForge + 3 jars propios del repo; verificado en vivo que `goblin-traders` y `simple-online-radio` descargan sin bloqueo). **Solo 1 mod de CurseForge bloquea las descargas de terceros** y hay que bajarlo a mano **una vez**:
 
 | Mod | Archivo `.jar` | Lado | Enlace |
 | --- | --- | --- | --- |
