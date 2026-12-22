@@ -162,7 +162,9 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
   - [x] Excluir los **44 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `Ok Zoomer`, `Simply Tooltips` y `FancyMenu` + `Konkrete` + `Melody`). ✅ Automático: los 44 tienen `side = "client"` en su `.pw.toml` y packwiz no los instala con `-s server`.
   - [x] **NO** meter `Continuity`, `Sinytra Connector` ni `Forgified Fabric API` en el server. ✅ Automático: los 3 son `side = "client"`.
 - [ ] **Modpack de Client:**
-  - [ ] Decidir si excluir los **52 mods Solo Server** (incluye `ServerCore`, `Chunk Sending`, `Structure Layout Optimizer`, `Tectonic`, `Terralith`, `CTOV` + 2 compat packs, `Lithostitched`, `MVS`, `Moog's Structure Lib`, `Incendium`, `MNS`, `Chunky`, `Simple Backups` y `spark`) para ahorrar RAM o dejarlos para singleplayer.
+  - [x] **Dos versiones en `.zip` (2026-12-22):** normal con los 296 mods y lite con 222, solo para el servidor. Las arma `scripts/armar-clientes.py` (ver [README](../README.md#zips-para-los-jugadores-normal-y-lite)). La lite va sin 49 de los "Solo Server", sin lo decorativo y sin Farsight.
+  - [x] `Illager Warship`, `Better Nether Map` e `Integrated Stronghold` pasan de Solo Server a Ambos: sin ellos en el cliente, el servidor no deja entrar.
+  - [ ] Probar la lite en un PC real de 8 GB con gráfica integrada y en Windows. Las medidas de la bitácora son de un PC con Linux y una RX 6600.
 - [ ] **Servidor dedicado:**
   - [ ] Mantener `config/NoChatReports/NCR-Common.json` (`demandOnClient: false`) + `config/connectivity.json` (`disableChatVerificationDisconnect: true`).
   - [x] `moonlight-global-datapacks/` (`kannodi-gliders` + `kannodi-skills` + `kannodi-mobs` + `offlinecraft-endrem`) en la raíz del server dedicado: lo instala packwiz automáticamente con `-s server` (ver README), sin copiar nada a `world/datapacks/`.
@@ -232,7 +234,7 @@ Añadidos **6 mods** (`241 → 247` en su momento; el pack cerró en **245** tra
 - [ ] **Cataclysm en juego:** generar/entrar a una estructura, comprobar jefes, armas (Cataclysmic Combat se retiró el 2026-12-10).
 - [ ] **Mowzie's / Skarrier:** (Skarrier reducido al Tunnel Gore el 2026-12-10) verificar spawns, modelos y animaciones; viejos mundos pueden necesitar chunks nuevos.
 - [ ] **EntityCulling:** decidir si añadir los IDs de jefes a `entityWhitelist` en `config/entityculling.json` para evitar que desaparezcan al mirar fuera de cámara.
-- [ ] **Docs:** conteos actualizados a `296` jars (`200 Ambos · 44 Solo Cliente · 52 Solo Server`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
+- [ ] **Docs:** conteos actualizados a `296` jars (`203 Ambos · 44 Solo Cliente · 49 Solo Server`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
 - [x] **Saint's Dragons retirado (2026-12-10):** se quitan su `.pw.toml`, su jar y `config/saintsdragons/`. GeckoLib se queda: lo usan Mowzie's, Skarrier y Cataclysm. Sus teclas salen de `docs/keybinds.md` y de `assets/keybinds-kannodi.txt`; el `options.txt` local aún las conserva, sin efecto.
 - [x] **FNF:** no estaba en el pack (sin jar, `.pw.toml`, config ni entrada en `index.toml`). No hay nada que quitar.
 - [x] **Aether:** en ese momento no estaba instalado (sin jar ni `.pw.toml`); el `aethers_call` de Too Many Bows era solo el nombre de un arco. Se añadió después (The Aether 1.5.2, Lote 17).

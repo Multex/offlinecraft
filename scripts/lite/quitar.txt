@@ -1,0 +1,41 @@
+# Mods que la versión lite no lleva, además de los de scripts/server-only-mods.txt.
+# Lo lee scripts/armar-clientes.py. Solo cambian lo que se ve o se oye: el servidor acepta clientes sin ellos.
+
+# Partículas y clima
+mods/particle-rain.pw.toml
+mods/cave-dust.pw.toml
+mods/fallingleavesforge.pw.toml
+mods/weather-glass.pw.toml
+
+# Sonido
+mods/ambientsounds.pw.toml
+mods/creativecore.pw.toml                # librería de AmbientSounds
+mods/audio-improvements.pw.toml
+mods/presence-footsteps-forge.pw.toml
+mods/sound-physics-remastered.pw.toml
+
+# Modelos, animaciones y luces
+mods/3dskinlayers.pw.toml
+mods/elytra-physics.pw.toml
+mods/not-enough-animations.pw.toml
+mods/nekos-enchanted-books.pw.toml
+mods/sodium-dynamic-lights.pw.toml
+mods/sodium-options-api.pw.toml          # librería de Sodium Dynamic Lights
+mods/swinging-lanterns.pw.toml
+
+# Dibuja chunks ya visitados más allá de los que manda el servidor. La lite pide los mismos 6, así que no hace nada
+mods/farsight.pw.toml
+
+# Menú de inicio
+mods/fancymenu.pw.toml
+mods/konkrete.pw.toml                    # librería de FancyMenu
+mods/melody.pw.toml                      # librería de FancyMenu
+
+# Vidrio conectado y la capa de Fabric que solo usaba él
+mods/continuity.pw.toml
+mods/connector.pw.toml
+mods/forgified-fabric-api.pw.toml
+
+# Sin Connector el juego se cierra al arrancar con estos dos
+mods/ebe-reloaded.pw.toml
+mods/matlib.pw.toml                      # librería de Enhanced Block Entities

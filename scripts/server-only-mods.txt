@@ -1,8 +1,9 @@
-# Los 52 mods marcados 'Solo Server' en docs/mods.md.
+# Los 49 mods 'Solo Server' de docs/mods.md que un cliente puede no llevar.
+# Illager Warship, Better Nether Map e Integrated Stronghold también son 'Solo Server', pero no van aquí:
+# registran objetos o canales propios y el servidor echa al cliente que no los tiene.
 # Hoy van con side = "both" (fase de pruebas: singleplayer con worldgen, estructuras y skills).
-# Para un cliente liviano solo-multiplayer, cambiarlos a side = "server":
+# scripts/armar-clientes.py los deja fuera de la versión lite. Para quitarlos también del pack de packwiz:
 #   python3 scripts/refresh-index.py --apply-server-only   (revertir: --restore-both)
-mods/better-nether-map.pw.toml
 mods/chunk-sending-forge-fabric.pw.toml
 mods/chunky.pw.toml
 mods/climate-rivers.pw.toml
@@ -18,12 +19,10 @@ mods/formations-nether.pw.toml
 mods/formations.pw.toml
 mods/friends-and-foes-beekeeper-hut-forge.pw.toml
 mods/icterine.pw.toml
-mods/illager-warship.pw.toml
 mods/incendium.pw.toml
 mods/integrated-dungeons-arise.pw.toml
 mods/integrated-patches.pw.toml
 mods/integrated-seven-seas.pw.toml
-mods/integrated-stronghold.pw.toml
 mods/integrated-villages.pw.toml
 mods/lithostitched.pw.toml
 mods/moogs-nether-structures.pw.toml

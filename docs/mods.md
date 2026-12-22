@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; las excepciones son los 3 jars propios en el repo: `WickedPaintings-forge-2.0.0+1.20.1.jar`, `piratetoken-0.2.0.jar` y `smartcraft-0.1.0-alpha.1.jar`)
-- **Instalados actualmente (`✅`):** **296 jars** (**200 Ambos** · **44 Solo Cliente** · **52 Solo Server**; 250 Modrinth + 43 CurseForge + 3 jars propios en el repo)
+- **Instalados actualmente (`✅`):** **296 jars** (**203 Ambos** · **44 Solo Cliente** · **49 Solo Server**; 250 Modrinth + 43 CurseForge + 3 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -116,7 +116,7 @@
 | Storage Drawers | `1.20.1-12.15.1` | Ambos | ✅ | Cajones de almacenamiento. Sin deps |
 | Simple Online Radio | `9.2` | Ambos | ✅ | CurseForge (NMSRB95). Radio en bloque/ítem portátil. Sin deps. **Se conecta a `nmsrb95.com`** (comprobación de actualizaciones, lista de emisoras, favoritos y votos). **No subir a la 10.0:** envía el UUID del jugador a esa web cada vez que entra a un mundo, aunque la sincronización de favoritos esté apagada |
 | NetherPortalFix | `13.0.1` | Solo Server | ✅ | Lote Nether — Modrinth — arregla los destinos de retorno al usar portales del Nether; usa `Balm` ✅ ya instalado; en `scripts/server-only-mods.txt` |
-| Better Nether Map | `1.2-1.20.1` | Solo Server | ✅ | Lote Nether — Modrinth — mapas legibles en el Nether y dimensiones tipo cueva; en `scripts/server-only-mods.txt` |
+| Better Nether Map | `1.2-1.20.1` | Ambos | ✅ | Lote Nether — Modrinth — mapas legibles en el Nether y dimensiones tipo cueva. El cliente también lo necesita: registra 3 objetos y el servidor echa a quien no lo tiene (2026-12-22) |
 | Mouse Tweaks | `2.25.1` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — sin deps — arrastrar para repartir y rueda para mover ítems |
 | ClickThrough Plus | `3.5.1+1.20.1` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — Dep: `Architectury` ✅ — clic a través de carteles y marcos para abrir el cofre de detrás |
 | Loot Journal | `7.1.0` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — Dep: `Fragmentum` ✅ — avisos animados al recoger ítems |
@@ -248,7 +248,7 @@
 | Born In Configuration | `4.0` | Ambos | ✅ | Lote 7 — CurseForge (`modId: borninconfiguration`); config ampliada de `Born in Chaos` (pide `≥1.7.5`) |
 | Raids: Enhanced | `1.0.2` | Ambos | ✅ | Lote 7 — Dep: `FDLib` ✅ — minijefes en raids (6.º mod que toca raids — revisar dificultad) |
 | Ghost Villager | `1.0.0` | Ambos | ✅ | CurseForge (`modId` `ghost_villager`) — aldeano fantasma; requiere `architectury [9.2.14,)` ✓. Sin más deps |
-| Illager Warship | `1.0.1` | Solo Server | ✅ | Barco de ilagers (mobs). Sin deps; en `scripts/server-only-mods.txt` |
+| Illager Warship | `1.0.1` | Ambos | ✅ | Barco de ilagers (mobs). Sin deps. El cliente también lo necesita: usa un canal de red obligatorio y el servidor echa a quien no lo tiene (2026-12-22) |
 | Goblin Traders | `1.11.5` | Ambos | ✅ | CurseForge (MrCrayfish, MIT). Goblins comerciantes. Deps: `Framework` ✅ (`[0.6.13,)`); opcionales `Catalogue` y `Configured` no instalados |
 | L_Ender's Cataclysm | `3.31` | Ambos | ✅ | Modrinth/CurseForge (`551586`) — jefes, mazmorras y armas; `mods.toml` exige `lionfishapi [3.0,)` y Forge `[36.0.42,)`; sin Citadel. Curios API ya instalado (la página CF lo lista) |
 | Mowzie's Mobs | `1.8.2` | Ambos | ✅ | Modrinth — jefes clásicos; Dep: `GeckoLib` ✅ (`[4.4.2,)`). Sin Citadel en esta versión |
@@ -292,7 +292,7 @@
 | Streams Reflowing | `2.17.5` | Ambos | ✅ | Rios y arroyos con corriente en cualquier terreno (worldgen). Sin deps |
 | Towns and Towers | `1.12` | Solo Server | ✅ | Lote 9 — Dep: `Cristel Lib` ✅ — pueblos y torres de saqueadores |
 | Dungeons and Taverns | `3.0.3.f` | Solo Server | ✅ | Lote 9 — sin deps (datapack como mod) — mazmorras y tabernas |
-| Integrated Stronghold | `1.1.1+1.20.1` | Solo Server | ✅ | Lote 9 — Deps: `Integrated API`, `Create`, `Supplementaries`, `Quark`, `Zeta` ✅ — sustituye a `YUNG's Better Strongholds` (quitado). Desactiva la fortaleza vanilla; el datapack `offlinecraft-endrem` pone en su sala del portal los marcos de `End Remastered` |
+| Integrated Stronghold | `1.1.1+1.20.1` | Ambos | ✅ | Lote 9 — Deps: `Integrated API`, `Create`, `Supplementaries`, `Quark`, `Zeta` ✅ — sustituye a `YUNG's Better Strongholds` (quitado). Desactiva la fortaleza vanilla; el datapack `offlinecraft-endrem` pone en su sala del portal los marcos de `End Remastered`. El cliente también lo necesita: registra 3 objetos y 2 sonidos y el servidor echa a quien no lo tiene (2026-12-22) |
 | YUNG's Better Caves | `1.20.1-Forge-2.0.7` | Solo Server | ✅ | Dep: `YUNG's API` |
 | YUNG's Better Desert Temples | `1.20-Forge-3.0.3` | Solo Server | ✅ | Dep: `YUNG's API` |
 | YUNG's Better Dungeons | `1.20-Forge-4.0.4` | Solo Server | ✅ | Dep: `YUNG's API` |

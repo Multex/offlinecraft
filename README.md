@@ -7,8 +7,8 @@
 Modpack de Minecraft **1.20.1** sobre **Forge 47.4.28**, empaquetado con **packwiz** (`packwiz:1.1.0`). Autoría: Multex & Kannodi.
 
 - **296 mods**: 250 desde Modrinth, 43 desde CurseForge y 3 jars propios en el repo (Wicked Paintings, Pirate Token y SmartCraft).
-- **44 solo cliente** (`side = "client"`) y **252 para ambos lados** (`side = "both"`), incluidos los 52 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 3 jars propios (Wicked Paintings, Pirate Token y SmartCraft, sin `.pw.toml`, también en el servidor) son **251 jars en el servidor** y **295 en total**.
-- Los **52 "Solo Server"** están en `scripts/server-only-mods.txt`. Cuando se publique el cliente ligero solo-multiplayer se pasan a `side = "server"` (`--apply-server-only`), y se vuelve al modo pruebas con `--restore-both`.
+- **44 solo cliente** (`side = "client"`) y **252 para ambos lados** (`side = "both"`), incluidos los 49 "Solo Server" que hoy siguen en ambos para poder probar singleplayer con worldgen, estructuras y skill trees completos. Con los 3 jars propios (Wicked Paintings, Pirate Token y SmartCraft, sin `.pw.toml`, también en el servidor) son **252 jars en el servidor** y **296 en total**.
+- Los **49 "Solo Server"** están en `scripts/server-only-mods.txt`. La versión lite para jugadores va sin ellos (ver [Zips para los jugadores](#zips-para-los-jugadores-normal-y-lite)).
 - **Datapacks globales** en `moonlight-global-datapacks/` (`kannodi-gliders`, `kannodi-skills`, `kannodi-mobs`, `kannodi-effects`, `kannodi-fishing`, `kannodi-loot`, `kannodi-gateways`, `offlinecraft-endrem`, `offlinecraft-nether` y `offlinecraft-enchanting`), cargados por Moonlight Lib.
 - **Menú principal** con el logo de Offlinecraft hecho con *FancyMenu* (layout en `config/fancymenu/customization/`, imagen en `config/fancymenu/assets/`).
 
@@ -58,12 +58,25 @@ java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercon
 
 Los **44 mods `side = "client"`** (`Continuity`, `Sinytra Connector`, `Forgified Fabric API`, `Embeddium`, `Ok Zoomer`, etc.) **no se descargan en el servidor**. En cambio, `moonlight-global-datapacks/` **sí se sincroniza automáticamente**, así que gliders y skills funcionan sin tocar nada.
 
-### Cliente ligero solo-multiplayer (opcional)
+### Zips para los jugadores (normal y lite)
 
-Hoy los 52 "Solo Server" van como `both` para que Kannodi y amigos puedan jugar singleplayer con todo. Para un cliente liviano que solo se conecta al servidor:
+Los jugadores no usan packwiz: reciben un `.zip` completo y en Prism hacen *Añadir instancia → Importar*. Este repo y packwiz quedan para pruebas y desarrollo. Los dos zips salen del mismo script:
 
 ```bash
-python3 scripts/refresh-index.py --apply-server-only   # pasa esos 52 mods a side = "server"
+python3 scripts/armar-clientes.py --instancia "<carpeta de Prism>/instances/Offlinecraft 2026/minecraft"
+```
+
+Los deja en `../offlinecraft-clientes/` (se cambia con `--salida`):
+
+- `Offlinecraft 2026.zip`: los 296 mods, con 6 GB de RAM asignados. Sirve también para singleplayer.
+- `Offlinecraft 2026 Lite.zip`: 222 mods, con 3 GB de RAM y los gráficos bajados. Solo para el servidor: sin los mods de generación de mundo, un mundo propio saldría distinto.
+
+Cuando cambie un mod o un config, actualiza la instancia, ejecuta `scripts/refresh-index.py` y vuelve a lanzar el script. Un mod nuevo entra en las dos versiones, salvo que lo apuntes en `scripts/lite/quitar.txt`. Toma los mods de `mods/*.pw.toml`, los configs de `index.toml` y comprueba el hash de cada archivo, así que se detiene si la instancia y el repo no coinciden. La lite es la normal menos lo que dicen [`scripts/lite/quitar.txt`](scripts/lite/quitar.txt) (visuales y sonido) y `scripts/server-only-mods.txt`. También se detiene si a cualquiera de las dos le falta una dependencia obligatoria.
+
+Para quitar los 49 "Solo Server" del pack de packwiz:
+
+```bash
+python3 scripts/refresh-index.py --apply-server-only   # pasa esos 49 mods a side = "server"
 python3 scripts/refresh-index.py --restore-both        # vuelve al modo pruebas
 ```
 
