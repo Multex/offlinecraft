@@ -260,7 +260,7 @@ hash = "b807ca9ebe5ca5e45c8367b08cb97a08aa73181b66da4ab7c9f92e02200ca01e"
 
 [[files]]
 file = "config/combatroll/hud_config.json"
-hash = "e24a895a9dde500e884ca08f1b160dc398816ec21585a2f0affaabe281768ccf"
+hash = "b25252baa7791049ea5ad5b28fcbb951aa34214be5b905142a98d234236b8562"
 preserve = true
 
 [[files]]
@@ -787,7 +787,7 @@ hash = "32c32a093968ce16463cccccb39e454ec99085ef8b4c61cabfca5d3911d8bed9"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "761f72597b9e3a07d77598c3d655b4a1cea09edbf7cec57f52756673fce32e6a"
+hash = "571a0fdb8445a767ceb2330a04398c7b20412393da1f7da23ebd3102e52e1a76"
 
 [[files]]
 file = "config/ragdollified-client.toml"
