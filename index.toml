@@ -424,7 +424,7 @@ hash = "b807ca9ebe5ca5e45c8367b08cb97a08aa73181b66da4ab7c9f92e02200ca01e"
 
 [[files]]
 file = "config/combatroll/hud_config.json"
-hash = "e24a895a9dde500e884ca08f1b160dc398816ec21585a2f0affaabe281768ccf"
+hash = "b25252baa7791049ea5ad5b28fcbb951aa34214be5b905142a98d234236b8562"
 preserve = true
 
 [[files]]
@@ -505,7 +505,7 @@ hash = "9201a4dfd77db79fd218fda2b83319f33484e775b1c33195013465d1d790f50b"
 
 [[files]]
 file = "config/deathfinder-server.toml"
-hash = "77e982244773a06eae06767928be6695b888aa5a73ee08a63b3220a50a7dd7aa"
+hash = "6589626ca0fc2f31da57f397db21bda547ba1826f5b6ed166f6c39fa5de2528c"
 
 [[files]]
 file = "config/deeperdarker-common.toml"
@@ -607,7 +607,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/offlinecraft_title_screen.txt"
-hash = "f4a49eaeeb5ebaf723aaab61d281540a5ccc5740a88c0d1a73d21add2e547eda"
+hash = "a804ed71e853e5525a561a35e024fae0e8ff90f5466d5244e147e14fc5521a4e"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -963,7 +963,7 @@ hash = "32c32a093968ce16463cccccb39e454ec99085ef8b4c61cabfca5d3911d8bed9"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "761f72597b9e3a07d77598c3d655b4a1cea09edbf7cec57f52756673fce32e6a"
+hash = "571a0fdb8445a767ceb2330a04398c7b20412393da1f7da23ebd3102e52e1a76"
 
 [[files]]
 file = "config/ragdollified-client.toml"
@@ -1726,7 +1726,7 @@ hash = "5252014f6bb1e68f047cdf13f1192f2c65bed27d6f81b0b5ddf9cadeace34769"
 
 [[files]]
 file = "kubejs/server_scripts/death_messages.js"
-hash = "97648d3a88d32cae18bcad1a3f478a60b2b625d69c330992bb751abfee72b99d"
+hash = "075cfc1da6980f50772cd457719f3dd32d099bf52ce903f966bbe4cdcd9be015"
 
 [[files]]
 file = "kubejs/server_scripts/ftf_pack_config.js"
