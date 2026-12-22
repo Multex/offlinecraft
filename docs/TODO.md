@@ -162,7 +162,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
   - [x] Excluir los **44 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `Ok Zoomer`, `Simply Tooltips` y `FancyMenu` + `Konkrete` + `Melody`). ✅ Automático: los 44 tienen `side = "client"` en su `.pw.toml` y packwiz no los instala con `-s server`.
   - [x] **NO** meter `Continuity`, `Sinytra Connector` ni `Forgified Fabric API` en el server. ✅ Automático: los 3 son `side = "client"`.
 - [ ] **Modpack de Client:**
-  - [x] **Dos versiones en `.zip` (2026-12-22):** normal con los 296 mods y lite con 222, solo para el servidor. Las arma `scripts/armar-clientes.py` (ver [README](../README.md#zips-para-los-jugadores-normal-y-lite)). La lite va sin 49 de los "Solo Server", sin lo decorativo y sin Farsight.
+  - [x] **Dos versiones en `.zip` (2026-12-22):** normal con los 296 mods y lite con 224, solo para el servidor. Las arma `scripts/armar-clientes.py` (ver [README](../README.md#zips-para-los-jugadores-normal-y-lite)). La lite va sin 49 de los "Solo Server", sin lo decorativo y sin Farsight, y con BadOptimizations y un parche propio de JEI.
   - [x] `Illager Warship`, `Better Nether Map` e `Integrated Stronghold` pasan de Solo Server a Ambos: sin ellos en el cliente, el servidor no deja entrar.
   - [ ] Probar la lite en un PC real de 8 GB con gráfica integrada y en Windows. Las medidas de la bitácora son de un PC con Linux y una RX 6600.
 - [ ] **Servidor dedicado:**

@@ -2,6 +2,7 @@
 !mods/WickedPaintings-forge-2.0.0+1.20.1.jar
 !mods/piratetoken-0.2.0.jar
 !mods/smartcraft-0.1.0-alpha.1.jar
+!scripts/lite/*.jar
 mods/*.jar.part
 saves/
 logs/
