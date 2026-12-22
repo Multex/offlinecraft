@@ -2968,7 +2968,7 @@ metafile = true
 
 [[files]]
 file = "mods/smartcraft-0.1.0-alpha.1.jar"
-hash = "c02ab4a89937267c168906842c3d4c17da45fb1d6760f56febd4fa86f8355f8a"
+hash = "7e9552a391fcf7d02bd7f33a5097b9da0bd283df68877184ef4d95a94aef8f34"
 
 [[files]]
 file = "mods/smooth-chunk-save.pw.toml"
