@@ -2774,7 +2774,7 @@ metafile = true
 
 [[files]]
 file = "mods/piratetoken-0.2.0.jar"
-hash = "4be36391aecab084c35ed6ce5e89c89a640bb9485e797b612f31597f836f107b"
+hash = "b422b03f91e7be73bf2129584d91a855040eea2ce992f0cccd5a90876d2d4dd5"
 
 [[files]]
 file = "mods/pk-craft.pw.toml"
@@ -2968,7 +2968,7 @@ metafile = true
 
 [[files]]
 file = "mods/smartcraft-0.1.0-alpha.1.jar"
-hash = "7e9552a391fcf7d02bd7f33a5097b9da0bd283df68877184ef4d95a94aef8f34"
+hash = "1a71ce08535794b4f9812bda2da4e7a4853b226e1d77af7cb1ebbf97d9ad40ce"
 
 [[files]]
 file = "mods/smooth-chunk-save.pw.toml"
@@ -3052,7 +3052,7 @@ metafile = true
 
 [[files]]
 file = "mods/subtle-effects.pw.toml"
-hash = "48452624b8582a2e5376f4912fa514e67cc509014aec0e3b38814fe02a516a9b"
+hash = "3d632130040463a823dfd4f5841b3ff3d317cdde7a4a46b1377f5b31a0c14881"
 metafile = true
 
 [[files]]

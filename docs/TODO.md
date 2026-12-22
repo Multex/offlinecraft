@@ -232,7 +232,7 @@ Añadidos **6 mods** (`241 → 247` en su momento; el pack cerró en **245** tra
 - [ ] **Cataclysm en juego:** generar/entrar a una estructura, comprobar jefes, armas (Cataclysmic Combat se retiró el 2026-12-10).
 - [ ] **Mowzie's / Skarrier:** (Skarrier reducido al Tunnel Gore el 2026-12-10) verificar spawns, modelos y animaciones; viejos mundos pueden necesitar chunks nuevos.
 - [ ] **EntityCulling:** decidir si añadir los IDs de jefes a `entityWhitelist` en `config/entityculling.json` para evitar que desaparezcan al mirar fuera de cámara.
-- [ ] **Docs:** conteos actualizados a `296` jars (`199 Ambos · 45 Solo Cliente · 52 Solo Server`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
+- [ ] **Docs:** conteos actualizados a `296` jars (`200 Ambos · 44 Solo Cliente · 52 Solo Server`); revisar `docs/mods.md` y el tracker de pruebas si se añaden casos.
 - [x] **Saint's Dragons retirado (2026-12-10):** se quitan su `.pw.toml`, su jar y `config/saintsdragons/`. GeckoLib se queda: lo usan Mowzie's, Skarrier y Cataclysm. Sus teclas salen de `docs/keybinds.md` y de `assets/keybinds-kannodi.txt`; el `options.txt` local aún las conserva, sin efecto.
 - [x] **FNF:** no estaba en el pack (sin jar, `.pw.toml`, config ni entrada en `index.toml`). No hay nada que quitar.
 - [x] **Aether:** en ese momento no estaba instalado (sin jar ni `.pw.toml`); el `aethers_call` de Too Many Bows era solo el nombre de un arco. Se añadió después (The Aether 1.5.2, Lote 17).

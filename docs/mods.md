@@ -2,7 +2,7 @@
 
 - **Minecraft:** `1.20.1` · **Forge:** `47.4.28`
 - **Metadatos:** [`mods/*.pw.toml`](../mods) del repo (los `.jar` los descarga packwiz al instalar; las excepciones son los 3 jars propios en el repo: `WickedPaintings-forge-2.0.0+1.20.1.jar`, `piratetoken-0.2.0.jar` y `smartcraft-0.1.0-alpha.1.jar`)
-- **Instalados actualmente (`✅`):** **296 jars** (**199 Ambos** · **45 Solo Cliente** · **52 Solo Server**; 250 Modrinth + 43 CurseForge + 3 jars propios en el repo)
+- **Instalados actualmente (`✅`):** **296 jars** (**200 Ambos** · **44 Solo Cliente** · **52 Solo Server**; 250 Modrinth + 43 CurseForge + 3 jars propios en el repo)
 - **Dependencias obligatorias faltantes:** **0**
 - **Bitácora de configs:** [bitacora-configs.md](./bitacora-configs.md)
 
@@ -70,7 +70,7 @@
 | Neko's Enchanted Books | `1.19.3-2.0.3` | Solo Cliente | ✅ | Rango `[1.19.3,1.20.5)` — texturas únicas por encantamiento |
 | Presence Footsteps [FORGE] | `1.0.0` | Solo Cliente | ✅ | Port Forge (`presence-footsteps-forge`) |
 | AmbientSounds | `6.3.12` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — Dep: `CreativeCore` ✅ — ambiente sonoro según bioma, hora y altura. ⚠️ Suma con `Sound Physics`, `Presence Footsteps` y `Audio Improvements`: revisar que el audio no quede saturado |
-| Subtle Effects | `1.15.3` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — Dep: `Fzzy Config` ✅ — partículas y sonidos pequeños (chispas, salpicaduras, polvo al pisar…); trae compat con `Lootr`. Posible solape con `Cave Dust` |
+| Subtle Effects | `1.15.3` | Ambos | ✅ | Lote 2026-12-13 visual — Modrinth — Dep: `Fzzy Config` ✅ — tiene que estar también en el servidor: si falta, el cliente crashea al ver en el suelo un objeto con rareza — partículas y sonidos pequeños (chispas, salpicaduras, polvo al pisar…); trae compat con `Lootr`. Posible solape con `Cave Dust` |
 | Particle Rain | `4.0.4` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — sin deps — lluvia y nieve con partículas y salpicaduras |
 | Swinging Lanterns | `1.20.1-2.1.3` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — sin deps — los faroles se balancean; trae compat con Embeddium y `Create` |
 | Elytra Physics | `2.6.2` | Solo Cliente | ✅ | Lote 2026-12-13 visual — Modrinth — sin deps — física de capa y élitros; elegido como complemento de `Do a Barrel Roll` |
@@ -141,7 +141,7 @@
 | Amendments | `2.2.6` | Ambos | ✅ | Dep: `Moonlight Lib` ✅ — requerido por `IDA` |
 | Diagonal Fences | `v8.1.5-1.20.1-Forge` | Ambos | ✅ | Dep: `Puzzles Lib` ✅ — embebe `Diagonal Blocks`; añade bloques nuevos |
 | Wicked Paintings | `2.0.0+1.20.1` | Ambos | ✅ | Fork propio en el repo (`mods/WickedPaintings-forge-2.0.0+1.20.1.jar`, con soporte para GIFs animados; build del 2026-12-21, sha256 `5d18378a…`); dep: `Architectury >= 9.2.14` ✅ |
-| Pirate Token | `0.2.0` | Ambos | ✅ | Mod propio en el repo (`mods/piratetoken-0.2.0.jar`, MIT, sha256 `4be36391…`, `modId = piratetoken`). Fichas pirata en el loot de cofres (global loot modifier; compatible con `Lootr` y `Quark`) que desbloquean una tienda de tesoros. Sin deps (Forge `>= 47.4`). ⚠️ Falta probarlo en juego con los mods de cofres |
+| Pirate Token | `0.2.0` | Ambos | ✅ | Mod propio en el repo (`mods/piratetoken-0.2.0.jar`, MIT, sha256 `b422b03f…`, `modId = piratetoken`). Fichas pirata en el loot de cofres (global loot modifier; compatible con `Lootr` y `Quark`) que desbloquean una tienda de tesoros. Sin deps (Forge `>= 47.4`). ⚠️ Falta probarlo en juego con los mods de cofres |
 | MineVegas Casino | `1.1.4` | Ambos | ✅ | CurseForge (byMehd, MIT con atribución). Blackjack, póker, ruleta, tragaperras y más; apuestas con lingotes/diamantes/esmeraldas. `modId = roulettecasino`. Sin deps (solo Forge `>= 47.1.60`) |
 | Pool Table | `1.8.1` | Ambos | ✅ | CurseForge (FunkyMonkey95, MIT). Mesa de billar 3x5 para dos jugadores con física de bolas y reglas de 8-ball. Sin deps |
 | Create: Liquid Fuel | `2.2.0-1.20.1` | Solo Server | ✅ | Lote Nether — Modrinth — combustible líquido (lava, etc.) para los Blaze Burners de `Create`; en `scripts/server-only-mods.txt` |
@@ -281,7 +281,7 @@
 | Enlightend | `5.0.14` | Ambos | ✅ | Lote End — Modrinth — sin deps; estructuras, mobs y features en biomas vanilla del End. ⚠️ Sin actualizar desde 2023: el log da tags/loot rotos propios (`cerulean_stalk_block`, `sacrifice_statue_gift`, encantamiento `frost_aspect`), no fatales. Dashing Leggings retirados por KubeJS (2026-12-13): sin receta y ocultos en JEI. |
 | Unusual End | `2.3.1d` | Ambos | ✅ | Lote End — CurseForge (`617757`) — Dep: `Blueprint` ✅ — biomas `gloopstone_lands` y `warped_reef` vía *modded biome slices* de Blueprint; convive con `End's Phantasm` (verificado con `/locate biome` en dedicado). ⚠️ Tag `void_tracker_located` roto (falta `gloopy_citadel`)
 | Nether Descent | `1.0.14` | Ambos | ✅ | Lote 2026-12-13 — Modrinth — Dep: `Oh The Trees You'll Grow` ✅ (opc. `TerraBlender` ✅) — 5 biomas del Nether vía región de `TerraBlender`, mobs, bloques y la estructura `blue_fortress`. Sobrescribe `structure_set/nether_complexes.json`, igual que `Incendium` y `Jaden's`; lo unifica el datapack global `offlinecraft-nether` (las 3 estructuras + zonas de exclusión de ambos) |
-| SmartCraft | `0.1.0-alpha.1` | Ambos | ✅ | Mod propio en el repo (`mods/smartcraft-0.1.0-alpha.1.jar`, `AweonasosOfflineDevs/smartcraft`, build del 2026-12-22, sha256 `7e9552a3…`, `modId = smartcraft`). Dimensión Smart, bloques/minerales (`Smartgorita`, `Darkgonita`, `Aweonanium`), Smartizador, jefes/mobs personalizados, armaduras con habilidades y soporte opcional de JEI `[15,)` ✅ |
+| SmartCraft | `0.1.0-alpha.1` | Ambos | ✅ | Mod propio en el repo (`mods/smartcraft-0.1.0-alpha.1.jar`, `AweonasosOfflineDevs/smartcraft`, build del 2026-12-22 con el orden de carga fijado, sha256 `1a71ce08…`, `modId = smartcraft`). Dimensión Smart, bloques/minerales (`Smartgorita`, `Darkgonita`, `Aweonanium`), Smartizador, jefes/mobs personalizados, armaduras con habilidades y soporte opcional de JEI `[15,)` ✅ |
 
 ---
 
