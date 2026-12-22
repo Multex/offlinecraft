@@ -1,7 +1,8 @@
 // Mensajes de muerte personalizados para jugadores (KubeJS 2001.6.5 / Minecraft 1.20.1 Forge).
 // Son raros: solo salen en PROBABILIDAD_FRASE de las muertes, además del mensaje normal
-// de Minecraft, que sale siempre (el script activa showDeathMessages al cargar el mundo).
-// Death Finder se queda solo con mascotas (player_deaths = false en config/deathfinder-server.toml).
+// (el script activa showDeathMessages al cargar el mundo).
+// El mensaje normal lo envía Death Finder, que anula el de Minecraft: necesita player_deaths = true
+// en config/deathfinder-server.toml. También avisa de las mascotas.
 // Placeholders: {jugador} = nombre del jugador.
 // Público: la frase (a veces), sin coordenadas. Privado: las coordenadas solo las ve el jugador que murió.
 // KubeJS en esta build no expone PlayerEvents.died; se usa EntityEvents.death y la API Java de Minecraft.

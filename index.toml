@@ -341,7 +341,7 @@ hash = "9201a4dfd77db79fd218fda2b83319f33484e775b1c33195013465d1d790f50b"
 
 [[files]]
 file = "config/deathfinder-server.toml"
-hash = "77e982244773a06eae06767928be6695b888aa5a73ee08a63b3220a50a7dd7aa"
+hash = "6589626ca0fc2f31da57f397db21bda547ba1826f5b6ed166f6c39fa5de2528c"
 
 [[files]]
 file = "config/deeperdarker-common.toml"
@@ -1550,7 +1550,7 @@ hash = "5252014f6bb1e68f047cdf13f1192f2c65bed27d6f81b0b5ddf9cadeace34769"
 
 [[files]]
 file = "kubejs/server_scripts/death_messages.js"
-hash = "97648d3a88d32cae18bcad1a3f478a60b2b625d69c330992bb751abfee72b99d"
+hash = "075cfc1da6980f50772cd457719f3dd32d099bf52ce903f966bbe4cdcd9be015"
 
 [[files]]
 file = "kubejs/server_scripts/ftf_pack_config.js"

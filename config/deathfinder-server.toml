@@ -8,7 +8,7 @@
 	#Show death message for named entities.
 	named_entity_deaths = false
 	#Show death message for players.
-	player_deaths = false
+	player_deaths = true
 	#Show death message for villagers.
 	villager_deaths = false
 	#Show death message for tamed entities.
