@@ -5,28 +5,30 @@ Uso: python3 scripts/armar-clientes.py --instancia "<.../Offlinecraft 2026/minec
 
 El repo decide qué mods y configs van (mods/*.pw.toml e index.toml). La instancia solo se lee: pone los
 .jar (se comprueba su hash), los paquetes de recursos y los ajustes gráficos de options.txt.
-La lite es la normal menos scripts/lite/quitar.txt y scripts/server-only-mods.txt, más scripts/lite/*.jar.
+Las dos llevan además scripts/rendimiento/*.jar, que no están en el pack de packwiz.
+La lite es la normal menos scripts/lite/quitar.txt y scripts/server-only-mods.txt.
 """
 import argparse, hashlib, io, json, sys, tomllib, zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LITE = ROOT / "scripts" / "lite"
+QUITAR = ROOT / "scripts" / "lite" / "quitar.txt"
+RENDIMIENTO = ROOT / "scripts" / "rendimiento"
 NOMBRE = "Offlinecraft 2026"
 # Lo único que se copia de options.txt: el resto (ratón, volumen, FOV...) es gusto de cada jugador.
 OPCIONES = ["version", "lang", "enableVsync", "renderDistance", "simulationDistance", "graphicsMode", "particles",
             "entityShadows", "renderClouds", "biomeBlendRadius", "entityDistanceScaling", "mipmapLevels", "ao",
             "resourcePacks", "incompatibleResourcePacks"]
-# renderDistance: el mismo view-distance de server.properties
+# renderDistance: el mínimo al que puede bajar el servidor
 OPCIONES_LITE = {"renderDistance": "6", "simulationDistance": "5", "graphicsMode": "0", "particles": "1",
                  "entityShadows": "false", "renderClouds": '"false"', "biomeBlendRadius": "1",
                  "entityDistanceScaling": "0.75"}
 # Van también en options.txt: Default Options pierde el Ctrl de freyr_sword_stationary al aplicarlas
 TECLAS = "config/defaultoptions/keybindings.txt"
 MODERNFIX = "config/modernfix-mixins.properties"
-MODERNFIX_LITE = "\nmixin.perf.clear_mixin_classinfo=true\nmixin.perf.dynamic_entity_renderers=true\n"
+MODERNFIX_EXTRA = "\nmixin.perf.clear_mixin_classinfo=true\n"
 RAM_NORMAL, RAM_LITE = 6144, 3072
-JVM_LITE = "-XX:+UseStringDeduplication"
+JVM = "-XX:+UseStringDeduplication"
 MODS_DE_FORGE = {"forge", "minecraft", "java", "javafml", "mixinextras"}
 
 
@@ -99,11 +101,9 @@ def leer_opciones(txt):
     return dict(l.split(":", 1) for l in txt.splitlines() if ":" in l)
 
 
-def escribir_zip(salida, nombre, jars, archivos, opts, inst, ram, jvm):
+def escribir_zip(salida, nombre, jars, archivos, opts, inst, ram):
     cfg = ["[General]", "ConfigVersion=1.3", "InstanceType=OneSix", f"name={nombre}", "iconKey=offlinecraft",
-           "OverrideMemory=true", "MinMemAlloc=512", f"MaxMemAlloc={ram}"]
-    if jvm:
-        cfg += ["OverrideJavaArgs=true", f"JvmArgs={jvm}"]
+           "OverrideMemory=true", "MinMemAlloc=512", f"MaxMemAlloc={ram}", "OverrideJavaArgs=true", f"JvmArgs={JVM}"]
     v = tomllib.loads((ROOT / "pack.toml").read_text(encoding="utf-8"))["versions"]
     mmc = {"formatVersion": 1, "components": [
         {"uid": "net.minecraft", "version": v["minecraft"], "important": True},
@@ -138,22 +138,20 @@ def main():
     a = ap.parse_args()
 
     normal, archivos = cargar_pack(a.instancia)
-    fuera = lista(LITE / "quitar.txt") | lista(ROOT / "scripts" / "server-only-mods.txt")
+    normal |= {f"rendimiento/{p.name}": (p.name, p.read_bytes()) for p in RENDIMIENTO.glob("*.jar")}
+    archivos[MODERNFIX] = archivos[MODERNFIX].rstrip() + MODERNFIX_EXTRA.encode()
+    fuera = lista(QUITAR) | lista(ROOT / "scripts" / "server-only-mods.txt")
     if fuera - normal.keys():
         die(f"las listas de la lite nombran mods que ya no están en el pack: {sorted(fuera - normal.keys())}")
     lite = {k: v for k, v in normal.items() if k not in fuera}
-    lite |= {f"lite/{p.name}": (p.name, p.read_bytes()) for p in LITE.glob("*.jar")}
     comprobar_deps("normal", normal)
     comprobar_deps("lite", lite)
     todas = leer_opciones((a.instancia / "options.txt").read_text(encoding="utf-8"))
     opts = {k: todas[k] for k in OPCIONES if k in todas} | leer_opciones(archivos[TECLAS].decode("utf-8"))
-    archivos_lite = archivos | {MODERNFIX: archivos[MODERNFIX].rstrip() + MODERNFIX_LITE.encode()}
 
     a.salida.mkdir(parents=True, exist_ok=True)
-    escribir_zip(a.salida, NOMBRE, normal, archivos,
-                 opts, a.instancia, RAM_NORMAL, "")
-    escribir_zip(a.salida, NOMBRE + " Lite", lite, archivos_lite,
-                 opts | OPCIONES_LITE, a.instancia, RAM_LITE, JVM_LITE)
+    escribir_zip(a.salida, NOMBRE, normal, archivos, opts, a.instancia, RAM_NORMAL)
+    escribir_zip(a.salida, NOMBRE + " Lite", lite, archivos, opts | OPCIONES_LITE, a.instancia, RAM_LITE)
 
 
 if __name__ == "__main__":

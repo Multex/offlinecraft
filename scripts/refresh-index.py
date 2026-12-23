@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SIDES = {"client", "server", "both"}
 ALLOWED_JARS = {"mods/WickedPaintings-forge-2.0.0+1.20.1.jar", "mods/piratetoken-0.2.0.jar", "mods/smartcraft-0.1.0-alpha.1.jar",
-                "scripts/lite/BadOptimizations-3.0.1-1.20.1.jar", "scripts/lite/offlinecraft-lite-1.0.0.jar"}
+                "scripts/rendimiento/BadOptimizations-3.0.1-1.20.1.jar", "scripts/rendimiento/offlinecraft-lite-1.0.0.jar"}
 ALWAYS_IGNORED = [".git/", "pack.toml", "index.toml"]
 PRESERVE = {
     "config/embeddium-options.json",

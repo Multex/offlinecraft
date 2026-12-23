@@ -68,10 +68,10 @@ python3 scripts/armar-clientes.py --instancia "<carpeta de Prism>/instances/Offl
 
 Los deja en `../offlinecraft-clientes/` (se cambia con `--salida`):
 
-- `Offlinecraft 2026.zip`: los 296 mods, con 6 GB de RAM asignados. Sirve también para singleplayer.
+- `Offlinecraft 2026.zip`: los 296 mods del pack y los 2 de `scripts/rendimiento/`, con 6 GB de RAM asignados. Sirve también para singleplayer.
 - `Offlinecraft 2026 Lite.zip`: 224 mods, con 3 GB de RAM y los gráficos bajados. Solo para el servidor: sin los mods de generación de mundo, un mundo propio saldría distinto.
 
-Cuando cambie un mod o un config, actualiza la instancia, ejecuta `scripts/refresh-index.py` y vuelve a lanzar el script. Un mod nuevo entra en las dos versiones, salvo que lo apuntes en `scripts/lite/quitar.txt`. Toma los mods de `mods/*.pw.toml`, los configs de `index.toml` y comprueba el hash de cada archivo, así que se detiene si la instancia y el repo no coinciden. La lite es la normal menos lo que dicen [`scripts/lite/quitar.txt`](scripts/lite/quitar.txt) (visuales y sonido) y `scripts/server-only-mods.txt`, más los `.jar` de `scripts/lite/`: BadOptimizations y un parche propio que recorta las recetas de JEI (su código está en [`scripts/lite/parche/`](scripts/lite/parche)). También se detiene si a cualquiera de las dos le falta una dependencia obligatoria.
+Cuando cambie un mod o un config, actualiza la instancia, ejecuta `scripts/refresh-index.py` y vuelve a lanzar el script. Un mod nuevo entra en las dos versiones, salvo que lo apuntes en `scripts/lite/quitar.txt`. Toma los mods de `mods/*.pw.toml`, los configs de `index.toml` y comprueba el hash de cada archivo, así que se detiene si la instancia y el repo no coinciden. La lite es la normal menos lo que dicen [`scripts/lite/quitar.txt`](scripts/lite/quitar.txt) (visuales y sonido) y `scripts/server-only-mods.txt`. Las dos llevan los `.jar` de `scripts/rendimiento/`, que no están en el pack de packwiz: BadOptimizations y un parche propio que recorta las recetas de JEI (su código está en [`scripts/rendimiento/parche/`](scripts/rendimiento/parche)). También se detiene si a cualquiera de las dos le falta una dependencia obligatoria.
 
 Para quitar los 49 "Solo Server" del pack de packwiz:
 

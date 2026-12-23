@@ -105,7 +105,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 ## 3. Optimización — Limpieza, estabilidad y configs base
 
 - [x] **Quitar Starlight (`starlight-1.1.2+forge.jar`):** eliminado tras crashear con Create 6.0.8 (Minecraft 1.20+ ya incluye motor de iluminación reescrito).
-- [ ] **Ajustar `ServerCore` para el servidor dedicado (`config/servercore/` o `/servercore`):** por defecto deja desactivadas sus optimizaciones agresivas; configurar *Entity Activation Range*, límites dinámicos (*view/simulation distance*, *mobcaps*), lobotomía de aldeanos 1×1 y *breeding caps* cuando se arme el server.
+- [ ] **Ajustar `ServerCore` para el servidor dedicado (`config/servercore/` o `/servercore`):** por defecto deja desactivadas sus optimizaciones agresivas; configurar *Entity Activation Range*, límites dinámicos (*view/simulation distance*, *mobcaps*), lobotomía de aldeanos 1×1 y *breeding caps* cuando se arme el server. *(2026-12-22: límites dinámicos activados solo en la carpeta del servidor, ver [bitácora](./bitacora-configs.md). Lo demás sigue apagado: medir primero con jugadores.)*
 - [x] **Evaluar quitar Redirected + TxniLib (`redirected-forge-1.0.0-1.20.1.jar` + `txnilib`):** eliminados — en `latest.log`, sus `@Redirect` en pistón, redstone y `CacheMixin` ya se saltaban por `Radium` y `ModernFix`, y `TxniLib` embebe `Forgified Fabric API 0.92.2` vía Jar-in-Jar (rompe server Forge puro).
 - [ ] **Asegurar guardado con Fast Async World Save + Smooth Chunk Save:**
   - [x] Desactivar spam de POIs con `Lootr` en `config/smoothchunk.json` (`"logPOIRepair": false`).
@@ -162,14 +162,14 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
   - [x] Excluir los **44 mods Solo Cliente** (ver [mods.md](./mods.md): incluye `Presence Footsteps`, `Better Third Person`, `Falling Leaves`, `Weather Glass`, `Cave Dust`, `Neko's Enchanted Books`, `Studious Keybinds`, `Ok Zoomer`, `Simply Tooltips` y `FancyMenu` + `Konkrete` + `Melody`). ✅ Automático: los 44 tienen `side = "client"` en su `.pw.toml` y packwiz no los instala con `-s server`.
   - [x] **NO** meter `Continuity`, `Sinytra Connector` ni `Forgified Fabric API` en el server. ✅ Automático: los 3 son `side = "client"`.
 - [ ] **Modpack de Client:**
-  - [x] **Dos versiones en `.zip` (2026-12-22):** normal con los 296 mods y lite con 224, solo para el servidor. Las arma `scripts/armar-clientes.py` (ver [README](../README.md#zips-para-los-jugadores-normal-y-lite)). La lite va sin 49 de los "Solo Server", sin lo decorativo y sin Farsight, y con BadOptimizations y un parche propio de JEI.
+  - [x] **Dos versiones en `.zip` (2026-12-22):** normal con 298 mods (los 296 del pack, BadOptimizations y un parche propio de JEI) y lite con 224, solo para el servidor. Las arma `scripts/armar-clientes.py` (ver [README](../README.md#zips-para-los-jugadores-normal-y-lite)). La lite va sin 49 de los "Solo Server", sin lo decorativo y sin Farsight.
   - [x] `Illager Warship`, `Better Nether Map` e `Integrated Stronghold` pasan de Solo Server a Ambos: sin ellos en el cliente, el servidor no deja entrar.
   - [ ] Probar la lite en un PC real de 8 GB con gráfica integrada y en Windows. Las medidas de la bitácora son de un PC con Linux y una RX 6600.
 - [ ] **Servidor dedicado:**
   - [ ] Mantener `config/NoChatReports/NCR-Common.json` (`demandOnClient: false`) + `config/connectivity.json` (`disableChatVerificationDisconnect: true`).
   - [x] `moonlight-global-datapacks/` (`kannodi-gliders` + `kannodi-skills` + `kannodi-mobs` + `offlinecraft-endrem`) en la raíz del server dedicado: lo instala packwiz automáticamente con `-s server` (ver README), sin copiar nada a `world/datapacks/`.
   - [x] **`Chunky` (`1.3.146`, Solo Server, 0 deps)** instalado (commit `4fde289`).
-  - [ ] Pregenerar con `/chunky` un radio de 3.000–5.000 bloques alrededor del spawn en el servidor dedicado antes de abrirlo.
+  - [ ] Pregenerar con `/chunky` un radio de 3.000–5.000 bloques alrededor del spawn en el servidor dedicado antes de abrirlo, y 1.000 en el Nether: la primera entrada sin generar congeló el servidor de prueba unos 24 s.
   - [ ] Configurar `server.properties` (`online-mode`, `view-distance`, `simulation-distance`, `motd`), RAM/JVM flags (con `Create` + `MTR` + `RPG Series` + `YUNG's` + `IDA` + `Terralith/Regions Unexplored/Tectonic` considerar **8–12 GB** y G1GC/Aikar) y empaquetar configs finales (`config/`, `serverconfig/`, `defaultconfigs/`).
   - [ ] *(Al descartarse `Simple Voice Chat`, no hace falta abrir el puerto UDP 24454.)*
 
@@ -187,7 +187,7 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
 - [x] ~~**Sospecha Ixeris ↔ Oculus**~~ — Oculus retirado (2026-12-07), ya no aplica.
 - [ ] **Bugs menores de mods nuevos:**
   - [ ] `wrathofpaimon`: tag de pico con coma mal puesta. *(Los bloques `impaled_player_1/2/3` ya tienen su textura corregida por `kubejs/assets/wrathofpaimon/`; los diálogos de MCA ya no aplican, MCA retirado.)*
-  - [ ] `devourer-of-gods`: warning de invisibilidad con `view-distance=10`.
+  - [ ] `devourer-of-gods`: warning de invisibilidad con `view-distance=10`. Pide visión 12 y simulación 8: se ponen a mano antes de la pelea con `servercore settings view_distance 12` y `servercore settings simulation_distance 8`.
 
 - [x] **Jewelry `unique_lightning_necklace/ring` y `unique_soul_necklace/ring`:** confirmado que no existen en el registro; quitados de `jewelry.json`.
 - [ ] **Raids con pillagers voladores (gyrodyne):** hoy solo salen en las hordas de Immersive Pillagers (`ticksBetweenWaves = 240000`), no en las raids de aldea. Decidir si se acortan las hordas o se meten en las raids por datapack.
