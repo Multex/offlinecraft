@@ -169,8 +169,9 @@ Checklist viva basada en la auditoría del pack (rutas relativas a la raíz del 
   - [ ] Mantener `config/NoChatReports/NCR-Common.json` (`demandOnClient: false`) + `config/connectivity.json` (`disableChatVerificationDisconnect: true`).
   - [x] `moonlight-global-datapacks/` (`kannodi-gliders` + `kannodi-skills` + `kannodi-mobs` + `offlinecraft-endrem`) en la raíz del server dedicado: lo instala packwiz automáticamente con `-s server` (ver README), sin copiar nada a `world/datapacks/`.
   - [x] **`Chunky` (`1.3.146`, Solo Server, 0 deps)** instalado (commit `4fde289`).
-  - [ ] Pregenerar con `/chunky` un radio de 3.000–5.000 bloques alrededor del spawn en el servidor dedicado antes de abrirlo, y 1.000 en el Nether: la primera entrada sin generar congeló el servidor de prueba unos 24 s.
-  - [ ] Configurar `server.properties` (`online-mode`, `view-distance`, `simulation-distance`, `motd`), RAM/JVM flags (con `Create` + `MTR` + `RPG Series` + `YUNG's` + `IDA` + `Terralith/Regions Unexplored/Tectonic` considerar **8–12 GB** y G1GC/Aikar) y empaquetar configs finales (`config/`, `serverconfig/`, `defaultconfigs/`).
+  - [x] Pregenerar el mundo normal con `/chunky` antes de abrir: hecho con radio 7.000 (769.129 chunks). El Nether no se pregenera, por decisión del dueño del servidor; la primera entrada sin generar congeló el servidor de prueba unos 24 s.
+  - [x] Memoria (Kinetic, 18 GB): Startup flags en Custom con opciones Aikar, 14 GB para Minecraft y 4 GB para Java. Con 16 GB para Minecraft llegó a 17,83 de 18 GB.
+  - [ ] Configurar `server.properties` (`online-mode`, `view-distance`, `simulation-distance`, `motd`) y empaquetar configs finales (`config/`, `serverconfig/`, `defaultconfigs/`).
   - [ ] *(Al descartarse `Simple Voice Chat`, no hace falta abrir el puerto UDP 24454.)*
 
 ## 6. Lote 14 - Aldeanos, aeronaves y optimizacion (2026-12-07)
@@ -287,3 +288,4 @@ Añadidos **6 mods** (`241 → 247` en su momento; el pack cerró en **245** tra
 - [ ] **Probar la tercera tanda de portales (2026-12-20):** `aranas`, `cripta`, `invierno`, `calabazas`, `nether_profundo`, `malditos`, `marea` y `bestias`. En `marea`, comprobar que los Deepling pelean bien en tierra
 - [x] **Probar el arma legendaria (2026-12-20):** `/loot give @s loot kannodi:gateways/legendaria` varias veces; debe salir una sola arma cada vez, de Simply Swords, Soulslike, Cataclysm, Too Many Bows o Aether
 - [x] **Probar los portales de ArPhEx (2026-12-20):** `/open_gateway ~ ~ ~5 kannodi:plaga` y `kannodi:enjambre`, con y sin amuleto: los bichos deben aparecer y atacar en los dos casos. Comprobar que alejarse más de 100 bloques cierra el portal y que la dificultad es la esperada
+- [ ] **Probar SmartCraft con un cliente real (build del 2026-12-23):** entrar al servidor con el jar nuevo en los dos lados y revisar los sectores y la misión del Anillo Smart, los mobs nuevos, los ataques de Matiasmanco y La Pulga de Franco.
